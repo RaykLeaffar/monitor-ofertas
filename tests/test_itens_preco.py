@@ -216,3 +216,27 @@ def test_busca_buscape_gera_alerta_com_loja_e_cashback(tmp_path):
     # cashback do Buscapé aparece na linha separada
     x20 = principal.preco.calcular(3856.41, "magalu", {}, {"cashback": {"nome": "cashback Buscapé", "percentual": 1.0}})
     assert x20["cashback"][0]["nome"] == "cashback Buscapé" and x20["final"] == pytest.approx(3856.41)
+
+
+def test_linha_historico():
+    item = {"referencia": {"preco": 1799, "quando": "14/11/2026", "fonte": "Buscapé, Midea 14 serviços"}}
+    assert principal.linha_historico(item, 1999.10, None) == (
+        "📉 Menor do último ano: R$ 1.799, 14/11/2026, Buscapé, Midea 14 serviços. Esta oferta está R$ 200,10 acima")
+    assert principal.linha_historico(item, 1799, None).startswith("🏆 <b>Igual ao menor preço do último ano</b>")
+    assert "Menor preço do último ano!</b> O recorde anterior era R$ 1.799" in principal.linha_historico(item, 1700, None)
+    # o monitor viu um preço mais baixo que a referência: vale o dele
+    visto = {"preco": 1750, "quando": "2026-12-05T10:00-03:00", "fonte": "Buscapé"}
+    assert "R$ 1.750, 05/12/2026, visto pelo monitor, Buscapé" in principal.linha_historico(item, 1999, visto)
+    assert principal.linha_historico({}, 1999, None) == "📉 Ainda sem histórico de 1 ano para este item"
+
+
+def test_alerta_mostra_menor_do_ano(tmp_path):
+    fix = Path(__file__).parent / "fixtures"
+    produtos = tmp_path / "produtos.yaml"
+    produtos.write_text(yaml.safe_dump({"canais": [], "itens": [ITENS["lava-loucas-14"]]}), encoding="utf-8")
+    cupons = tmp_path / "cupons.yaml"
+    cupons.write_text("lojas: {}", encoding="utf-8")
+    n = principal.main(["--simular", "--fixtures", str(fix), "--produtos", str(produtos), "--cupons", str(cupons),
+                        "--estado", str(tmp_path / "state.json")])
+    alerta = [m for m in n.enviadas if m.startswith("🔥")][0]
+    assert "📉 Menor do último ano: R$ 1.799, 14/11/2026, Buscapé, Midea 14 serviços. Esta oferta está R$ 200,10 acima" in alerta

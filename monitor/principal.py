@@ -80,7 +80,7 @@ class Notificador:
 
 
 def formatar_alerta(item: dict, calc: dict, oferta: dict, fonte: str, quando: datetime | None, link: str,
-                    link_oferta: str | None = None) -> str:
+                    link_oferta: str | None = None, historico: str | None = None) -> str:
     e = html.escape
     linhas = [f"🔥 <b>{e(item['nome'])} — {preco.brl(calc['final'])} final</b> (alvo {preco.brl(item['alvo'])})"]
     passos = " ".join(
@@ -96,6 +96,8 @@ def formatar_alerta(item: dict, calc: dict, oferta: dict, fonte: str, quando: da
         linhas.append(f"+ {e(cb['nome'])} {cb['percentual']:g}% (~{preco.brl(cb['valor'])}{prazo})")
     if calc["condicoes"]:
         linhas.append("Condições: " + e("; ".join(calc["condicoes"])))
+    if historico:
+        linhas.append(historico)
     if oferta.get("titulo"):
         linhas.append(f"<i>{e(oferta['titulo'])}</i>")
     hora = quando.astimezone(BRT).strftime("%H:%M") if quando else datetime.now(BRT).strftime("%H:%M")
@@ -104,6 +106,29 @@ def formatar_alerta(item: dict, calc: dict, oferta: dict, fonte: str, quando: da
         fim += f" · <a href=\"{e(link_oferta, quote=True)}\">oferta</a>"
     linhas.append(fim)
     return "\n".join(linhas)
+
+
+def linha_historico(item: dict, final: float, min_monitor: dict | None) -> str:
+    """Compara a oferta com o menor preço do último ano: a referência de produtos.yaml
+    ou o menor que o próprio monitor já viu, o que for mais baixo."""
+    e = html.escape
+    candidatos = []
+    ref = item.get("referencia")
+    if ref and ref.get("preco"):
+        candidatos.append((float(ref["preco"]), str(ref.get("quando", "")), str(ref.get("fonte", "referência"))))
+    if min_monitor and min_monitor.get("preco"):
+        q = str(min_monitor.get("quando", ""))[:10]
+        q = f"{q[8:10]}/{q[5:7]}/{q[:4]}" if len(q) == 10 else q
+        candidatos.append((float(min_monitor["preco"]), q, f"visto pelo monitor, {min_monitor.get('fonte', '')}"))
+    if not candidatos:
+        return "📉 Ainda sem histórico de 1 ano para este item"
+    p, quando, fonte = min(candidatos)
+    detalhe = f"{preco.brl(p)}, {e(quando)}, {e(fonte)}".replace(", ,", ",")
+    if final < p - 0.5:
+        return f"🏆 <b>Menor preço do último ano!</b> O recorde anterior era {detalhe}"
+    if final <= p + 0.5:
+        return f"🏆 <b>Igual ao menor preço do último ano</b> ({detalhe})"
+    return f"📉 Menor do último ano: {detalhe}. Esta oferta está {preco.brl(final - p)} acima"
 
 
 # ---------------- saúde e histórico ----------------
@@ -158,12 +183,14 @@ def avaliar(estado, cfg_itens, cupons_cfg, notif, oferta, fonte, quando, link, c
         if oferta["preco"] < item.get("preco_min", 0):
             continue
         calc = preco.calcular(oferta["preco"], oferta["loja"], cupons_cfg, oferta, item["id"])
+        min_anterior = dict((estado.get("precos", {}).get(item["id"]) or {}).get("min") or {})
         registrar_preco(estado, item["id"], calc["final"], fonte, link)
         print(f"[casou] {item['id']}: {preco.brl(calc['final'])} final ({fonte})")
         if calc["final"] <= float(item["alvo"]):
             chave = f"{chave_base}|{item['id']}|{calc['final']:.0f}"
             if not ja_alertado(estado, chave):
-                if notif.enviar(formatar_alerta(item, calc, oferta, fonte, quando, link, link_oferta)):
+                hist = linha_historico(item, calc["final"], min_anterior)
+                if notif.enviar(formatar_alerta(item, calc, oferta, fonte, quando, link, link_oferta, hist)):
                     estado.setdefault("alertados", {})[chave] = datetime.now(timezone.utc).isoformat()
                 else:
                     tudo_enviado = False

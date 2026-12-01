@@ -8,6 +8,9 @@
 #   como começo de palavra ("louca*" casa "louça" e "louças").
 #   preco_min: descarta preços baixos demais (acessório, peça, post com vários itens).
 #   voltagem: 220 -> descarta post que só fala 127 V/110 V.
+#   referencia: menor preço do último ano (preço, data, fonte). O alerta compara a oferta
+#           com ele e com o menor que o próprio monitor já viu, o que for mais baixo.
+#           Levantado em 01/12/2026 no histórico do Buscapé e no briefing.
 #   buscas: termos pesquisados no Buscapé a cada intervalo_paginas_min. Traz as ofertas de
 #           centenas de lojas (Magalu, Amazon, KaBuM, Webcontinental, Fast Shop...) com o nome
 #           da loja; só contam as que casam com as palavras-chave e o preco_min acima.
@@ -35,6 +38,7 @@ itens:
     preco_min: 2000
     todas: [["ps5", "playstation 5", "playstation5"], ["digital"]]
     excluir: [controle, controles, dualsense, jogo, capa, pro, suporte, skin, headset, "gift card", "cartao presente"]
+    referencia: {preco: 3376, quando: "26/11/2026", fonte: "Mercado Livre, caso isolado"}
     buscas: ["playstation 5 digital"]
     urls: []
 
@@ -65,6 +69,7 @@ itens:
     todas: [["lava"], ["louca*"], ["10 servicos"], [brastemp, electrolux, midea]]
     modelos: [blf10br, "blf10*", ll10x, ls10e, lb10e, "smarthome 10", "smart home 10"]
     excluir: ["peca*", "cesto*", "detergente*", "pastilha*", "secante*", "abrilhantador*", "mangueira*", "sal"]
+    referencia: {preco: 2299, quando: "27/01/2026", fonte: "Buscapé, Electrolux LB10E"}
     buscas: ["lava louças 10 serviços"]
     urls: []
 
@@ -76,6 +81,7 @@ itens:
     todas: [["lava"], ["louca*"], ["14 servicos"]]
     modelos: ["dwa14*"]
     excluir: ["peca*", "cesto*", "detergente*", "pastilha*", "secante*", "abrilhantador*", "mangueira*", "sal"]
+    referencia: {preco: 1799, quando: "14/11/2026", fonte: "Buscapé, Midea 14 serviços"}
     buscas: ["lava louças 14 serviços"]
     urls: []
 
@@ -85,6 +91,7 @@ itens:
     preco_min: 900
     todas: [["boombox 4"]]
     excluir: [capa, case, bag, bolsa, "alca*"]
+    referencia: {preco: 1705, quando: "jul/2026", fonte: "caso isolado"}
     buscas: ["jbl boombox 4"]
     urls: []
 
@@ -95,5 +102,6 @@ itens:
     todas: [["boombox 3"]]
     # Para ignorar a Boombox 3 Wi-Fi, acrescente "wi-fi" e "wifi" abaixo.
     excluir: [capa, case, bag, bolsa, "alca*"]
+    referencia: {preco: 1649, quando: "11/11/2026", fonte: "Magalu"}
     buscas: ["jbl boombox 3"]
     urls: []
