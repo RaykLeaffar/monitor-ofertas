@@ -61,7 +61,8 @@ itens:
     alvo: 2600   # a confirmar
     preco_min: 1200
     voltagem: 220
-    todas: [["lava"], ["louca*"], ["10 servicos"]]
+    # só as marcas de referência (decidido em 01/12/2026)
+    todas: [["lava"], ["louca*"], ["10 servicos"], [brastemp, electrolux, midea]]
     modelos: [blf10br, "blf10*", ll10x, ls10e, lb10e, "smarthome 10", "smart home 10"]
     excluir: ["peca*", "cesto*", "detergente*", "pastilha*", "secante*", "abrilhantador*", "mangueira*", "sal"]
     buscas: ["lava louças 10 serviços"]
