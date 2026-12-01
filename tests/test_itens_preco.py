@@ -134,3 +134,41 @@ def test_execucao_offline_alerta_uma_vez(tmp_path, capsys):
     n4 = principal.main(args + ["--resumo"])
     resumo = [m for m in n4.enviadas if m.startswith("📊")][0]
     assert "PS5 Digital" in resumo and "R$ 2.991,55" in resumo and "@pelandobr" in resumo
+
+
+def test_queda_do_telegram_nao_derruba_e_alerta_volta(tmp_path, monkeypatch):
+    """Rede cai ao enviar: a execução termina, o estado é salvo e o alerta sai na próxima vez."""
+    import requests as rq
+    fix = tmp_path / "fixtures"
+    fix.mkdir()
+    post = ('<div class="tgme_widget_message" data-post="pelandobr/1"><div class="tgme_widget_message_text">'
+            'PlayStation 5 Digital<br/>💰<br/>R$ 3199<br/>📍<br/>KaBuM</div>'
+            '<time datetime="2026-12-01T16:42:00+00:00"></time></div>')
+    (fix / "pelandobr.html").write_text(post, encoding="utf-8")
+    produtos = tmp_path / "produtos.yaml"
+    produtos.write_text(yaml.safe_dump({"canais": ["pelandobr"], "itens": [ITENS["ps5-digital"]]}), encoding="utf-8")
+    cupons = tmp_path / "cupons.yaml"
+    cupons.write_text("lojas: {}", encoding="utf-8")
+    estado = tmp_path / "state.json"
+    args = ["--fixtures", str(fix), "--produtos", str(produtos), "--cupons", str(cupons), "--estado", str(estado)]
+    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "x")
+    monkeypatch.setenv("TELEGRAM_CHAT_ID", "1")
+    monkeypatch.setattr(principal.time, "sleep", lambda s: None)
+
+    def cai(*a, **k):
+        raise rq.ConnectionError("Connection reset by peer")
+    monkeypatch.setattr(principal.requests, "post", cai)
+    principal.main(args)  # não pode levantar exceção
+    st = json.loads(estado.read_text(encoding="utf-8"))
+    assert "pelandobr/1" not in st["vistos"]["pelandobr"]
+    assert not st.get("alertados") and "ultimo_resumo" not in st
+
+    enviadas = []
+
+    class Ok:
+        ok, status_code = True, 200
+    monkeypatch.setattr(principal.requests, "post", lambda *a, **k: enviadas.append(k["json"]["text"]) or Ok())
+    principal.main(args)
+    assert any(m.startswith("🔥 <b>PS5 Digital — R$ 3.199") for m in enviadas)
+    st = json.loads(estado.read_text(encoding="utf-8"))
+    assert "pelandobr/1" in st["vistos"]["pelandobr"] and st["alertados"]

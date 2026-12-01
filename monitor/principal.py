@@ -4,6 +4,7 @@ import html
 import json
 import os
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse
@@ -46,18 +47,36 @@ class Notificador:
         self.simular = simular or not (self.token and self.chat)
         self.enviadas = []
 
-    def enviar(self, msg: str):
+    def enviar(self, msg: str, tentativas: int = 3) -> bool:
+        """Manda a mensagem; tenta de novo em queda de rede. Nunca derruba a execução."""
         self.enviadas.append(msg)
         if self.simular:
             print("----- [simulação: mensagem que iria para o Telegram] -----\n" + msg + "\n", flush=True)
-            return
-        r = requests.post(
-            f"https://api.telegram.org/bot{self.token}/sendMessage",
-            json={"chat_id": self.chat, "text": msg, "parse_mode": "HTML", "disable_web_page_preview": True},
-            timeout=20,
-        )
-        if not r.ok:
-            print(f"Falha ao enviar ao Telegram: {r.status_code} {r.text[:200]}", file=sys.stderr)
+            return True
+        for i in range(tentativas):
+            try:
+                r = requests.post(
+                    f"https://api.telegram.org/bot{self.token}/sendMessage",
+                    json={"chat_id": self.chat, "text": msg, "parse_mode": "HTML",
+                          "disable_web_page_preview": True},
+                    timeout=20,
+                )
+                if r.ok:
+                    return True
+                print(f"Telegram recusou ({r.status_code}): {r.text[:200]}", file=sys.stderr)
+                if r.status_code == 429:
+                    espera = r.json().get("parameters", {}).get("retry_after", 5)
+                elif r.status_code >= 500:
+                    espera = 3 * (i + 1)
+                else:
+                    return False  # erro de token/chat/HTML: repetir não resolve
+            except requests.RequestException as erro:
+                # só o tipo do erro: a mensagem do requests pode conter a URL com o token
+                print(f"Falha de rede ao enviar ao Telegram ({type(erro).__name__}), tentativa {i + 1}",
+                      file=sys.stderr)
+                espera = 3 * (i + 1)
+            time.sleep(min(espera, 30))
+        return False
 
 
 def formatar_alerta(item: dict, calc: dict, oferta: dict, fonte: str, quando: datetime | None, link: str,
@@ -128,9 +147,11 @@ def ja_alertado(estado, chave: str) -> bool:
 # ---------------- processamento ----------------
 
 def avaliar(estado, cfg_itens, cupons_cfg, notif, oferta, fonte, quando, link, chave_base, casar=True,
-            link_oferta=None):
+            link_oferta=None) -> bool:
+    """Retorna False se algum alerta não chegou ao Telegram."""
+    tudo_enviado = True
     if not oferta["preco"]:
-        return
+        return tudo_enviado
     for item in cfg_itens:
         if casar and not itens.casa(item, oferta["texto_busca"], oferta["preco"]):
             continue
@@ -142,8 +163,11 @@ def avaliar(estado, cfg_itens, cupons_cfg, notif, oferta, fonte, quando, link, c
         if calc["final"] <= float(item["alvo"]):
             chave = f"{chave_base}|{item['id']}|{calc['final']:.0f}"
             if not ja_alertado(estado, chave):
-                notif.enviar(formatar_alerta(item, calc, oferta, fonte, quando, link, link_oferta))
-                estado.setdefault("alertados", {})[chave] = datetime.now(timezone.utc).isoformat()
+                if notif.enviar(formatar_alerta(item, calc, oferta, fonte, quando, link, link_oferta)):
+                    estado.setdefault("alertados", {})[chave] = datetime.now(timezone.utc).isoformat()
+                else:
+                    tudo_enviado = False
+    return tudo_enviado
 
 
 def rodar_canais(estado, cfg, cupons_cfg, notif, sess, pasta_fixtures: Path | None):
@@ -173,8 +197,11 @@ def rodar_canais(estado, cfg, cupons_cfg, notif, sess, pasta_fixtures: Path | No
             oferta["texto_busca"] = post["texto"]
             for c in oferta["cupons"]:
                 estado.setdefault("cupons_vistos", {}).setdefault(oferta["loja"] or "outras", {})[c] = agora.isoformat()
-            avaliar(estado, cfg.get("itens", []), cupons_cfg, notif, oferta, f"@{nome}",
-                    post["quando"], post["url"], post["id"], link_oferta=next(iter(post["links"]), None))
+            enviado = avaliar(estado, cfg.get("itens", []), cupons_cfg, notif, oferta, f"@{nome}",
+                              post["quando"], post["url"], post["id"],
+                              link_oferta=next(iter(post["links"]), None))
+            if not enviado:
+                vistos.remove(post["id"])  # alerta não chegou: tenta de novo na próxima execução
 
 
 def rodar_paginas(estado, cfg, cupons_cfg, notif, sess, forcar: bool):
@@ -239,8 +266,8 @@ def resumo_diario(estado, cfg, notif, forcar: bool):
     if cupons:
         lista = "; ".join(f"{texto.NOMES_LOJA.get(l, l)}: {', '.join(sorted(c))}" for l, c in sorted(cupons.items()))
         linhas.append(f"🎟️ Cupons vistos nos canais (7 dias): {e(lista)}")
-    notif.enviar("\n".join(linhas))
-    estado["ultimo_resumo"] = hoje
+    if notif.enviar("\n".join(linhas)):
+        estado["ultimo_resumo"] = hoje
 
 
 def main(argv=None):
