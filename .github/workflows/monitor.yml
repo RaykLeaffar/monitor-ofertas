@@ -1,0 +1,62 @@
+name: monitor
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # o GitHub pode atrasar alguns minutos em horários de pico
+  workflow_dispatch:
+    inputs:
+      resumo:
+        description: "Mandar o resumo diário agora"
+        type: boolean
+        default: false
+      teste_telegram:
+        description: "Só mandar uma mensagem de teste no Telegram"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+
+jobs:
+  rodar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Testes de parsing
+        run: python -m pytest -q
+
+      - name: Rodar o monitor
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.resumo }}" = "true" ]; then ARGS="$ARGS --resumo"; fi
+          if [ "${{ inputs.teste_telegram }}" = "true" ]; then ARGS="$ARGS --teste-telegram"; fi
+          python -m monitor $ARGS
+
+      - name: Salvar o estado
+        run: |
+          git config user.name "monitor-ofertas[bot]"
+          git config user.email "monitor-ofertas@users.noreply.github.com"
+          git add state.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "estado $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs && git push && exit 0
+            sleep 5
+          done
+          exit 1

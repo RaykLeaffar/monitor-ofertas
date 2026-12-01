@@ -1,0 +1,69 @@
+# Cupons, descontos de pagamento e cashback por loja, usados no cálculo do preço final.
+#
+# Chaves de loja: mercadolivre, magalu, amazon, kabum, casasbahia, pontofrio, extra, shopee,
+# aliexpress, fastshop, webcontinental, carrefour, americanas, samsung, jbl, xiaomi,
+# electrolux, brastemp, midea, playstation.
+#
+# Campos de cada regra (cupom, pagamento ou cashback):
+#   tipo: percentual (padrão) ou valor     valor: 12 (= 12%) ou 150 (= R$ 150)
+#   teto: desconto máximo em R$            minimo: compra mínima em R$
+#   cumulativo: true se soma com outros cupons (padrão: false)
+#   itens: [ps5-digital]  só vale para esses ids de produtos.yaml (padrão: todos)
+#   validade: 2026-12-31                   ativo: false desliga sem apagar
+#   condicoes: ["só no app", "conta nova", "cartão Magalu", "Prime"]
+#
+# Como o cálculo usa isto:
+#   - Post que já cita cupom: o preço do post já tem esse cupom. Só entram cupons cumulativos.
+#   - Post sem cupom: entra o melhor cupom não cumulativo OU a soma dos cumulativos (o que der mais).
+#   - Post que diz "Pix"/"à vista": o desconto de pagamento já está no preço; senão entra o melhor daqui.
+#   - frete: valor fixo em R$ para a loja (0 = grátis). Sem o campo, o alerta diz "frete não informado".
+#   - cashback aparece numa linha separada e não reduz o preço final.
+#
+# Os cupons vistos nos canais nos últimos 7 dias aparecem no resumo diário, para você
+# copiar para cá com as regras certas.
+
+lojas:
+  mercadolivre:
+    cupons: []
+    pagamento: []
+    cashback: []
+    # Exemplo (apague o # para usar):
+    # cupons:
+    #   - codigo: TECHVIP
+    #     valor: 12
+    #     teto: 300
+    #     condicoes: ["cupom só no app"]
+    #     validade: 2026-12-31
+    # pagamento:
+    #   - nome: Pix
+    #     valor: 5
+    # cashback:
+    #   - nome: cashback Méliuz
+    #     percentual: 2
+    #     prazo: 60 dias
+    #     condicoes: ["ativar o Méliuz antes de comprar"]
+
+  magalu:
+    cupons: []
+    pagamento: []
+    cashback: []
+
+  amazon:
+    cupons: []
+    pagamento: []
+    cashback: []
+
+  kabum:
+    cupons: []
+    pagamento: []
+    cashback: []
+
+  casasbahia:
+    cupons: []
+    pagamento: []
+    cashback: []
+
+  shopee:
+    cupons: []
+    pagamento: []
+    cashback: []

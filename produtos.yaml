@@ -1,0 +1,86 @@
+# Monitor de ofertas: o que vigiar.
+#
+# Como as palavras-chave funcionam (maiúsculas e acentos são ignorados):
+#   todas:   lista de grupos; o post precisa ter pelo menos um termo de CADA grupo.
+#   modelos: se qualquer um aparecer, o item casa mesmo sem os grupos de "todas".
+#   excluir: se qualquer um aparecer, o post é descartado.
+#   Termo é palavra inteira ("pro" não casa "processador"). Termo com * no fim casa
+#   como começo de palavra ("louca*" casa "louça" e "louças").
+#   preco_min: descarta preços baixos demais (acessório, peça, post com vários itens).
+#   voltagem: 220 -> descarta post que só fala 127 V/110 V.
+#   urls: páginas de produto (lojas ou comparadores) lidas a cada intervalo_paginas_min.
+#         Pode ser só o link ou {url: ..., loja: magalu, intervalo_min: 60}.
+
+hora_resumo: 8              # resumo diário a partir das 8h (Brasília)
+intervalo_paginas_min: 30   # camadas 2 e 3
+
+# Camada 1: prévias públicas t.me/s/<canal>, lidas a cada execução (10 min).
+canais:
+  - cupons_desconto   # Promobit (oficial)
+  - pelandobr         # Pelando (oficial)
+  - achadosdotb       # Achados do Tecnoblog
+  - pechinchou        # Pechinchou
+  - gurudaspromos     # Guru das Promoções
+  # Canaltech Ofertas: não achei canal oficial com prévia pública em 01/12/2026.
+
+itens:
+  - id: ps5-digital
+    nome: PS5 Digital
+    alvo: 3500
+    preco_min: 2000
+    todas: [["ps5", "playstation 5", "playstation5"], ["digital"]]
+    excluir: [controle, controles, dualsense, jogo, capa, pro, suporte, skin, headset, "gift card", "cartao presente"]
+    urls: []
+
+  - id: robo-x20-pro
+    nome: Robô Xiaomi X20 Pro
+    alvo: 3300
+    preco_min: 1500
+    todas: [["x20 pro"]]
+    excluir: ["peca*", "mop*", "escova*", "filtro*", "refil*", kit, "acessorio*", "saco*", "pano*"]
+    urls: []
+
+  - id: robo-s40
+    nome: Robô Xiaomi S40
+    alvo: 850
+    preco_min: 400
+    todas: [["s40"], ["xiaomi"]]
+    excluir: [s40c, pro, "peca*", "mop*", "escova*", "filtro*", "refil*", kit, "acessorio*", "pano*"]
+    urls: []
+
+  - id: lava-loucas-10
+    nome: Lava-louças 10 serviços
+    alvo: 2600   # a confirmar
+    preco_min: 1200
+    voltagem: 220
+    todas: [["lava"], ["louca*"], ["10 servicos"]]
+    modelos: [blf10br, "blf10*", ll10x, ls10e, lb10e, "smarthome 10", "smart home 10"]
+    excluir: ["peca*", "cesto*", "detergente*", "pastilha*", "secante*", "abrilhantador*", "mangueira*", "sal"]
+    urls: []
+
+  - id: lava-loucas-14
+    nome: Lava-louças 14 serviços
+    alvo: 2400
+    preco_min: 1200
+    voltagem: 220
+    todas: [["lava"], ["louca*"], ["14 servicos"]]
+    modelos: ["dwa14*"]
+    excluir: ["peca*", "cesto*", "detergente*", "pastilha*", "secante*", "abrilhantador*", "mangueira*", "sal"]
+    urls: []
+
+  - id: jbl-boombox-4
+    nome: JBL Boombox 4
+    alvo: 1750
+    preco_min: 900
+    todas: [["boombox 4"]]
+    excluir: [capa, case, bag, bolsa, "alca*"]
+    urls: []
+
+  - id: jbl-boombox-3
+    nome: JBL Boombox 3
+    alvo: 1500
+    preco_min: 800
+    todas: [["boombox 3"]]
+    # Para ignorar a Boombox 3 Wi-Fi, acrescente "wi-fi" e "wifi" abaixo.
+    excluir: [capa, case, bag, bolsa, "alca*"]
+    urls: []
