@@ -99,7 +99,7 @@ def calcular(preco: float, loja: str | None, cupons_cfg: dict, oferta: dict | No
     cashbacks = []
     if oferta.get("cashback"):
         cb = oferta["cashback"]
-        cashbacks.append({"nome": "cashback do post", "percentual": cb["percentual"],
+        cashbacks.append({"nome": cb.get("nome", "cashback do post"), "percentual": cb["percentual"],
                           "valor": round(atual * cb["percentual"] / 100, 2), "prazo": None})
     for cb in cfg.get("cashback", []) or []:
         if _valida(cb, item_id, atual, hoje):

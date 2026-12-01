@@ -204,26 +204,65 @@ def rodar_canais(estado, cfg, cupons_cfg, notif, sess, pasta_fixtures: Path | No
                 vistos.remove(post["id"])  # alerta não chegou: tenta de novo na próxima execução
 
 
-def rodar_paginas(estado, cfg, cupons_cfg, notif, sess, forcar: bool):
+def _na_hora(estado, chave: str, intervalo_min: int, forcar: bool) -> bool:
+    """True se já passou o intervalo desde a última leitura desta fonte (e marca a leitura)."""
     agora = datetime.now(timezone.utc)
     ultimas = estado.setdefault("paginas", {})
+    ultima = ultimas.get(chave)
+    if not forcar and ultima and agora - datetime.fromisoformat(ultima) < timedelta(minutes=intervalo_min - 2):
+        return False
+    ultimas[chave] = agora.isoformat()
+    return True
+
+
+def rodar_buscas(estado, cfg, cupons_cfg, notif, sess, forcar: bool, pasta_fixtures: Path | None = None):
+    """Camada 2: busca no Buscapé por item. Só conta ofertas que casam com as palavras-chave."""
+    intervalo = cfg.get("intervalo_paginas_min", 30)
+    erros, leu_algo = [], False
+    for item in cfg.get("itens", []):
+        for termo in item.get("buscas", []) or []:
+            if not pasta_fixtures and not _na_hora(estado, f"buscape:{termo}", intervalo, forcar):
+                continue
+            try:
+                if pasta_fixtures:
+                    html_busca = (pasta_fixtures / f"buscape_{item['id']}.html").read_text(encoding="utf-8")
+                else:
+                    html_busca = fontes.baixar_busca_buscape(termo, sess)
+                resultados = fontes.parse_busca_buscape(html_busca)
+                leu_algo = True
+            except Exception as erro:  # noqa: BLE001
+                erros.append(f"'{termo}': {erro}")
+                continue
+            for r in resultados:
+                loja = texto.loja_canonica(r["loja_nome"])
+                oferta = {"preco": r["preco"], "pagamento": None, "loja": loja, "loja_nome": r["loja_nome"],
+                          "cupons": [], "condicoes": [], "frete_gratis": False, "titulo": r["nome"][:140],
+                          "texto_busca": r["nome"],
+                          "cashback": {"nome": "cashback Buscapé", "percentual": r["cashback_pct"]}
+                          if r["cashback_pct"] else None}
+                avaliar(estado, [item], cupons_cfg, notif, oferta, "Buscapé", None, r["link"], r["id"])
+    if erros or leu_algo:
+        registrar_saude(estado, notif, "Buscapé", RuntimeError("; ".join(erros)) if erros else None)
+
+
+def rodar_paginas(estado, cfg, cupons_cfg, notif, sess, forcar: bool):
+    """Camada 3: páginas de produto escolhidas a dedo. A saúde é contada uma vez por site e execução."""
+    erros_por_site: dict[str, list] = {}
     for item in cfg.get("itens", []):
         for entrada in item.get("urls", []) or []:
             url = entrada if isinstance(entrada, str) else entrada["url"]
             intervalo = (entrada.get("intervalo_min") if isinstance(entrada, dict) else None) or \
                 cfg.get("intervalo_paginas_min", 30)
-            ultima = ultimas.get(url)
-            if not forcar and ultima and agora - datetime.fromisoformat(ultima) < timedelta(minutes=intervalo - 2):
+            if not _na_hora(estado, url, intervalo, forcar):
                 continue
-            ultimas[url] = agora.isoformat()
             host = urlparse(url).netloc.replace("www.", "")
+            erros_por_site.setdefault(host, [])
             try:
                 dado = fontes.parse_pagina(fontes.baixar_pagina(url, sess))
                 if not dado:
                     raise RuntimeError("preço não encontrado na página (bloqueio ou layout sem JSON-LD)")
-                registrar_saude(estado, notif, host, None)
             except Exception as erro:  # noqa: BLE001
-                registrar_saude(estado, notif, host, erro)
+                erros_por_site[host].append(str(erro)[:120])
                 continue
             if not dado["disponivel"]:
                 continue
@@ -233,6 +272,8 @@ def rodar_paginas(estado, cfg, cupons_cfg, notif, sess, forcar: bool):
                       "condicoes": [], "frete_gratis": False, "titulo": dado["nome"][:140]}
             # a página foi escolhida a dedo para o item: não precisa casar palavras-chave
             avaliar(estado, [item], cupons_cfg, notif, oferta, host, None, url, url, casar=False)
+    for host, erros in erros_por_site.items():
+        registrar_saude(estado, notif, host, RuntimeError("; ".join(erros)) if erros else None)
 
 
 def resumo_diario(estado, cfg, notif, forcar: bool):
@@ -274,8 +315,8 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Monitor de ofertas relâmpago")
     ap.add_argument("--simular", action="store_true", help="imprime as mensagens em vez de mandar")
     ap.add_argument("--fixtures", type=Path, help="lê o HTML dos canais desta pasta (teste offline)")
-    ap.add_argument("--sem-paginas", action="store_true", help="pula as páginas de produto")
-    ap.add_argument("--forcar-paginas", action="store_true", help="ignora o intervalo das páginas")
+    ap.add_argument("--sem-paginas", action="store_true", help="pula o Buscapé e as páginas de produto")
+    ap.add_argument("--forcar-paginas", action="store_true", help="ignora o intervalo do Buscapé e das páginas")
     ap.add_argument("--resumo", action="store_true", help="manda o resumo diário agora")
     ap.add_argument("--teste-telegram", action="store_true", help="só manda uma mensagem de teste")
     ap.add_argument("--produtos", type=Path, default=RAIZ / "produtos.yaml")
@@ -293,8 +334,10 @@ def main(argv=None):
     sess = fontes.sessao()
 
     rodar_canais(estado, cfg, cupons_cfg, notif, sess, a.fixtures)
-    if not a.sem_paginas and not a.fixtures:
-        rodar_paginas(estado, cfg, cupons_cfg, notif, sess, a.forcar_paginas)
+    if not a.sem_paginas:
+        rodar_buscas(estado, cfg, cupons_cfg, notif, sess, a.forcar_paginas, a.fixtures)
+        if not a.fixtures:
+            rodar_paginas(estado, cfg, cupons_cfg, notif, sess, a.forcar_paginas)
     resumo_diario(estado, cfg, notif, a.resumo)
     estado["ultima_execucao"] = datetime.now(BRT).isoformat(timespec="seconds")
     salvar_estado(estado, a.estado)

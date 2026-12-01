@@ -99,7 +99,7 @@ def test_execucao_offline_alerta_uma_vez(tmp_path, capsys):
     (fix / "pelandobr.html").write_text(real.replace("</body>", post + "</body>"), encoding="utf-8")
     produtos = tmp_path / "produtos.yaml"
     produtos.write_text(yaml.safe_dump({"canais": ["pelandobr", "canal_inexistente"],
-                                        "itens": [ITENS["ps5-digital"]]}), encoding="utf-8")
+                                        "itens": [{**ITENS["ps5-digital"], "buscas": []}]}), encoding="utf-8")
     cupons = tmp_path / "cupons.yaml"
     cupons.write_text(yaml.safe_dump(CUPONS), encoding="utf-8")
     estado = tmp_path / "state.json"
@@ -146,7 +146,7 @@ def test_queda_do_telegram_nao_derruba_e_alerta_volta(tmp_path, monkeypatch):
             '<time datetime="2026-12-01T16:42:00+00:00"></time></div>')
     (fix / "pelandobr.html").write_text(post, encoding="utf-8")
     produtos = tmp_path / "produtos.yaml"
-    produtos.write_text(yaml.safe_dump({"canais": ["pelandobr"], "itens": [ITENS["ps5-digital"]]}), encoding="utf-8")
+    produtos.write_text(yaml.safe_dump({"canais": ["pelandobr"], "itens": [{**ITENS["ps5-digital"], "buscas": []}]}), encoding="utf-8")
     cupons = tmp_path / "cupons.yaml"
     cupons.write_text("lojas: {}", encoding="utf-8")
     estado = tmp_path / "state.json"
@@ -172,3 +172,44 @@ def test_queda_do_telegram_nao_derruba_e_alerta_volta(tmp_path, monkeypatch):
     assert any(m.startswith("🔥 <b>PS5 Digital — R$ 3.199") for m in enviadas)
     st = json.loads(estado.read_text(encoding="utf-8"))
     assert "pelandobr/1" in st["vistos"]["pelandobr"] and st["alertados"]
+
+
+def test_busca_buscape_real():
+    """Busca salva do Buscapé (01/12/2026): ofertas com loja, preço e cashback."""
+    from monitor import fontes
+    fix = Path(__file__).parent / "fixtures"
+    rs = fontes.parse_busca_buscape((fix / "buscape_robo-x20-pro.html").read_text(encoding="utf-8"))
+    x20 = [r for r in rs if itens.casa(ITENS["robo-x20-pro"], r["nome"], r["preco"])]
+    assert len(x20) >= 10
+    assert all("Max" not in r["nome"] for r in x20)  # o X20 Max fica de fora
+    melhor = min(x20, key=lambda r: r["preco"])
+    assert melhor["preco"] == pytest.approx(3856.41)
+    assert melhor["loja_nome"] == "Magazine Luiza" and melhor["cashback_pct"] == 1.0
+    assert melhor["link"].startswith("https://www.buscape.com.br/lead?oid=")
+
+    rs = fontes.parse_busca_buscape((fix / "buscape_lava-loucas-14.html").read_text(encoding="utf-8"))
+    midea = [r for r in rs if r["nome"] == "Lava Louças Midea 14 Serviços"][0]
+    assert midea["preco"] == pytest.approx(1999.10) and midea["loja_nome"] == "Amazon"
+    assert midea["link"] == "https://www.buscape.com.br/lava-loucas/lava-loucas-midea-14-servicos"
+
+
+def test_busca_buscape_gera_alerta_com_loja_e_cashback(tmp_path):
+    fix = Path(__file__).parent / "fixtures"
+    produtos = tmp_path / "produtos.yaml"
+    produtos.write_text(yaml.safe_dump({"canais": [], "itens": [ITENS["lava-loucas-14"], ITENS["robo-x20-pro"]]}),
+                        encoding="utf-8")
+    cupons = tmp_path / "cupons.yaml"
+    cupons.write_text("lojas: {}", encoding="utf-8")
+    args = ["--simular", "--fixtures", str(fix), "--produtos", str(produtos), "--cupons", str(cupons),
+            "--estado", str(tmp_path / "state.json")]
+    n = principal.main(args)
+    alertas = [m for m in n.enviadas if m.startswith("🔥")]
+    assert len(alertas) == 1  # só a Midea de R$ 1.999,10; o X20 Pro está acima do alvo
+    assert "Lava-louças 14 serviços — R$ 1.999,10 final" in alertas[0]
+    assert "Amazon: R$ 1.999,10" in alertas[0] and "Fonte: Buscapé" in alertas[0]
+    st = json.loads((tmp_path / "state.json").read_text(encoding="utf-8"))
+    assert st["precos"]["robo-x20-pro"]["min"]["preco"] == pytest.approx(3856.41)
+    assert st["saude"]["Buscapé"]["falhas"] == 0
+    # cashback do Buscapé aparece na linha separada
+    x20 = principal.preco.calcular(3856.41, "magalu", {}, {"cashback": {"nome": "cashback Buscapé", "percentual": 1.0}})
+    assert x20["cashback"][0]["nome"] == "cashback Buscapé" and x20["final"] == pytest.approx(3856.41)

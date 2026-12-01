@@ -49,7 +49,54 @@ def parse_canal(html: str, canal: str):
     return posts
 
 
-# ---------- camadas 2 e 3: páginas de produto (lojas e comparadores) ----------
+# ---------- camada 2: busca no Buscapé (ofertas de centenas de lojas, com o nome da loja) ----------
+
+BUSCAPE = "https://www.buscape.com.br"
+
+
+def baixar_busca_buscape(termo: str, s: requests.Session) -> str:
+    r = s.get(f"{BUSCAPE}/search", params={"q": termo}, timeout=25, headers={"User-Agent": NAVEGADOR_UA})
+    r.raise_for_status()
+    return r.text
+
+
+def parse_busca_buscape(html: str):
+    """Lê os resultados da busca do Buscapé (dados do __NEXT_DATA__).
+    Cada resultado é uma oferta de uma loja ou um produto com o menor preço entre várias lojas."""
+    soup = BeautifulSoup(html, "html.parser")
+    tag = soup.select_one("script#__NEXT_DATA__")
+    if not tag:
+        raise RuntimeError("busca do Buscapé sem __NEXT_DATA__ (bloqueio ou layout mudou)")
+    dados = json.loads(tag.string or tag.get_text())
+    hits = (((dados.get("props") or {}).get("initialReduxState") or {}).get("hits") or {}).get("hits")
+    if hits is None:
+        raise RuntimeError("busca do Buscapé sem a lista de resultados (layout mudou)")
+    resultados = []
+    for h in hits:
+        preco = _num(h.get("price"))
+        if not preco or not h.get("name"):
+            continue
+        loja = h.get("merchantName") or (h.get("bestOffer") or {}).get("merchantName")
+        if h.get("type") == "offer" and h.get("url"):
+            link = BUSCAPE + h["url"]
+        elif h.get("seoUrl"):
+            link = f"{BUSCAPE}/{h.get('categorySeoUrl')}/{h['seoUrl']}"
+        else:
+            continue
+        lojas = h.get("storeCount") or 0
+        cb = ((h.get("cashback") or {}).get("formula") or {}).get("cashbackRate")
+        resultados.append({
+            "id": h.get("objectId") or link,
+            "nome": h["name"].strip(),
+            "preco": preco,
+            "loja_nome": loja or (f"menor preço entre {lojas} lojas" if lojas else "loja não informada"),
+            "link": link,
+            "cashback_pct": round(float(cb) * 100, 2) if cb else None,
+        })
+    return resultados
+
+
+# ---------- camada 3: páginas de produto (lojas e comparadores) ----------
 
 def baixar_pagina(url: str, s: requests.Session) -> str:
     r = s.get(url, timeout=25, headers={"User-Agent": NAVEGADOR_UA})

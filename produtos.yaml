@@ -8,11 +8,16 @@
 #   como começo de palavra ("louca*" casa "louça" e "louças").
 #   preco_min: descarta preços baixos demais (acessório, peça, post com vários itens).
 #   voltagem: 220 -> descarta post que só fala 127 V/110 V.
-#   urls: páginas de produto (lojas ou comparadores) lidas a cada intervalo_paginas_min.
+#   buscas: termos pesquisados no Buscapé a cada intervalo_paginas_min. Traz as ofertas de
+#           centenas de lojas (Magalu, Amazon, KaBuM, Webcontinental, Fast Shop...) com o nome
+#           da loja; só contam as que casam com as palavras-chave e o preco_min acima.
+#   urls: páginas de produto lidas a cada intervalo_paginas_min (preço via JSON-LD/metatags).
 #         Pode ser só o link ou {url: ..., loja: magalu, intervalo_min: 60}.
+#         Testado em 01/12/2026: Buscapé, Zoom e KaBuM deixam ler; Magalu, Casas Bahia,
+#         Mercado Livre e Amazon bloqueiam (as ofertas deles chegam pela busca do Buscapé).
 
 hora_resumo: 8              # resumo diário a partir das 8h (Brasília)
-intervalo_paginas_min: 30   # camadas 2 e 3
+intervalo_paginas_min: 30   # busca no Buscapé e páginas de produto
 
 # Camada 1: prévias públicas t.me/s/<canal>, lidas a cada execução (10 min).
 canais:
@@ -30,6 +35,7 @@ itens:
     preco_min: 2000
     todas: [["ps5", "playstation 5", "playstation5"], ["digital"]]
     excluir: [controle, controles, dualsense, jogo, capa, pro, suporte, skin, headset, "gift card", "cartao presente"]
+    buscas: ["playstation 5 digital"]
     urls: []
 
   - id: robo-x20-pro
@@ -38,6 +44,7 @@ itens:
     preco_min: 1500
     todas: [["x20 pro"]]
     excluir: ["peca*", "mop*", "escova*", "filtro*", "refil*", kit, "acessorio*", "saco*", "pano*"]
+    buscas: ["xiaomi robot vacuum x20 pro"]
     urls: []
 
   - id: robo-s40
@@ -46,6 +53,7 @@ itens:
     preco_min: 400
     todas: [["s40"], ["xiaomi"]]
     excluir: [s40c, pro, "peca*", "mop*", "escova*", "filtro*", "refil*", kit, "acessorio*", "pano*"]
+    buscas: ["xiaomi robot vacuum s40"]
     urls: []
 
   - id: lava-loucas-10
@@ -56,6 +64,7 @@ itens:
     todas: [["lava"], ["louca*"], ["10 servicos"]]
     modelos: [blf10br, "blf10*", ll10x, ls10e, lb10e, "smarthome 10", "smart home 10"]
     excluir: ["peca*", "cesto*", "detergente*", "pastilha*", "secante*", "abrilhantador*", "mangueira*", "sal"]
+    buscas: ["lava louças 10 serviços"]
     urls: []
 
   - id: lava-loucas-14
@@ -66,6 +75,7 @@ itens:
     todas: [["lava"], ["louca*"], ["14 servicos"]]
     modelos: ["dwa14*"]
     excluir: ["peca*", "cesto*", "detergente*", "pastilha*", "secante*", "abrilhantador*", "mangueira*", "sal"]
+    buscas: ["lava louças 14 serviços"]
     urls: []
 
   - id: jbl-boombox-4
@@ -74,6 +84,7 @@ itens:
     preco_min: 900
     todas: [["boombox 4"]]
     excluir: [capa, case, bag, bolsa, "alca*"]
+    buscas: ["jbl boombox 4"]
     urls: []
 
   - id: jbl-boombox-3
@@ -83,4 +94,5 @@ itens:
     todas: [["boombox 3"]]
     # Para ignorar a Boombox 3 Wi-Fi, acrescente "wi-fi" e "wifi" abaixo.
     excluir: [capa, case, bag, bolsa, "alca*"]
+    buscas: ["jbl boombox 3"]
     urls: []
