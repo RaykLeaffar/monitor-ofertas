@@ -105,3 +105,27 @@ itens:
     referencia: {preco: 1649, quando: "11/11/2026", fonte: "Magalu"}
     buscas: ["jbl boombox 3"]
     urls: []
+
+  - id: ar-midea-ecomaster-12k
+    nome: Ar-condicionado Midea AI Ecomaster 12.000 BTUs
+    alvo: 1900   # "normal" dos últimos 40 dias ~R$ 2.040; hoje R$ 2.393
+    preco_min: 1000
+    voltagem: 220
+    # linha mais econômica da Midea; vale frio e quente/frio
+    todas: [["midea"], ["ecomaster"], ["12000", "12.000", "12 000", "12k", "12 mil"]]
+    modelos: ["42ezvca12*", "38ezvca12*", "42ezvcc12*", "38ezvcc12*", "42ezvqa12*", "38ezvqa12*", "42emvqa12*", "38emvqa12*"]
+    excluir: ["suporte*", "capa*", "peca*", "filtro*", kit, portatil, janela]
+    referencia: {preco: 1299, quando: "15/08/2026", fonte: "Buscapé, caso isolado de 1 dia"}
+    buscas: ["midea ai ecomaster 12000"]
+    urls: []
+
+  - id: ar-gree-gside-12k
+    nome: Ar-condicionado Gree G-Side Auto Inverter 12.000 BTUs
+    alvo: 2200   # hoje R$ 2.535 (Fast Shop); sem histórico de 1 ano no Buscapé
+    preco_min: 1200
+    voltagem: 220
+    todas: [["gree"], ["g-side", "gside"], ["12000", "12.000", "12 000", "12k", "12 mil"]]
+    modelos: ["gwc12atcxb*"]
+    excluir: ["suporte*", "capa*", "peca*", "filtro*", kit, portatil, janela]
+    buscas: ["gree g-side 12000"]
+    urls: []
