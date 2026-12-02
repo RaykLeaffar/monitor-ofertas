@@ -108,7 +108,7 @@ itens:
 
   - id: ar-midea-ecomaster-12k
     nome: Ar-condicionado Midea AI Ecomaster 12.000 BTUs
-    alvo: 1900   # "normal" dos últimos 40 dias ~R$ 2.040; hoje R$ 2.393
+    alvo: 1700   # decidido em 02/12/2026; promoções de 2026 entre R$ 1.750 e 1.900
     preco_min: 1000
     voltagem: 220
     # linha mais econômica da Midea; vale frio e quente/frio
@@ -121,7 +121,7 @@ itens:
 
   - id: ar-gree-gside-12k
     nome: Ar-condicionado Gree G-Side Auto Inverter 12.000 BTUs
-    alvo: 2200   # hoje R$ 2.535 (Fast Shop); nas promoções de nov/2026 costuma sair a ~R$ 1.950
+    alvo: 1800   # decidido em 02/12/2026; promoções de nov/2026 ~R$ 1.950
     preco_min: 1200
     voltagem: 220
     todas: [["gree"], ["g-side", "gside"], ["12000", "12.000", "12 000", "12k", "12 mil"]]
