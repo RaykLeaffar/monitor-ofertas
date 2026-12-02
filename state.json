@@ -1703,23 +1703,23 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-02T21:50:23.265993+00:00"
+   "ultimo_ok": "2026-12-02T22:00:29.934699+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-02T21:50:22.728612+00:00"
+   "ultimo_ok": "2026-12-02T22:00:29.445526+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-02T21:50:23.785472+00:00"
+   "ultimo_ok": "2026-12-02T22:00:30.430611+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-02T21:50:23.521398+00:00"
+   "ultimo_ok": "2026-12-02T22:00:30.182638+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-02T21:50:22.991345+00:00"
+   "ultimo_ok": "2026-12-02T22:00:29.677373+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -1727,7 +1727,7 @@
    "ultimo_ok": "2026-12-02T21:40:31.459800+00:00"
   }
  },
- "ultima_execucao": "2026-12-02T18:50:23-03:00",
+ "ultima_execucao": "2026-12-02T19:00:30-03:00",
  "ultimo_resumo": "2026-12-02",
  "vistos": {
   "achadosdotb": [
@@ -1999,7 +1999,8 @@
    "gurudaspromos/53284",
    "gurudaspromos/53285",
    "gurudaspromos/53286",
-   "gurudaspromos/53287"
+   "gurudaspromos/53287",
+   "gurudaspromos/53288"
   ],
   "pechinchou": [
    "pechinchou/243388",
@@ -2131,7 +2132,12 @@
    "pechinchou/243681",
    "pechinchou/243682",
    "pechinchou/243683",
-   "pechinchou/243684"
+   "pechinchou/243684",
+   "pechinchou/243685",
+   "pechinchou/243686",
+   "pechinchou/243687",
+   "pechinchou/243688",
+   "pechinchou/243689"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -2244,7 +2250,8 @@
    "pelandobr/104085",
    "pelandobr/104086",
    "pelandobr/104087",
-   "pelandobr/104088"
+   "pelandobr/104088",
+   "pelandobr/104089"
   ]
  }
 }
