@@ -65,7 +65,7 @@
    "3SQU3NT41212": "2026-12-02T14:17:13.493251+00:00",
    "40N0C4RR1NH0": "2026-12-02T14:17:13.493251+00:00",
    "70D3D3SC0NT0": "2026-12-02T18:50:35.852910+00:00",
-   "ULT1M0D0D14": "2026-12-02T20:40:24.636234+00:00"
+   "ULT1M0D0D14": "2026-12-02T20:50:21.960145+00:00"
   }
  },
  "paginas": {
@@ -1074,25 +1074,19 @@
    "dia": {
     "data": "2026-12-02",
     "min": {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
-     "preco": 4258.22,
-     "quando": "2026-12-02T14:40-03:00"
+     "fonte": "@cupons_desconto",
+     "link": "https://t.me/cupons_desconto/85013",
+     "preco": 3810.0,
+     "quando": "2026-12-02T17:50-03:00"
     }
    },
    "min": {
-    "fonte": "Buscapé",
-    "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
-    "preco": 4258.22,
-    "quando": "2026-12-02T14:40-03:00"
+    "fonte": "@cupons_desconto",
+    "link": "https://t.me/cupons_desconto/85013",
+    "preco": 3810.0,
+    "quando": "2026-12-02T17:50-03:00"
    },
    "ultimos": [
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-edicao-digital-slim-1-tb-sony-limitada-do-30-aniversario-4k",
-     "preco": 8199.9,
-     "quando": "2026-12-02T11:17-03:00"
-    },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/console-de-video-game/pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k",
@@ -1266,6 +1260,12 @@
      "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-edicao-digital-slim-1-tb-sony-limitada-do-30-aniversario-4k",
      "preco": 8074.9,
      "quando": "2026-12-02T17:40-03:00"
+    },
+    {
+     "fonte": "@cupons_desconto",
+     "link": "https://t.me/cupons_desconto/85013",
+     "preco": 3810.0,
+     "quando": "2026-12-02T17:50-03:00"
     }
    ]
   },
@@ -1641,30 +1641,30 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-02T20:40:26.123005+00:00"
+   "ultimo_ok": "2026-12-02T20:50:23.046600+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-02T20:40:25.401470+00:00"
+   "ultimo_ok": "2026-12-02T20:50:22.550140+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-02T20:40:26.766871+00:00"
+   "ultimo_ok": "2026-12-02T20:50:23.549052+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-02T20:40:26.452738+00:00"
+   "ultimo_ok": "2026-12-02T20:50:23.305435+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-02T20:40:25.776749+00:00"
+   "ultimo_ok": "2026-12-02T20:50:22.785445+00:00"
   },
   "Buscapé": {
    "falhas": 0,
    "ultimo_ok": "2026-12-02T20:40:34.184971+00:00"
   }
  },
- "ultima_execucao": "2026-12-02T17:40:34-03:00",
+ "ultima_execucao": "2026-12-02T17:50:23-03:00",
  "ultimo_resumo": "2026-12-02",
  "vistos": {
   "achadosdotb": [
@@ -1819,7 +1819,10 @@
    "cupons_desconto/85007",
    "cupons_desconto/85008",
    "cupons_desconto/85009",
-   "cupons_desconto/85010"
+   "cupons_desconto/85010",
+   "cupons_desconto/85011",
+   "cupons_desconto/85012",
+   "cupons_desconto/85013"
   ],
   "gurudaspromos": [
    "gurudaspromos/53069",
@@ -1922,7 +1925,8 @@
    "gurudaspromos/53277",
    "gurudaspromos/53278",
    "gurudaspromos/53279",
-   "gurudaspromos/53280"
+   "gurudaspromos/53280",
+   "gurudaspromos/53281"
   ],
   "pechinchou": [
    "pechinchou/243388",
@@ -2045,7 +2049,9 @@
    "pechinchou/243672",
    "pechinchou/243673",
    "pechinchou/243674",
-   "pechinchou/243675"
+   "pechinchou/243675",
+   "pechinchou/243676",
+   "pechinchou/243677"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -2146,7 +2152,9 @@
    "pelandobr/104073",
    "pelandobr/104074",
    "pelandobr/104075",
-   "pelandobr/104076"
+   "pelandobr/104076",
+   "pelandobr/104077",
+   "pelandobr/104078"
   ]
  }
 }
