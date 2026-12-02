@@ -17,6 +17,7 @@
    "U4GUST": "2026-12-02T18:20:20.527003+00:00"
   },
   "amazon": {
+   "15IMPERDIVEL": "2026-12-02T18:50:35.852910+00:00",
    "25IMPERDIVEL": "2026-12-02T14:17:13.493251+00:00",
    "IMPERDIVEL30": "2026-12-02T17:05:10.923266+00:00",
    "SAMSUNG100": "2026-12-02T14:17:13.493251+00:00",
@@ -25,6 +26,7 @@
   },
   "magalu": {
    "BLACKAE7": "2026-12-02T17:05:10.923266+00:00",
+   "FULLGIFT": "2026-12-02T18:50:35.852910+00:00",
    "MAGALU200": "2026-12-02T17:05:10.923266+00:00",
    "PERF30": "2026-12-02T14:17:13.493251+00:00",
    "TRAVESSEIRO": "2026-12-02T18:30:26.484003+00:00"
@@ -40,7 +42,7 @@
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
    "MELISUPERCLUB": "2026-12-02T14:17:13.493251+00:00",
    "MODADIVA": "2026-12-02T17:40:20.732558+00:00",
-   "MODODIVA": "2026-12-02T18:40:22.264978+00:00",
+   "MODODIVA": "2026-12-02T18:50:35.852910+00:00",
    "MUNDOINFANTIL": "2026-12-01T16:50:40.812423+00:00",
    "OBRAPRO": "2026-12-02T17:50:22.441652+00:00",
    "SUPERDESCONTO": "2026-12-02T17:05:10.923266+00:00",
@@ -56,7 +58,7 @@
   "shopee": {
    "3SQU3NT41212": "2026-12-02T14:17:13.493251+00:00",
    "40N0C4RR1NH0": "2026-12-02T14:17:13.493251+00:00",
-   "70D3D3SC0NT0": "2026-12-02T18:10:21.797278+00:00"
+   "70D3D3SC0NT0": "2026-12-02T18:50:35.852910+00:00"
   }
  },
  "paginas": {
@@ -1208,30 +1210,30 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-02T18:40:23.406033+00:00"
+   "ultimo_ok": "2026-12-02T18:50:37.189462+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-02T18:40:22.919157+00:00"
+   "ultimo_ok": "2026-12-02T18:50:36.558700+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-02T18:40:23.856328+00:00"
+   "ultimo_ok": "2026-12-02T18:50:37.810497+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-02T18:40:23.626937+00:00"
+   "ultimo_ok": "2026-12-02T18:50:37.503165+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-02T18:40:23.137619+00:00"
+   "ultimo_ok": "2026-12-02T18:50:36.862163+00:00"
   },
   "Buscapé": {
    "falhas": 0,
    "ultimo_ok": "2026-12-02T18:40:26.834895+00:00"
   }
  },
- "ultima_execucao": "2026-12-02T15:40:26-03:00",
+ "ultima_execucao": "2026-12-02T15:50:37-03:00",
  "ultimo_resumo": "2026-12-02",
  "vistos": {
   "achadosdotb": [
@@ -1317,7 +1319,8 @@
    "achadosdotb/13321",
    "achadosdotb/13322",
    "achadosdotb/13323",
-   "achadosdotb/13324"
+   "achadosdotb/13324",
+   "achadosdotb/13325"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -1364,7 +1367,10 @@
    "cupons_desconto/85004",
    "cupons_desconto/85005",
    "cupons_desconto/85006",
-   "cupons_desconto/85007"
+   "cupons_desconto/85007",
+   "cupons_desconto/85008",
+   "cupons_desconto/85009",
+   "cupons_desconto/85010"
   ],
   "gurudaspromos": [
    "gurudaspromos/53069",
@@ -1448,7 +1454,8 @@
    "gurudaspromos/53258",
    "gurudaspromos/53259",
    "gurudaspromos/53260",
-   "gurudaspromos/53261"
+   "gurudaspromos/53261",
+   "gurudaspromos/53262"
   ],
   "pechinchou": [
    "pechinchou/243388",
@@ -1535,7 +1542,11 @@
    "pechinchou/243636",
    "pechinchou/243637",
    "pechinchou/243638",
-   "pechinchou/243639"
+   "pechinchou/243639",
+   "pechinchou/243640",
+   "pechinchou/243641",
+   "pechinchou/243642",
+   "pechinchou/243643"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -1616,7 +1627,9 @@
    "pelandobr/104053",
    "pelandobr/104054",
    "pelandobr/104055",
-   "pelandobr/104056"
+   "pelandobr/104056",
+   "pelandobr/104057",
+   "pelandobr/104058"
   ]
  }
 }
