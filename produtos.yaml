@@ -121,11 +121,13 @@ itens:
 
   - id: ar-gree-gside-12k
     nome: Ar-condicionado Gree G-Side Auto Inverter 12.000 BTUs
-    alvo: 2200   # hoje R$ 2.535 (Fast Shop); sem histórico de 1 ano no Buscapé
+    alvo: 2200   # hoje R$ 2.535 (Fast Shop); nas promoções de nov/2026 costuma sair a ~R$ 1.950
     preco_min: 1200
     voltagem: 220
     todas: [["gree"], ["g-side", "gside"], ["12000", "12.000", "12 000", "12k", "12 mil"]]
     modelos: ["gwc12atcxb*"]
     excluir: ["suporte*", "capa*", "peca*", "filtro*", kit, portatil, janela]
+    # modelo lançado em out/2026; o Buscapé não tem histórico, então a referência veio dos canais
+    referencia: {preco: 1700, quando: "12/11/2026", fonte: "Amazon, post do Pechinchou"}
     buscas: ["gree g-side 12000"]
     urls: []
