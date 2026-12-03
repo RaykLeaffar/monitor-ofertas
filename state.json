@@ -37,6 +37,7 @@
    "MAGALU200": "2026-12-02T22:50:23.669842+00:00",
    "MOTOROLA200": "2026-12-02T23:50:19.358255+00:00",
    "PERF30": "2026-12-02T14:17:13.493251+00:00",
+   "TEMGOLDENOVO": "2026-12-03T01:20:20.161504+00:00",
    "TRAVESSEIRO": "2026-12-02T18:30:26.484003+00:00"
   },
   "mercadolivre": {
@@ -1884,23 +1885,23 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T01:10:21.712904+00:00"
+   "ultimo_ok": "2026-12-03T01:20:21.103605+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T01:10:21.300914+00:00"
+   "ultimo_ok": "2026-12-03T01:20:20.678381+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T01:10:22.157784+00:00"
+   "ultimo_ok": "2026-12-03T01:20:21.538365+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T01:10:21.933927+00:00"
+   "ultimo_ok": "2026-12-03T01:20:21.329683+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T01:10:21.494609+00:00"
+   "ultimo_ok": "2026-12-03T01:20:20.886348+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -1908,7 +1909,7 @@
    "ultimo_ok": "2026-12-03T01:10:26.190274+00:00"
   }
  },
- "ultima_execucao": "2026-12-02T22:10:26-03:00",
+ "ultima_execucao": "2026-12-02T22:20:21-03:00",
  "ultimo_resumo": "2026-12-02",
  "vistos": {
   "achadosdotb": [
@@ -2037,7 +2038,8 @@
    "achadosdotb/13364",
    "achadosdotb/13365",
    "achadosdotb/13366",
-   "achadosdotb/13367"
+   "achadosdotb/13367",
+   "achadosdotb/13368"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -2228,7 +2230,9 @@
    "gurudaspromos/53306",
    "gurudaspromos/53307",
    "gurudaspromos/53308",
-   "gurudaspromos/53309"
+   "gurudaspromos/53309",
+   "gurudaspromos/53310",
+   "gurudaspromos/53311"
   ],
   "pechinchou": [
    "pechinchou/243388",
