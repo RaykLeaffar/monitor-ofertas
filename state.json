@@ -76,6 +76,7 @@
    "CUPOMFRAN10": "2026-12-02T20:20:35.949863+00:00",
    "CUPOMLU20": "2026-12-03T03:20:20.346334+00:00",
    "CUPOMMAGALU99": "2026-12-03T01:30:27.733988+00:00",
+   "CUPOMMANTA": "2026-12-03T20:20:21.150028+00:00",
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
    "MAGALU200": "2026-12-02T22:50:23.669842+00:00",
    "MERCADO10": "2026-12-03T16:30:31.205693+00:00",
@@ -122,7 +123,8 @@
   },
   "netshoes": {
    "ENERGIA": "2026-12-03T17:20:24.165019+00:00",
-   "PECHINCHOU": "2026-12-03T19:50:37.061127+00:00"
+   "PECHINCHOU": "2026-12-03T19:50:37.061127+00:00",
+   "REDUZA": "2026-12-03T20:20:21.150028+00:00"
   },
   "outras": {
    "25IMPERDIVEL": "2026-12-01T16:50:40.812423+00:00",
@@ -2035,6 +2037,12 @@
     255.0
    ]
   ],
+  "eletrodomesticos|calor combina nao voce": [
+   [
+    "2026-12-03T20:20+00:00",
+    1766.05
+   ]
+  ],
   "eletrodomesticos|crocancia fora hora praticidade preparar refeicoes": [
    [
     "2026-12-03T16:10+00:00",
@@ -2129,6 +2137,12 @@
    [
     "2026-12-03T16:50+00:00",
     588.99
+   ]
+  ],
+  "eletronicos|baratinho garantir motorola pra seu voce": [
+   [
+    "2026-12-03T20:20+00:00",
+    641.61
    ]
   ],
   "eletronicos|bom dia figurinha mandar suficiente": [
@@ -2497,6 +2511,10 @@
    "dado": null,
    "quando": "2026-12-03T13:00:40.202867+00:00"
   },
+  "baratinho garantir motorola pra seu voce": {
+   "dado": null,
+   "quando": "2026-12-03T20:20:25.499251+00:00"
+  },
   "bem boa feito ferramenta gosta pra quem servico": {
    "dado": null,
    "quando": "2026-12-03T18:40:48.698752+00:00"
@@ -2538,6 +2556,10 @@
     "normal": 15.5
    },
    "quando": "2026-12-03T13:50:29.036364+00:00"
+  },
+  "calor combina nao voce": {
+   "dado": null,
+   "quando": "2026-12-03T20:20:24.777640+00:00"
   },
   "camisa ct dri fit masculina nike polo solid": {
    "dado": null,
@@ -2844,6 +2866,9 @@
   "32 40 off pena philco roku smart tv|880": {
    "achadosdotb": "2026-12-03T16:50:28.107743+00:00"
   },
+  "32 75hz freesync full hd monitor samsung|880": {
+   "achadosdotb": "2026-12-03T20:20:24.014174+00:00"
+  },
   "32gb 40mm armazenamento design galaxy watch8|880": {
    "achadosdotb": "2026-12-03T17:20:26.693165+00:00"
   },
@@ -3012,6 +3037,9 @@
   "b400f global hw lider no1 samsung soundbar|560": {
    "achadosdotb": "2026-12-03T19:00:41.606125+00:00"
   },
+  "baratinho garantir motorola pra seu voce|640": {
+   "gurudaspromos": "2026-12-03T20:20:24.778108+00:00"
+  },
   "bem boa feito ferramenta gosta pra quem servico|200": {
    "gurudaspromos": "2026-12-03T18:40:48.356637+00:00"
   },
@@ -3041,6 +3069,9 @@
   },
   "cafe fresquinho graos hora moidos|2320": {
    "gurudaspromos": "2026-12-03T12:50:24.538454+00:00"
+  },
+  "calor combina nao voce|1760": {
+   "gurudaspromos": "2026-12-03T20:20:24.019790+00:00"
   },
   "camisa ct dri fit masculina nike polo solid|100": {
    "pelandobr": "2026-12-03T18:20:36.332053+00:00"
@@ -3106,31 +3137,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:10:39.388316+00:00"
+   "ultimo_ok": "2026-12-03T20:20:22.699196+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:10:38.780900+00:00"
+   "ultimo_ok": "2026-12-03T20:20:22.011002+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:10:40.020072+00:00"
+   "ultimo_ok": "2026-12-03T20:20:23.397409+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:10:40.310042+00:00"
+   "ultimo_ok": "2026-12-03T20:20:23.696042+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:10:40.618062+00:00"
+   "ultimo_ok": "2026-12-03T20:20:23.999414+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:10:39.706313+00:00"
+   "ultimo_ok": "2026-12-03T20:20:23.059800+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:10:39.065816+00:00"
+   "ultimo_ok": "2026-12-03T20:20:22.345273+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3141,7 +3172,7 @@
  "telegram": {
   "offset": 617969502
  },
- "ultima_execucao": "2026-12-03T17:11:07-03:00",
+ "ultima_execucao": "2026-12-03T17:20:25-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3438,7 +3469,8 @@
    "achadosdotb/13471",
    "achadosdotb/13472",
    "achadosdotb/13473",
-   "achadosdotb/13474"
+   "achadosdotb/13474",
+   "achadosdotb/13475"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3756,7 +3788,10 @@
    "gurudaspromos/53419",
    "gurudaspromos/53420",
    "gurudaspromos/53421",
-   "gurudaspromos/53422"
+   "gurudaspromos/53422",
+   "gurudaspromos/53423",
+   "gurudaspromos/53424",
+   "gurudaspromos/53425"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3821,12 +3856,10 @@
    "passageirodeprimeira/29954",
    "passageirodeprimeira/29955",
    "passageirodeprimeira/29956",
-   "passageirodeprimeira/29957"
+   "passageirodeprimeira/29957",
+   "passageirodeprimeira/29958"
   ],
   "pechinchou": [
-   "pechinchou/243582",
-   "pechinchou/243583",
-   "pechinchou/243584",
    "pechinchou/243585",
    "pechinchou/243586",
    "pechinchou/243587",
@@ -4123,7 +4156,10 @@
    "pechinchou/243881",
    "pechinchou/243882",
    "pechinchou/243883",
-   "pechinchou/243884"
+   "pechinchou/243884",
+   "pechinchou/243885",
+   "pechinchou/243886",
+   "pechinchou/243887"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -4364,7 +4400,9 @@
    "pelandobr/104213",
    "pelandobr/104214",
    "pelandobr/104215",
-   "pelandobr/104216"
+   "pelandobr/104216",
+   "pelandobr/104217",
+   "pelandobr/104218"
   ]
  }
 }
