@@ -133,6 +133,13 @@ def processar_atualizacoes(estado, notif, cfg_itens: list):
                 notif.responder_clique(q["id"], "Este alerta já saiu do histórico (mais de 8 dias).")
                 continue
             notif.responder_clique(q["id"], _clique(estado, notif, a, acao, chat_id, msg_id, aid))
+        elif "my_chat_member" in up:
+            chat = up["my_chat_member"].get("chat") or {}
+            novo = (up["my_chat_member"].get("new_chat_member") or {}).get("status")
+            if chat.get("type") in ("group", "supergroup") and novo in ("member", "administrator")                     and str(chat.get("id")) not in permitidos:
+                notif.enviar(f"👋 O bot entrou no grupo <b>{html.escape(chat.get('title') or '')}</b>. "
+                             f"Para os alertas do RADAR irem para lá, o número do grupo é "
+                             f"<code>{chat.get('id')}</code> (segredo TELEGRAM_RADAR_CHAT_ID no GitHub).")
         elif "message" in up:
             m = up["message"]
             if str(m.get("chat", {}).get("id")) != str(notif.chat):

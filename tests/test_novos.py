@@ -320,3 +320,13 @@ def test_resumo_semanal(tmp_path):
     msg = n.enviadas[0]
     assert "PS5 Digital: R$ 3.700 (teto R$ 3.500, faltou R$ 200 = 6%)" in msg
     assert "64 · Fogão X" in msg and "JBL Boombox 3: 4 semanas sem nenhum quase alerta" in msg
+
+
+def test_bot_adicionado_a_grupo_avisa_o_numero():
+    estado, n = {}, notif()
+    n.chats["lista"] = "42"
+    n.atualizacoes = lambda off: [{"update_id": 1, "my_chat_member": {
+        "chat": {"id": -1001234, "type": "supergroup", "title": "⚡ Radar"},
+        "new_chat_member": {"status": "member"}}}]
+    interacao.processar_atualizacoes(estado, n, [])
+    assert "<code>-1001234</code>" in n.enviadas[0]

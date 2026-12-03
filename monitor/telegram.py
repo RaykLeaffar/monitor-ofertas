@@ -92,7 +92,7 @@ class Notificador:
     def atualizacoes(self, offset: int | None) -> list:
         if self.simular:
             return []
-        payload = {"timeout": 0, "allowed_updates": ["message", "callback_query"]}
+        payload = {"timeout": 0, "allowed_updates": ["message", "callback_query", "my_chat_member"]}
         if offset:
             payload["offset"] = offset
         resp = self._post("getUpdates", payload)
