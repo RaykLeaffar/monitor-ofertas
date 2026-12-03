@@ -59,6 +59,7 @@ itens:
     preco_min: 400
     todas: [["s40"], ["xiaomi"]]
     excluir: [s40c, pro, "peca*", "mop*", "escova*", "filtro*", "refil*", kit, "acessorio*", "pano*"]
+    referencia: {preco: 960.61, quando: "18/09/2026", fonte: "Mercado Livre com cupom, post do Promobit, caso isolado"}
     buscas: ["xiaomi robot vacuum s40"]
     urls: []
 

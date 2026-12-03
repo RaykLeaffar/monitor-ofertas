@@ -346,3 +346,23 @@ def test_achados_da_varredura(tmp_path):
     assert len(n.enviadas) == 2
     principal.rodar_achados(estado, cfg, n, arq)
     assert len(n.enviadas) == 2  # não repete
+
+
+def test_buscape_produto_com_voltagens_misturadas():
+    """BLF10BB (03/12/2026): a oferta mais barata no Buscapé era 110 V; o item pede 220 V."""
+    ofertas = fontes.ofertas_produto_buscape((FIX / "buscape_produto_blf10bb.html").read_text(encoding="utf-8"))
+    assert ofertas and min(ofertas, key=lambda o: o["preco"])["nome"].endswith("110V")
+    itens_cfg = yaml.safe_load((RAIZ / "produtos.yaml").read_text(encoding="utf-8"))["itens"]
+    lava10 = next(i for i in itens_cfg if i["id"] == "lava-loucas-10")
+    r = {"nome": "Lava-louças Brastemp 10 Serviços BLF10BB", "preco": 1998.8, "loja_nome": "Magazine Luiza",
+         "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-brastemp-blf10bb"}
+    fix = FIX
+    (fix / "buscape_produto_lava-loucas-10.html").write_text(
+        (FIX / "buscape_produto_blf10bb.html").read_text(encoding="utf-8"), encoding="utf-8")
+    try:
+        novo = principal.conferir_voltagem(r, lava10, None, fix)
+    finally:
+        (fix / "buscape_produto_lava-loucas-10.html").unlink()
+    assert novo is None or principal._tensao(novo["nome"]) != "110"
+    if novo:
+        assert novo["preco"] > 1998.8

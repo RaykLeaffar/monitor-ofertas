@@ -96,6 +96,18 @@ def parse_busca_buscape(html: str):
     return resultados
 
 
+def ofertas_produto_buscape(html: str):
+    """Ofertas de cada loja na página de um produto do Buscapé (com o nome, que traz a voltagem)."""
+    soup = BeautifulSoup(html, "html.parser")
+    tag = soup.select_one("script#__NEXT_DATA__")
+    if not tag:
+        raise RuntimeError("página de produto do Buscapé sem __NEXT_DATA__")
+    st = (json.loads(tag.string or tag.get_text()).get("props") or {}).get("initialReduxState") or {}
+    lista = (st.get("offers") or {}).get("offerList") or []
+    return [{"nome": o.get("name") or "", "preco": _num(o.get("price")), "loja_nome": o.get("sellerName") or ""}
+            for o in lista if _num(o.get("price"))]
+
+
 # ---------- camada 3: páginas de produto (lojas e comparadores) ----------
 
 def baixar_pagina(url: str, s: requests.Session) -> str:

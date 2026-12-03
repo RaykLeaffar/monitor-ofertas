@@ -3,6 +3,7 @@ import argparse
 import html
 import json
 import os
+import re
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -294,9 +295,14 @@ def rodar_buscas(estado, cfg, cupons_cfg, notif, sess, forcar: bool, pasta_fixtu
                 erros.append(f"'{termo}': {erro}")
                 continue
             for r in resultados:
+                if item.get("voltagem") == 220 and itens.casa(item, r["nome"], r["preco"]):
+                    r = conferir_voltagem(r, item, sess, pasta_fixtures)
+                    if not r:
+                        continue
                 loja = texto.loja_canonica(r["loja_nome"])
                 oferta = {"preco": r["preco"], "pagamento": None, "loja": loja, "loja_nome": r["loja_nome"],
-                          "cupons": [], "condicoes": [], "frete_gratis": False, "titulo": r["nome"][:140],
+                          "cupons": [], "frete_gratis": False, "titulo": r["nome"][:140],
+                          "condicoes": ["conferir se é 220 V (a oferta não informa)"] if r.get("aviso_tensao") else [],
                           "texto_busca": r["nome"],
                           "cashback": {"nome": "cashback Buscapé", "percentual": r["cashback_pct"]}
                           if r["cashback_pct"] else None}
@@ -304,6 +310,40 @@ def rodar_buscas(estado, cfg, cupons_cfg, notif, sess, forcar: bool, pasta_fixtu
                         todos_itens=cfg.get("itens", []), ativo_por=timedelta(minutes=intervalo + 10))
     if erros or leu_algo:
         registrar_saude(estado, notif, "Buscapé", RuntimeError("; ".join(erros)) if erros else None)
+
+
+def _tensao(nome: str) -> str | None:
+    n = texto.norm(nome)
+    if re.search(r"220\s*v|bivolt", n):
+        return "220"
+    if re.search(r"(?<![0-9])(110|127)\s*v\b", n):
+        return "110"
+    return None
+
+
+def conferir_voltagem(r: dict, item: dict, sess, pasta_fixtures: Path | None):
+    """Produto do Buscapé junta as voltagens: abre a página e usa a oferta mais barata que não seja 110/127 V."""
+    if _tensao(r["nome"]) or "/lead?" in r["link"]:
+        return r  # o próprio nome já diz a voltagem (e casa() já descartou 110/127 V)
+    try:
+        if pasta_fixtures:
+            arq = pasta_fixtures / f"buscape_produto_{item['id']}.html"
+            if not arq.exists():
+                return r
+            pagina = arq.read_text(encoding="utf-8")
+        else:
+            pagina = fontes.baixar_pagina(r["link"], sess)
+        ofertas = fontes.ofertas_produto_buscape(pagina)
+    except Exception as erro:  # noqa: BLE001
+        print(f"[voltagem] não consegui abrir {r['link']} ({type(erro).__name__}); mantenho com aviso")
+        return {**r, "aviso_tensao": True}
+    boas = [o for o in ofertas if _tensao(o["nome"]) != "110"]
+    if not boas:
+        print(f"[voltagem] {r['nome'][:50]}: só ofertas 110/127 V, descartado")
+        return None
+    o = min(boas, key=lambda o: o["preco"])
+    return {**r, "preco": o["preco"], "loja_nome": o["loja_nome"] or r["loja_nome"],
+            "nome": o["nome"] or r["nome"], "aviso_tensao": _tensao(o["nome"]) is None}
 
 
 def rodar_paginas(estado, cfg, cupons_cfg, notif, sess, forcar: bool):
