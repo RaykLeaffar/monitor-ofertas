@@ -92,7 +92,7 @@
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
    "CASAMELI": "2026-12-03T17:20:24.165019+00:00",
-   "CONECTAMELI": "2026-12-03T19:00:37.952281+00:00",
+   "CONECTAMELI": "2026-12-03T19:50:37.061127+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T16:10:24.545999+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
    "DISPON": "2026-12-03T16:50:26.107883+00:00",
@@ -122,7 +122,7 @@
   },
   "netshoes": {
    "ENERGIA": "2026-12-03T17:20:24.165019+00:00",
-   "PECHINCHOU": "2026-12-03T18:20:34.635112+00:00"
+   "PECHINCHOU": "2026-12-03T19:50:37.061127+00:00"
   },
   "outras": {
    "25IMPERDIVEL": "2026-12-01T16:50:40.812423+00:00",
@@ -772,12 +772,6 @@
    "ultimos": [
     {
      "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1581455032",
-     "preco": 2879.1,
-     "quando": "2026-12-03T15:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1582700932",
      "preco": 2659.05,
      "quando": "2026-12-03T15:40-03:00"
@@ -949,6 +943,12 @@
      "link": "https://www.buscape.com.br/lead?oid=1579736855",
      "preco": 2899.9,
      "quando": "2026-12-03T16:40-03:00"
+    },
+    {
+     "fonte": "@achadosdotb",
+     "link": "https://t.me/achadosdotb/13468",
+     "preco": 2307.15,
+     "quando": "2026-12-03T16:50-03:00"
     }
    ]
   },
@@ -2197,6 +2197,12 @@
     247.09
    ]
   ],
+  "informatica|483 ark gabinete mesh the": [
+   [
+    "2026-12-03T19:50+00:00",
+    483.0
+   ]
+  ],
   "informatica|4k emeet ia pixy ptz webcam": [
    [
     "2026-12-03T14:20+00:00",
@@ -2225,6 +2231,12 @@
    [
     "2026-12-03T17:40+00:00",
     252.8
+   ]
+  ],
+  "roupas|00s adidas campus originals tenis": [
+   [
+    "2026-12-03T19:50+00:00",
+    384.74
    ]
   ],
   "roupas|2 38 canvas chron nike sb tam tenis unissex": [
@@ -2268,12 +2280,29 @@
     "2026-12-03T18:20+00:00",
     102.0
    ]
+  ],
+  "roupas|corrida mizuno oracle tenis": [
+   [
+    "2026-12-03T19:50+00:00",
+    296.0
+   ]
   ]
  },
  "radar_normal": {
   "0 1tb 4 6000mb 682 kingston leitura nv3 pcie ssd": {
    "dado": null,
    "quando": "2026-12-03T17:00:55.317038+00:00"
+  },
+  "00s adidas campus originals tenis": {
+   "dado": {
+    "atual": 388.05,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/tenis/adidas-campus-00s-tenis-masculino-wonder-clay-cinza-one-core-black-38",
+    "min40": 365.19,
+    "nome": "adidas Campus 00s Tênis masculino, Wonder Clay/Cinza One/Core Black, 38",
+    "normal": 388.05
+   },
+   "quando": "2026-12-03T19:50:41.114004+00:00"
   },
   "1 512gb 80 camera huawei polegada pro pura": {
    "dado": {
@@ -2406,6 +2435,10 @@
    "dado": null,
    "quando": "2026-12-03T13:40:31.759938+00:00"
   },
+  "483 ark gabinete mesh the": {
+   "dado": null,
+   "quando": "2026-12-03T19:50:41.883076+00:00"
+  },
   "4k 60 black friday philco roku smart tv": {
    "dado": null,
    "quando": "2026-12-03T17:10:46.376826+00:00"
@@ -2516,6 +2549,10 @@
    "dado": null,
    "quando": "2026-12-03T17:30:35.201776+00:00"
   },
+  "corrida mizuno oracle tenis": {
+   "dado": null,
+   "quando": "2026-12-03T19:50:42.745244+00:00"
+  },
   "cozinha ganhar panela pra pressao tempo": {
    "dado": null,
    "quando": "2026-12-03T17:00:56.075730+00:00"
@@ -2562,6 +2599,9 @@
   },
   "005631 16000dpi 16k 6 910 botoes g403 gamer|180": {
    "cupons_desconto": "2026-12-03T19:30:30.880348+00:00"
+  },
+  "00s adidas campus originals tenis|380": {
+   "pelandobr": "2026-12-03T19:50:39.660765+00:00"
   },
   "02 43 aiwa android audio aws bl borda|1220": {
    "pechinchou": "2026-12-03T17:50:42.074831+00:00"
@@ -2767,6 +2807,9 @@
   "2l 4 air bfr37 britania fritadeira fryer|180": {
    "pelandobr": "2026-12-03T18:30:33.449081+00:00"
   },
+  "3 4k dji drone mini rc tela|3600": {
+   "achadosdotb": "2026-12-03T19:50:41.883980+00:00"
+  },
   "3 7 desempenho ideapad lenovo portabilidade ryzen slim|3200": {
    "achadosdotb": "2026-12-03T16:10:33.595124+00:00"
   },
@@ -2820,6 +2863,9 @@
   },
   "43 bluetooth dled fi full hd hisense smart|1140": {
    "gurudaspromos": "2026-12-03T13:40:31.434842+00:00"
+  },
+  "483 ark gabinete mesh the|480": {
+   "achadosdotb": "2026-12-03T19:50:41.118834+00:00"
   },
   "4k 50 aoc fi hdmi hdr10 smart tv|1500": {
    "pelandobr": "2026-12-03T15:20:28.790977+00:00"
@@ -2989,6 +3035,9 @@
   "controle g7 gamesir one se series xbox|200": {
    "pelandobr": "2026-12-03T14:00:39.500516+00:00"
   },
+  "corrida mizuno oracle tenis|300": {
+   "pechinchou": "2026-12-03T19:50:41.884556+00:00"
+  },
   "cozinha ganhar panela pra pressao tempo|240": {
    "gurudaspromos": "2026-12-03T17:00:55.322868+00:00"
   },
@@ -3029,31 +3078,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T19:40:23.483008+00:00"
+   "ultimo_ok": "2026-12-03T19:50:38.400175+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T19:40:22.972451+00:00"
+   "ultimo_ok": "2026-12-03T19:50:37.761460+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T19:40:23.996415+00:00"
+   "ultimo_ok": "2026-12-03T19:50:39.065195+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T19:40:24.215946+00:00"
+   "ultimo_ok": "2026-12-03T19:50:39.344201+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T19:40:24.444953+00:00"
+   "ultimo_ok": "2026-12-03T19:50:39.646828+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T19:40:23.736923+00:00"
+   "ultimo_ok": "2026-12-03T19:50:38.725970+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T19:40:23.209422+00:00"
+   "ultimo_ok": "2026-12-03T19:50:38.067324+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3064,7 +3113,7 @@
  "telegram": {
   "offset": 617969502
  },
- "ultima_execucao": "2026-12-03T16:40:49-03:00",
+ "ultima_execucao": "2026-12-03T16:50:42-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3353,7 +3402,10 @@
    "achadosdotb/13463",
    "achadosdotb/13464",
    "achadosdotb/13465",
-   "achadosdotb/13466"
+   "achadosdotb/13466",
+   "achadosdotb/13467",
+   "achadosdotb/13468",
+   "achadosdotb/13469"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3669,7 +3721,8 @@
    "gurudaspromos/53417",
    "gurudaspromos/53418",
    "gurudaspromos/53419",
-   "gurudaspromos/53420"
+   "gurudaspromos/53420",
+   "gurudaspromos/53421"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3736,8 +3789,6 @@
    "passageirodeprimeira/29956"
   ],
   "pechinchou": [
-   "pechinchou/243409",
-   "pechinchou/243410",
    "pechinchou/243411",
    "pechinchou/243412",
    "pechinchou/243413",
@@ -4035,7 +4086,9 @@
    "pechinchou/243872",
    "pechinchou/243873",
    "pechinchou/243874",
-   "pechinchou/243875"
+   "pechinchou/243875",
+   "pechinchou/243876",
+   "pechinchou/243877"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -4271,7 +4324,9 @@
    "pelandobr/104208",
    "pelandobr/104209",
    "pelandobr/104210",
-   "pelandobr/104211"
+   "pelandobr/104211",
+   "pelandobr/104212",
+   "pelandobr/104213"
   ]
  }
 }
