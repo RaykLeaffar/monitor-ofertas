@@ -76,6 +76,7 @@
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
    "MAGALU200": "2026-12-02T22:50:23.669842+00:00",
    "MOTOROLA200": "2026-12-02T23:50:19.358255+00:00",
+   "NOT300": "2026-12-03T15:50:23.131221+00:00",
    "PERF30": "2026-12-02T14:17:13.493251+00:00",
    "TEMGOLDENOVO": "2026-12-03T01:20:20.161504+00:00",
    "TRAVESSEIRO": "2026-12-02T18:30:26.484003+00:00"
@@ -2254,6 +2255,9 @@
   "110v 12kg consul dosagem economica lavar maquina|1300": {
    "pechinchou": "2026-12-03T15:00:42.096058+00:00"
   },
+  "11kg 16 eco lava philco pls11c programas seca|2400": {
+   "pelandobr": "2026-12-03T15:50:25.021015+00:00"
+  },
   "12 256 70 8500 dimensity edge extreme gb|3000": {
    "achadosdotb": "2026-12-03T15:30:32.229501+00:00"
   },
@@ -2317,6 +2321,9 @@
   "256gb 4gb 50mp g17 moto motorola ram smartphone|800": {
    "pelandobr": "2026-12-03T15:10:34.929068+00:00"
   },
+  "3 ideapad lenovo leveza notebook performance slim|3160": {
+   "achadosdotb": "2026-12-03T15:50:25.022919+00:00"
+  },
   "300w 4 5 bluetooth boombox caixa extreme pbx01|800": {
    "pechinchou": "2026-12-03T12:46:32.281921+00:00"
   },
@@ -2349,6 +2356,9 @@
   },
   "5 algodao camisetas hering masculina|120": {
    "pelandobr": "2026-12-03T13:50:27.555348+00:00"
+  },
+  "5 aspirador k800 laser modos pano passa robo|680": {
+   "pelandobr": "2026-12-03T15:50:25.020698+00:00"
   },
   "500gb gen3 netac nv3000 nvme rapido ssd|160": {
    "achadosdotb": "2026-12-03T14:50:27.951798+00:00"
@@ -2453,31 +2463,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:40:25.619823+00:00"
+   "ultimo_ok": "2026-12-03T15:50:24.138723+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:40:25.018076+00:00"
+   "ultimo_ok": "2026-12-03T15:50:23.671358+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:40:26.206811+00:00"
+   "ultimo_ok": "2026-12-03T15:50:24.579464+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:40:26.474601+00:00"
+   "ultimo_ok": "2026-12-03T15:50:24.798365+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:40:26.770010+00:00"
+   "ultimo_ok": "2026-12-03T15:50:25.003680+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:40:25.919296+00:00"
+   "ultimo_ok": "2026-12-03T15:50:24.362432+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:40:25.313766+00:00"
+   "ultimo_ok": "2026-12-03T15:50:23.894950+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2488,7 +2498,7 @@
  "telegram": {
   "offset": 617969502
  },
- "ultima_execucao": "2026-12-03T12:40:35-03:00",
+ "ultima_execucao": "2026-12-03T12:50:25-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -2740,7 +2750,8 @@
    "achadosdotb/13425",
    "achadosdotb/13427",
    "achadosdotb/13428",
-   "achadosdotb/13429"
+   "achadosdotb/13429",
+   "achadosdotb/13430"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3005,7 +3016,9 @@
    "gurudaspromos/53374",
    "gurudaspromos/53375",
    "gurudaspromos/53376",
-   "gurudaspromos/53377"
+   "gurudaspromos/53377",
+   "gurudaspromos/53378",
+   "gurudaspromos/53379"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3529,7 +3542,9 @@
    "pelandobr/104170",
    "pelandobr/104171",
    "pelandobr/104172",
-   "pelandobr/104173"
+   "pelandobr/104173",
+   "pelandobr/104174",
+   "pelandobr/104175"
   ]
  }
 }
