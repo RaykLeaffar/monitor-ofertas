@@ -7,7 +7,8 @@
   "product10421246|lava-loucas-14|1999": "2026-12-01T17:21:51.146478+00:00",
   "product13187334|lava-loucas-10|1997": "2026-12-01T17:21:49.088551+00:00",
   "product13416167|lava-loucas-10|2199": "2026-12-01T17:21:49.648161+00:00",
-  "product5666026|lava-loucas-10|1999": "2026-12-03T14:40:28.245949+00:00"
+  "product5666026|lava-loucas-10|1999": "2026-12-03T14:40:28.245949+00:00",
+  "viagem|passageirodeprimeira/29959|europa": "2026-12-03T20:50:27.935067+00:00"
  },
  "alertas": {
   "4d75062b85": {
@@ -33,6 +34,25 @@
    "status": "expirado",
    "tipo": "lista",
    "ultimo": "2026-12-03T15:40:35.434507+00:00"
+  },
+  "f40cc35b2b": {
+   "ativo_ate": "2026-12-04T02:41:29+00:00",
+   "chave": "viagem|passageirodeprimeira/29959|europa",
+   "chave_produto": "viagem|europa|1230",
+   "destino": "lista",
+   "enviado": "2026-12-03T20:50:27.935043+00:00",
+   "ids": [
+    20
+   ],
+   "link": "https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/",
+   "msg": "✈️ 💎 <b>EXCEPCIONAL</b> <b>Recife/Nordeste → Europa — R$ 1.230 por pessoa</b> (teto R$ 2.700)\nGatilho: ≤ teto de R$ 2.700\nTotal para 4: ~R$ 4.920\n📉 Recorde conhecido: Nordeste → Europa a partir de R$ 2.733 (2025); Madri R$ 2.663 (2025)\n📅 Conferir se há datas em abril ou agosto de 2027\n👥 Conferir 4 lugares nas datas.\n<i>Azul oferece trecho para Porto a partir de R$ 1.230 ou 87 mil pontos + taxas</i>\nFonte: @passageirodeprimeira · <a href=\"https://t.me/passageirodeprimeira/29959\">post</a> · <a href=\"https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/\">matéria/oferta</a>",
+   "nome": "Recife/Nordeste → Europa",
+   "preco": 1230.0,
+   "rep": 0,
+   "rota": "europa",
+   "status": "pendente",
+   "tipo": "viagem",
+   "ultimo": "2026-12-03T20:50:27.935058+00:00"
   }
  },
  "compras": {},
@@ -120,7 +140,8 @@
    "TECHMELI": "2026-12-02T23:10:21.130571+00:00",
    "TVCASASBAHIA": "2026-12-02T21:20:23.696714+00:00",
    "TVMELI": "2026-12-03T17:50:39.496226+00:00",
-   "UPGRADEHOME": "2026-12-03T03:10:32.821671+00:00"
+   "UPGRADEHOME": "2026-12-03T03:10:32.821671+00:00",
+   "VALEAPENANOML": "2026-12-03T20:50:24.358496+00:00"
   },
   "netshoes": {
    "ENERGIA": "2026-12-03T17:20:24.165019+00:00",
@@ -2963,6 +2984,12 @@
   "40mm galaxy grafite samsung smartwatch watch8|880": {
    "pelandobr": "2026-12-03T19:20:28.250627+00:00"
   },
+  "43 43a4nv fhd hisense imersivo qualidade smart som|1400": {
+   "achadosdotb": "2026-12-03T20:50:26.408084+00:00"
+  },
+  "43 43a4nv fhd hisense polegadas regional smart tv|1400": {
+   "pechinchou": "2026-12-03T20:50:26.409262+00:00"
+  },
   "43 aiwa android borda full hd smart tv|1220": {
    "pelandobr": "2026-12-03T17:20:26.689153+00:00"
   },
@@ -3004,6 +3031,9 @@
   },
   "4k 65 65u7esg hisense polegadas smart tv|3900": {
    "pechinchou": "2026-12-03T14:20:26.296398+00:00"
+  },
+  "4k 65 samsung smart super tv|3580": {
+   "achadosdotb": "2026-12-03T20:50:26.406947+00:00"
   },
   "4k emeet ia pixy ptz webcam|400": {
    "achadosdotb": "2026-12-03T14:20:25.595482+00:00"
@@ -3213,31 +3243,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:40:41.000186+00:00"
+   "ultimo_ok": "2026-12-03T20:50:25.391753+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:40:40.381498+00:00"
+   "ultimo_ok": "2026-12-03T20:50:24.903629+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:40:41.644218+00:00"
+   "ultimo_ok": "2026-12-03T20:50:25.907277+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:40:41.938047+00:00"
+   "ultimo_ok": "2026-12-03T20:50:26.110288+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:40:42.230653+00:00"
+   "ultimo_ok": "2026-12-03T20:50:26.369201+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:40:41.313559+00:00"
+   "ultimo_ok": "2026-12-03T20:50:25.632505+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:40:40.679496+00:00"
+   "ultimo_ok": "2026-12-03T20:50:25.124339+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3248,7 +3278,7 @@
  "telegram": {
   "offset": 617969502
  },
- "ultima_execucao": "2026-12-03T17:41:10-03:00",
+ "ultima_execucao": "2026-12-03T17:50:27-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3275,20 +3305,20 @@
    "hist": [
     [
      "2026-12-03",
-     3466.0
+     1230.0
     ]
    ],
    "melhor": {
-    "link": "https://t.me/melhoresdestinos/20542",
+    "link": "https://t.me/passageirodeprimeira/29959",
     "nome": "Recife/Nordeste → Europa",
-    "quando": "2026-12-03T12:46+00:00",
-    "valor": 3466.0
+    "quando": "2026-12-03T20:50+00:00",
+    "valor": 1230.0
    },
    "ultimo": {
-    "link": "https://t.me/melhoresdestinos/20548",
+    "link": "https://t.me/passageirodeprimeira/29959",
     "nome": "Recife/Nordeste → Europa",
-    "quando": "2026-12-03T14:10+00:00",
-    "valor": 3787.0
+    "quando": "2026-12-03T20:50+00:00",
+    "valor": 1230.0
    }
   },
   "pacote-america-sul": {
@@ -3312,7 +3342,12 @@
    }
   }
  },
- "viagens_materias": {},
+ "viagens_materias": {
+  "https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/": {
+   "datas": "?",
+   "quando": "2026-12-03T20:50:27.117252+00:00"
+  }
+ },
  "vistos": {
   "achadosdotb": [
    "achadosdotb/13129",
@@ -3550,7 +3585,9 @@
    "achadosdotb/13476",
    "achadosdotb/13477",
    "achadosdotb/13478",
-   "achadosdotb/13479"
+   "achadosdotb/13479",
+   "achadosdotb/13480",
+   "achadosdotb/13481"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3878,7 +3915,8 @@
    "gurudaspromos/53426",
    "gurudaspromos/53427",
    "gurudaspromos/53428",
-   "gurudaspromos/53429"
+   "gurudaspromos/53429",
+   "gurudaspromos/53430"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3944,13 +3982,10 @@
    "passageirodeprimeira/29955",
    "passageirodeprimeira/29956",
    "passageirodeprimeira/29957",
-   "passageirodeprimeira/29958"
+   "passageirodeprimeira/29958",
+   "passageirodeprimeira/29959"
   ],
   "pechinchou": [
-   "pechinchou/243593",
-   "pechinchou/243594",
-   "pechinchou/243595",
-   "pechinchou/243596",
    "pechinchou/243597",
    "pechinchou/243598",
    "pechinchou/243599",
@@ -4246,7 +4281,11 @@
    "pechinchou/243892",
    "pechinchou/243893",
    "pechinchou/243894",
-   "pechinchou/243895"
+   "pechinchou/243895",
+   "pechinchou/243896",
+   "pechinchou/243897",
+   "pechinchou/243898",
+   "pechinchou/243899"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -4492,7 +4531,9 @@
    "pelandobr/104218",
    "pelandobr/104219",
    "pelandobr/104220",
-   "pelandobr/104221"
+   "pelandobr/104221",
+   "pelandobr/104222",
+   "pelandobr/104223"
   ]
  }
 }
