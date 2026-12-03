@@ -2626,6 +2626,12 @@
   "17e 256gb apple iphone|4160": {
    "achadosdotb": "2026-12-03T14:00:39.504196+00:00"
   },
+  "17e 256gb autorizado distribuidor iphone|3720": {
+   "cupons_desconto": "2026-12-03T18:50:30.014989+00:00"
+  },
+  "1ms 200hz lg monitor ultragear|780": {
+   "gurudaspromos": "2026-12-03T18:50:30.020601+00:00"
+  },
   "1tb 2 2280 nvme plus sandisk ssd|860": {
    "achadosdotb": "2026-12-03T12:50:24.532759+00:00"
   },
@@ -2640,6 +2646,9 @@
   },
   "2 59 barato encore essential fica jbl livre|1240": {
    "achadosdotb": "2026-12-03T15:10:34.932080+00:00"
+  },
+  "2 6 cr35111 gavetas guarda multimoveis portas roupas|540": {
+   "pechinchou": "2026-12-03T18:50:30.017733+00:00"
   },
   "2 basica camisetas reserva|80": {
    "pechinchou": "2026-12-03T13:20:30.923362+00:00"
@@ -2927,31 +2936,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:40:25.302324+00:00"
+   "ultimo_ok": "2026-12-03T18:50:28.484534+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:40:24.838827+00:00"
+   "ultimo_ok": "2026-12-03T18:50:27.696878+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:40:25.778322+00:00"
+   "ultimo_ok": "2026-12-03T18:50:29.260049+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:40:25.973961+00:00"
+   "ultimo_ok": "2026-12-03T18:50:29.604970+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:40:26.188798+00:00"
+   "ultimo_ok": "2026-12-03T18:50:29.979596+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:40:25.553043+00:00"
+   "ultimo_ok": "2026-12-03T18:50:28.879518+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:40:25.053397+00:00"
+   "ultimo_ok": "2026-12-03T18:50:28.074033+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2962,7 +2971,7 @@
  "telegram": {
   "offset": 617969502
  },
- "ultima_execucao": "2026-12-03T15:40:48-03:00",
+ "ultima_execucao": "2026-12-03T15:50:30-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3242,7 +3251,8 @@
    "achadosdotb/13454",
    "achadosdotb/13455",
    "achadosdotb/13456",
-   "achadosdotb/13457"
+   "achadosdotb/13457",
+   "achadosdotb/13458"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3311,7 +3321,10 @@
    "cupons_desconto/85026",
    "cupons_desconto/85027",
    "cupons_desconto/85028",
-   "cupons_desconto/85029"
+   "cupons_desconto/85029",
+   "cupons_desconto/85030",
+   "cupons_desconto/85031",
+   "cupons_desconto/85032"
   ],
   "gurudaspromos": [
    "gurudaspromos/53069",
@@ -3546,7 +3559,8 @@
    "gurudaspromos/53409",
    "gurudaspromos/53410",
    "gurudaspromos/53411",
-   "gurudaspromos/53412"
+   "gurudaspromos/53412",
+   "gurudaspromos/53413"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3611,11 +3625,6 @@
    "passageirodeprimeira/29955"
   ],
   "pechinchou": [
-   "pechinchou/243392",
-   "pechinchou/243393",
-   "pechinchou/243394",
-   "pechinchou/243395",
-   "pechinchou/243396",
    "pechinchou/243397",
    "pechinchou/243398",
    "pechinchou/243399",
@@ -3910,7 +3919,12 @@
    "pechinchou/243855",
    "pechinchou/243856",
    "pechinchou/243857",
-   "pechinchou/243858"
+   "pechinchou/243858",
+   "pechinchou/243859",
+   "pechinchou/243860",
+   "pechinchou/243861",
+   "pechinchou/243862",
+   "pechinchou/243863"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -4136,7 +4150,9 @@
    "pelandobr/104198",
    "pelandobr/104199",
    "pelandobr/104200",
-   "pelandobr/104201"
+   "pelandobr/104201",
+   "pelandobr/104202",
+   "pelandobr/104203"
   ]
  }
 }
