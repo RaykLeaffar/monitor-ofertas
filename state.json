@@ -49,7 +49,7 @@
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
-   "CASAMELI": "2026-12-03T12:50:22.205803+00:00",
+   "CASAMELI": "2026-12-03T13:00:35.689349+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T11:20:35.759909+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
    "ECONOMIATOTAL": "2026-12-02T21:40:23.971283+00:00",
@@ -59,7 +59,7 @@
    "IKMELI": "2026-12-03T12:40:28.064680+00:00",
    "LARCOMESTILO": "2026-12-02T17:05:10.923266+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
-   "MELIMX": "2026-12-03T12:46:29.674747+00:00",
+   "MELIMX": "2026-12-03T13:00:35.689349+00:00",
    "MELISUPERCLUB": "2026-12-03T11:30:25.957011+00:00",
    "MELIVIP35": "2026-12-03T01:10:20.768021+00:00",
    "MODADIVA": "2026-12-02T17:40:20.732558+00:00",
@@ -1898,7 +1898,30 @@
  },
  "quase": [],
  "radar_alertados": {},
- "radar_normal": {},
+ "radar_hist": {
+  "casa|essa estofados limpeza merecem sofa tapete": [
+   [
+    "2026-12-03T13:00+00:00",
+    422.74
+   ]
+  ],
+  "eletrodomesticos|ate dessa karcher mais pressao sentir sujeira teimosa vai": [
+   [
+    "2026-12-03T13:00+00:00",
+    287.99
+   ]
+  ]
+ },
+ "radar_normal": {
+  "ate dessa karcher mais pressao sentir sujeira teimosa vai": {
+   "dado": null,
+   "quando": "2026-12-03T13:00:40.202867+00:00"
+  },
+  "essa estofados limpeza merecem sofa tapete": {
+   "dado": null,
+   "quando": "2026-12-03T13:00:39.561633+00:00"
+  }
+ },
  "radar_quase": [],
  "radar_vistos": {
   "1100w 25l funcao micro odor ondas philco pm27|360": {
@@ -1919,38 +1942,47 @@
   "apenas cafe favorito seu toque|300": {
    "gurudaspromos": "2026-12-03T12:50:24.538881+00:00"
   },
+  "ate dessa karcher mais pressao sentir sujeira teimosa|280": {
+   "gurudaspromos": "2026-12-03T13:00:39.563549+00:00"
+  },
   "cafe fresquinho graos hora moidos|2320": {
    "gurudaspromos": "2026-12-03T12:50:24.538454+00:00"
+  },
+  "essa estofados limpeza merecem sofa tapete|420": {
+   "gurudaspromos": "2026-12-03T13:00:38.389493+00:00"
+  },
+  "mario nintendo oled online switch wonder|1660": {
+   "achadosdotb": "2026-12-03T13:00:38.387300+00:00"
   }
  },
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:50:23.446307+00:00"
+   "ultimo_ok": "2026-12-03T13:00:37.124302+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:50:22.895329+00:00"
+   "ultimo_ok": "2026-12-03T13:00:36.499295+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:50:24.007460+00:00"
+   "ultimo_ok": "2026-12-03T13:00:37.758952+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:50:24.256931+00:00"
+   "ultimo_ok": "2026-12-03T13:00:38.067323+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:50:24.514103+00:00"
+   "ultimo_ok": "2026-12-03T13:00:38.352611+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:50:23.721380+00:00"
+   "ultimo_ok": "2026-12-03T13:00:37.432284+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:50:23.156186+00:00"
+   "ultimo_ok": "2026-12-03T13:00:36.796486+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -1959,7 +1991,7 @@
   }
  },
  "telegram": {},
- "ultima_execucao": "2026-12-03T09:50:24-03:00",
+ "ultima_execucao": "2026-12-03T10:00:40-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "europa": {
@@ -2163,7 +2195,8 @@
    "achadosdotb/13396",
    "achadosdotb/13397",
    "achadosdotb/13398",
-   "achadosdotb/13399"
+   "achadosdotb/13399",
+   "achadosdotb/13400"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -2391,7 +2424,11 @@
    "gurudaspromos/53340",
    "gurudaspromos/53341",
    "gurudaspromos/53342",
-   "gurudaspromos/53343"
+   "gurudaspromos/53343",
+   "gurudaspromos/53344",
+   "gurudaspromos/53345",
+   "gurudaspromos/53346",
+   "gurudaspromos/53347"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -2413,7 +2450,8 @@
    "melhoresdestinos/20541",
    "melhoresdestinos/20542",
    "melhoresdestinos/20543",
-   "melhoresdestinos/20544"
+   "melhoresdestinos/20544",
+   "melhoresdestinos/20545"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -2662,7 +2700,8 @@
    "pechinchou/243776",
    "pechinchou/243777",
    "pechinchou/243778",
-   "pechinchou/243779"
+   "pechinchou/243779",
+   "pechinchou/243780"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -2835,7 +2874,9 @@
    "pelandobr/104145",
    "pelandobr/104146",
    "pelandobr/104147",
-   "pelandobr/104148"
+   "pelandobr/104148",
+   "pelandobr/104149",
+   "pelandobr/104150"
   ]
  }
 }
