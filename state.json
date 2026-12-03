@@ -79,6 +79,7 @@
    "MOTOROLA200": "2026-12-02T23:50:19.358255+00:00",
    "NOT300": "2026-12-03T15:50:23.131221+00:00",
    "PERF30": "2026-12-02T14:17:13.493251+00:00",
+   "RELOGIO200": "2026-12-03T17:20:24.165019+00:00",
    "TEMGOLDENOVO": "2026-12-03T01:20:20.161504+00:00",
    "TRAVESSEIRO": "2026-12-02T18:30:26.484003+00:00"
   },
@@ -87,7 +88,7 @@
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
-   "CASAMELI": "2026-12-03T17:00:51.594107+00:00",
+   "CASAMELI": "2026-12-03T17:20:24.165019+00:00",
    "CONECTAMELI": "2026-12-03T13:30:30.341947+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T16:10:24.545999+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
@@ -115,6 +116,9 @@
    "TVCASASBAHIA": "2026-12-02T21:20:23.696714+00:00",
    "TVMELI": "2026-12-03T16:40:23.451350+00:00",
    "UPGRADEHOME": "2026-12-03T03:10:32.821671+00:00"
+  },
+  "netshoes": {
+   "ENERGIA": "2026-12-03T17:20:24.165019+00:00"
   },
   "outras": {
    "25IMPERDIVEL": "2026-12-01T16:50:40.812423+00:00",
@@ -2069,6 +2073,12 @@
     5171.16
    ]
   ],
+  "eletronicos|32gb 40mm armazenamento design galaxy watch8": [
+   [
+    "2026-12-03T17:20+00:00",
+    879.1
+   ]
+  ],
   "eletronicos|7 amazon caixa flip jbl relampago som": [
    [
     "2026-12-03T16:50+00:00",
@@ -2240,6 +2250,10 @@
   "32 40 off pena philco roku smart tv vale": {
    "dado": null,
    "quando": "2026-12-03T16:50:28.832493+00:00"
+  },
+  "32gb 40mm armazenamento design galaxy watch8": {
+   "dado": null,
+   "quando": "2026-12-03T17:20:28.340536+00:00"
   },
   "4 4k 50 50u7066 60 78g aoc dled fi hdmi hdr10 hz roku smart tv uhd usb wi": {
    "dado": {
@@ -2422,6 +2436,9 @@
   "127v 1500w 2l 4 air bfr37 britania dura|180": {
    "pechinchou": "2026-12-03T16:40:30.511802+00:00"
   },
+  "127v 600va apc bivolt essencial nobreak protecao|320": {
+   "achadosdotb": "2026-12-03T17:20:26.692008+00:00"
+  },
   "128gb 40mm 5g a57 bt galaxy grafite watch8|2220": {
    "pechinchou": "2026-12-03T16:40:30.512473+00:00"
   },
@@ -2497,6 +2514,9 @@
   "220 9000 ar btuh condicionado frio hi inverter|1320": {
    "gurudaspromos": "2026-12-03T13:40:31.760379+00:00"
   },
+  "256 4 5g dual g47 gb grafite moto|1240": {
+   "pechinchou": "2026-12-03T17:20:28.341441+00:00"
+  },
   "256gb 4gb 50mp g17 moto motorola ram smartphone|800": {
    "pelandobr": "2026-12-03T15:10:34.929068+00:00"
   },
@@ -2518,6 +2538,9 @@
   "32 40 off pena philco roku smart tv|880": {
    "achadosdotb": "2026-12-03T16:50:28.107743+00:00"
   },
+  "32gb 40mm armazenamento design galaxy watch8|880": {
+   "achadosdotb": "2026-12-03T17:20:26.693165+00:00"
+  },
   "4 4k 50 50u7066 60 78g aoc dled|1500": {
    "pechinchou": "2026-12-03T15:20:30.913011+00:00"
   },
@@ -2529,6 +2552,9 @@
   },
   "4 bocas cooktop even inducao midea pro|880": {
    "pechinchou": "2026-12-03T13:40:31.434490+00:00"
+  },
+  "43 aiwa android borda full hd smart tv|1220": {
+   "pelandobr": "2026-12-03T17:20:26.689153+00:00"
   },
   "43 aiwa android full hd polegadas smart tv|1260": {
    "achadosdotb": "2026-12-03T16:20:29.274726+00:00"
@@ -2699,31 +2725,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:10:24.612778+00:00"
+   "ultimo_ok": "2026-12-03T17:20:25.478185+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:10:24.109558+00:00"
+   "ultimo_ok": "2026-12-03T17:20:24.866927+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:10:25.148383+00:00"
+   "ultimo_ok": "2026-12-03T17:20:26.114552+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:10:25.375788+00:00"
+   "ultimo_ok": "2026-12-03T17:20:26.396080+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:10:25.604284+00:00"
+   "ultimo_ok": "2026-12-03T17:20:26.666871+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:10:24.874884+00:00"
+   "ultimo_ok": "2026-12-03T17:20:25.780325+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:10:24.357119+00:00"
+   "ultimo_ok": "2026-12-03T17:20:25.168131+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2734,7 +2760,7 @@
  "telegram": {
   "offset": 617969502
  },
- "ultima_execucao": "2026-12-03T14:10:46-03:00",
+ "ultima_execucao": "2026-12-03T14:20:28-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3002,7 +3028,9 @@
    "achadosdotb/13442",
    "achadosdotb/13443",
    "achadosdotb/13444",
-   "achadosdotb/13445"
+   "achadosdotb/13445",
+   "achadosdotb/13446",
+   "achadosdotb/13447"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3293,7 +3321,8 @@
    "gurudaspromos/53397",
    "gurudaspromos/53398",
    "gurudaspromos/53399",
-   "gurudaspromos/53400"
+   "gurudaspromos/53400",
+   "gurudaspromos/53401"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3637,7 +3666,9 @@
    "pechinchou/243832",
    "pechinchou/243833",
    "pechinchou/243834",
-   "pechinchou/243835"
+   "pechinchou/243835",
+   "pechinchou/243836",
+   "pechinchou/243837"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -3850,7 +3881,8 @@
    "pelandobr/104185",
    "pelandobr/104186",
    "pelandobr/104187",
-   "pelandobr/104188"
+   "pelandobr/104188",
+   "pelandobr/104189"
   ]
  }
 }
