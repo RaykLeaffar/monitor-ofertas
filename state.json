@@ -26,7 +26,7 @@
   "amazon": {
    "15IMPERDIVEL": "2026-12-03T13:20:29.250867+00:00",
    "25IMPERDIVEL": "2026-12-03T12:40:28.064680+00:00",
-   "IMPERDIVEL30": "2026-12-02T23:10:21.130571+00:00",
+   "IMPERDIVEL30": "2026-12-03T13:30:30.341947+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
    "SAMSUNG100": "2026-12-02T14:17:13.493251+00:00",
    "SAMSUNG200": "2026-12-02T14:17:13.493251+00:00",
@@ -50,19 +50,21 @@
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
-   "CASAMELI": "2026-12-03T13:20:29.250867+00:00",
+   "CASAMELI": "2026-12-03T13:30:30.341947+00:00",
+   "CONECTAMELI": "2026-12-03T13:30:30.341947+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T11:20:35.759909+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
    "ECONOMIATOTAL": "2026-12-02T21:40:23.971283+00:00",
    "FORTUNADEZEMBRO": "2026-12-03T00:30:28.029704+00:00",
    "GLOWUP": "2026-12-02T19:00:33.478330+00:00",
    "HOMETECH": "2026-12-01T17:21:44.459110+00:00",
-   "IKMELI": "2026-12-03T13:10:18.813795+00:00",
+   "IKMELI": "2026-12-03T13:30:30.341947+00:00",
    "LARCOMESTILO": "2026-12-02T17:05:10.923266+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
-   "MELIMX": "2026-12-03T13:20:29.250867+00:00",
+   "MELIMX": "2026-12-03T13:30:30.341947+00:00",
    "MELISUPERCLUB": "2026-12-03T11:30:25.957011+00:00",
    "MELIVIP35": "2026-12-03T01:10:20.768021+00:00",
+   "MERCADO": "2026-12-03T13:30:30.341947+00:00",
    "MODADIVA": "2026-12-02T17:40:20.732558+00:00",
    "MODODIVA": "2026-12-02T20:30:30.586978+00:00",
    "MUNDOINFANTIL": "2026-12-03T02:50:21.455692+00:00",
@@ -1961,6 +1963,9 @@
   "10kg capacidade conta dar pra roupa semana suja|380": {
    "gurudaspromos": "2026-12-03T13:10:25.635485+00:00"
   },
+  "11 16gb 5 512gb 5625u amd fe16 fhd|4380": {
+   "gurudaspromos": "2026-12-03T13:30:33.366186+00:00"
+  },
   "1100w 25l funcao micro odor ondas philco pm27|360": {
    "cupons_desconto": "2026-12-03T12:46:32.276024+00:00"
   },
@@ -1985,8 +1990,14 @@
   "300w 4 5 bluetooth boombox caixa extreme pbx01|800": {
    "pechinchou": "2026-12-03T12:46:32.281921+00:00"
   },
+  "32 32s5155 78g aoc roku smart tv|780": {
+   "pechinchou": "2026-12-03T13:30:33.364465+00:00"
+  },
   "6500pa abir aspirador k30 laser lidar robo|1480": {
    "pelandobr": "2026-12-03T12:50:24.530895+00:00"
+  },
+  "730bt bateria fone incrivel jbl potente som tune|240": {
+   "achadosdotb": "2026-12-03T13:30:33.362527+00:00"
   },
   "acaba cantinho conjunto descanso desses ganhar lindo seu|580": {
    "gurudaspromos": "2026-12-03T13:10:25.957523+00:00"
@@ -2022,31 +2033,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:20:30.087688+00:00"
+   "ultimo_ok": "2026-12-03T13:30:32.043543+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:20:29.682734+00:00"
+   "ultimo_ok": "2026-12-03T13:30:31.353839+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:20:30.520980+00:00"
+   "ultimo_ok": "2026-12-03T13:30:32.704814+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:20:30.702479+00:00"
+   "ultimo_ok": "2026-12-03T13:30:33.009312+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:20:30.904700+00:00"
+   "ultimo_ok": "2026-12-03T13:30:33.327475+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:20:30.316636+00:00"
+   "ultimo_ok": "2026-12-03T13:30:32.384785+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:20:29.869094+00:00"
+   "ultimo_ok": "2026-12-03T13:30:31.683588+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2055,9 +2066,29 @@
   }
  },
  "telegram": {},
- "ultima_execucao": "2026-12-03T10:20:31-03:00",
+ "ultima_execucao": "2026-12-03T10:30:33-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
+  "buenos-aires": {
+   "hist": [
+    [
+     "2026-12-03",
+     2294.0
+    ]
+   ],
+   "melhor": {
+    "link": "https://t.me/melhoresdestinos/20546",
+    "nome": "Recife → Buenos Aires",
+    "quando": "2026-12-03T13:30+00:00",
+    "valor": 2294.0
+   },
+   "ultimo": {
+    "link": "https://t.me/melhoresdestinos/20546",
+    "nome": "Recife → Buenos Aires",
+    "quando": "2026-12-03T13:30+00:00",
+    "valor": 2294.0
+   }
+  },
   "europa": {
    "hist": [
     [
@@ -2262,7 +2293,8 @@
    "achadosdotb/13399",
    "achadosdotb/13400",
    "achadosdotb/13401",
-   "achadosdotb/13403"
+   "achadosdotb/13403",
+   "achadosdotb/13404"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -2500,7 +2532,9 @@
    "gurudaspromos/53350",
    "gurudaspromos/53351",
    "gurudaspromos/53352",
-   "gurudaspromos/53353"
+   "gurudaspromos/53353",
+   "gurudaspromos/53354",
+   "gurudaspromos/53355"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -2523,7 +2557,8 @@
    "melhoresdestinos/20542",
    "melhoresdestinos/20543",
    "melhoresdestinos/20544",
-   "melhoresdestinos/20545"
+   "melhoresdestinos/20545",
+   "melhoresdestinos/20546"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -2780,7 +2815,10 @@
    "pechinchou/243784",
    "pechinchou/243785",
    "pechinchou/243786",
-   "pechinchou/243787"
+   "pechinchou/243787",
+   "pechinchou/243788",
+   "pechinchou/243789",
+   "pechinchou/243790"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -2958,7 +2996,8 @@
    "pelandobr/104150",
    "pelandobr/104151",
    "pelandobr/104152",
-   "pelandobr/104153"
+   "pelandobr/104153",
+   "pelandobr/104154"
   ]
  }
 }
