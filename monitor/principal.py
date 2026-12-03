@@ -477,8 +477,7 @@ def rodar_achados(estado, cfg, notif, caminho: Path):
             linhas.append(f"Fonte: {e(str(a['fonte']))}")
         if a.get("link"):
             linhas.append(f"<a href=\"{e(str(a['link']), quote=True)}\">ver oferta</a>")
-        msg = "
-".join(linhas)
+        msg = "\n".join(linhas)
         if tipo == "aviso":
             ok = notif.enviar(msg)
         else:
