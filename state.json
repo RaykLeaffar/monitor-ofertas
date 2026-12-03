@@ -17,7 +17,8 @@
    "fonte": "Buscapé",
    "ids": [
     12,
-    14
+    14,
+    16
    ],
    "item_id": "lava-loucas-10",
    "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-brastemp-blf10bb",
@@ -25,10 +26,10 @@
    "msg": "💎 <b>EXCEPCIONAL</b> <b>Lava-louças 10 serviços — R$ 1.998,80 final</b> (alvo R$ 2.300)\nMagazine Luiza: R$ 1.998,80\nFrete: não informado (confira no carrinho)\n+ cashback Buscapé 1% (~R$ 19,99)\n= R$ 1.978,81 líquido depois do cashback\n🏆 <b>Igual ao menor preço do último ano</b> (R$ 1.998,80, 02/12/2026, visto pelo monitor, Buscapé)\n<i>Lava-louças 10 Serviços Brastemp BLF10BB</i>\nFonte: Buscapé · 11:40 · <a href=\"https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-brastemp-blf10bb\">link</a>",
    "nome": "Lava-louças 10 serviços",
    "preco": 1998.8,
-   "rep": 1,
+   "rep": 2,
    "status": "pendente",
    "tipo": "lista",
-   "ultimo": "2026-12-03T15:00:42.982332+00:00"
+   "ultimo": "2026-12-03T15:20:33.229669+00:00"
   }
  },
  "compras": {},
@@ -49,6 +50,7 @@
    "BLACKAE7": "2026-12-01T16:50:40.812423+00:00",
    "BLACKAE8": "2026-12-01T17:12:26.247432+00:00",
    "CYBERAE3": "2026-12-03T14:00:37.049926+00:00",
+   "IFP958TE": "2026-12-03T15:20:26.257893+00:00",
    "ISAHL011": "2026-12-03T14:30:28.160714+00:00",
    "KR0864": "2026-12-03T01:10:20.768021+00:00",
    "P6MAZ6BCHZW2": "2026-12-03T14:20:23.573998+00:00",
@@ -81,7 +83,7 @@
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
-   "CASAMELI": "2026-12-03T15:10:25.218048+00:00",
+   "CASAMELI": "2026-12-03T15:20:26.257893+00:00",
    "CONECTAMELI": "2026-12-03T13:30:30.341947+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T11:20:35.759909+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
@@ -1946,6 +1948,12 @@
     388.17
    ]
   ],
+  "eletrodomesticos|4 4k 50 50u7066 60 78g aoc dled fi hdmi hdr10 hz roku smart tv uhd usb wi": [
+   [
+    "2026-12-03T15:20+00:00",
+    1503.0
+   ]
+  ],
   "eletrodomesticos|43 bluetooth dled fi full hd hisense smart tv wi": [
    [
     "2026-12-03T13:40+00:00",
@@ -1962,6 +1970,12 @@
    [
     "2026-12-03T14:10+00:00",
     255.0
+   ]
+  ],
+  "eletronicos|1 512gb 80 camera huawei polegada pro pura": [
+   [
+    "2026-12-03T15:20+00:00",
+    3286.0
    ]
   ],
   "eletronicos|128gb 4gb 6000mah a08 galaxy ram samsung verde": [
@@ -1992,6 +2006,12 @@
    [
     "2026-12-03T13:10+00:00",
     3161.01
+   ]
+  ],
+  "games|179 97 elite fisica midia ps5 resistance sniper": [
+   [
+    "2026-12-03T15:20+00:00",
+    179.97
    ]
   ],
   "higiene|bucal cool enxaguante listerine mint": [
@@ -2041,9 +2061,26 @@
     "2026-12-03T14:50+00:00",
     150.0
    ]
+  ],
+  "roupas|botafogo camisa ii masculina mizuno": [
+   [
+    "2026-12-03T15:20+00:00",
+    94.99
+   ]
   ]
  },
  "radar_normal": {
+  "1 512gb 80 camera huawei polegada pro pura": {
+   "dado": {
+    "atual": 8099.1,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/celular/celular-huawei-pura-80-pro-512gb-12-gb",
+    "min40": 8099.1,
+    "nome": "Celular Huawei Pura 80 Pro 512GB 12 GB",
+    "normal": 8099.1
+   },
+   "quando": "2026-12-03T15:20:30.351803+00:00"
+  },
   "10kg capacidade conta dar pra roupa semana suja": {
    "dado": null,
    "quando": "2026-12-03T13:10:25.956902+00:00"
@@ -2067,9 +2104,24 @@
    "dado": null,
    "quando": "2026-12-03T14:00:40.501194+00:00"
   },
+  "179 97 elite fisica midia ps5 resistance sniper": {
+   "dado": null,
+   "quando": "2026-12-03T15:20:30.912381+00:00"
+  },
   "2 basica camisetas reserva": {
    "dado": null,
    "quando": "2026-12-03T13:20:31.598146+00:00"
+  },
+  "4 4k 50 50u7066 60 78g aoc dled fi hdmi hdr10 hz roku smart tv uhd usb wi": {
+   "dado": {
+    "atual": 1952.25,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/tv/smart-tv-dled-50-aoc-4k-hdr-50u6125-78g-4-hdmi",
+    "min40": 1192,
+    "nome": "Smart TV DLED 50\" AOC 4K HDR 50U6125/78G",
+    "normal": 1889.1
+   },
+   "quando": "2026-12-03T15:20:32.086093+00:00"
   },
   "43 bluetooth dled fi full hd hisense smart tv wi": {
    "dado": null,
@@ -2103,6 +2155,10 @@
    "dado": null,
    "quando": "2026-12-03T13:10:25.634935+00:00"
   },
+  "botafogo camisa ii masculina mizuno": {
+   "dado": null,
+   "quando": "2026-12-03T15:20:29.459551+00:00"
+  },
   "britania nessa precinho": {
    "dado": null,
    "quando": "2026-12-03T14:10:28.366931+00:00"
@@ -2131,7 +2187,20 @@
    "quando": "2026-12-03T13:00:39.561633+00:00"
   }
  },
- "radar_quase": [],
+ "radar_quase": [
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-03T15:20:30.351864+00:00",
+   "final": 3286.0,
+   "link": "https://tecno.click/w5b",
+   "loja": "aliexpress",
+   "motivo": "59% abaixo do normal (40 pts); economia de R$ 4.813,10 (20 pts)",
+   "nome": "HUAWEI Pura 80 Pro - Câmera 1 Polegada e 512GB",
+   "normal": 8099.1,
+   "nota": 60,
+   "post": "https://t.me/achadosdotb/13423"
+  }
+ ],
  "radar_vistos": {
   "0 250gb 3500mb m2 netac nvme pcie3 ssd|160": {
    "pelandobr": "2026-12-03T14:20:25.592920+00:00"
@@ -2144,6 +2213,9 @@
   },
   "1 12gb 144hz 256gb 50mp 5g 5k 70|1700": {
    "pechinchou": "2026-12-03T14:20:26.289479+00:00"
+  },
+  "1 512gb 80 camera huawei polegada pro pura|3280": {
+   "achadosdotb": "2026-12-03T15:20:29.461390+00:00"
   },
   "10kg capacidade conta dar pra roupa semana suja|380": {
    "gurudaspromos": "2026-12-03T13:10:25.635485+00:00"
@@ -2187,11 +2259,17 @@
   "165hz 1ms 32 g5 gamer monitor odyssey qhd|900": {
    "pelandobr": "2026-12-03T13:10:25.205784+00:00"
   },
+  "179 97 elite fisica midia ps5 resistance sniper|180": {
+   "achadosdotb": "2026-12-03T15:20:30.355837+00:00"
+  },
   "17e 256gb apple iphone|4160": {
    "achadosdotb": "2026-12-03T14:00:39.504196+00:00"
   },
   "1tb 2 2280 nvme plus sandisk ssd|860": {
    "achadosdotb": "2026-12-03T12:50:24.532759+00:00"
+  },
+  "2 35 colgate dente eletrica escova philips pro|160": {
+   "pechinchou": "2026-12-03T15:20:32.086953+00:00"
   },
   "2 59 barato encore essential fica jbl livre|1240": {
    "achadosdotb": "2026-12-03T15:10:34.932080+00:00"
@@ -2217,11 +2295,17 @@
   "32 32s5155 78g aoc roku smart tv|780": {
    "pechinchou": "2026-12-03T13:30:33.364465+00:00"
   },
+  "4 4k 50 50u7066 60 78g aoc dled|1500": {
+   "pechinchou": "2026-12-03T15:20:30.913011+00:00"
+  },
   "4 bocas cooktop even inducao midea pro|880": {
    "pechinchou": "2026-12-03T13:40:31.434490+00:00"
   },
   "43 bluetooth dled fi full hd hisense smart|1140": {
    "gurudaspromos": "2026-12-03T13:40:31.434842+00:00"
+  },
+  "4k 50 aoc fi hdmi hdr10 smart tv|1500": {
+   "pelandobr": "2026-12-03T15:20:28.790977+00:00"
   },
   "4k 50 atmos dolby hdr10 philips smart tv|1920": {
    "achadosdotb": "2026-12-03T15:00:42.092650+00:00"
@@ -2289,6 +2373,9 @@
   "bonito encarar estudos grande notebook potencia pra rotina|3160": {
    "gurudaspromos": "2026-12-03T13:10:25.211134+00:00"
   },
+  "botafogo camisa ii masculina mizuno|100": {
+   "pelandobr": "2026-12-03T15:20:28.791565+00:00"
+  },
   "britania nessa precinho|260": {
    "gurudaspromos": "2026-12-03T14:10:27.835500+00:00"
   },
@@ -2332,31 +2419,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:10:26.711479+00:00"
+   "ultimo_ok": "2026-12-03T15:20:27.646125+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:10:26.029229+00:00"
+   "ultimo_ok": "2026-12-03T15:20:26.996018+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:10:27.411710+00:00"
+   "ultimo_ok": "2026-12-03T15:20:28.230180+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:10:27.712162+00:00"
+   "ultimo_ok": "2026-12-03T15:20:28.495633+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:10:28.053701+00:00"
+   "ultimo_ok": "2026-12-03T15:20:28.773174+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:10:27.058627+00:00"
+   "ultimo_ok": "2026-12-03T15:20:27.936336+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:10:26.351997+00:00"
+   "ultimo_ok": "2026-12-03T15:20:27.317395+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2367,7 +2454,7 @@
  "telegram": {
   "offset": 617969497
  },
- "ultima_execucao": "2026-12-03T12:10:34-03:00",
+ "ultima_execucao": "2026-12-03T12:20:33-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -2613,7 +2700,9 @@
    "achadosdotb/13419",
    "achadosdotb/13420",
    "achadosdotb/13421",
-   "achadosdotb/13422"
+   "achadosdotb/13422",
+   "achadosdotb/13423",
+   "achadosdotb/13424"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -2875,7 +2964,8 @@
    "gurudaspromos/53371",
    "gurudaspromos/53372",
    "gurudaspromos/53373",
-   "gurudaspromos/53374"
+   "gurudaspromos/53374",
+   "gurudaspromos/53375"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3195,7 +3285,9 @@
    "pechinchou/243814",
    "pechinchou/243815",
    "pechinchou/243816",
-   "pechinchou/243817"
+   "pechinchou/243817",
+   "pechinchou/243818",
+   "pechinchou/243819"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -3388,7 +3480,9 @@
    "pelandobr/104165",
    "pelandobr/104166",
    "pelandobr/104167",
-   "pelandobr/104168"
+   "pelandobr/104168",
+   "pelandobr/104169",
+   "pelandobr/104170"
   ]
  }
 }
