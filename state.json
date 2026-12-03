@@ -85,7 +85,7 @@
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
-   "CASAMELI": "2026-12-03T15:40:24.320466+00:00",
+   "CASAMELI": "2026-12-03T16:00:35.915322+00:00",
    "CONECTAMELI": "2026-12-03T13:30:30.341947+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T11:20:35.759909+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
@@ -1993,6 +1993,12 @@
     728.0
    ]
   ],
+  "eletronicos|128gb 5000mah 5g a27 amoled galaxy samsung super": [
+   [
+    "2026-12-03T16:00+00:00",
+    1169.0
+   ]
+  ],
   "eletronicos|128gb 5g 6gb a27 galaxy ram samsung": [
    [
     "2026-12-03T14:50+00:00",
@@ -2039,6 +2045,12 @@
    [
     "2026-12-03T14:10+00:00",
     64.14
+   ]
+  ],
+  "informatica|20 75hz alto falantes gamer monitor novantes": [
+   [
+    "2026-12-03T16:00+00:00",
+    247.09
    ]
   ],
   "informatica|4k emeet ia pixy ptz webcam": [
@@ -2108,6 +2120,10 @@
    "dado": null,
    "quando": "2026-12-03T13:40:31.432171+00:00"
   },
+  "128gb 5000mah 5g a27 amoled galaxy samsung super": {
+   "dado": null,
+   "quando": "2026-12-03T16:00:40.283436+00:00"
+  },
   "128gb 5g 6gb a27 galaxy ram samsung": {
    "dado": {
     "atual": 1299.0,
@@ -2134,6 +2150,10 @@
   "2 basica camisetas reserva": {
    "dado": null,
    "quando": "2026-12-03T13:20:31.598146+00:00"
+  },
+  "20 75hz alto falantes gamer monitor novantes": {
+   "dado": null,
+   "quando": "2026-12-03T16:00:39.848377+00:00"
   },
   "4 4k 50 50u7066 60 78g aoc dled fi hdmi hdr10 hz roku smart tv uhd usb wi": {
    "dado": {
@@ -2270,6 +2290,9 @@
   "128gb 4gb 6000mah a08 galaxy ram samsung verde|720": {
    "achadosdotb": "2026-12-03T13:40:30.855936+00:00"
   },
+  "128gb 5000mah 5g a27 amoled galaxy samsung super|1160": {
+   "achadosdotb": "2026-12-03T16:00:39.849442+00:00"
+  },
   "128gb 5g 6gb a27 galaxy ram samsung|1160": {
    "gurudaspromos": "2026-12-03T14:50:28.237489+00:00"
   },
@@ -2308,6 +2331,9 @@
   },
   "2 basica camisetas reserva|80": {
    "pechinchou": "2026-12-03T13:20:30.923362+00:00"
+  },
+  "20 75hz alto falantes gamer monitor novantes|240": {
+   "achadosdotb": "2026-12-03T16:00:39.034803+00:00"
   },
   "200h ate bateria cloud hyperx iii wireless|760": {
    "achadosdotb": "2026-12-03T14:40:31.958189+00:00"
@@ -2348,6 +2374,9 @@
   "4k 50 b400f hw led m75h mini samsung|2700": {
    "pechinchou": "2026-12-03T15:00:42.093500+00:00"
   },
+  "4k 50 crystal samsung smart tv uhd|2300": {
+   "achadosdotb": "2026-12-03T16:00:39.031928+00:00"
+  },
   "4k 65 65u7esg hisense polegadas smart tv|3900": {
    "pechinchou": "2026-12-03T14:20:26.296398+00:00"
   },
@@ -2383,6 +2412,9 @@
   },
   "adidas move tenis vl|160": {
    "pelandobr": "2026-12-03T14:50:27.272528+00:00"
+  },
+  "agua filtrada geladinha toque|460": {
+   "gurudaspromos": "2026-12-03T16:00:40.291647+00:00"
   },
   "angel bau box cama casal colchao ensacadas molas|400": {
    "cupons_desconto": "2026-12-03T12:46:32.278087+00:00"
@@ -2463,31 +2495,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:50:24.138723+00:00"
+   "ultimo_ok": "2026-12-03T16:00:37.643380+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:50:23.671358+00:00"
+   "ultimo_ok": "2026-12-03T16:00:36.828397+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:50:24.579464+00:00"
+   "ultimo_ok": "2026-12-03T16:00:38.374761+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:50:24.798365+00:00"
+   "ultimo_ok": "2026-12-03T16:00:38.687324+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:50:25.003680+00:00"
+   "ultimo_ok": "2026-12-03T16:00:39.007688+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:50:24.362432+00:00"
+   "ultimo_ok": "2026-12-03T16:00:38.033385+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T15:50:23.894950+00:00"
+   "ultimo_ok": "2026-12-03T16:00:37.231968+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2498,7 +2530,7 @@
  "telegram": {
   "offset": 617969502
  },
- "ultima_execucao": "2026-12-03T12:50:25-03:00",
+ "ultima_execucao": "2026-12-03T13:00:40-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -2751,7 +2783,10 @@
    "achadosdotb/13427",
    "achadosdotb/13428",
    "achadosdotb/13429",
-   "achadosdotb/13430"
+   "achadosdotb/13430",
+   "achadosdotb/13431",
+   "achadosdotb/13432",
+   "achadosdotb/13433"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3018,7 +3053,9 @@
    "gurudaspromos/53376",
    "gurudaspromos/53377",
    "gurudaspromos/53378",
-   "gurudaspromos/53379"
+   "gurudaspromos/53379",
+   "gurudaspromos/53380",
+   "gurudaspromos/53381"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3344,7 +3381,8 @@
    "pechinchou/243818",
    "pechinchou/243819",
    "pechinchou/243820",
-   "pechinchou/243821"
+   "pechinchou/243821",
+   "pechinchou/243822"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -3544,7 +3582,9 @@
    "pelandobr/104172",
    "pelandobr/104173",
    "pelandobr/104174",
-   "pelandobr/104175"
+   "pelandobr/104175",
+   "pelandobr/104176",
+   "pelandobr/104177"
   ]
  }
 }
