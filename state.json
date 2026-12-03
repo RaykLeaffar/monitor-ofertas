@@ -1,4 +1,5 @@
 {
+ "achados_enviados": {},
  "alertados": {
   "offer1279878637|lava-loucas-10|2439": "2026-12-01T17:21:50.220262+00:00",
   "product10421246|lava-loucas-14|1999": "2026-12-01T17:21:51.146478+00:00",
@@ -15,7 +16,8 @@
    "enviado": "2026-12-03T14:40:28.245924+00:00",
    "fonte": "Buscapé",
    "ids": [
-    12
+    12,
+    14
    ],
    "item_id": "lava-loucas-10",
    "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-brastemp-blf10bb",
@@ -23,10 +25,10 @@
    "msg": "💎 <b>EXCEPCIONAL</b> <b>Lava-louças 10 serviços — R$ 1.998,80 final</b> (alvo R$ 2.300)\nMagazine Luiza: R$ 1.998,80\nFrete: não informado (confira no carrinho)\n+ cashback Buscapé 1% (~R$ 19,99)\n= R$ 1.978,81 líquido depois do cashback\n🏆 <b>Igual ao menor preço do último ano</b> (R$ 1.998,80, 02/12/2026, visto pelo monitor, Buscapé)\n<i>Lava-louças 10 Serviços Brastemp BLF10BB</i>\nFonte: Buscapé · 11:40 · <a href=\"https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-brastemp-blf10bb\">link</a>",
    "nome": "Lava-louças 10 serviços",
    "preco": 1998.8,
-   "rep": 0,
+   "rep": 1,
    "status": "pendente",
    "tipo": "lista",
-   "ultimo": "2026-12-03T14:40:28.245940+00:00"
+   "ultimo": "2026-12-03T15:00:42.982332+00:00"
   }
  },
  "compras": {},
@@ -79,7 +81,7 @@
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
-   "CASAMELI": "2026-12-03T14:40:22.578919+00:00",
+   "CASAMELI": "2026-12-03T15:00:40.160871+00:00",
    "CONECTAMELI": "2026-12-03T13:30:30.341947+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T11:20:35.759909+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
@@ -99,6 +101,7 @@
    "MUNDOINFANTIL": "2026-12-03T14:10:20.507985+00:00",
    "NOVO": "2026-12-03T12:30:27.899129+00:00",
    "OBRAPRO": "2026-12-02T17:50:22.441652+00:00",
+   "SOECONOMIA25": "2026-12-03T15:00:40.160871+00:00",
    "SUPERDESCONTO": "2026-12-02T17:05:10.923266+00:00",
    "TECHMELI": "2026-12-02T23:10:21.130571+00:00",
    "TVCASASBAHIA": "2026-12-02T21:20:23.696714+00:00",
@@ -2154,8 +2157,14 @@
   "1100w 25l funcao micro odor ondas philco pm27|360": {
    "cupons_desconto": "2026-12-03T12:46:32.276024+00:00"
   },
+  "110v 12kg consul dosagem economica lavar maquina|1300": {
+   "pechinchou": "2026-12-03T15:00:42.096058+00:00"
+  },
   "120u 15 5 acer aspire core ddr5 go|3060": {
    "achadosdotb": "2026-12-03T13:10:25.206469+00:00"
+  },
+  "1220 2 6 8mm cameras g9 intelbras lente|160": {
+   "pelandobr": "2026-12-03T15:00:42.091700+00:00"
   },
   "128gb 4gb 6000mah a08 galaxy ram samsung verde|720": {
    "achadosdotb": "2026-12-03T13:40:30.855936+00:00"
@@ -2204,6 +2213,12 @@
   },
   "43 bluetooth dled fi full hd hisense smart|1140": {
    "gurudaspromos": "2026-12-03T13:40:31.434842+00:00"
+  },
+  "4k 50 atmos dolby hdr10 philips smart tv|1920": {
+   "achadosdotb": "2026-12-03T15:00:42.092650+00:00"
+  },
+  "4k 50 b400f hw led m75h mini samsung|2700": {
+   "pechinchou": "2026-12-03T15:00:42.093500+00:00"
   },
   "4k 65 65u7esg hisense polegadas smart tv|3900": {
    "pechinchou": "2026-12-03T14:20:26.296398+00:00"
@@ -2256,6 +2271,9 @@
   "automatica cafeteira coracoes lov tres|300": {
    "pelandobr": "2026-12-03T13:20:30.920885+00:00"
   },
+  "bluetooth caixa essential go jbl on partybox som|1340": {
+   "pechinchou": "2026-12-03T15:00:42.095563+00:00"
+  },
   "bom dia figurinha mandar suficiente|780": {
    "gurudaspromos": "2026-12-03T14:00:40.505948+00:00"
   },
@@ -2283,6 +2301,9 @@
   "controle g7 gamesir one se series xbox|200": {
    "pelandobr": "2026-12-03T14:00:39.500516+00:00"
   },
+  "ecotank epson impressora l4360 multifuncional|1160": {
+   "pelandobr": "2026-12-03T15:00:42.091212+00:00"
+  },
   "essa estofados limpeza merecem sofa tapete|420": {
    "gurudaspromos": "2026-12-03T13:00:38.389493+00:00"
   },
@@ -2302,31 +2323,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:50:26.367550+00:00"
+   "ultimo_ok": "2026-12-03T15:00:41.215955+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:50:25.906310+00:00"
+   "ultimo_ok": "2026-12-03T15:00:40.722212+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:50:26.819444+00:00"
+   "ultimo_ok": "2026-12-03T15:00:41.657960+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:50:27.023748+00:00"
+   "ultimo_ok": "2026-12-03T15:00:41.852821+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:50:27.246491+00:00"
+   "ultimo_ok": "2026-12-03T15:00:42.067808+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:50:26.595944+00:00"
+   "ultimo_ok": "2026-12-03T15:00:41.441870+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:50:26.128469+00:00"
+   "ultimo_ok": "2026-12-03T15:00:40.956315+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2337,7 +2358,7 @@
  "telegram": {
   "offset": 617969493
  },
- "ultima_execucao": "2026-12-03T11:50:29-03:00",
+ "ultima_execucao": "2026-12-03T12:00:42-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -2579,7 +2600,9 @@
    "achadosdotb/13415",
    "achadosdotb/13416",
    "achadosdotb/13417",
-   "achadosdotb/13418"
+   "achadosdotb/13418",
+   "achadosdotb/13419",
+   "achadosdotb/13420"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -2839,7 +2862,8 @@
    "gurudaspromos/53369",
    "gurudaspromos/53370",
    "gurudaspromos/53371",
-   "gurudaspromos/53372"
+   "gurudaspromos/53372",
+   "gurudaspromos/53373"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -2866,7 +2890,8 @@
    "melhoresdestinos/20546",
    "melhoresdestinos/20547",
    "melhoresdestinos/20548",
-   "melhoresdestinos/20549"
+   "melhoresdestinos/20549",
+   "melhoresdestinos/20550"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -3149,7 +3174,12 @@
    "pechinchou/243807",
    "pechinchou/243808",
    "pechinchou/243809",
-   "pechinchou/243810"
+   "pechinchou/243810",
+   "pechinchou/243811",
+   "pechinchou/243812",
+   "pechinchou/243813",
+   "pechinchou/243814",
+   "pechinchou/243815"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -3339,7 +3369,9 @@
    "pelandobr/104162",
    "pelandobr/104163",
    "pelandobr/104164",
-   "pelandobr/104165"
+   "pelandobr/104165",
+   "pelandobr/104166",
+   "pelandobr/104167"
   ]
  }
 }
