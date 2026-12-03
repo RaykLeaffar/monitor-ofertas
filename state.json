@@ -87,6 +87,7 @@
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
    "SAMSUNG100": "2026-12-02T14:17:13.493251+00:00",
    "SAMSUNG200": "2026-12-02T14:17:13.493251+00:00",
+   "TAVALENDO20": "2026-12-03T21:20:24.267298+00:00",
    "TERMICOS15": "2026-12-03T11:00:39.009623+00:00",
    "VENTILAR10": "2026-12-03T18:20:34.635112+00:00",
    "WATCHES100": "2026-12-02T14:17:13.493251+00:00"
@@ -99,6 +100,7 @@
    "CUPOMMAGALU99": "2026-12-03T01:30:27.733988+00:00",
    "CUPOMMANTA": "2026-12-03T20:20:21.150028+00:00",
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
+   "LU50": "2026-12-03T21:20:24.267298+00:00",
    "MAGALU200": "2026-12-02T22:50:23.669842+00:00",
    "MERCADO10": "2026-12-03T16:30:31.205693+00:00",
    "MOTOROLA200": "2026-12-03T17:30:31.146073+00:00",
@@ -133,7 +135,7 @@
    "MERCADO": "2026-12-03T13:30:30.341947+00:00",
    "MODADIVA": "2026-12-02T17:40:20.732558+00:00",
    "MODODIVA": "2026-12-03T16:10:24.545999+00:00",
-   "MUNDOINFANTIL": "2026-12-03T14:10:20.507985+00:00",
+   "MUNDOINFANTIL": "2026-12-03T21:20:24.267298+00:00",
    "NOVO": "2026-12-03T12:30:27.899129+00:00",
    "OBRAPRO": "2026-12-03T19:30:28.055616+00:00",
    "SOECONOMIA25": "2026-12-03T15:00:40.160871+00:00",
@@ -2894,8 +2896,14 @@
   "2 38 canvas chron nike sb tam tenis|160": {
    "pelandobr": "2026-12-03T18:30:32.212974+00:00"
   },
+  "2 4 baba baby eletronica fio maxi monitor|180": {
+   "pechinchou": "2026-12-03T21:20:26.619298+00:00"
+  },
   "2 59 barato encore essential fica jbl livre|1240": {
    "achadosdotb": "2026-12-03T15:10:34.932080+00:00"
+  },
+  "2 6 ax3000 band deco dual fi gerenciada|480": {
+   "pechinchou": "2026-12-03T21:20:26.618336+00:00"
   },
   "2 6 cr35111 gavetas guarda multimoveis portas roupas|540": {
    "pechinchou": "2026-12-03T18:50:30.017733+00:00"
@@ -3070,6 +3078,9 @@
   },
   "5 bocas cooktop flex inducao pct05ifp philco zona|1800": {
    "gurudaspromos": "2026-12-03T16:50:29.988804+00:00"
+  },
+  "5 iconico persona ps5 royal rpg|160": {
+   "achadosdotb": "2026-12-03T21:20:26.615015+00:00"
   },
   "500gb gen3 netac nv3000 nvme rapido ssd|160": {
    "achadosdotb": "2026-12-03T14:50:27.951798+00:00"
@@ -3276,31 +3287,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:10:24.641310+00:00"
+   "ultimo_ok": "2026-12-03T21:20:25.539550+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:10:24.141171+00:00"
+   "ultimo_ok": "2026-12-03T21:20:24.953496+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:10:25.173940+00:00"
+   "ultimo_ok": "2026-12-03T21:20:26.081513+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:10:25.409651+00:00"
+   "ultimo_ok": "2026-12-03T21:20:26.329219+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:10:25.654260+00:00"
+   "ultimo_ok": "2026-12-03T21:20:26.579057+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:10:24.897092+00:00"
+   "ultimo_ok": "2026-12-03T21:20:25.820529+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:10:24.377890+00:00"
+   "ultimo_ok": "2026-12-03T21:20:25.247934+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3309,9 +3320,9 @@
   }
  },
  "telegram": {
-  "offset": 617969503
+  "offset": 617969504
  },
- "ultima_execucao": "2026-12-03T18:10:46-03:00",
+ "ultima_execucao": "2026-12-03T18:20:26-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3622,7 +3633,8 @@
    "achadosdotb/13480",
    "achadosdotb/13481",
    "achadosdotb/13482",
-   "achadosdotb/13483"
+   "achadosdotb/13483",
+   "achadosdotb/13484"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3954,7 +3966,8 @@
    "gurudaspromos/53430",
    "gurudaspromos/53431",
    "gurudaspromos/53432",
-   "gurudaspromos/53433"
+   "gurudaspromos/53433",
+   "gurudaspromos/53434"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -4025,13 +4038,6 @@
    "passageirodeprimeira/29959"
   ],
   "pechinchou": [
-   "pechinchou/243601",
-   "pechinchou/243605",
-   "pechinchou/243606",
-   "pechinchou/243607",
-   "pechinchou/243608",
-   "pechinchou/243609",
-   "pechinchou/243610",
    "pechinchou/243611",
    "pechinchou/243612",
    "pechinchou/243613",
@@ -4324,7 +4330,14 @@
    "pechinchou/243900",
    "pechinchou/243901",
    "pechinchou/243902",
-   "pechinchou/243903"
+   "pechinchou/243903",
+   "pechinchou/243904",
+   "pechinchou/243905",
+   "pechinchou/243906",
+   "pechinchou/243907",
+   "pechinchou/243908",
+   "pechinchou/243909",
+   "pechinchou/243910"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -4574,7 +4587,9 @@
    "pelandobr/104222",
    "pelandobr/104223",
    "pelandobr/104224",
-   "pelandobr/104225"
+   "pelandobr/104225",
+   "pelandobr/104226",
+   "pelandobr/104227"
   ]
  }
 }
