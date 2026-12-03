@@ -47,7 +47,7 @@
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T11:20:35.759909+00:00",
-   "DESCONTABF300": "2026-12-03T02:00:27.743904+00:00",
+   "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
    "ECONOMIATOTAL": "2026-12-02T21:40:23.971283+00:00",
    "FORTUNADEZEMBRO": "2026-12-03T00:30:28.029704+00:00",
    "GLOWUP": "2026-12-02T19:00:33.478330+00:00",
@@ -1890,23 +1890,23 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T11:50:33.060076+00:00"
+   "ultimo_ok": "2026-12-03T12:00:35.561435+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T11:50:32.419900+00:00"
+   "ultimo_ok": "2026-12-03T12:00:35.085262+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T11:50:33.709090+00:00"
+   "ultimo_ok": "2026-12-03T12:00:36.042826+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T11:50:33.379677+00:00"
+   "ultimo_ok": "2026-12-03T12:00:35.805101+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T11:50:32.724675+00:00"
+   "ultimo_ok": "2026-12-03T12:00:35.303420+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -1914,7 +1914,7 @@
    "ultimo_ok": "2026-12-03T11:40:28.923824+00:00"
   }
  },
- "ultima_execucao": "2026-12-03T08:50:33-03:00",
+ "ultima_execucao": "2026-12-03T09:00:36-03:00",
  "ultimo_resumo": "2026-12-03",
  "vistos": {
   "achadosdotb": [
@@ -2276,7 +2276,11 @@
    "gurudaspromos/53321",
    "gurudaspromos/53322",
    "gurudaspromos/53323",
-   "gurudaspromos/53324"
+   "gurudaspromos/53324",
+   "gurudaspromos/53325",
+   "gurudaspromos/53326",
+   "gurudaspromos/53327",
+   "gurudaspromos/53328"
   ],
   "pechinchou": [
    "pechinchou/243388",
@@ -2482,7 +2486,8 @@
    "pechinchou/243755",
    "pechinchou/243756",
    "pechinchou/243757",
-   "pechinchou/243758"
+   "pechinchou/243758",
+   "pechinchou/243759"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -2646,7 +2651,9 @@
    "pelandobr/104136",
    "pelandobr/104137",
    "pelandobr/104138",
-   "pelandobr/104139"
+   "pelandobr/104139",
+   "pelandobr/104140",
+   "pelandobr/104141"
   ]
  }
 }
