@@ -2169,6 +2169,12 @@
     185.4
    ]
   ],
+  "eletronicos|desses galaxy precaco s26": [
+   [
+    "2026-12-03T20:30+00:00",
+    3908.7
+   ]
+  ],
   "ferramentas|bem boa feito ferramenta gosta pra quem servico": [
    [
     "2026-12-03T18:40+00:00",
@@ -2269,6 +2275,12 @@
    [
     "2026-12-03T13:20+00:00",
     89.99
+   ]
+  ],
+  "roupas|2627 camisa ii masculina palmeiras puma torcedor": [
+   [
+    "2026-12-03T20:30+00:00",
+    379.0
    ]
   ],
   "roupas|5 algodao camisetas hering masculina": [
@@ -2427,6 +2439,10 @@
     "normal": 4910.55
    },
    "quando": "2026-12-03T19:11:02.228598+00:00"
+  },
+  "2627 camisa ii masculina palmeiras puma torcedor": {
+   "dado": null,
+   "quando": "2026-12-03T20:30:48.862814+00:00"
   },
   "32 40 off pena philco roku smart tv vale": {
    "dado": null,
@@ -2592,6 +2608,17 @@
   "crocancia fora hora praticidade preparar refeicoes": {
    "dado": null,
    "quando": "2026-12-03T16:10:34.202427+00:00"
+  },
+  "desses galaxy precaco s26": {
+   "dado": {
+    "atual": 3998.7,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
+    "min40": 3998.7,
+    "nome": "Celular Samsung Galaxy S26 5G 256GB 12 GB",
+    "normal": 4799.0
+   },
+   "quando": "2026-12-03T20:30:50.623715+00:00"
   },
   "essa estofados limpeza merecem sofa tapete": {
    "dado": null,
@@ -2836,6 +2863,9 @@
   "256gb aliexpress galaxy ofertao s25 samsung ultra|4400": {
    "achadosdotb": "2026-12-03T19:11:00.684280+00:00"
   },
+  "2627 camisa ii masculina palmeiras puma torcedor|380": {
+   "pelandobr": "2026-12-03T20:30:47.689749+00:00"
+  },
   "27 27g411b awzm bivolt full gamer hd lg|580": {
    "pelandobr": "2026-12-03T17:00:53.851429+00:00"
   },
@@ -2919,6 +2949,9 @@
   },
   "4k 50 b400f hw led m75h mini samsung|2700": {
    "pechinchou": "2026-12-03T15:00:42.093500+00:00"
+  },
+  "4k 50 be50hx crystal samsung smart tv uhd|2300": {
+   "pechinchou": "2026-12-03T20:30:48.865987+00:00"
   },
   "4k 50 crystal samsung smart tv uhd|2300": {
    "achadosdotb": "2026-12-03T16:00:39.031928+00:00"
@@ -3106,6 +3139,9 @@
   "day edition hill one ps5 silent townfall|280": {
    "achadosdotb": "2026-12-03T15:40:34.267977+00:00"
   },
+  "desses galaxy precaco s26|3900": {
+   "gurudaspromos": "2026-12-03T20:30:48.867072+00:00"
+  },
   "ecotank epson impressora l4360 multifuncional|1160": {
    "pelandobr": "2026-12-03T15:00:42.091212+00:00"
   },
@@ -3137,31 +3173,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:20:22.699196+00:00"
+   "ultimo_ok": "2026-12-03T20:30:46.093013+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:20:22.011002+00:00"
+   "ultimo_ok": "2026-12-03T20:30:45.260816+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:20:23.397409+00:00"
+   "ultimo_ok": "2026-12-03T20:30:46.920527+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:20:23.696042+00:00"
+   "ultimo_ok": "2026-12-03T20:30:47.285214+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:20:23.999414+00:00"
+   "ultimo_ok": "2026-12-03T20:30:47.654824+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:20:23.059800+00:00"
+   "ultimo_ok": "2026-12-03T20:30:46.512053+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:20:22.345273+00:00"
+   "ultimo_ok": "2026-12-03T20:30:45.640407+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3172,7 +3208,7 @@
  "telegram": {
   "offset": 617969502
  },
- "ultima_execucao": "2026-12-03T17:20:25-03:00",
+ "ultima_execucao": "2026-12-03T17:30:50-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3470,7 +3506,9 @@
    "achadosdotb/13472",
    "achadosdotb/13473",
    "achadosdotb/13474",
-   "achadosdotb/13475"
+   "achadosdotb/13475",
+   "achadosdotb/13476",
+   "achadosdotb/13477"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3791,7 +3829,9 @@
    "gurudaspromos/53422",
    "gurudaspromos/53423",
    "gurudaspromos/53424",
-   "gurudaspromos/53425"
+   "gurudaspromos/53425",
+   "gurudaspromos/53426",
+   "gurudaspromos/53427"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3860,9 +3900,6 @@
    "passageirodeprimeira/29958"
   ],
   "pechinchou": [
-   "pechinchou/243585",
-   "pechinchou/243586",
-   "pechinchou/243587",
    "pechinchou/243588",
    "pechinchou/243589",
    "pechinchou/243590",
@@ -4159,7 +4196,10 @@
    "pechinchou/243884",
    "pechinchou/243885",
    "pechinchou/243886",
-   "pechinchou/243887"
+   "pechinchou/243887",
+   "pechinchou/243888",
+   "pechinchou/243889",
+   "pechinchou/243890"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -4402,7 +4442,9 @@
    "pelandobr/104215",
    "pelandobr/104216",
    "pelandobr/104217",
-   "pelandobr/104218"
+   "pelandobr/104218",
+   "pelandobr/104219",
+   "pelandobr/104220"
   ]
  }
 }
