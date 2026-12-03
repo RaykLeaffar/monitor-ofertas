@@ -28,7 +28,7 @@
    "nome": "Lava-louças 10 serviços",
    "preco": 1998.8,
    "rep": 3,
-   "status": "pendente",
+   "status": "expirado",
    "tipo": "lista",
    "ultimo": "2026-12-03T15:40:35.434507+00:00"
   }
@@ -945,20 +945,11 @@
    ]
   },
   "lava-loucas-10": {
-   "dia": {
-    "data": "2026-12-03",
-    "min": {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-brastemp-blf10bb",
-     "preco": 1998.8,
-     "quando": "2026-12-03T00:10-03:00"
-    }
-   },
    "min": {
     "fonte": "Buscapé",
-    "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-brastemp-blf10bb",
-    "preco": 1998.8,
-    "quando": "2026-12-02T11:17-03:00"
+    "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-electrolux-lb10e",
+    "preco": 2819.06,
+    "quando": "2026-12-03T12:40-03:00"
    },
    "ultimos": [
     {
@@ -969,12 +960,6 @@
     },
     {
      "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-brastemp-blf10bb",
-     "preco": 1998.8,
-     "quando": "2026-12-03T12:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-electrolux-lp10e",
      "preco": 3204.61,
      "quando": "2026-12-03T12:40-03:00"
@@ -1029,12 +1014,6 @@
     },
     {
      "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-brastemp-blf10bb",
-     "preco": 1998.8,
-     "quando": "2026-12-03T13:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-electrolux-lp10e",
      "preco": 3204.61,
      "quando": "2026-12-03T13:10-03:00"
@@ -1085,12 +1064,6 @@
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-electrolux-lb10e",
      "preco": 2819.06,
-     "quando": "2026-12-03T13:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-brastemp-blf10bb",
-     "preco": 1998.8,
      "quando": "2026-12-03T13:40-03:00"
     },
     {
