@@ -58,7 +58,7 @@
    "U4GUST": "2026-12-02T18:20:20.527003+00:00"
   },
   "amazon": {
-   "15IMPERDIVEL": "2026-12-03T15:30:29.312628+00:00",
+   "15IMPERDIVEL": "2026-12-03T17:00:51.594107+00:00",
    "25IMPERDIVEL": "2026-12-03T16:10:24.545999+00:00",
    "IMPERDIVEL30": "2026-12-03T16:30:31.205693+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
@@ -87,7 +87,7 @@
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
-   "CASAMELI": "2026-12-03T16:50:26.107883+00:00",
+   "CASAMELI": "2026-12-03T17:00:51.594107+00:00",
    "CONECTAMELI": "2026-12-03T13:30:30.341947+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T16:10:24.545999+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
@@ -108,7 +108,7 @@
    "MODODIVA": "2026-12-03T16:10:24.545999+00:00",
    "MUNDOINFANTIL": "2026-12-03T14:10:20.507985+00:00",
    "NOVO": "2026-12-03T12:30:27.899129+00:00",
-   "OBRAPRO": "2026-12-03T15:40:24.320466+00:00",
+   "OBRAPRO": "2026-12-03T17:00:51.594107+00:00",
    "SOECONOMIA25": "2026-12-03T15:00:40.160871+00:00",
    "SUPERDESCONTO": "2026-12-02T17:05:10.923266+00:00",
    "TECHMELI": "2026-12-02T23:10:21.130571+00:00",
@@ -1949,6 +1949,12 @@
     151.91
    ]
   ],
+  "casa|cozinha ganhar panela pra pressao tempo": [
+   [
+    "2026-12-03T17:00+00:00",
+    233.91
+   ]
+  ],
   "casa|essa estofados limpeza merecem sofa tapete": [
    [
     "2026-12-03T13:00+00:00",
@@ -2045,6 +2051,12 @@
     4671.16
    ]
   ],
+  "eletronicos|16 256gb aqui iphone olha seu": [
+   [
+    "2026-12-03T17:00+00:00",
+    5171.16
+   ]
+  ],
   "eletronicos|7 amazon caixa flip jbl relampago som": [
    [
     "2026-12-03T16:50+00:00",
@@ -2085,6 +2097,12 @@
    [
     "2026-12-03T14:10+00:00",
     64.14
+   ]
+  ],
+  "informatica|0 1tb 4 6000mb 682 kingston leitura nv3 pcie ssd": [
+   [
+    "2026-12-03T17:00+00:00",
+    682.0
    ]
   ],
   "informatica|20 75hz alto falantes gamer monitor novantes": [
@@ -2137,6 +2155,10 @@
   ]
  },
  "radar_normal": {
+  "0 1tb 4 6000mb 682 kingston leitura nv3 pcie ssd": {
+   "dado": null,
+   "quando": "2026-12-03T17:00:55.317038+00:00"
+  },
   "1 512gb 80 camera huawei polegada pro pura": {
    "dado": {
     "atual": 8099.1,
@@ -2182,6 +2204,10 @@
   "16 256 8gb a18 apple gb iphone ram": {
    "dado": null,
    "quando": "2026-12-03T15:30:32.228283+00:00"
+  },
+  "16 256gb aqui iphone olha seu": {
+   "dado": null,
+   "quando": "2026-12-03T17:00:56.527193+00:00"
   },
   "179 97 elite fisica midia ps5 resistance sniper": {
    "dado": null,
@@ -2285,6 +2311,10 @@
    "dado": null,
    "quando": "2026-12-03T14:10:27.834601+00:00"
   },
+  "cozinha ganhar panela pra pressao tempo": {
+   "dado": null,
+   "quando": "2026-12-03T17:00:56.075730+00:00"
+  },
   "crocancia fora hora praticidade preparar refeicoes": {
    "dado": null,
    "quando": "2026-12-03T16:10:34.202427+00:00"
@@ -2309,6 +2339,9 @@
   }
  ],
  "radar_vistos": {
+  "0 1tb 4 6000mb 682 kingston leitura nv3|680": {
+   "achadosdotb": "2026-12-03T17:00:53.852638+00:00"
+  },
   "0 250gb 3500mb m2 netac nvme pcie3 ssd|160": {
    "pelandobr": "2026-12-03T14:20:25.592920+00:00"
   },
@@ -2390,6 +2423,9 @@
   "16 256 apple gb iphone|4680": {
    "pechinchou": "2026-12-03T13:20:30.922528+00:00"
   },
+  "16 256gb aqui iphone olha seu|5180": {
+   "gurudaspromos": "2026-12-03T17:00:56.076376+00:00"
+  },
   "165hz 1ms 32 g5 gamer monitor odyssey qhd|900": {
    "pelandobr": "2026-12-03T13:10:25.205784+00:00"
   },
@@ -2438,6 +2474,9 @@
   "256gb 4gb 50mp g17 moto motorola ram smartphone|800": {
    "pelandobr": "2026-12-03T15:10:34.929068+00:00"
   },
+  "27 27g411b awzm bivolt full gamer hd lg|580": {
+   "pelandobr": "2026-12-03T17:00:53.851429+00:00"
+  },
   "3 7 desempenho ideapad lenovo portabilidade ryzen slim|3200": {
    "achadosdotb": "2026-12-03T16:10:33.595124+00:00"
   },
@@ -2458,6 +2497,9 @@
   },
   "4 agile atlas bivolt bocas chama cooktop mega|260": {
    "pechinchou": "2026-12-03T16:50:29.988191+00:00"
+  },
+  "4 bocas built cooktop even in inducao midea|980": {
+   "pechinchou": "2026-12-03T17:00:55.317467+00:00"
   },
   "4 bocas cooktop even inducao midea pro|880": {
    "pechinchou": "2026-12-03T13:40:31.434490+00:00"
@@ -2591,6 +2633,9 @@
   "controle g7 gamesir one se series xbox|200": {
    "pelandobr": "2026-12-03T14:00:39.500516+00:00"
   },
+  "cozinha ganhar panela pra pressao tempo|240": {
+   "gurudaspromos": "2026-12-03T17:00:55.322868+00:00"
+  },
   "crocancia fora hora praticidade preparar refeicoes|200": {
    "gurudaspromos": "2026-12-03T16:10:33.596094+00:00"
   },
@@ -2622,31 +2667,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T16:50:27.165874+00:00"
+   "ultimo_ok": "2026-12-03T17:00:52.789474+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T16:50:26.690940+00:00"
+   "ultimo_ok": "2026-12-03T17:00:52.250558+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T16:50:27.628898+00:00"
+   "ultimo_ok": "2026-12-03T17:00:53.329753+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T16:50:27.835757+00:00"
+   "ultimo_ok": "2026-12-03T17:00:53.571876+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T16:50:28.077980+00:00"
+   "ultimo_ok": "2026-12-03T17:00:53.832559+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T16:50:27.388582+00:00"
+   "ultimo_ok": "2026-12-03T17:00:53.053094+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T16:50:26.917945+00:00"
+   "ultimo_ok": "2026-12-03T17:00:52.503872+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2657,7 +2702,7 @@
  "telegram": {
   "offset": 617969502
  },
- "ultima_execucao": "2026-12-03T13:50:30-03:00",
+ "ultima_execucao": "2026-12-03T14:00:56-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -2922,7 +2967,8 @@
    "achadosdotb/13439",
    "achadosdotb/13440",
    "achadosdotb/13441",
-   "achadosdotb/13442"
+   "achadosdotb/13442",
+   "achadosdotb/13443"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3206,7 +3252,11 @@
    "gurudaspromos/53390",
    "gurudaspromos/53391",
    "gurudaspromos/53392",
-   "gurudaspromos/53393"
+   "gurudaspromos/53393",
+   "gurudaspromos/53394",
+   "gurudaspromos/53395",
+   "gurudaspromos/53396",
+   "gurudaspromos/53397"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3546,7 +3596,8 @@
    "pechinchou/243829",
    "pechinchou/243830",
    "pechinchou/243831",
-   "pechinchou/243832"
+   "pechinchou/243832",
+   "pechinchou/243833"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -3756,7 +3807,9 @@
    "pelandobr/104182",
    "pelandobr/104183",
    "pelandobr/104184",
-   "pelandobr/104185"
+   "pelandobr/104185",
+   "pelandobr/104186",
+   "pelandobr/104187"
   ]
  }
 }
