@@ -114,7 +114,7 @@
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
    "CASAMELI": "2026-12-03T17:20:24.165019+00:00",
-   "CONECTAMELI": "2026-12-03T20:00:36.364476+00:00",
+   "CONECTAMELI": "2026-12-03T21:00:33.687545+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T16:10:24.545999+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
    "DISPON": "2026-12-03T16:50:26.107883+00:00",
@@ -2275,6 +2275,18 @@
     251.83
    ]
   ],
+  "informatica|75 brown mecanico redragon rgb teclado vili": [
+   [
+    "2026-12-03T21:00+00:00",
+    216.19
+   ]
+  ],
+  "informatica|brown fio husky mecanico nomadic rgb sem teclado": [
+   [
+    "2026-12-03T21:00+00:00",
+    265.77
+   ]
+  ],
   "informatica|cara curvado longo sua": [
    [
     "2026-12-03T14:00+00:00",
@@ -2559,6 +2571,10 @@
    "dado": null,
    "quando": "2026-12-03T16:50:29.446273+00:00"
   },
+  "75 brown mecanico redragon rgb teclado vili": {
+   "dado": null,
+   "quando": "2026-12-03T21:00:37.193481+00:00"
+  },
   "8 ar digital fritadeira janela patbrela tela touch": {
    "dado": null,
    "quando": "2026-12-03T16:50:29.987581+00:00"
@@ -2613,6 +2629,10 @@
   "britania nessa precinho": {
    "dado": null,
    "quando": "2026-12-03T14:10:28.366931+00:00"
+  },
+  "brown fio husky mecanico nomadic rgb sem teclado": {
+   "dado": null,
+   "quando": "2026-12-03T21:00:36.743652+00:00"
   },
   "bucal cool enxaguante listerine mint": {
    "dado": {
@@ -2990,6 +3010,9 @@
   "43 43a4nv fhd hisense polegadas regional smart tv|1400": {
    "pechinchou": "2026-12-03T20:50:26.409262+00:00"
   },
+  "43 43a4nvv bivolt bluetooth dled fi full hd|1140": {
+   "pechinchou": "2026-12-03T21:00:37.196012+00:00"
+  },
   "43 aiwa android borda full hd smart tv|1220": {
    "pelandobr": "2026-12-03T17:20:26.689153+00:00"
   },
@@ -3080,6 +3103,9 @@
   "730bt bateria fone incrivel jbl potente som tune|240": {
    "achadosdotb": "2026-12-03T13:30:33.362527+00:00"
   },
+  "75 brown mecanico redragon rgb teclado vili|220": {
+   "achadosdotb": "2026-12-03T21:00:36.745049+00:00"
+  },
   "8 ar digital fritadeira janela patbrela tela touch|260": {
    "pechinchou": "2026-12-03T16:50:29.448176+00:00"
   },
@@ -3091,6 +3117,9 @@
   },
   "a520m am4 amd mae matx msi placa pro|300": {
    "pelandobr": "2026-12-03T18:00:40.221715+00:00"
+  },
+  "abir aspirador lidar mapeamento robo succao uv x9|880": {
+   "pelandobr": "2026-12-03T21:00:35.818399+00:00"
   },
   "acaba cantinho conjunto descanso desses ganhar lindo seu|580": {
    "gurudaspromos": "2026-12-03T13:10:25.957523+00:00"
@@ -3166,6 +3195,9 @@
   },
   "britania nessa precinho|260": {
    "gurudaspromos": "2026-12-03T14:10:27.835500+00:00"
+  },
+  "brown fio husky mecanico nomadic rgb sem teclado|260": {
+   "achadosdotb": "2026-12-03T21:00:35.819508+00:00"
   },
   "bucal cool enxaguante listerine mint|40": {
    "gurudaspromos": "2026-12-03T13:50:28.211472+00:00"
@@ -3243,31 +3275,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:50:25.391753+00:00"
+   "ultimo_ok": "2026-12-03T21:00:34.871543+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:50:24.903629+00:00"
+   "ultimo_ok": "2026-12-03T21:00:34.391181+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:50:25.907277+00:00"
+   "ultimo_ok": "2026-12-03T21:00:35.341143+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:50:26.110288+00:00"
+   "ultimo_ok": "2026-12-03T21:00:35.540066+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:50:26.369201+00:00"
+   "ultimo_ok": "2026-12-03T21:00:35.783634+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:50:25.632505+00:00"
+   "ultimo_ok": "2026-12-03T21:00:35.111072+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T20:50:25.124339+00:00"
+   "ultimo_ok": "2026-12-03T21:00:34.607851+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3276,9 +3308,9 @@
   }
  },
  "telegram": {
-  "offset": 617969502
+  "offset": 617969503
  },
- "ultima_execucao": "2026-12-03T17:50:27-03:00",
+ "ultima_execucao": "2026-12-03T18:00:37-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3587,7 +3619,9 @@
    "achadosdotb/13478",
    "achadosdotb/13479",
    "achadosdotb/13480",
-   "achadosdotb/13481"
+   "achadosdotb/13481",
+   "achadosdotb/13482",
+   "achadosdotb/13483"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3916,7 +3950,8 @@
    "gurudaspromos/53427",
    "gurudaspromos/53428",
    "gurudaspromos/53429",
-   "gurudaspromos/53430"
+   "gurudaspromos/53430",
+   "gurudaspromos/53431"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3948,7 +3983,8 @@
    "melhoresdestinos/20551",
    "melhoresdestinos/20552",
    "melhoresdestinos/20553",
-   "melhoresdestinos/20554"
+   "melhoresdestinos/20554",
+   "melhoresdestinos/20555"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -3986,8 +4022,6 @@
    "passageirodeprimeira/29959"
   ],
   "pechinchou": [
-   "pechinchou/243597",
-   "pechinchou/243598",
    "pechinchou/243599",
    "pechinchou/243600",
    "pechinchou/243601",
@@ -4285,7 +4319,9 @@
    "pechinchou/243896",
    "pechinchou/243897",
    "pechinchou/243898",
-   "pechinchou/243899"
+   "pechinchou/243899",
+   "pechinchou/243900",
+   "pechinchou/243901"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -4533,7 +4569,9 @@
    "pelandobr/104220",
    "pelandobr/104221",
    "pelandobr/104222",
-   "pelandobr/104223"
+   "pelandobr/104223",
+   "pelandobr/104224",
+   "pelandobr/104225"
   ]
  }
 }
