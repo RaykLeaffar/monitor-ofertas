@@ -60,7 +60,7 @@
   "amazon": {
    "15IMPERDIVEL": "2026-12-03T17:00:51.594107+00:00",
    "25IMPERDIVEL": "2026-12-03T16:10:24.545999+00:00",
-   "IMPERDIVEL30": "2026-12-03T16:30:31.205693+00:00",
+   "IMPERDIVEL30": "2026-12-03T17:03:37.461268+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
    "SAMSUNG100": "2026-12-02T14:17:13.493251+00:00",
    "SAMSUNG200": "2026-12-02T14:17:13.493251+00:00",
@@ -1916,6 +1916,12 @@
  "quase": [],
  "radar_alertados": {},
  "radar_hist": {
+  "casa|ainda ceramico completa cozinha lindas mais panelas revestimento": [
+   [
+    "2026-12-03T17:03+00:00",
+    210.32
+   ]
+  ],
   "casa|cantinho estudos ou seu trabalho": [
    [
     "2026-12-03T16:40+00:00",
@@ -2241,6 +2247,10 @@
    "dado": null,
    "quando": "2026-12-03T14:50:27.949282+00:00"
   },
+  "ainda ceramico completa cozinha lindas mais panelas revestimento": {
+   "dado": null,
+   "quando": "2026-12-03T17:03:41.559754+00:00"
+  },
   "ate dessa karcher mais pressao sentir sujeira teimosa vai": {
    "dado": null,
    "quando": "2026-12-03T13:00:40.202867+00:00"
@@ -2356,6 +2366,9 @@
   },
   "12 256 70 8500 dimensity edge extreme gb|3000": {
    "achadosdotb": "2026-12-03T15:30:32.229501+00:00"
+  },
+  "120hz 4k 50 dolby google p7l qled smart|1840": {
+   "pechinchou": "2026-12-03T17:03:40.275431+00:00"
   },
   "120hz 4k 50 google p7l qled smart tcl|1840": {
    "cupons_desconto": "2026-12-03T16:50:28.098978+00:00"
@@ -2552,6 +2565,9 @@
   "agua filtrada geladinha toque|460": {
    "gurudaspromos": "2026-12-03T16:00:40.291647+00:00"
   },
+  "ainda ceramico completa cozinha lindas mais panelas revestimento|220": {
+   "gurudaspromos": "2026-12-03T17:03:40.279554+00:00"
+  },
   "angel bau box cama casal colchao ensacadas molas|400": {
    "cupons_desconto": "2026-12-03T12:46:32.278087+00:00"
   },
@@ -2640,31 +2656,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:00:52.789474+00:00"
+   "ultimo_ok": "2026-12-03T17:03:38.979214+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:00:52.250558+00:00"
+   "ultimo_ok": "2026-12-03T17:03:38.270656+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:00:53.329753+00:00"
+   "ultimo_ok": "2026-12-03T17:03:39.642862+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:00:53.571876+00:00"
+   "ultimo_ok": "2026-12-03T17:03:39.942942+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:00:53.832559+00:00"
+   "ultimo_ok": "2026-12-03T17:03:40.256775+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:00:53.053094+00:00"
+   "ultimo_ok": "2026-12-03T17:03:39.322681+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:00:52.503872+00:00"
+   "ultimo_ok": "2026-12-03T17:03:38.608009+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2675,7 +2691,7 @@
  "telegram": {
   "offset": 617969502
  },
- "ultima_execucao": "2026-12-03T14:00:56-03:00",
+ "ultima_execucao": "2026-12-03T14:03:41-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -2941,7 +2957,8 @@
    "achadosdotb/13440",
    "achadosdotb/13441",
    "achadosdotb/13442",
-   "achadosdotb/13443"
+   "achadosdotb/13443",
+   "achadosdotb/13444"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3229,7 +3246,9 @@
    "gurudaspromos/53394",
    "gurudaspromos/53395",
    "gurudaspromos/53396",
-   "gurudaspromos/53397"
+   "gurudaspromos/53397",
+   "gurudaspromos/53398",
+   "gurudaspromos/53399"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3570,7 +3589,8 @@
    "pechinchou/243830",
    "pechinchou/243831",
    "pechinchou/243832",
-   "pechinchou/243833"
+   "pechinchou/243833",
+   "pechinchou/243834"
   ],
   "pelandobr": [
    "pelandobr/103876",
