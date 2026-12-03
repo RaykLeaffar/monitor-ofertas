@@ -35,6 +35,26 @@
    "tipo": "lista",
    "ultimo": "2026-12-03T15:40:35.434507+00:00"
   },
+  "c573fc3457": {
+   "ativo_ate": null,
+   "chave": "radar|200ml 70 absorcao alta cuid fps hidrata hidratacao|40|amazon",
+   "chave_produto": "radar|200ml 70 absorcao alta cuid fps hidrata hidratacao|40|amazon",
+   "destino": "radar",
+   "enviado": "2026-12-03T22:00:40.174231+00:00",
+   "ids": [
+    28
+   ],
+   "link": "https://pechin.co/11563",
+   "loja": "amazon",
+   "msg": "⚡ <b>RADAR · nota 70</b>\n<b>NIVEA SUN Protetor Solar Protect &amp; Hidrata FPS 70 200ml, Muito Alta Proteção UVA/UVB, Hidratação Prolongada, Rápida Absorção, Pantenol, Cuid</b>\n<b>R$ 49,99</b> final · normal R$ 94,05 (mediana de 40 dias do Buscapé) · economia R$ 44,06 (47%)\nPreço por 100 ml: R$ 25\nAmazon: R$ 49,99 · à vista (já no preço do post)\nCondições: precisa de Amazon Prime\nPor que a nota: 47% abaixo do normal (35 pts); economia de R$ 44,06 (1 pts)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @pechinchou · <a href=\"https://t.me/pechinchou/243922\">post</a> · <a href=\"https://pechin.co/11563\">oferta</a> · <a href=\"https://www.buscape.com.br/protetor-solar/nivea-sun-protetor-solar-corporal-protect-hidrata-fps-70-200ml\">histórico</a>",
+   "nome": "NIVEA SUN Protetor Solar Protect & Hidrata FPS 70 200ml, Muito Alta Proteção UVA/UVB, Hidratação Prolongada, Rápida Absorção, Pantenol, Cuid",
+   "preco": 49.99,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "NIVEA SUN Protetor Solar Protect & Hidrata FPS 70 200ml, Muito Alta Proteção UVA/UVB, Hidratação Prolongada, Rápida Absorção, Pantenol, Cuid",
+   "tipo": "radar",
+   "ultimo": "2026-12-03T22:00:40.174246+00:00"
+  },
   "f40cc35b2b": {
    "ativo_ate": "2026-12-04T02:41:29+00:00",
    "chave": "viagem|passageirodeprimeira/29959|europa",
@@ -89,7 +109,7 @@
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
    "SAMSUNG100": "2026-12-02T14:17:13.493251+00:00",
    "SAMSUNG200": "2026-12-03T21:40:20.201650+00:00",
-   "TAVALENDO20": "2026-12-03T21:20:24.267298+00:00",
+   "TAVALENDO20": "2026-12-03T22:00:35.054485+00:00",
    "TERMICOS15": "2026-12-03T11:00:39.009623+00:00",
    "VENTILAR10": "2026-12-03T18:20:34.635112+00:00",
    "WATCHES100": "2026-12-02T14:17:13.493251+00:00"
@@ -1979,7 +1999,12 @@
   }
  },
  "quase": [],
- "radar_alertados": {},
+ "radar_alertados": {
+  "radar|200ml 70 absorcao alta cuid fps hidrata hidratacao|40|amazon": {
+   "final": 49.99,
+   "quando": "2026-12-03T22:00:40.174254+00:00"
+  }
+ },
  "radar_hist": {
   "casa|ainda ceramico completa cozinha lindas mais panelas revestimento": [
    [
@@ -2257,6 +2282,12 @@
     215.99
    ]
   ],
+  "higiene|200ml 70 absorcao alta cuid fps hidrata hidratacao muito nivea pantenol prolongada protecao protect ": [
+   [
+    "2026-12-03T22:00+00:00",
+    0.25
+   ]
+  ],
   "higiene|bucal cool enxaguante listerine mint": [
    [
     "2026-12-03T13:50+00:00",
@@ -2523,6 +2554,17 @@
   "20 75hz alto falantes gamer monitor novantes": {
    "dado": null,
    "quando": "2026-12-03T16:00:39.848377+00:00"
+  },
+  "200ml 70 absorcao alta cuid fps hidrata hidratacao muito nivea pantenol prolongada protecao protect protetor rapida sola": {
+   "dado": {
+    "atual": 99.0,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/protetor-solar/nivea-sun-protetor-solar-corporal-protect-hidrata-fps-70-200ml",
+    "min40": 94.05,
+    "nome": "Nivea Sun Protetor Solar Corporal Protect & Hidrata fps 70 200ml",
+    "normal": 94.05
+   },
+   "quando": "2026-12-03T22:00:39.594178+00:00"
   },
   "24 despenca hd livre mercado philco preco roku smart tv": {
    "dado": null,
@@ -2948,6 +2990,9 @@
   "165hz 1ms 32 g5 gamer monitor odyssey qhd|900": {
    "pelandobr": "2026-12-03T13:10:25.205784+00:00"
   },
+  "165hz 32 788 amazon despenca g5 monitor odyssey|780": {
+   "achadosdotb": "2026-12-03T22:00:37.734623+00:00"
+  },
   "179 97 elite fisica midia ps5 resistance sniper|180": {
    "achadosdotb": "2026-12-03T15:20:30.355837+00:00"
   },
@@ -3004,6 +3049,9 @@
   },
   "200h ate bateria cloud hyperx iii wireless|760": {
    "achadosdotb": "2026-12-03T14:40:31.958189+00:00"
+  },
+  "200ml 70 absorcao alta cuid fps hidrata hidratacao|40": {
+   "pechinchou": "2026-12-03T22:00:37.742759+00:00"
   },
   "200x237x47cm 8 casal cinamomo guarda off portas roupa|760": {
    "gurudaspromos": "2026-12-03T14:00:40.505478+00:00"
@@ -3384,31 +3432,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:50:26.951102+00:00"
+   "ultimo_ok": "2026-12-03T22:00:36.482162+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:50:26.348607+00:00"
+   "ultimo_ok": "2026-12-03T22:00:35.825839+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:50:27.650058+00:00"
+   "ultimo_ok": "2026-12-03T22:00:37.126554+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:50:27.919943+00:00"
+   "ultimo_ok": "2026-12-03T22:00:37.402943+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:50:28.218815+00:00"
+   "ultimo_ok": "2026-12-03T22:00:37.707309+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:50:27.364228+00:00"
+   "ultimo_ok": "2026-12-03T22:00:36.805707+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:50:26.634481+00:00"
+   "ultimo_ok": "2026-12-03T22:00:36.126303+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3417,9 +3465,9 @@
   }
  },
  "telegram": {
-  "offset": 617969505
+  "offset": 617969506
  },
- "ultima_execucao": "2026-12-03T18:50:30-03:00",
+ "ultima_execucao": "2026-12-03T19:00:40-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3738,7 +3786,9 @@
    "achadosdotb/13488",
    "achadosdotb/13489",
    "achadosdotb/13490",
-   "achadosdotb/13491"
+   "achadosdotb/13491",
+   "achadosdotb/13492",
+   "achadosdotb/13493"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4108,7 +4158,8 @@
    "melhoresdestinos/20552",
    "melhoresdestinos/20553",
    "melhoresdestinos/20554",
-   "melhoresdestinos/20555"
+   "melhoresdestinos/20555",
+   "melhoresdestinos/20556"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -4147,14 +4198,6 @@
    "passageirodeprimeira/29960"
   ],
   "pechinchou": [
-   "pechinchou/243620",
-   "pechinchou/243621",
-   "pechinchou/243622",
-   "pechinchou/243623",
-   "pechinchou/243624",
-   "pechinchou/243625",
-   "pechinchou/243626",
-   "pechinchou/243627",
    "pechinchou/243628",
    "pechinchou/243629",
    "pechinchou/243630",
@@ -4446,7 +4489,15 @@
    "pechinchou/243916",
    "pechinchou/243917",
    "pechinchou/243918",
-   "pechinchou/243919"
+   "pechinchou/243919",
+   "pechinchou/243920",
+   "pechinchou/243921",
+   "pechinchou/243922",
+   "pechinchou/243923",
+   "pechinchou/243924",
+   "pechinchou/243925",
+   "pechinchou/243926",
+   "pechinchou/243927"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -4703,7 +4754,9 @@
    "pelandobr/104229",
    "pelandobr/104230",
    "pelandobr/104231",
-   "pelandobr/104232"
+   "pelandobr/104232",
+   "pelandobr/104233",
+   "pelandobr/104234"
   ]
  }
 }
