@@ -44,7 +44,7 @@
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
-   "DESCONTABF300": "2026-12-03T01:40:28.746519+00:00",
+   "DESCONTABF300": "2026-12-03T02:00:27.743904+00:00",
    "ECONOMIATOTAL": "2026-12-02T21:40:23.971283+00:00",
    "FORTUNADEZEMBRO": "2026-12-03T00:30:28.029704+00:00",
    "GLOWUP": "2026-12-02T19:00:33.478330+00:00",
@@ -1886,23 +1886,23 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T01:50:25.567049+00:00"
+   "ultimo_ok": "2026-12-03T02:00:28.815082+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T01:50:24.955785+00:00"
+   "ultimo_ok": "2026-12-03T02:00:28.335303+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T01:50:26.182060+00:00"
+   "ultimo_ok": "2026-12-03T02:00:29.292263+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T01:50:25.883143+00:00"
+   "ultimo_ok": "2026-12-03T02:00:29.063318+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T01:50:25.251598+00:00"
+   "ultimo_ok": "2026-12-03T02:00:28.560734+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -1910,7 +1910,7 @@
    "ultimo_ok": "2026-12-03T01:40:36.264338+00:00"
   }
  },
- "ultima_execucao": "2026-12-02T22:50:26-03:00",
+ "ultima_execucao": "2026-12-02T23:00:29-03:00",
  "ultimo_resumo": "2026-12-02",
  "vistos": {
   "achadosdotb": [
@@ -2043,7 +2043,9 @@
    "achadosdotb/13368",
    "achadosdotb/13369",
    "achadosdotb/13370",
-   "achadosdotb/13371"
+   "achadosdotb/13371",
+   "achadosdotb/13372",
+   "achadosdotb/13373"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -2238,7 +2240,9 @@
    "gurudaspromos/53310",
    "gurudaspromos/53311",
    "gurudaspromos/53312",
-   "gurudaspromos/53313"
+   "gurudaspromos/53313",
+   "gurudaspromos/53314",
+   "gurudaspromos/53315"
   ],
   "pechinchou": [
    "pechinchou/243388",
