@@ -155,6 +155,7 @@
    "LARCOMESTILO": "2026-12-02T17:05:10.923266+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
    "MELIMX": "2026-12-03T14:10:20.507985+00:00",
+   "MELIOFF18": "2026-12-03T23:50:23.263490+00:00",
    "MELISUPERCLUB": "2026-12-03T11:30:25.957011+00:00",
    "MELIVIP35": "2026-12-03T01:10:20.768021+00:00",
    "MERCADO": "2026-12-03T13:30:30.341947+00:00",
@@ -2124,6 +2125,12 @@
     204.7
    ]
   ],
+  "eletronicos|0 350w 4 cinema dolby dts soundbar sua transforme tv": [
+   [
+    "2026-12-03T23:50+00:00",
+    313.48
+   ]
+  ],
   "eletronicos|1 512gb 80 camera huawei polegada pro pura": [
    [
     "2026-12-03T15:20+00:00",
@@ -2495,6 +2502,10 @@
   "0 1tb 4 6000mb 682 kingston leitura nv3 pcie ssd": {
    "dado": null,
    "quando": "2026-12-03T17:00:55.317038+00:00"
+  },
+  "0 350w 4 cinema dolby dts soundbar sua transforme tv": {
+   "dado": null,
+   "quando": "2026-12-03T23:50:26.492571+00:00"
   },
   "00s adidas campus originals tenis": {
    "dado": {
@@ -2920,6 +2931,9 @@
   },
   "0 260hz 27 3ms 5 asus fast full|760": {
    "pelandobr": "2026-12-03T17:30:33.118717+00:00"
+  },
+  "0 350w 4 cinema dolby dts soundbar sua|320": {
+   "achadosdotb": "2026-12-03T23:50:25.622139+00:00"
   },
   "000 12 ar btu condicionado frio hi inverter|1560": {
    "pechinchou": "2026-12-03T14:40:31.958945+00:00"
@@ -3573,31 +3587,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:40:37.097031+00:00"
+   "ultimo_ok": "2026-12-03T23:50:24.637535+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:40:36.453180+00:00"
+   "ultimo_ok": "2026-12-03T23:50:23.846919+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:40:37.726751+00:00"
+   "ultimo_ok": "2026-12-03T23:50:25.120700+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:40:38.012013+00:00"
+   "ultimo_ok": "2026-12-03T23:50:25.348581+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:40:38.304660+00:00"
+   "ultimo_ok": "2026-12-03T23:50:25.594152+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:40:37.426028+00:00"
+   "ultimo_ok": "2026-12-03T23:50:24.889505+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:40:36.751881+00:00"
+   "ultimo_ok": "2026-12-03T23:50:24.380101+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3608,7 +3622,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-03T20:41:02-03:00",
+ "ultima_execucao": "2026-12-03T20:50:26-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3945,7 +3959,9 @@
    "achadosdotb/13506",
    "achadosdotb/13507",
    "achadosdotb/13508",
-   "achadosdotb/13509"
+   "achadosdotb/13509",
+   "achadosdotb/13510",
+   "achadosdotb/13511"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4372,8 +4388,6 @@
    "passageirodeprimeira/29960"
   ],
   "pechinchou": [
-   "pechinchou/243647",
-   "pechinchou/243648",
    "pechinchou/243649",
    "pechinchou/243650",
    "pechinchou/243651",
@@ -4671,7 +4685,9 @@
    "pechinchou/243943",
    "pechinchou/243944",
    "pechinchou/243945",
-   "pechinchou/243946"
+   "pechinchou/243946",
+   "pechinchou/243947",
+   "pechinchou/243948"
   ],
   "pelandobr": [
    "pelandobr/103876",
