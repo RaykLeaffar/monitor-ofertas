@@ -13,6 +13,10 @@ on:
         description: "Só mandar uma mensagem de teste no Telegram"
         type: boolean
         default: false
+      semanal:
+        description: "Mandar o resumo semanal agora"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -24,7 +28,7 @@ concurrency:
 jobs:
   rodar:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 9
     steps:
       - uses: actions/checkout@v4
 
@@ -42,10 +46,12 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_RADAR_CHAT_ID: ${{ secrets.TELEGRAM_RADAR_CHAT_ID }}
         run: |
           ARGS=""
           if [ "${{ inputs.resumo }}" = "true" ]; then ARGS="$ARGS --resumo"; fi
           if [ "${{ inputs.teste_telegram }}" = "true" ]; then ARGS="$ARGS --teste-telegram"; fi
+          if [ "${{ inputs.semanal }}" = "true" ]; then ARGS="$ARGS --semanal"; fi
           python -m monitor $ARGS
 
       - name: Salvar o estado

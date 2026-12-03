@@ -1,0 +1,190 @@
+# ✈️🚢🧳 Viagens "fora da curva" (decidido em 02/12/2026).
+# Lê os posts dos canais (Pelando, Promobit, Melhores Destinos, Passageiro de Primeira).
+# Gatilho do alerta (basta um):
+#   1. preço ≤ teto;
+#   2. o post fala em "tarifa erro", "menor preço da história", "relâmpago"... E está ≥ 25% abaixo do normal;
+#   3. com 60+ dias de histórico próprio: ≥ 35% abaixo da mediana de 90 dias da rota.
+# Só vale viagem em abril ou agosto de 2027. O monitor abre a matéria do post para conferir as datas;
+# se não achar, avisa "conferir datas". Valores por pessoa, ida e volta, com taxas.
+
+pessoas: 4
+meses: [abril, agosto]
+ano: 2027
+trecho_recife_estimado: 600   # somado quando a saída não é do Nordeste (ida e volta Recife ↔ origem)
+origens_nordeste: [recife, nordeste, fortaleza, salvador, natal, "joao pessoa", maceio, aracaju, "sao luis",
+  teresina, "campina grande", "varias cidades", "diversas cidades", "todo o brasil", "todas as regioes"]
+palavras_raras: ["tarifa erro", "erro de tarifa", "erro de preco", "menor preco da historia",
+  "menor preco em", "menor preco historico", "relampago", "so hoje", "esgotando", "corre*", "bug"]
+
+passagens:
+  - id: europa
+    nome: Recife/Nordeste → Europa
+    destinos: [europa, madri, madrid, lisboa, porto, paris, roma, milao, barcelona, londres, amsterda*,
+      frankfurt, munique, berlim, viena, praga, zurique, atenas, veneza, florenca, bruxelas, dublin,
+      portugal, espanha, franca, italia, alemanha, holanda, grecia]
+    teto: 2700
+    excepcional: 2000
+    normal: 4000
+    recorde: "Nordeste → Europa a partir de R$ 2.733 (2025); Madri R$ 2.663 (2025)"
+  - id: buenos-aires
+    nome: Recife → Buenos Aires
+    destinos: ["buenos aires", argentina]
+    teto: 1100
+    normal: 2200
+    recorde: "menor recente R$ 1.806"
+  - id: santiago
+    nome: Recife → Santiago
+    destinos: [santiago, chile]
+    teto: 1000
+    normal: 1300
+    recorde: "R$ 840 (1º sem. 2026, origem a conferir)"
+  - id: montevideu
+    nome: Recife → Montevidéu
+    destinos: [montevideu, uruguai, "punta del este"]
+    teto: 1100
+    normal: 2005
+    recorde: "Azul a partir de R$ 1.389"
+  - id: colombia
+    nome: Recife → Colômbia
+    destinos: [colombia, cartagena, bogota, "san andres", medellin]
+    teto: 1800
+    normal: 2921
+    recorde: "Recife–Cartagena R$ 2.625 (menor em 12 meses)"
+  - id: peru-america-sul
+    nome: Recife → Peru e outras capitais da América do Sul
+    destinos: [peru, lima, cusco, assuncao, paraguai, "la paz", bolivia, quito, equador]
+    teto: 1300
+    normal: 2000
+    recorde: "sem histórico confiável do Recife (o monitor calibra)"
+  - id: america-sul-campanha
+    nome: Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul)
+    destinos: ["america do sul", "internacionais", "internacional"]
+    generico: true   # só vale se nenhuma rota específica casar
+    teto: 1000
+    normal: 2000
+    recorde: "Gol vendeu internacional ida e volta por R$ 999 (nov/2026)"
+  - id: asia
+    nome: Brasil → Ásia
+    destinos: [asia, japao, toquio, osaka, china, pequim, xangai, coreia, seul, tailandia, bangkok,
+      phuket, vietna, hanoi, singapura, "hong kong", malasia, "kuala lumpur"]
+    teto: 4000
+    normal: 5500
+    recorde: "R$ 2.842 (Pequim, ~2024); R$ 3.007 (Japão, Vietnã, Tailândia)"
+  - id: bali
+    nome: Brasil → Bali
+    destinos: [bali, indonesia, denpasar]
+    teto: 5000
+    normal: 7000
+    recorde: "normal R$ 6.200–8.000"
+
+cruzeiros:   # por pessoa e por noite, com taxas e taxa de serviço, cabine dupla, mínimo 3 noites
+  - id: cruzeiro-america-sul
+    nome: Cruzeiro América do Sul
+    destinos: [santos, "buenos aires", montevideu, "punta del este", "rio de janeiro", ilhabela, buzios,
+      salvador, maceio, recife, "balneario camboriu", "costa diadema", "msc preziosa", "msc grandiosa",
+      "temporada brasileira", "litoral brasileiro"]
+    moeda: BRL
+    teto_noite: 300
+    normal_noite: 450
+    recorde: "Costa Diadema 3 noites Santos–Buenos Aires ≈ R$ 387/noite"
+  - id: travessia
+    nome: Travessia Brasil → Europa (abril)
+    destinos: [travessia, transatlantic*, "costa serena", "msc virtuosa", "reposicionamento"]
+    moeda: BRL
+    teto_noite: 300
+    normal_noite: 450
+    recorde: "Costa Serena 08–25/04/2027 ≈ R$ 450/noite"
+  - id: cruzeiro-europa
+    nome: Cruzeiro Europa
+    destinos: [mediterraneo, "ilhas gregas", "fiordes", "norte da europa", baltico, adriatico, "costa toscana",
+      genova, barcelona, veneza, civitavecchia, marselha]
+    moeda: EUR
+    teto_noite: 55
+    normal_noite: 90
+    regiao_voo: europa
+    recorde: "última hora 7 noites desde €299 + ~€200 de taxas (≈ €71/noite)"
+  - id: cruzeiro-asia
+    nome: Cruzeiro Ásia
+    destinos: [singapura, tailandia, malasia, japao, "quantum of the seas", "sudeste asiatico"]
+    moeda: EUR
+    teto_noite: 55
+    normal_noite: 85
+    regiao_voo: asia
+    recorde: "Quantum of the Seas 5 noites desde €329 + €68 (≈ €79/noite)"
+  - id: cruzeiro-caribe
+    nome: Cruzeiro Caribe
+    destinos: [caribe, bahamas, cozumel, "costa maya", "st. maarten", "porto rico", miami]
+    moeda: USD
+    teto_noite: 50
+    normal_noite: 110
+    recorde: "a partir de R$ 1.645 em 2027 (sem o voo)"
+
+pacotes:     # por pessoa em quarto duplo, com taxas, saindo do Recife (ou com o Recife entre as origens)
+  - id: pacote-america-sul
+    nome: Pacote América do Sul (voo + hotel com café, 4–7 noites)
+    destinos: ["buenos aires", santiago, montevideu, bariloche, mendoza, "punta del este", argentina, chile, uruguai]
+    teto: 1400
+    normal: 1900
+    recorde: "Buenos Aires a partir de R$ 1.441"
+  - id: pacote-caribe-ai
+    nome: Caribe all inclusive (voo + resort, 5–7 noites)
+    destinos: ["punta cana", cancun, aruba, curacao, caribe, "republica dominicana", "riviera maya"]
+    exige: ["all inclusive", "all-inclusive", "tudo incluso", "tudo incluido"]
+    teto: 4200
+    normal: 6000
+    recorde: "R$ 4.449 (2023), R$ 4.625 (jul/2026)"
+  - id: pacote-europa
+    nome: Europa voo + hotel (7 noites)
+    destinos: [europa, lisboa, madri, paris, roma, portugal, espanha, franca, italia, londres]
+    teto: 4300
+    normal: 5500
+    recorde: "Decolar Lisboa 7 noites desde R$ 5.065 + taxas (saindo de SP)"
+  - id: pacote-europa-circuito
+    nome: Europa circuito com guia em português (9–12 noites)
+    destinos: [circuito, roteiro]
+    exige: [circuito, "guia em portugues", "guia brasileiro"]
+    teto: 6000
+    normal: 7000
+    recorde: "circuitos a partir de R$ 6.782 (9 noites)"
+  - id: pacote-asia
+    nome: Ásia voo + hotel
+    destinos: [tailandia, japao, bali, asia, vietna, singapura]
+    teto: 6500
+    normal: 8000
+    recorde: "sem referência confiável (o monitor calibra)"
+  - id: pacote-nacional
+    nome: Nacional fora do Nordeste
+    destinos: [gramado, canela, "foz do iguacu", bonito, "rio de janeiro", "fernando de noronha", floripa,
+      florianopolis, "campos do jordao", "serra gaucha", "chapada dos veadeiros", jalapao, "sao paulo"]
+    teto: null          # sem teto: alerta quando ≥ 40% abaixo da mediana própria
+    calibrar_desconto: 40
+    recorde: "sem referência confiável saindo do Recife"
+hospedagem_caribe_ai:   # all inclusive só hospedagem, diária de casal
+  destinos: ["punta cana", cancun, aruba, curacao, "riviera maya"]
+  teto_diaria_casal: 900
+pacotes_proibidos: ["data flexivel", "datas flexiveis", "data a definir", "datas a definir",
+  "escolha a data depois", "viaje quando quiser", "data aberta", "sem data definida"]
+compra_coletiva: [hurb, "peixe urbano", groupon, "viaje mais", "hotel urbano"]
+
+milhas:
+  preco_base_milheiro: 70     # compra direta sem promoção (R$ 70–80): não vale
+  programas:
+    smiles: {nome: Smiles, termos: [smiles], alvo: 16}
+    azul: {nome: Azul Fidelidade, termos: ["azul fidelidade", tudoazul, "pontos azul", "azul"], alvo: 13}
+    latam: {nome: LATAM Pass, termos: ["latam pass", latampass, "latam"], alvo: 26}
+    livelo: {nome: Livelo, termos: [livelo], alvo: null}
+    tap: {nome: TAP Miles&Go, termos: ["miles&go", "miles and go", "tap"], alvo: null}
+    iberia: {nome: Iberia Club, termos: ["iberia", avios], alvo: null}
+  taxas_estimadas:   # por pessoa, ida e volta, quando o post não diz
+    nacional: 120
+    america-sul: 350
+    internacional: 450
+  passagem_desconto_minimo: 20   # % abaixo do melhor preço em dinheiro visto para a rota
+
+prazos:
+  - data: 2027-01-15
+    lembrete: 2026-12-31
+    viagem: abril de 2027
+  - data: 2027-04-15
+    lembrete: 2027-03-31
+    viagem: agosto de 2027

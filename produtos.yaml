@@ -19,7 +19,7 @@
 #         Testado em 01/12/2026: Buscapé, Zoom e KaBuM deixam ler; Magalu, Casas Bahia,
 #         Mercado Livre e Amazon bloqueiam (as ofertas deles chegam pela busca do Buscapé).
 
-hora_resumo: 8              # resumo diário a partir das 8h (Brasília)
+hora_resumo: 20             # resumo diário às 20h (Brasília); o semanal sai no domingo, no mesmo horário
 intervalo_paginas_min: 30   # busca no Buscapé e páginas de produto
 
 # Camada 1: prévias públicas t.me/s/<canal>, lidas a cada execução (10 min).
@@ -29,6 +29,8 @@ canais:
   - achadosdotb       # Achados do Tecnoblog
   - pechinchou        # Pechinchou
   - gurudaspromos     # Guru das Promoções
+  - melhoresdestinos  # Melhores Destinos (passagens, pacotes, milhas)
+  - passageirodeprimeira  # Passageiro de Primeira (milhas e pontos)
   # Canaltech Ofertas: não achei canal oficial com prévia pública em 01/12/2026.
 
 itens:
@@ -62,14 +64,18 @@ itens:
 
   - id: lava-loucas-10
     nome: Lava-louças 10 serviços
-    alvo: 2600   # a confirmar
+    alvo: 2300        # proposto em 02/12/2026 com base no histórico
+    excepcional: 2000 # abaixo disso o alerta vem marcado como EXCEPCIONAL
+    comparar_com: lava-loucas-14   # se a 14 serviços estiver no teto dela, o alerta avisa que compensa mais
     preco_min: 1200
     voltagem: 220
-    # só as marcas de referência (decidido em 01/12/2026)
-    todas: [["lava"], ["louca*"], ["10 servicos"], [brastemp, electrolux, midea]]
-    modelos: [blf10br, "blf10*", ll10x, ls10e, lb10e, "smarthome 10", "smart home 10"]
+    # só as marcas de referência (Philco, HQ, EOS e similares ficam de fora)
+    todas: [["lava"], ["louca*"], ["10 servicos"], [brastemp, electrolux, midea, samsung]]
+    modelos: [blf10br, blf10bb, "blf10*", ll10x, ls10e, lb10e, mdwef1034, "smarthome 10", "smart home 10"]
     excluir: ["peca*", "cesto*", "detergente*", "pastilha*", "secante*", "abrilhantador*", "mangueira*", "sal"]
-    referencia: {preco: 2299, quando: "27/01/2026", fonte: "Buscapé, Electrolux LB10E"}
+    # recordes de 2026: LL10X R$ 2.199 (loja Electrolux, isolado), LB10E R$ 2.426 (Webcontinental),
+    # BLF10BB R$ 2.547 (Magalu app), Midea R$ 2.594; normal R$ 2.900–3.500
+    referencia: {preco: 2199, quando: "2026", fonte: "loja Electrolux, LL10X, caso isolado"}
     buscas: ["lava louças 10 serviços"]
     urls: []
 
@@ -79,7 +85,7 @@ itens:
     preco_min: 1200
     voltagem: 220
     todas: [["lava"], ["louca*"], ["14 servicos"]]
-    modelos: ["dwa14*"]
+    modelos: ["dwa14*"]   # referência: Midea DWA14B2 220 V
     excluir: ["peca*", "cesto*", "detergente*", "pastilha*", "secante*", "abrilhantador*", "mangueira*", "sal"]
     referencia: {preco: 1799, quando: "14/11/2026", fonte: "Buscapé, Midea 14 serviços"}
     buscas: ["lava louças 14 serviços"]

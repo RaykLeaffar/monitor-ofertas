@@ -30,6 +30,17 @@ LOJAS = {
     "brastemp": ["brastemp"],
     "midea": ["midea"],
     "playstation": ["playstation store", "playstation direct"],
+    "centauro": ["centauro"], "netshoes": ["netshoes"], "dafiti": ["dafiti"], "zattini": ["zattini"],
+    "renner": ["renner", "lojas renner"], "riachuelo": ["riachuelo"], "nike": ["nike.com", "loja nike", "nike store"],
+    "adidas": ["adidas.com", "loja adidas"], "puma": ["puma.com", "loja puma"], "sephora": ["sephora"],
+    "belezanaweb": ["beleza na web", "belezanaweb"], "epoca": ["epoca cosmeticos", "epocacosmeticos"],
+    "boticario": ["o boticario", "boticario"], "natura": ["natura"], "drogasil": ["drogasil"],
+    "drogaraia": ["droga raia", "drogaraia"], "paguemenos": ["pague menos", "paguemenos"],
+    "leroymerlin": ["leroy merlin", "leroymerlin"], "madeiramadeira": ["madeiramadeira", "madeira madeira"],
+    "dell": ["dell.com", "loja dell"], "lenovo": ["lenovo.com", "loja lenovo"], "apple": ["apple.com", "apple store"],
+    "growth": ["growth supplements", "gsuplementos"], "maxtitanium": ["maxtitanium", "max titanium"],
+    "integralmedica": ["integralmedica"], "dux": ["dux nutrition", "duxnutrition"], "probiotica": ["probiotica"],
+    "darkness": ["darkness"], "essential": ["essential nutrition"],
 }
 NOMES_LOJA = {
     "mercadolivre": "Mercado Livre", "magalu": "Magalu", "amazon": "Amazon", "kabum": "KaBuM",
@@ -37,7 +48,14 @@ NOMES_LOJA = {
     "aliexpress": "AliExpress", "fastshop": "Fast Shop", "webcontinental": "Webcontinental",
     "carrefour": "Carrefour", "americanas": "Americanas", "samsung": "Samsung", "jbl": "JBL",
     "xiaomi": "Xiaomi", "electrolux": "Electrolux", "brastemp": "Brastemp", "midea": "Midea",
-    "playstation": "PlayStation Store",
+    "playstation": "PlayStation Store", "centauro": "Centauro", "netshoes": "Netshoes", "dafiti": "Dafiti",
+    "zattini": "Zattini", "renner": "Renner", "riachuelo": "Riachuelo", "nike": "Nike", "adidas": "Adidas",
+    "puma": "Puma", "sephora": "Sephora", "belezanaweb": "Beleza na Web", "epoca": "Época Cosméticos",
+    "boticario": "O Boticário", "natura": "Natura", "drogasil": "Drogasil", "drogaraia": "Droga Raia",
+    "paguemenos": "Pague Menos", "leroymerlin": "Leroy Merlin", "madeiramadeira": "MadeiraMadeira",
+    "dell": "Dell", "lenovo": "Lenovo", "apple": "Apple", "growth": "Growth", "maxtitanium": "Max Titanium",
+    "integralmedica": "Integralmedica", "dux": "Dux", "probiotica": "Probiótica", "darkness": "Darkness",
+    "essential": "Essential Nutrition",
 }
 
 CUPOM_STOP = {"ABAIXO", "AQUI", "PARA", "COM", "NA", "NO", "DE", "DA", "DO", "OFF", "PIX", "APP"}
@@ -101,6 +119,25 @@ def extrair_preco(texto: str):
     return c["valor"], c["pagamento"]
 
 
+def preco_antigo(texto: str):
+    """Maior preço "de" do post (só usado como pista; nunca como preço normal)."""
+    antigos = [c["valor"] for c in _candidatos(texto) if c["antigo"] and not c["ignorar"]]
+    return max(antigos) if antigos else None
+
+
+def nome_produto(texto: str) -> str:
+    """A linha que descreve o produto (no Pechinchou é a que começa com "•")."""
+    linhas = [l.strip() for l in texto.split("\n") if l.strip()]
+    for l in linhas:
+        if l.startswith("•"):
+            return _limpa(l.lstrip("•⁠ "))[:140]
+    for l in linhas:
+        lim = _limpa(l)
+        if len(lim) > 8 and not re.search(r"(?i)^(r\$|por:|de:|cupom|💰|📍|➡|👉|🛒 http)", l):
+            return re.sub(r"(?i)\s+com \d+% de desconto.*$", "", lim)[:140]
+    return ""
+
+
 def loja_canonica(nome: str):
     n = norm(nome)
     for chave, aliases in LOJAS.items():
@@ -111,7 +148,7 @@ def loja_canonica(nome: str):
 
 
 def _limpa(s: str) -> str:
-    s = re.sub(r"[^\w\s.&+-]", "", s, flags=re.UNICODE)
+    s = re.sub(r"[^\w\s.,&+%$/-]", "", s, flags=re.UNICODE)
     return re.sub(r"\s+", " ", s).strip(" .:-")
 
 

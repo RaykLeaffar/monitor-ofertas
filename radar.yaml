@@ -1,0 +1,102 @@
+# ⚡ RADAR: ofertas imperdíveis de qualquer produto (fora da LISTA de produtos.yaml).
+# Lê os mesmos posts dos canais. Cada oferta ganha uma nota de 0 a 100:
+#   desconto real (até 40): preço final x preço normal (mediana de 40 dias do Buscapé ou o
+#                           histórico do próprio monitor). Nunca usa o "de" da loja.
+#                           20% abaixo = 0 pts, 40% = 30 pts, 55% ou mais = 40 pts.
+#   economia em R$ (até 20): R$ 300 = 10 pts, R$ 800 ou mais = 20 pts.
+#   raridade (até 25):      "menor preço histórico", "relâmpago", "bug", "erro de preço"...
+#   confirmação (até 15):   a mesma oferta em 2+ canais, ou o Buscapé mostra o mesmo preço.
+# Maiúsculas e acentos são ignorados em todas as listas. Termo com * casa começo de palavra.
+
+nota_alerta: 70          # manda no grupo do RADAR (com som)
+nota_resumo: 55          # 55 a 69 vão para o resumo diário; 60 a 69 para o semanal
+consultas_por_execucao: 4  # quantas ofertas por execução podem ser conferidas no Buscapé (2 acessos cada)
+preco_minimo: 150
+
+lojas_confiaveis: [mercadolivre, magalu, amazon, kabum, casasbahia, pontofrio, extra, fastshop,
+  webcontinental, carrefour, americanas, samsung, jbl, xiaomi, electrolux, brastemp, midea, playstation,
+  shopee, aliexpress, centauro, netshoes, dafiti, zattini, renner, riachuelo, nike, adidas, puma,
+  sephora, belezanaweb, epoca, boticario, natura, drogasil, drogaraia, paguemenos, leroymerlin,
+  madeiramadeira, dell, lenovo, apple, lg, philips, growth, maxtitanium, integralmedica, dux,
+  probiotica, darkness, essential]
+# Nestas o vendedor pode ser de terceiros: o alerta pede para conferir se é loja oficial.
+marketplaces: [mercadolivre, amazon, shopee, aliexpress, magalu, americanas, casasbahia, carrefour]
+
+raridade:   # forte = 25 pts (os termos do briefing); media = 12 pts
+  forte: ["menor preco historico", "menor preco da historia", "menor preco de todos os tempos",
+          "erro de preco", "bug", "preco bugado", "tarifa erro", "nunca esteve tao barato", "relampago",
+          "oferta relampago"]
+  media: ["so hoje", "esgotando", "ultimas unidades", "corre*", "queima de estoque"]
+
+categorias:
+  eletrodomesticos: ["geladeira*", "refrigerador*", "fogao", "fogoes", "cooktop", "micro-ondas", "microondas",
+    "lava e seca", "lavadora", "maquina de lavar", "lava-loucas", "lava loucas", "ar condicionado",
+    "ar-condicionado", "air fryer", "airfryer", "fritadeira", "aspirador*", "robo aspirador",
+    "liquidificador*", "cafeteira*", "purificador*", "forno", "secadora", "freezer", "adega",
+    "climatizador", "batedeira", "panela eletrica", "panela de pressao eletrica", "mixer", "depurador",
+    "coifa", "smart tv", "geladeira"]
+  eletronicos: ["smart tv", "televisao", "televisor", "tv 4k", "tv led", "oled", "qled", "notebook*",
+    "celular", "smartphone*", "iphone*", "galaxy", "redmi", "motorola", "tablet*", "ipad*", "smartwatch*",
+    "apple watch", "galaxy watch", "camera*", "kindle", "fone*", "headphone*", "earbuds", "airpods",
+    "soundbar", "caixa de som", "projetor*", "drone*", "macbook*", "echo dot", "alexa"]
+  informatica: ["ssd", "monitor*", "roteador*", "nobreak", "placa de video", "processador*", "memoria ram",
+    "teclado*", "mouse", "hd externo", "impressora*", "sistema mesh", "headset*", "webcam",
+    "placa-mae", "placa mae", "gabinete", "fonte atx", "pc gamer", "computador"]
+  games: ["playstation*", "ps5", "ps4", "xbox", "nintendo switch", "switch 2", "dualsense", "steam deck",
+    "controle sem fio", "jogo para", "game para"]
+  audio: ["jbl", "home theater", "amplificador", "receiver", "toca-discos", "vitrola", "boombox", "partybox"]
+  casa: ["sofa*", "jogo de panelas", "panela*", "faqueiro", "cadeira*", "escrivaninha", "mesa*",
+    "luminaria*", "fechadura digital", "camera de seguranca", "aspirador vertical", "tramontina",
+    "organizador*", "estante", "rack", "guarda-roupa", "colchao", "colchoes"]
+  ferramentas: ["furadeira*", "parafusadeira*", "serra*", "esmerilhadeira*", "lixadeira*",
+    "kit de ferramentas", "jogo de ferramentas", "chave de impacto", "lavadora de alta pressao",
+    "compressor*", "makita", "dewalt", "bosch", "black+decker", "black decker", "stanley", "vonder",
+    "tupia", "martelete", "soprador", "multimetro", "trena laser"]
+  cama_banho: ["colchao", "colchoes", "castor", "ortobom", "jogo de cama", "toalha*", "edredom*",
+    "travesseiro*", "lencol*", "lencois", "buddemeyer", "santista", "karsten", "trussardi", "altenburg",
+    "duvet", "roupao"]
+  suplementos: ["creatina", "whey"]
+  roupas: ["tenis", "camiseta*", "camisa*", "calca*", "bermuda*", "jaqueta*", "moletom*", "bone", "bones",
+    "polo", "regata*", "short*", "chinelo*", "sandalia*", "meia*"]
+  higiene: ["enxaguante*", "creme dental", "pasta de dente", "escova eletrica", "escova de dente eletrica",
+    "refil", "refis", "desodorante*", "lamina*", "aparelho de barbear", "barbeador*", "oneblade",
+    "protetor solar", "fps", "hidratante*", "serum", "shampoo*", "sabonete*", "perfume*", "eau de",
+    "edp", "edt", "colonia"]
+
+# Categorias excluídas (o perfume masculino segue as regras de "higiene").
+excluir: ["perfume feminino", "feminino", "for her", "pour femme", "woman", "women", "livro*", "ebook",
+  "mala de viagem", "mala de bordo", "malas", "halter*", "anilha*", "kettlebell", "esteira ergometrica",
+  "bicicleta ergometrica", "pneu*", "som automotivo", "oleo de motor", "bateria automotiva", "automotiv*",
+  "chocolate*", "cafe em capsula", "capsulas de cafe", "cerveja*", "biscoito*", "arroz", "feijao",
+  "leite", "azeite*", "fralda*", "racao", "capinha*", "capa para celular", "pelicula*", "case para", "cabo*", "carregador*", "adaptador*"]
+
+suplementos:
+  marcas: [growth, "max titanium", integralmedica, dux, probiotica, "optimum nutrition", "black skull",
+    "essential nutrition", darkness, soldiers, nutrify]
+  desconto_minimo: 40     # % abaixo do preço normal por kg
+  preco_minimo: 60
+  lojas: [amazon, mercadolivre, magalu, growth, maxtitanium, integralmedica, dux, probiotica, darkness,
+    essential, drogasil, drogaraia, netshoes, centauro, carrefour, americanas, shopee]
+
+roupas:
+  marcas: [nike, adidas, puma, "new balance", mizuno, asics, "levi's", levis, lacoste, "tommy hilfiger",
+    tommy, "calvin klein", reserva, insider, hering, "polo ralph lauren", "ralph lauren", oakley]
+  desconto_minimo: 60
+  preco_minimo: 80
+  # evento de queima/outlet na loja oficial com 60% ou mais no site todo também alerta
+  tamanhos: {camiseta: ["g"], calca: ["42", "44", "41"], tenis: ["41"]}
+  lojas: [centauro, netshoes, dafiti, zattini, renner, riachuelo, nike, adidas, puma, amazon, mercadolivre,
+    magalu]
+
+higiene:
+  marcas: [listerine, "colgate plax", colgate, "oral-b", "oral b", rexona, "dove men", "nivea men", nivea,
+    "old spice", gillette, mach3, fusion, philips, oneblade, "la roche-posay", "la roche posay", neutrogena,
+    episol, isdin, cerave, principia, creamy, sensodyne, "dove", "head & shoulders", "clear men"]
+  perfume_marcas: [dior, sauvage, chanel, "paco rabanne", azzaro, "carolina herrera", "hugo boss", boss,
+    armani, "jean paul gaultier", "calvin klein", versace, montblanc, "giorgio armani", "yves saint laurent",
+    ysl, "dolce & gabbana", "ralph lauren", "lacoste", "tommy"]
+  perfume_lojas: [sephora, belezanaweb, epoca, boticario, natura]   # + Amazon "vendido pela Amazon"
+  desconto_minimo: 40
+  preco_minimo: 25
+  lojas: [amazon, drogasil, drogaraia, paguemenos, belezanaweb, epoca, sephora, boticario, natura,
+    mercadolivre, magalu, carrefour, americanas]

@@ -12,7 +12,8 @@ from urllib.parse import urlparse
 import requests
 import yaml
 
-from . import fontes, itens, preco, texto
+from . import fontes, interacao, itens, preco, radar, texto, viagens
+from .telegram import Notificador  # noqa: F401 (usado pelos testes e pelo main)
 
 BRT = timezone(timedelta(hours=-3))  # Brasil sem horário de verão desde 2019
 RAIZ = Path(__file__).resolve().parent.parent
@@ -35,54 +36,21 @@ def salvar_estado(estado: dict, caminho: Path):
     estado["alertados"] = {k: v for k, v in estado.get("alertados", {}).items() if v >= corte}
     for loja, cups in list(estado.get("cupons_vistos", {}).items()):
         estado["cupons_vistos"][loja] = {c: q for c, q in cups.items() if q >= corte}
+    corte35 = (datetime.now(BRT).date() - timedelta(days=35)).isoformat()
+    estado["quase"] = [q for q in estado.get("quase", []) if q["data"] >= corte35]
+    estado["contagem_alertas"] = {k: [x for x in v if x[:10] >= corte35]
+                                  for k, v in estado.get("contagem_alertas", {}).items()}
     caminho.write_text(json.dumps(estado, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
 
 
 # ---------------- Telegram ----------------
 
-class Notificador:
-    def __init__(self, simular: bool):
-        self.token = os.environ.get("TELEGRAM_BOT_TOKEN")
-        self.chat = os.environ.get("TELEGRAM_CHAT_ID")
-        self.simular = simular or not (self.token and self.chat)
-        self.enviadas = []
-
-    def enviar(self, msg: str, tentativas: int = 3) -> bool:
-        """Manda a mensagem; tenta de novo em queda de rede. Nunca derruba a execução."""
-        self.enviadas.append(msg)
-        if self.simular:
-            print("----- [simulação: mensagem que iria para o Telegram] -----\n" + msg + "\n", flush=True)
-            return True
-        for i in range(tentativas):
-            try:
-                r = requests.post(
-                    f"https://api.telegram.org/bot{self.token}/sendMessage",
-                    json={"chat_id": self.chat, "text": msg, "parse_mode": "HTML",
-                          "disable_web_page_preview": True},
-                    timeout=20,
-                )
-                if r.ok:
-                    return True
-                print(f"Telegram recusou ({r.status_code}): {r.text[:200]}", file=sys.stderr)
-                if r.status_code == 429:
-                    espera = r.json().get("parameters", {}).get("retry_after", 5)
-                elif r.status_code >= 500:
-                    espera = 3 * (i + 1)
-                else:
-                    return False  # erro de token/chat/HTML: repetir não resolve
-            except requests.RequestException as erro:
-                # só o tipo do erro: a mensagem do requests pode conter a URL com o token
-                print(f"Falha de rede ao enviar ao Telegram ({type(erro).__name__}), tentativa {i + 1}",
-                      file=sys.stderr)
-                espera = 3 * (i + 1)
-            time.sleep(min(espera, 30))
-        return False
-
-
 def formatar_alerta(item: dict, calc: dict, oferta: dict, fonte: str, quando: datetime | None, link: str,
-                    link_oferta: str | None = None, historico: str | None = None) -> str:
+                    link_oferta: str | None = None, historico: str | None = None, extras: list | None = None) -> str:
     e = html.escape
-    linhas = [f"🔥 <b>{e(item['nome'])} — {preco.brl(calc['final'])} final</b> (alvo {preco.brl(item['alvo'])})"]
+    excepcional = item.get("excepcional") and calc["final"] <= float(item["excepcional"])
+    icone = "💎 <b>EXCEPCIONAL</b> " if excepcional else "🔥 "
+    linhas = [f"{icone}<b>{e(item['nome'])} — {preco.brl(calc['final'])} final</b> (alvo {preco.brl(item['alvo'])})"]
     passos = " ".join(
         f"{'−' if v < 0 else '+'} {e(d)}" if v else f"· {e(d)}" for d, v in calc["passos"]
     )
@@ -94,8 +62,14 @@ def formatar_alerta(item: dict, calc: dict, oferta: dict, fonte: str, quando: da
     for cb in calc["cashback"]:
         prazo = f", em {e(str(cb['prazo']))}" if cb.get("prazo") else ""
         linhas.append(f"+ {e(cb['nome'])} {cb['percentual']:g}% (~{preco.brl(cb['valor'])}{prazo})")
+    if calc.get("liquido") is not None:
+        linhas.append(f"= {preco.brl(calc['liquido'])} líquido depois do cashback")
     if calc["condicoes"]:
         linhas.append("Condições: " + e("; ".join(calc["condicoes"])))
+    if calc.get("sem_condicoes"):
+        linhas.append(f"Sem condições especiais: {preco.brl(calc['sem_condicoes'])}")
+    for extra in extras or []:
+        linhas.append(extra)
     if historico:
         linhas.append(historico)
     if oferta.get("titulo"):
@@ -171,34 +145,89 @@ def ja_alertado(estado, chave: str) -> bool:
 
 # ---------------- processamento ----------------
 
+def linha_comparar(estado, item, cfg_itens, final) -> str | None:
+    """Ex.: lava-louças 10: se a 14 serviços está no teto dela, avisa que compensa mais."""
+    outro_id = item.get("comparar_com")
+    outro = next((i for i in cfg_itens if i["id"] == outro_id), None)
+    if not outro:
+        return None
+    h = (estado.get("precos", {}).get(outro_id) or {}).get("ultimos") or []
+    corte = (datetime.now(BRT) - timedelta(hours=24)).isoformat(timespec="minutes")
+    recentes = [r for r in h if r["quando"] >= corte and r["preco"] <= float(outro["alvo"])]
+    if not recentes:
+        return None
+    r = min(recentes, key=lambda r: r["preco"])
+    dif = r["preco"] - final
+    comp = f"só {preco.brl(dif)} a mais" if dif > 0 else f"{preco.brl(-dif)} a menos"
+    return (f"💡 <b>{html.escape(outro['nome'])}</b> está a {preco.brl(r['preco'])} (teto {preco.brl(outro['alvo'])}), "
+            f"{comp}: compensa mais. <a href=\"{html.escape(r['link'], quote=True)}\">ver</a>")
+
+
 def avaliar(estado, cfg_itens, cupons_cfg, notif, oferta, fonte, quando, link, chave_base, casar=True,
-            link_oferta=None) -> bool:
-    """Retorna False se algum alerta não chegou ao Telegram."""
+            link_oferta=None, todos_itens=None, ativo_por=timedelta(hours=3)) -> bool:
+    """Retorna False se algum alerta não chegou ao Telegram. Retorna "casou" via oferta['_casou']."""
     tudo_enviado = True
     if not oferta["preco"]:
         return tudo_enviado
+    todos_itens = todos_itens or cfg_itens
     for item in cfg_itens:
         if casar and not itens.casa(item, oferta["texto_busca"], oferta["preco"]):
             continue
         if oferta["preco"] < item.get("preco_min", 0):
             continue
+        oferta["_casou"] = True
         calc = preco.calcular(oferta["preco"], oferta["loja"], cupons_cfg, oferta, item["id"])
         min_anterior = dict((estado.get("precos", {}).get(item["id"]) or {}).get("min") or {})
         registrar_preco(estado, item["id"], calc["final"], fonte, link)
         print(f"[casou] {item['id']}: {preco.brl(calc['final'])} final ({fonte})")
-        if calc["final"] <= float(item["alvo"]):
-            chave = f"{chave_base}|{item['id']}|{calc['final']:.0f}"
-            if not ja_alertado(estado, chave):
-                hist = linha_historico(item, calc["final"], min_anterior)
-                if notif.enviar(formatar_alerta(item, calc, oferta, fonte, quando, link, link_oferta, hist)):
-                    estado.setdefault("alertados", {})[chave] = datetime.now(timezone.utc).isoformat()
-                else:
-                    tudo_enviado = False
+        for _, compra in interacao.compras_ativas(estado):
+            if compra.get("item_id") == item["id"] and compra.get("tipo") == "produto":
+                interacao.checar_compra(estado, notif, compra, calc["final"], f"{oferta['loja_nome']} · {fonte}",
+                                        link_oferta or link)
+        alvo = float(item["alvo"])
+        if calc["final"] > alvo:
+            if calc["final"] <= alvo * 1.10:
+                registrar_quase(estado, "item", item["nome"], calc["final"], alvo, fonte, link_oferta or link)
+            continue
+        chave = f"{chave_base}|{item['id']}|{calc['final']:.0f}"
+        chave_produto = f"{item['id']}|{oferta['loja'] or oferta['loja_nome']}|{calc['final']:.0f}"
+        ativo_ate = (quando or datetime.now(timezone.utc)) + ativo_por
+        if ja_alertado(estado, chave):
+            interacao.renovar(estado, chave, ativo_ate)
+            continue
+        if interacao.ignorado(estado, chave_produto):
+            continue
+        hist = linha_historico(item, calc["final"], min_anterior)
+        extras = [x for x in [linha_comparar(estado, item, todos_itens, calc["final"])] if x]
+        msg = formatar_alerta(item, calc, oferta, fonte, quando, link, link_oferta, hist, extras)
+        dados = {"nome": item["nome"], "preco": calc["final"], "item_id": item["id"], "loja": oferta["loja"],
+                 "link": link_oferta or link, "chave_produto": chave_produto, "fonte": fonte}
+        if interacao.alertar(estado, notif, msg, chave=chave, tipo="lista", ativo_ate=ativo_ate, dados=dados):
+            estado.setdefault("alertados", {})[chave] = datetime.now(timezone.utc).isoformat()
+            estado.setdefault("contagem_alertas", {}).setdefault(item["nome"], []).append(
+                datetime.now(timezone.utc).isoformat())
+        else:
+            tudo_enviado = False
     return tudo_enviado
 
 
+def registrar_quase(estado, tipo, nome, valor, teto, fonte, link, nota=None):
+    """Guarda o que chegou perto sem disparar (resumo semanal de "quase alertas")."""
+    lista = estado.setdefault("quase", [])
+    hoje = datetime.now(BRT).date().isoformat()
+    for q in lista:
+        if q["nome"] == nome and q["data"] == hoje and q["tipo"] == tipo:
+            if valor < q["valor"]:
+                q.update(valor=valor, fonte=fonte, link=link, nota=nota)
+            return
+    lista.append({"tipo": tipo, "nome": nome, "valor": valor, "teto": teto, "fonte": fonte, "link": link,
+                  "nota": nota, "data": hoje})
+
+
 def rodar_canais(estado, cfg, cupons_cfg, notif, sess, pasta_fixtures: Path | None):
+    """Lê os canais. Retorna (posts novos já avaliados para a LISTA, todos os posts lidos)."""
     agora = datetime.now(timezone.utc)
+    novos, todos_posts = [], []
     for canal in cfg.get("canais", []):
         nome = canal if isinstance(canal, str) else canal["nome"]
         try:
@@ -214,6 +243,7 @@ def rodar_canais(estado, cfg, cupons_cfg, notif, sess, pasta_fixtures: Path | No
             registrar_saude(estado, notif, f"@{nome}", erro)
             continue
         vistos = estado.setdefault("vistos", {}).setdefault(nome, [])
+        todos_posts.extend(posts)
         for post in posts:
             if post["id"] in vistos:
                 continue
@@ -227,8 +257,11 @@ def rodar_canais(estado, cfg, cupons_cfg, notif, sess, pasta_fixtures: Path | No
             enviado = avaliar(estado, cfg.get("itens", []), cupons_cfg, notif, oferta, f"@{nome}",
                               post["quando"], post["url"], post["id"],
                               link_oferta=next(iter(post["links"]), None))
+            post["_oferta"] = oferta
+            novos.append(post)
             if not enviado:
                 vistos.remove(post["id"])  # alerta não chegou: tenta de novo na próxima execução
+    return novos, todos_posts
 
 
 def _na_hora(estado, chave: str, intervalo_min: int, forcar: bool) -> bool:
@@ -267,7 +300,8 @@ def rodar_buscas(estado, cfg, cupons_cfg, notif, sess, forcar: bool, pasta_fixtu
                           "texto_busca": r["nome"],
                           "cashback": {"nome": "cashback Buscapé", "percentual": r["cashback_pct"]}
                           if r["cashback_pct"] else None}
-                avaliar(estado, [item], cupons_cfg, notif, oferta, "Buscapé", None, r["link"], r["id"])
+                avaliar(estado, [item], cupons_cfg, notif, oferta, "Buscapé", None, r["link"], r["id"],
+                        todos_itens=cfg.get("itens", []), ativo_por=timedelta(minutes=intervalo + 10))
     if erros or leu_algo:
         registrar_saude(estado, notif, "Buscapé", RuntimeError("; ".join(erros)) if erros else None)
 
@@ -298,7 +332,8 @@ def rodar_paginas(estado, cfg, cupons_cfg, notif, sess, forcar: bool):
                       "loja_nome": texto.NOMES_LOJA.get(loja, host), "cupons": [], "cashback": None,
                       "condicoes": [], "frete_gratis": False, "titulo": dado["nome"][:140]}
             # a página foi escolhida a dedo para o item: não precisa casar palavras-chave
-            avaliar(estado, [item], cupons_cfg, notif, oferta, host, None, url, url, casar=False)
+            avaliar(estado, [item], cupons_cfg, notif, oferta, host, None, url, url, casar=False,
+                    todos_itens=cfg.get("itens", []), ativo_por=timedelta(minutes=intervalo + 10))
     for host, erros in erros_por_site.items():
         registrar_saude(estado, notif, host, RuntimeError("; ".join(erros)) if erros else None)
 
@@ -306,7 +341,7 @@ def rodar_paginas(estado, cfg, cupons_cfg, notif, sess, forcar: bool):
 def resumo_diario(estado, cfg, notif, forcar: bool):
     agora = datetime.now(BRT)
     hoje = agora.date().isoformat()
-    if not forcar and (estado.get("ultimo_resumo") == hoje or agora.hour < cfg.get("hora_resumo", 8)):
+    if not forcar and (estado.get("ultimo_resumo") == hoje or agora.hour < cfg.get("hora_resumo", 20)):
         return
     e = html.escape
     linhas = [f"📊 <b>Resumo diário — {agora.strftime('%d/%m %H:%M')}</b>"]
@@ -330,12 +365,97 @@ def resumo_diario(estado, cfg, notif, forcar: bool):
     linhas.append(f"\n🟢 Fontes ok: {e(', '.join(ok)) or '—'}")
     if ruim:
         linhas.append(f"🔴 Com falha: {e(', '.join(ruim))}")
+    corte = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat()
+    quase_radar = sorted((q for q in estado.get("radar_quase", []) if q["data"] >= corte),
+                         key=lambda q: -q["nota"])[:10]
+    if quase_radar:
+        linhas.append("\n⚡ <b>Radar, nota 55–69</b> (não geraram alerta):")
+        for q in quase_radar:
+            linhas.append(f"• {q['nota']} · {e(q['nome'][:70])}: {preco.brl(q['final'])} (normal "
+                          f"{preco.brl(q['normal'])}) · <a href=\"{e(q['link'], quote=True)}\">oferta</a>")
+    ativas = [c for _, c in interacao.compras_ativas(estado)]
+    if ativas:
+        linhas.append("🛒 Vigiando compras: " + e(", ".join(c["nome"][:40] for c in ativas)))
     cupons = estado.get("cupons_vistos", {})
     if cupons:
         lista = "; ".join(f"{texto.NOMES_LOJA.get(l, l)}: {', '.join(sorted(c))}" for l, c in sorted(cupons.items()))
         linhas.append(f"🎟️ Cupons vistos nos canais (7 dias): {e(lista)}")
     if notif.enviar("\n".join(linhas)):
         estado["ultimo_resumo"] = hoje
+
+
+def resumo_semanal(estado, cfg, notif, forcar: bool):
+    """Domingo às 20h: o que chegou perto (até 10% acima do teto) e o radar com nota 60–69."""
+    agora = datetime.now(BRT)
+    hoje = agora.date().isoformat()
+    if not forcar and (agora.weekday() != 6 or agora.hour < cfg.get("hora_resumo", 20)
+                       or estado.get("ultimo_semanal") == hoje):
+        return
+    e = html.escape
+    desde = (agora.date() - timedelta(days=7)).isoformat()
+    linhas = [f"📉 <b>Quase alertas da semana</b> ({(agora - timedelta(days=7)).strftime('%d/%m')}–{agora.strftime('%d/%m')})"]
+    quase = sorted((q for q in estado.get("quase", []) if q["data"] >= desde), key=lambda q: (q["tipo"], q["nome"]))
+    if not quase:
+        linhas.append("Nenhum item, viagem ou pacote chegou a 10% do teto.")
+    for q in quase:
+        faltou = q["valor"] - q["teto"]
+        ativa = "ainda ativa" if any(r.get("link") == q["link"] and r["quando"] >= (agora - timedelta(hours=1)).isoformat(timespec="minutes")
+                                     for h in estado.get("precos", {}).values() for r in h.get("ultimos", [])) else "pode ter acabado"
+        linhas.append(f"• {e(q['nome'])}: {preco.brl(q['valor'])} (teto {preco.brl(q['teto'])}, faltou "
+                      f"{preco.brl(faltou)} = {faltou / q['teto'] * 100:.0f}%) · {e(q['fonte'])} · "
+                      f"{q['data'][8:10]}/{q['data'][5:7]} · {ativa} · <a href=\"{e(q['link'], quote=True)}\">link</a>")
+    radar_q = sorted((q for q in estado.get("radar_quase", []) if q["data"][:10] >= desde and q["nota"] >= 60),
+                     key=lambda q: -q["nota"])[:15]
+    if radar_q:
+        linhas.append("\n⚡ <b>Radar, nota 60–69</b>")
+        for q in radar_q:
+            linhas.append(f"• {q['nota']} · {e(q['nome'][:70])}: {preco.brl(q['final'])} (normal {preco.brl(q['normal'])})"
+                          f" · {q['data'][8:10]}/{q['data'][5:7]} · <a href=\"{e(q['link'], quote=True)}\">oferta</a>")
+    # sugestões de ajuste (o monitor não muda os tetos sozinho)
+    sugestoes = []
+    inicio = estado.get("inicio", hoje)
+    quatro = (agora.date() - timedelta(days=28)).isoformat()
+    for item in cfg.get("itens", []):
+        alertas = [q for q in estado.get("contagem_alertas", {}).get(item["nome"], []) if q[:10] >= desde]
+        perto = [q for q in estado.get("quase", []) if q["nome"] == item["nome"] and q["data"] >= quatro]
+        if len(alertas) > 5:
+            sugestoes.append(f"{item['nome']}: {len(alertas)} alertas na semana, talvez baixar o teto")
+        elif inicio <= quatro and not perto and not estado.get("contagem_alertas", {}).get(item["nome"]):
+            sugestoes.append(f"{item['nome']}: 4 semanas sem nenhum quase alerta, talvez subir o teto "
+                             f"(hoje {preco.brl(item['alvo'])})")
+    if sugestoes:
+        linhas.append("\n💡 <b>Sugestões</b> (você decide; o monitor não muda os tetos sozinho):")
+        linhas += [f"• {e(x)}" for x in sugestoes]
+    if notif.enviar("\n".join(linhas)):
+        estado["ultimo_semanal"] = hoje
+
+
+def rodar_compras(estado, cfg, notif, sess, forcar: bool):
+    """Compras sem item da LISTA (radar ou /comprei por nome/link): busca no Buscapé ou lê a página."""
+    intervalo = cfg.get("intervalo_paginas_min", 30)
+    for cid, c in interacao.compras_ativas(estado):
+        if c.get("item_id") or c.get("tipo") != "produto":
+            continue
+        if not _na_hora(estado, f"compra:{cid}", intervalo, forcar):
+            continue
+        try:
+            if c.get("termo"):
+                alvo_t = radar.tokens(c["termo"])
+                for r in fontes.parse_busca_buscape(fontes.baixar_busca_buscape(c["termo"], sess)):
+                    if alvo_t and len(alvo_t & radar.tokens(r["nome"])) / len(alvo_t) >= 0.8:
+                        interacao.checar_compra(estado, notif, c, r["preco"], f"{r['loja_nome']} · Buscapé", r["link"])
+            elif c.get("link"):
+                dado = fontes.parse_pagina(fontes.baixar_pagina(c["link"], sess))
+                if dado and dado["disponivel"]:
+                    interacao.checar_compra(estado, notif, c, dado["preco"], "página da loja", c["link"])
+        except Exception as erro:  # noqa: BLE001
+            print(f"[compras] {c['nome'][:40]}: {type(erro).__name__}")
+
+
+def _yaml(caminho):
+    if caminho and Path(caminho).exists():
+        return yaml.safe_load(Path(caminho).read_text(encoding="utf-8")) or {}
+    return {}
 
 
 def main(argv=None):
@@ -349,7 +469,13 @@ def main(argv=None):
     ap.add_argument("--produtos", type=Path, default=RAIZ / "produtos.yaml")
     ap.add_argument("--cupons", type=Path, default=RAIZ / "cupons.yaml")
     ap.add_argument("--estado", type=Path, default=RAIZ / "state.json")
+    ap.add_argument("--radar", type=Path, help="config do radar (padrão: radar.yaml; desligado com --fixtures)")
+    ap.add_argument("--viagens", type=Path, help="config de viagens (padrão: viagens.yaml; desligado com --fixtures)")
+    ap.add_argument("--semanal", action="store_true", help="manda o resumo semanal agora")
     a = ap.parse_args(argv)
+    if not a.fixtures:
+        a.radar = a.radar or RAIZ / "radar.yaml"
+        a.viagens = a.viagens or RAIZ / "viagens.yaml"
 
     notif = Notificador(a.simular)
     if a.teste_telegram:
@@ -360,12 +486,22 @@ def main(argv=None):
     estado = carregar_estado(a.estado)
     sess = fontes.sessao()
 
-    rodar_canais(estado, cfg, cupons_cfg, notif, sess, a.fixtures)
+    estado.setdefault("inicio", datetime.now(BRT).date().isoformat())
+    interacao.processar_atualizacoes(estado, notif, cfg.get("itens", []))
+    novos, _ = rodar_canais(estado, cfg, cupons_cfg, notif, sess, a.fixtures)
     if not a.sem_paginas:
         rodar_buscas(estado, cfg, cupons_cfg, notif, sess, a.forcar_paginas, a.fixtures)
         if not a.fixtures:
             rodar_paginas(estado, cfg, cupons_cfg, notif, sess, a.forcar_paginas)
+            rodar_compras(estado, cfg, notif, sess, a.forcar_paginas)
+    quase = lambda *x, **k: registrar_quase(estado, *x, **k)  # noqa: E731
+    radar.rodar(estado, _yaml(a.radar), cupons_cfg, notif, novos, sess, quase)
+    viagens.rodar(estado, _yaml(a.viagens), notif, novos, sess, quase)
+    interacao.repetir_pendentes(estado, notif)
+    interacao.encerrar_compras(estado, notif)
     resumo_diario(estado, cfg, notif, a.resumo)
+    resumo_semanal(estado, cfg, notif, a.semanal)
+    interacao.limpar(estado)
     estado["ultima_execucao"] = datetime.now(BRT).isoformat(timespec="seconds")
     salvar_estado(estado, a.estado)
     return notif

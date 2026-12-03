@@ -11,10 +11,21 @@
 #   itens: [ps5-digital]  só vale para esses ids de produtos.yaml (padrão: todos)
 #   validade: 2026-12-31                   ativo: false desliga sem apagar
 #   condicoes: ["só no app", "conta nova", "cartão Magalu", "Prime"]
+#   acumula_pagamento: false   (cupom que não vale junto com o desconto do Pix/cartão)
 #
-# Como o cálculo usa isto:
+# Outras alavancas por loja (todas opcionais):
+#   extras:  assinatura e afins, ex.: {nome: Prime, valor: 5, condicoes: ["assinatura Prime (teste grátis serve)"]}
+#            ou {nome: Programe e Poupe, valor: 10, condicoes: ["Programe e Poupe (dá para cancelar)"]}
+#   saldo:   moedas/saldo da loja, ex.: {nome: Shopee Coins, tipo: valor, valor: 20}
+#   pagamento também serve para gift card comprado com desconto, NuPay, Mercado Pago, cartão parceiro.
+#   frete_gratis_acima: 99     (com frete: 25, o frete some a partir de R$ 99)
+#   cashback com grupo: portal (Méliuz, Inter Shop, Ame, PicPay): entra só o melhor portal.
+#
+# Cupom de conta nova vale com a conta de outra pessoa da família: o alerta mostra a condição.
+#
+# Como o cálculo usa isto (o monitor testa todas as combinações e fica com a mais barata):
 #   - Post que já cita cupom: o preço do post já tem esse cupom. Só entram cupons cumulativos.
-#   - Post sem cupom: entra o melhor cupom não cumulativo OU a soma dos cumulativos (o que der mais).
+#   - Post sem cupom: entra o melhor cupom não cumulativo OU a soma dos cumulativos.
 #   - Post que diz "Pix"/"à vista": o desconto de pagamento já está no preço; senão entra o melhor daqui.
 #   - frete: valor fixo em R$ para a loja (0 = grátis). Sem o campo, o alerta diz "frete não informado".
 #   - cashback aparece numa linha separada e não reduz o preço final.

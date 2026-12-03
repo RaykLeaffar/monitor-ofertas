@@ -170,7 +170,7 @@ def test_queda_do_telegram_nao_derruba_e_alerta_volta(tmp_path, monkeypatch):
 
     class Ok:
         ok, status_code = True, 200
-    monkeypatch.setattr(principal.requests, "post", lambda *a, **k: enviadas.append(k["json"]["text"]) or Ok())
+    monkeypatch.setattr(principal.requests, "post", lambda *a, **k: ("text" in k["json"] and enviadas.append(k["json"]["text"])) or Ok())
     principal.main(args)
     assert any(m.startswith("🔥 <b>PS5 Digital — R$ 3.199") for m in enviadas)
     st = json.loads(estado.read_text(encoding="utf-8"))
