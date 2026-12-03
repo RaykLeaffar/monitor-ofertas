@@ -22,6 +22,7 @@
    "BLACKAE8": "2026-12-01T17:12:26.247432+00:00",
    "CYBERAE3": "2026-12-03T14:00:37.049926+00:00",
    "KR0864": "2026-12-03T01:10:20.768021+00:00",
+   "P6MAZ6BCHZW2": "2026-12-03T14:20:23.573998+00:00",
    "U4GUST": "2026-12-02T18:20:20.527003+00:00"
   },
   "amazon": {
@@ -51,7 +52,7 @@
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
-   "CASAMELI": "2026-12-03T14:10:20.507985+00:00",
+   "CASAMELI": "2026-12-03T14:20:23.573998+00:00",
    "CONECTAMELI": "2026-12-03T13:30:30.341947+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T11:20:35.759909+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
@@ -1969,6 +1970,12 @@
     64.14
    ]
   ],
+  "informatica|4k emeet ia pixy ptz webcam": [
+   [
+    "2026-12-03T14:20+00:00",
+    398.44
+   ]
+  ],
   "informatica|cara curvado longo sua": [
    [
     "2026-12-03T14:00+00:00",
@@ -2008,6 +2015,10 @@
   "43 bluetooth dled fi full hd hisense smart tv wi": {
    "dado": null,
    "quando": "2026-12-03T13:40:31.759938+00:00"
+  },
+  "4k emeet ia pixy ptz webcam": {
+   "dado": null,
+   "quando": "2026-12-03T14:20:26.288514+00:00"
   },
   "5 algodao camisetas hering masculina": {
    "dado": null,
@@ -2055,8 +2066,14 @@
  },
  "radar_quase": [],
  "radar_vistos": {
+  "0 250gb 3500mb m2 netac nvme pcie3 ssd|160": {
+   "pelandobr": "2026-12-03T14:20:25.592920+00:00"
+  },
   "02 43 aiwa android audio aws bl borda|1260": {
    "pechinchou": "2026-12-03T13:10:25.210667+00:00"
+  },
+  "1 12gb 144hz 256gb 50mp 5g 5k 70|1700": {
+   "pechinchou": "2026-12-03T14:20:26.289479+00:00"
   },
   "10kg capacidade conta dar pra roupa semana suja|380": {
    "gurudaspromos": "2026-12-03T13:10:25.635485+00:00"
@@ -2112,6 +2129,12 @@
   "43 bluetooth dled fi full hd hisense smart|1140": {
    "gurudaspromos": "2026-12-03T13:40:31.434842+00:00"
   },
+  "4k 65 65u7esg hisense polegadas smart tv|3900": {
+   "pechinchou": "2026-12-03T14:20:26.296398+00:00"
+  },
+  "4k emeet ia pixy ptz webcam|400": {
+   "achadosdotb": "2026-12-03T14:20:25.595482+00:00"
+  },
   "5 algodao camisetas hering masculina|120": {
    "pelandobr": "2026-12-03T13:50:27.555348+00:00"
   },
@@ -2163,6 +2186,9 @@
   "cara curvado longo sua|900": {
    "gurudaspromos": "2026-12-03T14:00:41.128743+00:00"
   },
+  "casal colchao d33 espuma gazin|660": {
+   "gurudaspromos": "2026-12-03T14:20:26.297920+00:00"
+  },
   "chup4 farmacia|60": {
    "gurudaspromos": "2026-12-03T14:10:27.394818+00:00"
   },
@@ -2185,31 +2211,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:10:21.637646+00:00"
+   "ultimo_ok": "2026-12-03T14:20:24.597028+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:10:21.150107+00:00"
+   "ultimo_ok": "2026-12-03T14:20:24.138539+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:10:22.193494+00:00"
+   "ultimo_ok": "2026-12-03T14:20:25.093390+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:10:22.459787+00:00"
+   "ultimo_ok": "2026-12-03T14:20:25.342622+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:10:22.724792+00:00"
+   "ultimo_ok": "2026-12-03T14:20:25.564484+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:10:21.922480+00:00"
+   "ultimo_ok": "2026-12-03T14:20:24.839584+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:10:21.379113+00:00"
+   "ultimo_ok": "2026-12-03T14:20:24.350271+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2218,7 +2244,7 @@
   }
  },
  "telegram": {},
- "ultima_execucao": "2026-12-03T11:10:28-03:00",
+ "ultima_execucao": "2026-12-03T11:20:26-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -2452,7 +2478,9 @@
    "achadosdotb/13407",
    "achadosdotb/13408",
    "achadosdotb/13409",
-   "achadosdotb/13410"
+   "achadosdotb/13410",
+   "achadosdotb/13411",
+   "achadosdotb/13412"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -2706,7 +2734,8 @@
    "gurudaspromos/53366",
    "gurudaspromos/53367",
    "gurudaspromos/53368",
-   "gurudaspromos/53369"
+   "gurudaspromos/53369",
+   "gurudaspromos/53370"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -2732,7 +2761,8 @@
    "melhoresdestinos/20545",
    "melhoresdestinos/20546",
    "melhoresdestinos/20547",
-   "melhoresdestinos/20548"
+   "melhoresdestinos/20548",
+   "melhoresdestinos/20549"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -3004,7 +3034,10 @@
    "pechinchou/243797",
    "pechinchou/243798",
    "pechinchou/243799",
-   "pechinchou/243800"
+   "pechinchou/243800",
+   "pechinchou/243801",
+   "pechinchou/243802",
+   "pechinchou/243803"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -3189,7 +3222,8 @@
    "pelandobr/104157",
    "pelandobr/104158",
    "pelandobr/104159",
-   "pelandobr/104160"
+   "pelandobr/104160",
+   "pelandobr/104161"
   ]
  }
 }
