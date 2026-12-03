@@ -44,17 +44,18 @@
    "ids": [
     20,
     22,
-    24
+    24,
+    26
    ],
    "link": "https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/",
    "msg": "✈️ 💎 <b>EXCEPCIONAL</b> <b>Recife/Nordeste → Europa — R$ 1.230 por pessoa</b> (teto R$ 2.700)\nGatilho: ≤ teto de R$ 2.700\nTotal para 4: ~R$ 4.920\n📉 Recorde conhecido: Nordeste → Europa a partir de R$ 2.733 (2025); Madri R$ 2.663 (2025)\n📅 Conferir se há datas em abril ou agosto de 2027\n👥 Conferir 4 lugares nas datas.\n<i>Azul oferece trecho para Porto a partir de R$ 1.230 ou 87 mil pontos + taxas</i>\nFonte: @passageirodeprimeira · <a href=\"https://t.me/passageirodeprimeira/29959\">post</a> · <a href=\"https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/\">matéria/oferta</a>",
    "nome": "Recife/Nordeste → Europa",
    "preco": 1230.0,
-   "rep": 2,
+   "rep": 3,
    "rota": "europa",
    "status": "pendente",
    "tipo": "viagem",
-   "ultimo": "2026-12-03T21:30:28.698824+00:00"
+   "ultimo": "2026-12-03T21:50:30.907284+00:00"
   }
  },
  "compras": {},
@@ -70,7 +71,7 @@
    "AFFBF08": "2026-12-02T20:30:30.586978+00:00",
    "BLACK800": "2026-12-03T19:20:24.216544+00:00",
    "BLACKAE10": "2026-12-02T19:10:24.353057+00:00",
-   "BLACKAE12": "2026-12-02T14:17:13.493251+00:00",
+   "BLACKAE12": "2026-12-03T21:50:25.644591+00:00",
    "BLACKAE3": "2026-12-02T22:50:23.669842+00:00",
    "BLACKAE7": "2026-12-01T16:50:40.812423+00:00",
    "BLACKAE8": "2026-12-01T17:12:26.247432+00:00",
@@ -122,7 +123,7 @@
    "CUIDADOESSENCIAL": "2026-12-03T16:10:24.545999+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
    "DESCONTOMELIDEZ": "2026-12-03T21:40:20.201650+00:00",
-   "DISPON": "2026-12-03T16:50:26.107883+00:00",
+   "DISPON": "2026-12-03T21:50:25.644591+00:00",
    "ECONOMIATOTAL": "2026-12-02T21:40:23.971283+00:00",
    "EEMELI": "2026-12-03T15:40:24.320466+00:00",
    "FORTUNADEZEMBRO": "2026-12-03T00:30:28.029704+00:00",
@@ -2004,6 +2005,12 @@
     422.74
    ]
   ],
+  "eletrodomesticos|1 3 aspirador perola robo w90 wap": [
+   [
+    "2026-12-03T21:50+00:00",
+    290.61
+   ]
+  ],
   "eletrodomesticos|10kg capacidade conta dar pra roupa semana suja": [
    [
     "2026-12-03T13:10+00:00",
@@ -2146,6 +2153,12 @@
    [
     "2026-12-03T17:00+00:00",
     5171.16
+   ]
+  ],
+  "eletronicos|2 8 astra elite gamer mini redmagic tablet": [
+   [
+    "2026-12-03T21:50+00:00",
+    5111.96
    ]
   ],
   "eletronicos|256gb 70 completo edge fusion motorola resistente": [
@@ -2417,6 +2430,10 @@
    },
    "quando": "2026-12-03T19:50:41.114004+00:00"
   },
+  "1 3 aspirador perola robo w90 wap": {
+   "dado": null,
+   "quando": "2026-12-03T21:50:29.035703+00:00"
+  },
   "1 512gb 80 camera huawei polegada pro pura": {
    "dado": {
     "atual": 8099.1,
@@ -2490,6 +2507,10 @@
   "2 38 canvas chron nike sb tam tenis unissex": {
    "dado": null,
    "quando": "2026-12-03T18:30:33.447636+00:00"
+  },
+  "2 8 astra elite gamer mini redmagic tablet": {
+   "dado": null,
+   "quando": "2026-12-03T21:50:29.671726+00:00"
   },
   "2 basica camisetas reserva": {
    "dado": null,
@@ -2804,6 +2825,9 @@
   "1 1400w 300l 500 alta aplicador compacta detergente|240": {
    "pechinchou": "2026-12-03T19:30:30.886067+00:00"
   },
+  "1 3 aspirador perola robo w90 wap|300": {
+   "achadosdotb": "2026-12-03T21:50:28.251757+00:00"
+  },
   "1 3 audio b650f dolby hw samsung soundbar|1260": {
    "achadosdotb": "2026-12-03T18:30:33.451743+00:00"
   },
@@ -2962,6 +2986,9 @@
   },
   "2 6 cr35111 gavetas guarda multimoveis portas roupas|540": {
    "pechinchou": "2026-12-03T18:50:30.017733+00:00"
+  },
+  "2 8 astra elite gamer mini redmagic tablet|5120": {
+   "achadosdotb": "2026-12-03T21:50:29.036937+00:00"
   },
   "2 basica camisetas reserva|80": {
    "pechinchou": "2026-12-03T13:20:30.923362+00:00"
@@ -3357,31 +3384,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:40:21.235811+00:00"
+   "ultimo_ok": "2026-12-03T21:50:26.951102+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:40:20.764715+00:00"
+   "ultimo_ok": "2026-12-03T21:50:26.348607+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:40:21.673484+00:00"
+   "ultimo_ok": "2026-12-03T21:50:27.650058+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:40:21.868104+00:00"
+   "ultimo_ok": "2026-12-03T21:50:27.919943+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:40:22.071117+00:00"
+   "ultimo_ok": "2026-12-03T21:50:28.218815+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:40:21.450855+00:00"
+   "ultimo_ok": "2026-12-03T21:50:27.364228+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T21:40:20.970835+00:00"
+   "ultimo_ok": "2026-12-03T21:50:26.634481+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3392,7 +3419,7 @@
  "telegram": {
   "offset": 617969505
  },
- "ultima_execucao": "2026-12-03T18:40:42-03:00",
+ "ultima_execucao": "2026-12-03T18:50:30-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3709,7 +3736,9 @@
    "achadosdotb/13486",
    "achadosdotb/13487",
    "achadosdotb/13488",
-   "achadosdotb/13489"
+   "achadosdotb/13489",
+   "achadosdotb/13490",
+   "achadosdotb/13491"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4045,7 +4074,8 @@
    "gurudaspromos/53434",
    "gurudaspromos/53435",
    "gurudaspromos/53436",
-   "gurudaspromos/53437"
+   "gurudaspromos/53437",
+   "gurudaspromos/53438"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -4113,11 +4143,10 @@
    "passageirodeprimeira/29956",
    "passageirodeprimeira/29957",
    "passageirodeprimeira/29958",
-   "passageirodeprimeira/29959"
+   "passageirodeprimeira/29959",
+   "passageirodeprimeira/29960"
   ],
   "pechinchou": [
-   "pechinchou/243618",
-   "pechinchou/243619",
    "pechinchou/243620",
    "pechinchou/243621",
    "pechinchou/243622",
@@ -4415,7 +4444,9 @@
    "pechinchou/243914",
    "pechinchou/243915",
    "pechinchou/243916",
-   "pechinchou/243917"
+   "pechinchou/243917",
+   "pechinchou/243918",
+   "pechinchou/243919"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -4670,7 +4701,9 @@
    "pelandobr/104227",
    "pelandobr/104228",
    "pelandobr/104229",
-   "pelandobr/104230"
+   "pelandobr/104230",
+   "pelandobr/104231",
+   "pelandobr/104232"
   ]
  }
 }
