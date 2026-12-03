@@ -92,7 +92,7 @@
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
    "CASAMELI": "2026-12-03T17:20:24.165019+00:00",
-   "CONECTAMELI": "2026-12-03T17:30:31.146073+00:00",
+   "CONECTAMELI": "2026-12-03T19:00:37.952281+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T16:10:24.545999+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
    "DISPON": "2026-12-03T16:50:26.107883+00:00",
@@ -2077,6 +2077,12 @@
     1169.0
    ]
   ],
+  "eletronicos|128gb 8gb bar c14 celeron lumina notebook positivo ram vision": [
+   [
+    "2026-12-03T19:00+00:00",
+    1747.0
+   ]
+  ],
   "eletronicos|12gb 256gb 5g galaxy ram s26 samsung violeta": [
    [
     "2026-12-03T14:00+00:00",
@@ -2105,6 +2111,12 @@
    [
     "2026-12-03T17:20+00:00",
     879.1
+   ]
+  ],
+  "eletronicos|5g bateria desempenho duradoura g37 moto": [
+   [
+    "2026-12-03T19:00+00:00",
+    909.97
    ]
   ],
   "eletronicos|7 amazon caixa flip jbl relampago som": [
@@ -2297,6 +2309,10 @@
    },
    "quando": "2026-12-03T14:50:29.347641+00:00"
   },
+  "128gb 8gb bar c14 celeron lumina notebook positivo ram vision": {
+   "dado": null,
+   "quando": "2026-12-03T19:00:42.127274+00:00"
+  },
   "12gb 256gb 5g galaxy ram s26 samsung violeta": {
    "dado": null,
    "quando": "2026-12-03T14:00:40.501194+00:00"
@@ -2382,6 +2398,10 @@
   "500gb gen3 netac nv3000 nvme rapido ssd": {
    "dado": null,
    "quando": "2026-12-03T14:50:28.235066+00:00"
+  },
+  "5g bateria desempenho duradoura g37 moto": {
+   "dado": null,
+   "quando": "2026-12-03T19:00:41.604838+00:00"
   },
   "68 acr akko barebone mecanico pro teclado": {
    "dado": null,
@@ -2593,6 +2613,9 @@
   "128gb 5g 6gb a27 galaxy ram samsung|1160": {
    "gurudaspromos": "2026-12-03T14:50:28.237489+00:00"
   },
+  "128gb 8gb bar c14 celeron lumina notebook positivo|1740": {
+   "gurudaspromos": "2026-12-03T19:00:41.609710+00:00"
+  },
   "12gb 256gb 5g galaxy ram s26 samsung violeta|3880": {
    "achadosdotb": "2026-12-03T14:00:39.504984+00:00"
   },
@@ -2788,6 +2811,9 @@
   "5g 9 a57 barato fica galaxy livre mais|2440": {
    "achadosdotb": "2026-12-03T14:30:30.404681+00:00"
   },
+  "5g bateria desempenho duradoura g37 moto|900": {
+   "achadosdotb": "2026-12-03T19:00:40.666095+00:00"
+  },
   "6500pa abir aspirador k30 laser lidar robo|1480": {
    "pelandobr": "2026-12-03T12:50:24.530895+00:00"
   },
@@ -2850,6 +2876,9 @@
   },
   "automatica cafeteira coracoes lov tres|300": {
    "pelandobr": "2026-12-03T13:20:30.920885+00:00"
+  },
+  "b400f global hw lider no1 samsung soundbar|560": {
+   "achadosdotb": "2026-12-03T19:00:41.606125+00:00"
   },
   "bem boa feito ferramenta gosta pra quem servico|200": {
    "gurudaspromos": "2026-12-03T18:40:48.356637+00:00"
@@ -2936,31 +2965,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:50:28.484534+00:00"
+   "ultimo_ok": "2026-12-03T19:00:39.344180+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:50:27.696878+00:00"
+   "ultimo_ok": "2026-12-03T19:00:38.703652+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:50:29.260049+00:00"
+   "ultimo_ok": "2026-12-03T19:00:39.992269+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:50:29.604970+00:00"
+   "ultimo_ok": "2026-12-03T19:00:40.300763+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:50:29.979596+00:00"
+   "ultimo_ok": "2026-12-03T19:00:40.631936+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:50:28.879518+00:00"
+   "ultimo_ok": "2026-12-03T19:00:39.666641+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:50:28.074033+00:00"
+   "ultimo_ok": "2026-12-03T19:00:39.013102+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2971,7 +3000,7 @@
  "telegram": {
   "offset": 617969502
  },
- "ultima_execucao": "2026-12-03T15:50:30-03:00",
+ "ultima_execucao": "2026-12-03T16:00:42-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3252,7 +3281,9 @@
    "achadosdotb/13455",
    "achadosdotb/13456",
    "achadosdotb/13457",
-   "achadosdotb/13458"
+   "achadosdotb/13458",
+   "achadosdotb/13459",
+   "achadosdotb/13460"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3560,7 +3591,8 @@
    "gurudaspromos/53410",
    "gurudaspromos/53411",
    "gurudaspromos/53412",
-   "gurudaspromos/53413"
+   "gurudaspromos/53413",
+   "gurudaspromos/53414"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3591,7 +3623,8 @@
    "melhoresdestinos/20550",
    "melhoresdestinos/20551",
    "melhoresdestinos/20552",
-   "melhoresdestinos/20553"
+   "melhoresdestinos/20553",
+   "melhoresdestinos/20554"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -3625,8 +3658,6 @@
    "passageirodeprimeira/29955"
   ],
   "pechinchou": [
-   "pechinchou/243397",
-   "pechinchou/243398",
    "pechinchou/243399",
    "pechinchou/243400",
    "pechinchou/243401",
@@ -3924,7 +3955,9 @@
    "pechinchou/243860",
    "pechinchou/243861",
    "pechinchou/243862",
-   "pechinchou/243863"
+   "pechinchou/243863",
+   "pechinchou/243864",
+   "pechinchou/243865"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -4152,7 +4185,8 @@
    "pelandobr/104200",
    "pelandobr/104201",
    "pelandobr/104202",
-   "pelandobr/104203"
+   "pelandobr/104203",
+   "pelandobr/104204"
   ]
  }
 }
