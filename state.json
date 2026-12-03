@@ -6,6 +6,9 @@
   "product13416167|lava-loucas-10|2199": "2026-12-01T17:21:49.648161+00:00",
   "product5666026|lava-loucas-10|1999": "2026-12-02T14:17:19.345573+00:00"
  },
+ "alertas": {},
+ "compras": {},
+ "contagem_alertas": {},
  "cupons_vistos": {
   "aliexpress": {
    "AFFBF05": "2026-12-03T00:40:22.626945+00:00",
@@ -46,7 +49,7 @@
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
-   "CASAMELI": "2026-12-03T12:40:28.064680+00:00",
+   "CASAMELI": "2026-12-03T12:46:29.674747+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T11:20:35.759909+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
    "ECONOMIATOTAL": "2026-12-02T21:40:23.971283+00:00",
@@ -56,6 +59,7 @@
    "IKMELI": "2026-12-03T12:40:28.064680+00:00",
    "LARCOMESTILO": "2026-12-02T17:05:10.923266+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
+   "MELIMX": "2026-12-03T12:46:29.674747+00:00",
    "MELISUPERCLUB": "2026-12-03T11:30:25.957011+00:00",
    "MELIVIP35": "2026-12-03T01:10:20.768021+00:00",
    "MODADIVA": "2026-12-02T17:40:20.732558+00:00",
@@ -85,6 +89,8 @@
    "ULT1M0D0D14": "2026-12-02T20:50:21.960145+00:00"
   }
  },
+ "ignorados": {},
+ "inicio": "2026-12-03",
  "paginas": {
   "buscape:gree g-side 12000": "2026-12-03T12:40:34.899525+00:00",
   "buscape:jbl boombox 3": "2026-12-03T12:40:33.830021+00:00",
@@ -96,6 +102,7 @@
   "buscape:xiaomi robot vacuum s40": "2026-12-03T12:40:31.395798+00:00",
   "buscape:xiaomi robot vacuum x20 pro": "2026-12-03T12:40:30.893675+00:00"
  },
+ "prazos_enviados": [],
  "precos": {
   "ar-gree-gside-12k": {
    "dia": {
@@ -1889,26 +1896,49 @@
    ]
   }
  },
+ "quase": [],
+ "radar_alertados": {},
+ "radar_normal": {},
+ "radar_quase": [],
+ "radar_vistos": {
+  "1100w 25l funcao micro odor ondas philco pm27|360": {
+   "cupons_desconto": "2026-12-03T12:46:32.276024+00:00"
+  },
+  "300w 4 5 bluetooth boombox caixa extreme pbx01|800": {
+   "pechinchou": "2026-12-03T12:46:32.281921+00:00"
+  },
+  "angel bau box cama casal colchao ensacadas molas|400": {
+   "cupons_desconto": "2026-12-03T12:46:32.278087+00:00"
+  }
+ },
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:40:29.351455+00:00"
+   "ultimo_ok": "2026-12-03T12:46:30.999341+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:40:28.766012+00:00"
+   "ultimo_ok": "2026-12-03T12:46:30.363999+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:40:29.963788+00:00"
+   "ultimo_ok": "2026-12-03T12:46:31.642402+00:00"
+  },
+  "@melhoresdestinos": {
+   "falhas": 0,
+   "ultimo_ok": "2026-12-03T12:46:31.951077+00:00"
+  },
+  "@passageirodeprimeira": {
+   "falhas": 0,
+   "ultimo_ok": "2026-12-03T12:46:32.257061+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:40:29.661023+00:00"
+   "ultimo_ok": "2026-12-03T12:46:31.317631+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:40:29.044274+00:00"
+   "ultimo_ok": "2026-12-03T12:46:30.661468+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -1916,8 +1946,52 @@
    "ultimo_ok": "2026-12-03T12:40:35.444589+00:00"
   }
  },
- "ultima_execucao": "2026-12-03T09:40:35-03:00",
+ "telegram": {},
+ "ultima_execucao": "2026-12-03T09:46:32-03:00",
  "ultimo_resumo": "2026-12-03",
+ "viagens": {
+  "europa": {
+   "hist": [
+    [
+     "2026-12-03",
+     3466.0
+    ]
+   ],
+   "melhor": {
+    "link": "https://t.me/melhoresdestinos/20542",
+    "nome": "Recife/Nordeste → Europa",
+    "quando": "2026-12-03T12:46+00:00",
+    "valor": 3466.0
+   },
+   "ultimo": {
+    "link": "https://t.me/melhoresdestinos/20542",
+    "nome": "Recife/Nordeste → Europa",
+    "quando": "2026-12-03T12:46+00:00",
+    "valor": 3466.0
+   }
+  },
+  "pacote-america-sul": {
+   "hist": [
+    [
+     "2026-12-03",
+     1789.0
+    ]
+   ],
+   "melhor": {
+    "link": "https://t.me/melhoresdestinos/20541",
+    "nome": "Pacote América do Sul (voo + hotel com café, 4–7 noites)",
+    "quando": "2026-12-03T12:46+00:00",
+    "valor": 1789.0
+   },
+   "ultimo": {
+    "link": "https://t.me/melhoresdestinos/20541",
+    "nome": "Pacote América do Sul (voo + hotel com café, 4–7 noites)",
+    "quando": "2026-12-03T12:46+00:00",
+    "valor": 1789.0
+   }
+  }
+ },
+ "viagens_materias": {},
  "vistos": {
   "achadosdotb": [
    "achadosdotb/13129",
@@ -2075,7 +2149,8 @@
    "achadosdotb/13394",
    "achadosdotb/13395",
    "achadosdotb/13396",
-   "achadosdotb/13397"
+   "achadosdotb/13397",
+   "achadosdotb/13398"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -2134,7 +2209,10 @@
    "cupons_desconto/85016",
    "cupons_desconto/85017",
    "cupons_desconto/85018",
-   "cupons_desconto/85019"
+   "cupons_desconto/85019",
+   "cupons_desconto/85020",
+   "cupons_desconto/85021",
+   "cupons_desconto/85022"
   ],
   "gurudaspromos": [
    "gurudaspromos/53069",
@@ -2296,7 +2374,52 @@
    "gurudaspromos/53336",
    "gurudaspromos/53337",
    "gurudaspromos/53338",
-   "gurudaspromos/53339"
+   "gurudaspromos/53339",
+   "gurudaspromos/53340"
+  ],
+  "melhoresdestinos": [
+   "melhoresdestinos/20525",
+   "melhoresdestinos/20526",
+   "melhoresdestinos/20527",
+   "melhoresdestinos/20528",
+   "melhoresdestinos/20529",
+   "melhoresdestinos/20530",
+   "melhoresdestinos/20531",
+   "melhoresdestinos/20532",
+   "melhoresdestinos/20533",
+   "melhoresdestinos/20534",
+   "melhoresdestinos/20535",
+   "melhoresdestinos/20536",
+   "melhoresdestinos/20537",
+   "melhoresdestinos/20538",
+   "melhoresdestinos/20539",
+   "melhoresdestinos/20540",
+   "melhoresdestinos/20541",
+   "melhoresdestinos/20542",
+   "melhoresdestinos/20543",
+   "melhoresdestinos/20544"
+  ],
+  "passageirodeprimeira": [
+   "passageirodeprimeira/29927",
+   "passageirodeprimeira/29928",
+   "passageirodeprimeira/29929",
+   "passageirodeprimeira/29930",
+   "passageirodeprimeira/29931",
+   "passageirodeprimeira/29932",
+   "passageirodeprimeira/29933",
+   "passageirodeprimeira/29934",
+   "passageirodeprimeira/29935",
+   "passageirodeprimeira/29936",
+   "passageirodeprimeira/29937",
+   "passageirodeprimeira/29938",
+   "passageirodeprimeira/29939",
+   "passageirodeprimeira/29940",
+   "passageirodeprimeira/29941",
+   "passageirodeprimeira/29942",
+   "passageirodeprimeira/29943",
+   "passageirodeprimeira/29944",
+   "passageirodeprimeira/29945",
+   "passageirodeprimeira/29946"
   ],
   "pechinchou": [
    "pechinchou/243388",
@@ -2519,7 +2642,10 @@
    "pechinchou/243772",
    "pechinchou/243773",
    "pechinchou/243774",
-   "pechinchou/243775"
+   "pechinchou/243775",
+   "pechinchou/243776",
+   "pechinchou/243777",
+   "pechinchou/243778"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -2690,7 +2816,8 @@
    "pelandobr/104143",
    "pelandobr/104144",
    "pelandobr/104145",
-   "pelandobr/104146"
+   "pelandobr/104146",
+   "pelandobr/104147"
   ]
  }
 }
