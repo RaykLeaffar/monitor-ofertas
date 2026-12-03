@@ -2482,6 +2482,12 @@
     "2026-12-03T19:50+00:00",
     296.0
    ]
+  ],
+  "roupas|mizuno neo tenis vortex": [
+   [
+    "2026-12-03T23:30+00:00",
+    279.0
+   ]
   ]
  },
  "radar_normal": {
@@ -2884,6 +2890,10 @@
   "gamer merece nivel pra setup seu subir tela": {
    "dado": null,
    "quando": "2026-12-03T17:40:44.476862+00:00"
+  },
+  "mizuno neo tenis vortex": {
+   "dado": null,
+   "quando": "2026-12-03T23:30:31.906894+00:00"
   }
  },
  "radar_quase": [
@@ -3053,6 +3063,9 @@
   },
   "14 5kg electrolux lavadora roupas|1820": {
    "gurudaspromos": "2026-12-03T18:30:33.456261+00:00"
+  },
+  "144 4k 85 85p8l bluetooth google hdr10 hz|6200": {
+   "pechinchou": "2026-12-03T23:30:31.924106+00:00"
   },
   "14kg lavar maquina philco|1400": {
    "gurudaspromos": "2026-12-03T13:10:25.635206+00:00"
@@ -3372,6 +3385,9 @@
   "90 ar condicionado electrolux full inverter maxcomfort split|1520": {
    "pechinchou": "2026-12-03T13:40:31.432698+00:00"
   },
+  "90 mecanico redragon rgb sion switches tateis teclado|260": {
+   "achadosdotb": "2026-12-03T23:30:31.913349+00:00"
+  },
   "a520m am4 amd mae matx msi placa pro|300": {
    "pelandobr": "2026-12-03T18:00:40.221715+00:00"
   },
@@ -3545,36 +3561,39 @@
   },
   "mario nintendo oled online switch wonder|1660": {
    "achadosdotb": "2026-12-03T13:00:38.387300+00:00"
+  },
+  "mizuno neo tenis vortex|280": {
+   "pelandobr": "2026-12-03T23:30:30.736900+00:00"
   }
  },
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:20:20.512750+00:00"
+   "ultimo_ok": "2026-12-03T23:30:29.353344+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:20:19.880220+00:00"
+   "ultimo_ok": "2026-12-03T23:30:28.669050+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:20:22.883948+00:00"
+   "ultimo_ok": "2026-12-03T23:30:30.057750+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:20:23.484388+00:00"
+   "ultimo_ok": "2026-12-03T23:30:30.382651+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:20:23.740698+00:00"
+   "ultimo_ok": "2026-12-03T23:30:30.713950+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:20:22.239652+00:00"
+   "ultimo_ok": "2026-12-03T23:30:29.708008+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:20:20.136612+00:00"
+   "ultimo_ok": "2026-12-03T23:30:28.987177+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3585,7 +3604,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-03T20:20:24-03:00",
+ "ultima_execucao": "2026-12-03T20:30:31-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3919,7 +3938,8 @@
    "achadosdotb/13503",
    "achadosdotb/13504",
    "achadosdotb/13505",
-   "achadosdotb/13506"
+   "achadosdotb/13506",
+   "achadosdotb/13507"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4268,7 +4288,8 @@
    "gurudaspromos/53444",
    "gurudaspromos/53445",
    "gurudaspromos/53446",
-   "gurudaspromos/53447"
+   "gurudaspromos/53447",
+   "gurudaspromos/53448"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -4342,11 +4363,6 @@
    "passageirodeprimeira/29960"
   ],
   "pechinchou": [
-   "pechinchou/243640",
-   "pechinchou/243641",
-   "pechinchou/243642",
-   "pechinchou/243643",
-   "pechinchou/243644",
    "pechinchou/243645",
    "pechinchou/243646",
    "pechinchou/243647",
@@ -4641,7 +4657,12 @@
    "pechinchou/243936",
    "pechinchou/243937",
    "pechinchou/243938",
-   "pechinchou/243939"
+   "pechinchou/243939",
+   "pechinchou/243940",
+   "pechinchou/243941",
+   "pechinchou/243942",
+   "pechinchou/243943",
+   "pechinchou/243944"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -4912,7 +4933,8 @@
    "pelandobr/104243",
    "pelandobr/104244",
    "pelandobr/104245",
-   "pelandobr/104246"
+   "pelandobr/104246",
+   "pelandobr/104247"
   ]
  }
 }
