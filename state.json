@@ -60,7 +60,7 @@
   "amazon": {
    "15IMPERDIVEL": "2026-12-03T15:30:29.312628+00:00",
    "25IMPERDIVEL": "2026-12-03T16:10:24.545999+00:00",
-   "IMPERDIVEL30": "2026-12-03T13:30:30.341947+00:00",
+   "IMPERDIVEL30": "2026-12-03T16:30:31.205693+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
    "SAMSUNG100": "2026-12-02T14:17:13.493251+00:00",
    "SAMSUNG200": "2026-12-02T14:17:13.493251+00:00",
@@ -75,6 +75,7 @@
    "CUPOMMAGALU99": "2026-12-03T01:30:27.733988+00:00",
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
    "MAGALU200": "2026-12-02T22:50:23.669842+00:00",
+   "MERCADO10": "2026-12-03T16:30:31.205693+00:00",
    "MOTOROLA200": "2026-12-02T23:50:19.358255+00:00",
    "NOT300": "2026-12-03T15:50:23.131221+00:00",
    "PERF30": "2026-12-02T14:17:13.493251+00:00",
@@ -82,10 +83,11 @@
    "TRAVESSEIRO": "2026-12-02T18:30:26.484003+00:00"
   },
   "mercadolivre": {
+   "1XMELI": "2026-12-03T16:30:31.205693+00:00",
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
-   "CASAMELI": "2026-12-03T16:20:26.746972+00:00",
+   "CASAMELI": "2026-12-03T16:30:31.205693+00:00",
    "CONECTAMELI": "2026-12-03T13:30:30.341947+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T16:10:24.545999+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
@@ -2270,6 +2272,9 @@
   "1 512gb 80 camera huawei polegada pro pura|3280": {
    "achadosdotb": "2026-12-03T15:20:29.461390+00:00"
   },
+  "10 aluminio antiaderente externo interno jogo max panelas|180": {
+   "pechinchou": "2026-12-03T16:30:33.278384+00:00"
+  },
   "10kg capacidade conta dar pra roupa semana suja|380": {
    "gurudaspromos": "2026-12-03T13:10:25.635485+00:00"
   },
@@ -2344,6 +2349,9 @@
   },
   "2 basica camisetas reserva|80": {
    "pechinchou": "2026-12-03T13:20:30.923362+00:00"
+  },
+  "2 complete edition fisica lies midia of switch|480": {
+   "achadosdotb": "2026-12-03T16:30:33.276536+00:00"
   },
   "20 75hz alto falantes gamer monitor novantes|240": {
    "achadosdotb": "2026-12-03T16:00:39.034803+00:00"
@@ -2523,31 +2531,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T16:20:28.059266+00:00"
+   "ultimo_ok": "2026-12-03T16:30:32.309252+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T16:20:27.450570+00:00"
+   "ultimo_ok": "2026-12-03T16:30:31.809263+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T16:20:28.671017+00:00"
+   "ultimo_ok": "2026-12-03T16:30:32.810669+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T16:20:28.942627+00:00"
+   "ultimo_ok": "2026-12-03T16:30:33.030482+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T16:20:29.239478+00:00"
+   "ultimo_ok": "2026-12-03T16:30:33.241075+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T16:20:28.365346+00:00"
+   "ultimo_ok": "2026-12-03T16:30:32.563288+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T16:20:27.736002+00:00"
+   "ultimo_ok": "2026-12-03T16:30:32.041204+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2558,7 +2566,7 @@
  "telegram": {
   "offset": 617969502
  },
- "ultima_execucao": "2026-12-03T13:20:29-03:00",
+ "ultima_execucao": "2026-12-03T13:30:33-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -2817,7 +2825,9 @@
    "achadosdotb/13433",
    "achadosdotb/13434",
    "achadosdotb/13435",
-   "achadosdotb/13436"
+   "achadosdotb/13436",
+   "achadosdotb/13437",
+   "achadosdotb/13438"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3091,7 +3101,10 @@
    "gurudaspromos/53383",
    "gurudaspromos/53384",
    "gurudaspromos/53385",
-   "gurudaspromos/53386"
+   "gurudaspromos/53386",
+   "gurudaspromos/53387",
+   "gurudaspromos/53388",
+   "gurudaspromos/53389"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3420,7 +3433,10 @@
    "pechinchou/243819",
    "pechinchou/243820",
    "pechinchou/243821",
-   "pechinchou/243822"
+   "pechinchou/243822",
+   "pechinchou/243823",
+   "pechinchou/243824",
+   "pechinchou/243825"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -3625,7 +3641,9 @@
    "pelandobr/104177",
    "pelandobr/104178",
    "pelandobr/104179",
-   "pelandobr/104180"
+   "pelandobr/104180",
+   "pelandobr/104181",
+   "pelandobr/104182"
   ]
  }
 }
