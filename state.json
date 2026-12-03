@@ -1938,10 +1938,22 @@
     3161.01
    ]
   ],
+  "higiene|bucal cool enxaguante listerine mint": [
+   [
+    "2026-12-03T13:50+00:00",
+    33.57
+   ]
+  ],
   "roupas|2 basica camisetas reserva": [
    [
     "2026-12-03T13:20+00:00",
     89.99
+   ]
+  ],
+  "roupas|5 algodao camisetas hering masculina": [
+   [
+    "2026-12-03T13:50+00:00",
+    121.0
    ]
   ]
  },
@@ -1962,6 +1974,10 @@
    "dado": null,
    "quando": "2026-12-03T13:40:31.759938+00:00"
   },
+  "5 algodao camisetas hering masculina": {
+   "dado": null,
+   "quando": "2026-12-03T13:50:28.196583+00:00"
+  },
   "ate dessa karcher mais pressao sentir sujeira teimosa vai": {
    "dado": null,
    "quando": "2026-12-03T13:00:40.202867+00:00"
@@ -1969,6 +1985,17 @@
   "bonito encarar estudos grande notebook potencia pra rotina tela trabalho": {
    "dado": null,
    "quando": "2026-12-03T13:10:25.634935+00:00"
+  },
+  "bucal cool enxaguante listerine mint": {
+   "dado": {
+    "atual": 15.5,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/antisseptico-enxaguatorio-bucal/listerine-cool-mint-enxaguante-bucal-250ml",
+    "min40": 14.73,
+    "nome": "Listerine Cool Mint Enxaguante Bucal 250Ml",
+    "normal": 15.5
+   },
+   "quando": "2026-12-03T13:50:29.036364+00:00"
   },
   "essa estofados limpeza merecem sofa tapete": {
    "dado": null,
@@ -2025,6 +2052,9 @@
   "43 bluetooth dled fi full hd hisense smart|1140": {
    "gurudaspromos": "2026-12-03T13:40:31.434842+00:00"
   },
+  "5 algodao camisetas hering masculina|120": {
+   "pelandobr": "2026-12-03T13:50:27.555348+00:00"
+  },
   "6500pa abir aspirador k30 laser lidar robo|1480": {
    "pelandobr": "2026-12-03T12:50:24.530895+00:00"
   },
@@ -2055,6 +2085,9 @@
   "bonito encarar estudos grande notebook potencia pra rotina|3160": {
    "gurudaspromos": "2026-12-03T13:10:25.211134+00:00"
   },
+  "bucal cool enxaguante listerine mint|40": {
+   "gurudaspromos": "2026-12-03T13:50:28.211472+00:00"
+  },
   "cafe fresquinho graos hora moidos|2320": {
    "gurudaspromos": "2026-12-03T12:50:24.538454+00:00"
   },
@@ -2068,31 +2101,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:40:25.401577+00:00"
+   "ultimo_ok": "2026-12-03T13:50:26.650975+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:40:24.945834+00:00"
+   "ultimo_ok": "2026-12-03T13:50:26.197852+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:40:25.850133+00:00"
+   "ultimo_ok": "2026-12-03T13:50:27.112652+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:40:26.047399+00:00"
+   "ultimo_ok": "2026-12-03T13:50:27.310583+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:40:26.271002+00:00"
+   "ultimo_ok": "2026-12-03T13:50:27.531814+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:40:25.619213+00:00"
+   "ultimo_ok": "2026-12-03T13:50:26.884358+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:40:25.164983+00:00"
+   "ultimo_ok": "2026-12-03T13:50:26.412831+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2101,7 +2134,7 @@
   }
  },
  "telegram": {},
- "ultima_execucao": "2026-12-03T10:40:31-03:00",
+ "ultima_execucao": "2026-12-03T10:50:29-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -2330,7 +2363,8 @@
    "achadosdotb/13401",
    "achadosdotb/13403",
    "achadosdotb/13404",
-   "achadosdotb/13405"
+   "achadosdotb/13405",
+   "achadosdotb/13406"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -2572,7 +2606,8 @@
    "gurudaspromos/53354",
    "gurudaspromos/53355",
    "gurudaspromos/53356",
-   "gurudaspromos/53357"
+   "gurudaspromos/53357",
+   "gurudaspromos/53358"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -2596,7 +2631,8 @@
    "melhoresdestinos/20543",
    "melhoresdestinos/20544",
    "melhoresdestinos/20545",
-   "melhoresdestinos/20546"
+   "melhoresdestinos/20546",
+   "melhoresdestinos/20547"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -2860,7 +2896,9 @@
    "pechinchou/243790",
    "pechinchou/243791",
    "pechinchou/243792",
-   "pechinchou/243793"
+   "pechinchou/243793",
+   "pechinchou/243794",
+   "pechinchou/243795"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -3040,7 +3078,9 @@
    "pelandobr/104152",
    "pelandobr/104153",
    "pelandobr/104154",
-   "pelandobr/104155"
+   "pelandobr/104155",
+   "pelandobr/104156",
+   "pelandobr/104157"
   ]
  }
 }
