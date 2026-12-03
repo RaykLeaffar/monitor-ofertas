@@ -108,7 +108,7 @@
    "IMPERDIVEL30": "2026-12-03T19:10:34.211212+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
    "SAMSUNG100": "2026-12-02T14:17:13.493251+00:00",
-   "SAMSUNG200": "2026-12-03T21:40:20.201650+00:00",
+   "SAMSUNG200": "2026-12-03T22:20:35.062864+00:00",
    "TAVALENDO20": "2026-12-03T22:00:35.054485+00:00",
    "TERMICOS15": "2026-12-03T11:00:39.009623+00:00",
    "VENTILAR10": "2026-12-03T18:20:34.635112+00:00",
@@ -2420,6 +2420,12 @@
     386.99
    ]
   ],
+  "roupas|adidas camisa flamengo iii masculina vermelho": [
+   [
+    "2026-12-03T22:20+00:00",
+    179.0
+   ]
+  ],
   "roupas|adidas gamechaser masculino tenis": [
    [
     "2026-12-03T17:40+00:00",
@@ -2688,6 +2694,10 @@
   "8 esse galaxy olha watch": {
    "dado": null,
    "quando": "2026-12-03T21:40:42.966849+00:00"
+  },
+  "adidas camisa flamengo iii masculina vermelho": {
+   "dado": null,
+   "quando": "2026-12-03T22:20:38.239889+00:00"
   },
   "adidas gamechaser masculino tenis": {
    "dado": null,
@@ -3294,6 +3304,9 @@
   "acompanhar desempenho pra qualidade tecnologia voce|1700": {
    "gurudaspromos": "2026-12-03T16:10:34.203588+00:00"
   },
+  "adidas camisa flamengo iii masculina vermelho|180": {
+   "pelandobr": "2026-12-03T22:20:37.645160+00:00"
+  },
   "adidas gamechaser masculino tenis|220": {
    "pechinchou": "2026-12-03T17:40:42.894033+00:00"
   },
@@ -3332,6 +3345,9 @@
   },
   "automatica cafeteira coracoes lov tres|300": {
    "pelandobr": "2026-12-03T13:20:30.920885+00:00"
+  },
+  "avancada brilhante galaxy ia s26 samsung tela|3800": {
+   "achadosdotb": "2026-12-03T22:20:38.246076+00:00"
   },
   "ax3000 deco link mesh roteador tp x50|480": {
    "achadosdotb": "2026-12-03T21:40:40.959883+00:00"
@@ -3448,31 +3464,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T22:10:39.572547+00:00"
+   "ultimo_ok": "2026-12-03T22:20:36.405232+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T22:10:38.937134+00:00"
+   "ultimo_ok": "2026-12-03T22:20:35.787516+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T22:10:40.246016+00:00"
+   "ultimo_ok": "2026-12-03T22:20:37.030157+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T22:10:40.547917+00:00"
+   "ultimo_ok": "2026-12-03T22:20:37.321863+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T22:10:40.850130+00:00"
+   "ultimo_ok": "2026-12-03T22:20:37.628477+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T22:10:39.893355+00:00"
+   "ultimo_ok": "2026-12-03T22:20:36.725613+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T22:10:39.249604+00:00"
+   "ultimo_ok": "2026-12-03T22:20:36.079813+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3483,7 +3499,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-03T19:11:05-03:00",
+ "ultima_execucao": "2026-12-03T19:20:38-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3806,7 +3822,9 @@
    "achadosdotb/13492",
    "achadosdotb/13493",
    "achadosdotb/13494",
-   "achadosdotb/13495"
+   "achadosdotb/13495",
+   "achadosdotb/13496",
+   "achadosdotb/13497"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4145,7 +4163,8 @@
    "gurudaspromos/53437",
    "gurudaspromos/53438",
    "gurudaspromos/53439",
-   "gurudaspromos/53440"
+   "gurudaspromos/53440",
+   "gurudaspromos/53441"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -4218,7 +4237,6 @@
    "passageirodeprimeira/29960"
   ],
   "pechinchou": [
-   "pechinchou/243629",
    "pechinchou/243630",
    "pechinchou/243631",
    "pechinchou/243632",
@@ -4517,7 +4535,8 @@
    "pechinchou/243925",
    "pechinchou/243926",
    "pechinchou/243927",
-   "pechinchou/243928"
+   "pechinchou/243928",
+   "pechinchou/243929"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -4777,7 +4796,9 @@
    "pelandobr/104232",
    "pelandobr/104233",
    "pelandobr/104234",
-   "pelandobr/104235"
+   "pelandobr/104235",
+   "pelandobr/104236",
+   "pelandobr/104237"
   ]
  }
 }
