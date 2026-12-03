@@ -2450,6 +2450,12 @@
     102.0
    ]
   ],
+  "roupas|casual low masculino puma rebound tenis v6": [
+   [
+    "2026-12-03T22:30+00:00",
+    158.0
+   ]
+  ],
   "roupas|corrida mizuno oracle tenis": [
    [
     "2026-12-03T19:50+00:00",
@@ -2795,6 +2801,10 @@
   "cara curvado longo sua": {
    "dado": null,
    "quando": "2026-12-03T14:00:41.720561+00:00"
+  },
+  "casual low masculino puma rebound tenis v6": {
+   "dado": null,
+   "quando": "2026-12-03T22:30:35.859758+00:00"
   },
   "chup4 farmacia": {
    "dado": null,
@@ -3409,6 +3419,9 @@
   "casal colchao d33 espuma gazin|660": {
    "gurudaspromos": "2026-12-03T14:20:26.297920+00:00"
   },
+  "casual low masculino puma rebound tenis v6|160": {
+   "pechinchou": "2026-12-03T22:30:35.263442+00:00"
+  },
   "chup4 farmacia|60": {
    "gurudaspromos": "2026-12-03T14:10:27.394818+00:00"
   },
@@ -3464,31 +3477,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T22:20:36.405232+00:00"
+   "ultimo_ok": "2026-12-03T22:30:34.450409+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T22:20:35.787516+00:00"
+   "ultimo_ok": "2026-12-03T22:30:34.063411+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T22:20:37.030157+00:00"
+   "ultimo_ok": "2026-12-03T22:30:34.864105+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T22:20:37.321863+00:00"
+   "ultimo_ok": "2026-12-03T22:30:35.041024+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T22:20:37.628477+00:00"
+   "ultimo_ok": "2026-12-03T22:30:35.245001+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T22:20:36.725613+00:00"
+   "ultimo_ok": "2026-12-03T22:30:34.654214+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T22:20:36.079813+00:00"
+   "ultimo_ok": "2026-12-03T22:30:34.248843+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3499,7 +3512,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-03T19:20:38-03:00",
+ "ultima_execucao": "2026-12-03T19:30:35-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3824,7 +3837,8 @@
    "achadosdotb/13494",
    "achadosdotb/13495",
    "achadosdotb/13496",
-   "achadosdotb/13497"
+   "achadosdotb/13497",
+   "achadosdotb/13498"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4164,7 +4178,8 @@
    "gurudaspromos/53438",
    "gurudaspromos/53439",
    "gurudaspromos/53440",
-   "gurudaspromos/53441"
+   "gurudaspromos/53441",
+   "gurudaspromos/53442"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -4237,7 +4252,6 @@
    "passageirodeprimeira/29960"
   ],
   "pechinchou": [
-   "pechinchou/243630",
    "pechinchou/243631",
    "pechinchou/243632",
    "pechinchou/243633",
@@ -4536,7 +4550,8 @@
    "pechinchou/243926",
    "pechinchou/243927",
    "pechinchou/243928",
-   "pechinchou/243929"
+   "pechinchou/243929",
+   "pechinchou/243930"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -4798,7 +4813,8 @@
    "pelandobr/104234",
    "pelandobr/104235",
    "pelandobr/104236",
-   "pelandobr/104237"
+   "pelandobr/104237",
+   "pelandobr/104238"
   ]
  }
 }
