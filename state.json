@@ -32,7 +32,7 @@
   "magalu": {
    "BLACKAE7": "2026-12-02T17:05:10.923266+00:00",
    "CUPOMFRAN10": "2026-12-02T20:20:35.949863+00:00",
-   "CUPOMMAGALU99": "2026-12-03T01:00:28.178114+00:00",
+   "CUPOMMAGALU99": "2026-12-03T01:30:27.733988+00:00",
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
    "MAGALU200": "2026-12-02T22:50:23.669842+00:00",
    "MOTOROLA200": "2026-12-02T23:50:19.358255+00:00",
@@ -74,7 +74,7 @@
    "3SQU3NT41212": "2026-12-02T14:17:13.493251+00:00",
    "40N0C4RR1NH0": "2026-12-02T14:17:13.493251+00:00",
    "70D3D3SC0NT0": "2026-12-02T18:50:35.852910+00:00",
-   "RESGATE": "2026-12-02T23:50:19.358255+00:00",
+   "RESGATE": "2026-12-03T01:30:27.733988+00:00",
    "ULT1M0D0D14": "2026-12-02T20:50:21.960145+00:00"
   }
  },
@@ -1885,23 +1885,23 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T01:20:21.103605+00:00"
+   "ultimo_ok": "2026-12-03T01:30:29.136130+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T01:20:20.678381+00:00"
+   "ultimo_ok": "2026-12-03T01:30:28.499259+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T01:20:21.538365+00:00"
+   "ultimo_ok": "2026-12-03T01:30:29.774570+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T01:20:21.329683+00:00"
+   "ultimo_ok": "2026-12-03T01:30:29.464119+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T01:20:20.886348+00:00"
+   "ultimo_ok": "2026-12-03T01:30:28.817596+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -1909,7 +1909,7 @@
    "ultimo_ok": "2026-12-03T01:10:26.190274+00:00"
   }
  },
- "ultima_execucao": "2026-12-02T22:20:21-03:00",
+ "ultima_execucao": "2026-12-02T22:30:29-03:00",
  "ultimo_resumo": "2026-12-02",
  "vistos": {
   "achadosdotb": [
@@ -2039,7 +2039,8 @@
    "achadosdotb/13365",
    "achadosdotb/13366",
    "achadosdotb/13367",
-   "achadosdotb/13368"
+   "achadosdotb/13368",
+   "achadosdotb/13369"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -2232,7 +2233,8 @@
    "gurudaspromos/53308",
    "gurudaspromos/53309",
    "gurudaspromos/53310",
-   "gurudaspromos/53311"
+   "gurudaspromos/53311",
+   "gurudaspromos/53312"
   ],
   "pechinchou": [
    "pechinchou/243388",
@@ -2399,7 +2401,8 @@
    "pechinchou/243716",
    "pechinchou/243717",
    "pechinchou/243718",
-   "pechinchou/243719"
+   "pechinchou/243719",
+   "pechinchou/243720"
   ],
   "pelandobr": [
    "pelandobr/103876",
