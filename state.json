@@ -67,6 +67,7 @@
    "SAMSUNG100": "2026-12-02T14:17:13.493251+00:00",
    "SAMSUNG200": "2026-12-02T14:17:13.493251+00:00",
    "TERMICOS15": "2026-12-03T11:00:39.009623+00:00",
+   "VENTILAR10": "2026-12-03T18:20:34.635112+00:00",
    "WATCHES100": "2026-12-02T14:17:13.493251+00:00"
   },
   "magalu": {
@@ -121,7 +122,7 @@
   },
   "netshoes": {
    "ENERGIA": "2026-12-03T17:20:24.165019+00:00",
-   "PECHINCHOU": "2026-12-03T17:40:24.238643+00:00"
+   "PECHINCHOU": "2026-12-03T18:20:34.635112+00:00"
   },
   "outras": {
    "25IMPERDIVEL": "2026-12-01T16:50:40.812423+00:00",
@@ -2219,6 +2220,12 @@
     "2026-12-03T15:20+00:00",
     94.99
    ]
+  ],
+  "roupas|camisa ct dri fit masculina nike polo solid": [
+   [
+    "2026-12-03T18:20+00:00",
+    102.0
+   ]
   ]
  },
  "radar_normal": {
@@ -2404,6 +2411,10 @@
     "normal": 15.5
    },
    "quando": "2026-12-03T13:50:29.036364+00:00"
+  },
+  "camisa ct dri fit masculina nike polo solid": {
+   "dado": null,
+   "quando": "2026-12-03T18:20:36.985805+00:00"
   },
   "cantinho estudos ou seu trabalho": {
    "dado": null,
@@ -2786,6 +2797,9 @@
   "bluetooth caixa essential go jbl on partybox som|1340": {
    "pechinchou": "2026-12-03T15:00:42.095563+00:00"
   },
+  "bluetooth caixa go lg regional som xboom xg8t|620": {
+   "pechinchou": "2026-12-03T18:20:36.994852+00:00"
+  },
   "bom dia figurinha mandar suficiente|780": {
    "gurudaspromos": "2026-12-03T14:00:40.505948+00:00"
   },
@@ -2803,6 +2817,9 @@
   },
   "cafe fresquinho graos hora moidos|2320": {
    "gurudaspromos": "2026-12-03T12:50:24.538454+00:00"
+  },
+  "camisa ct dri fit masculina nike polo solid|100": {
+   "pelandobr": "2026-12-03T18:20:36.332053+00:00"
   },
   "cantinho estudos ou seu trabalho|160": {
    "gurudaspromos": "2026-12-03T16:40:30.514411+00:00"
@@ -2859,31 +2876,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:10:21.915330+00:00"
+   "ultimo_ok": "2026-12-03T18:20:35.495817+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:10:21.407858+00:00"
+   "ultimo_ok": "2026-12-03T18:20:35.072742+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:10:22.403212+00:00"
+   "ultimo_ok": "2026-12-03T18:20:35.925844+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:10:22.596423+00:00"
+   "ultimo_ok": "2026-12-03T18:20:36.122534+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:10:22.808132+00:00"
+   "ultimo_ok": "2026-12-03T18:20:36.318369+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:10:22.154081+00:00"
+   "ultimo_ok": "2026-12-03T18:20:35.694757+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T18:10:21.642830+00:00"
+   "ultimo_ok": "2026-12-03T18:20:35.274200+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2894,7 +2911,7 @@
  "telegram": {
   "offset": 617969502
  },
- "ultima_execucao": "2026-12-03T15:10:39-03:00",
+ "ultima_execucao": "2026-12-03T15:20:37-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3171,7 +3188,8 @@
    "achadosdotb/13451",
    "achadosdotb/13452",
    "achadosdotb/13453",
-   "achadosdotb/13454"
+   "achadosdotb/13454",
+   "achadosdotb/13455"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3471,7 +3489,8 @@
    "gurudaspromos/53405",
    "gurudaspromos/53406",
    "gurudaspromos/53407",
-   "gurudaspromos/53408"
+   "gurudaspromos/53408",
+   "gurudaspromos/53409"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3828,7 +3847,13 @@
    "pechinchou/243844",
    "pechinchou/243845",
    "pechinchou/243846",
-   "pechinchou/243847"
+   "pechinchou/243847",
+   "pechinchou/243848",
+   "pechinchou/243849",
+   "pechinchou/243850",
+   "pechinchou/243851",
+   "pechinchou/243852",
+   "pechinchou/243853"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -4049,7 +4074,9 @@
    "pelandobr/104193",
    "pelandobr/104194",
    "pelandobr/104195",
-   "pelandobr/104196"
+   "pelandobr/104196",
+   "pelandobr/104197",
+   "pelandobr/104198"
   ]
  }
 }
