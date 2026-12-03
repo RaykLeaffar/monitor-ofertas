@@ -1967,6 +1967,12 @@
     728.0
    ]
   ],
+  "eletronicos|128gb 5g 6gb a27 galaxy ram samsung": [
+   [
+    "2026-12-03T14:50+00:00",
+    1169.0
+   ]
+  ],
   "eletronicos|12gb 256gb 5g galaxy ram s26 samsung violeta": [
    [
     "2026-12-03T14:00+00:00",
@@ -2003,6 +2009,12 @@
     398.44
    ]
   ],
+  "informatica|500gb gen3 netac nv3000 nvme rapido ssd": [
+   [
+    "2026-12-03T14:50+00:00",
+    163.32
+   ]
+  ],
   "informatica|cara curvado longo sua": [
    [
     "2026-12-03T14:00+00:00",
@@ -2020,6 +2032,12 @@
     "2026-12-03T13:50+00:00",
     121.0
    ]
+  ],
+  "roupas|adidas move tenis vl": [
+   [
+    "2026-12-03T14:50+00:00",
+    150.0
+   ]
   ]
  },
  "radar_normal": {
@@ -2030,6 +2048,17 @@
   "128gb 4gb 6000mah a08 galaxy ram samsung verde": {
    "dado": null,
    "quando": "2026-12-03T13:40:31.432171+00:00"
+  },
+  "128gb 5g 6gb a27 galaxy ram samsung": {
+   "dado": {
+    "atual": 1299.0,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-a27-5g-128gb-8-gb",
+    "min40": 1231.99,
+    "nome": "Celular Samsung Galaxy A27 5G 128GB 8 GB",
+    "normal": 1277.39
+   },
+   "quando": "2026-12-03T14:50:29.347641+00:00"
   },
   "12gb 256gb 5g galaxy ram s26 samsung violeta": {
    "dado": null,
@@ -2050,6 +2079,14 @@
   "5 algodao camisetas hering masculina": {
    "dado": null,
    "quando": "2026-12-03T13:50:28.196583+00:00"
+  },
+  "500gb gen3 netac nv3000 nvme rapido ssd": {
+   "dado": null,
+   "quando": "2026-12-03T14:50:28.235066+00:00"
+  },
+  "adidas move tenis vl": {
+   "dado": null,
+   "quando": "2026-12-03T14:50:27.949282+00:00"
   },
   "ate dessa karcher mais pressao sentir sujeira teimosa vai": {
    "dado": null,
@@ -2123,6 +2160,9 @@
   "128gb 4gb 6000mah a08 galaxy ram samsung verde|720": {
    "achadosdotb": "2026-12-03T13:40:30.855936+00:00"
   },
+  "128gb 5g 6gb a27 galaxy ram samsung|1160": {
+   "gurudaspromos": "2026-12-03T14:50:28.237489+00:00"
+  },
   "12gb 256gb 5g galaxy ram s26 samsung violeta|3880": {
    "achadosdotb": "2026-12-03T14:00:39.504984+00:00"
   },
@@ -2174,6 +2214,9 @@
   "5 algodao camisetas hering masculina|120": {
    "pelandobr": "2026-12-03T13:50:27.555348+00:00"
   },
+  "500gb gen3 netac nv3000 nvme rapido ssd|160": {
+   "achadosdotb": "2026-12-03T14:50:27.951798+00:00"
+  },
   "5g 9 a57 barato fica galaxy livre mais|2440": {
    "achadosdotb": "2026-12-03T14:30:30.404681+00:00"
   },
@@ -2191,6 +2234,9 @@
   },
   "acaba cantinho conjunto descanso desses ganhar lindo seu|580": {
    "gurudaspromos": "2026-12-03T13:10:25.957523+00:00"
+  },
+  "adidas move tenis vl|160": {
+   "pelandobr": "2026-12-03T14:50:27.272528+00:00"
   },
   "angel bau box cama casal colchao ensacadas molas|400": {
    "cupons_desconto": "2026-12-03T12:46:32.278087+00:00"
@@ -2256,31 +2302,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:40:23.596495+00:00"
+   "ultimo_ok": "2026-12-03T14:50:26.367550+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:40:23.148579+00:00"
+   "ultimo_ok": "2026-12-03T14:50:25.906310+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:40:24.054476+00:00"
+   "ultimo_ok": "2026-12-03T14:50:26.819444+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:40:24.251710+00:00"
+   "ultimo_ok": "2026-12-03T14:50:27.023748+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:40:24.463275+00:00"
+   "ultimo_ok": "2026-12-03T14:50:27.246491+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:40:23.822847+00:00"
+   "ultimo_ok": "2026-12-03T14:50:26.595944+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T14:40:23.353790+00:00"
+   "ultimo_ok": "2026-12-03T14:50:26.128469+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2288,8 +2334,10 @@
    "ultimo_ok": "2026-12-03T14:40:31.929937+00:00"
   }
  },
- "telegram": {},
- "ultima_execucao": "2026-12-03T11:40:31-03:00",
+ "telegram": {
+  "offset": 617969493
+ },
+ "ultima_execucao": "2026-12-03T11:50:29-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -2529,7 +2577,9 @@
    "achadosdotb/13413",
    "achadosdotb/13414",
    "achadosdotb/13415",
-   "achadosdotb/13416"
+   "achadosdotb/13416",
+   "achadosdotb/13417",
+   "achadosdotb/13418"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -2591,7 +2641,10 @@
    "cupons_desconto/85019",
    "cupons_desconto/85020",
    "cupons_desconto/85021",
-   "cupons_desconto/85022"
+   "cupons_desconto/85022",
+   "cupons_desconto/85023",
+   "cupons_desconto/85024",
+   "cupons_desconto/85025"
   ],
   "gurudaspromos": [
    "gurudaspromos/53069",
@@ -2785,7 +2838,8 @@
    "gurudaspromos/53368",
    "gurudaspromos/53369",
    "gurudaspromos/53370",
-   "gurudaspromos/53371"
+   "gurudaspromos/53371",
+   "gurudaspromos/53372"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3094,7 +3148,8 @@
    "pechinchou/243806",
    "pechinchou/243807",
    "pechinchou/243808",
-   "pechinchou/243809"
+   "pechinchou/243809",
+   "pechinchou/243810"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -3282,7 +3337,9 @@
    "pelandobr/104160",
    "pelandobr/104161",
    "pelandobr/104162",
-   "pelandobr/104163"
+   "pelandobr/104163",
+   "pelandobr/104164",
+   "pelandobr/104165"
   ]
  }
 }
