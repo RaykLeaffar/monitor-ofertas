@@ -49,7 +49,7 @@
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
-   "CASAMELI": "2026-12-03T12:46:29.674747+00:00",
+   "CASAMELI": "2026-12-03T12:50:22.205803+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T11:20:35.759909+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
    "ECONOMIATOTAL": "2026-12-02T21:40:23.971283+00:00",
@@ -1904,41 +1904,53 @@
   "1100w 25l funcao micro odor ondas philco pm27|360": {
    "cupons_desconto": "2026-12-03T12:46:32.276024+00:00"
   },
+  "1tb 2 2280 nvme plus sandisk ssd|860": {
+   "achadosdotb": "2026-12-03T12:50:24.532759+00:00"
+  },
   "300w 4 5 bluetooth boombox caixa extreme pbx01|800": {
    "pechinchou": "2026-12-03T12:46:32.281921+00:00"
   },
+  "6500pa abir aspirador k30 laser lidar robo|1480": {
+   "pelandobr": "2026-12-03T12:50:24.530895+00:00"
+  },
   "angel bau box cama casal colchao ensacadas molas|400": {
    "cupons_desconto": "2026-12-03T12:46:32.278087+00:00"
+  },
+  "apenas cafe favorito seu toque|300": {
+   "gurudaspromos": "2026-12-03T12:50:24.538881+00:00"
+  },
+  "cafe fresquinho graos hora moidos|2320": {
+   "gurudaspromos": "2026-12-03T12:50:24.538454+00:00"
   }
  },
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:46:30.999341+00:00"
+   "ultimo_ok": "2026-12-03T12:50:23.446307+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:46:30.363999+00:00"
+   "ultimo_ok": "2026-12-03T12:50:22.895329+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:46:31.642402+00:00"
+   "ultimo_ok": "2026-12-03T12:50:24.007460+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:46:31.951077+00:00"
+   "ultimo_ok": "2026-12-03T12:50:24.256931+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:46:32.257061+00:00"
+   "ultimo_ok": "2026-12-03T12:50:24.514103+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:46:31.317631+00:00"
+   "ultimo_ok": "2026-12-03T12:50:23.721380+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T12:46:30.661468+00:00"
+   "ultimo_ok": "2026-12-03T12:50:23.156186+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -1947,7 +1959,7 @@
   }
  },
  "telegram": {},
- "ultima_execucao": "2026-12-03T09:46:32-03:00",
+ "ultima_execucao": "2026-12-03T09:50:24-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "europa": {
@@ -2150,7 +2162,8 @@
    "achadosdotb/13395",
    "achadosdotb/13396",
    "achadosdotb/13397",
-   "achadosdotb/13398"
+   "achadosdotb/13398",
+   "achadosdotb/13399"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -2375,7 +2388,10 @@
    "gurudaspromos/53337",
    "gurudaspromos/53338",
    "gurudaspromos/53339",
-   "gurudaspromos/53340"
+   "gurudaspromos/53340",
+   "gurudaspromos/53341",
+   "gurudaspromos/53342",
+   "gurudaspromos/53343"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -2645,7 +2661,8 @@
    "pechinchou/243775",
    "pechinchou/243776",
    "pechinchou/243777",
-   "pechinchou/243778"
+   "pechinchou/243778",
+   "pechinchou/243779"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -2817,7 +2834,8 @@
    "pelandobr/104144",
    "pelandobr/104145",
    "pelandobr/104146",
-   "pelandobr/104147"
+   "pelandobr/104147",
+   "pelandobr/104148"
   ]
  }
 }
