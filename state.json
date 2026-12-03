@@ -110,6 +110,7 @@
    "SAMSUNG100": "2026-12-02T14:17:13.493251+00:00",
    "SAMSUNG200": "2026-12-03T22:20:35.062864+00:00",
    "SAMSUNG5": "2026-12-03T23:10:19.950357+00:00",
+   "SSG250": "2026-12-03T23:20:19.200816+00:00",
    "TAVALENDO20": "2026-12-03T22:00:35.054485+00:00",
    "TERMICOS15": "2026-12-03T11:00:39.009623+00:00",
    "VENTILAR10": "2026-12-03T18:20:34.635112+00:00",
@@ -2212,6 +2213,12 @@
     879.1
    ]
   ],
+  "eletronicos|50w caixa go ip67 lg som xboom xg9s": [
+   [
+    "2026-12-03T23:20+00:00",
+    782.91
+   ]
+  ],
   "eletronicos|5g bateria desempenho duradoura g37 moto": [
    [
     "2026-12-03T19:00+00:00",
@@ -2691,6 +2698,10 @@
    "dado": null,
    "quando": "2026-12-03T20:41:09.166517+00:00"
   },
+  "50w caixa go ip67 lg som xboom xg9s": {
+   "dado": null,
+   "quando": "2026-12-03T23:20:24.516245+00:00"
+  },
   "5g bateria desempenho duradoura g37 moto": {
    "dado": null,
    "quando": "2026-12-03T19:00:41.604838+00:00"
@@ -3154,6 +3165,9 @@
   "256gb aliexpress galaxy ofertao s25 samsung ultra|4400": {
    "achadosdotb": "2026-12-03T19:11:00.684280+00:00"
   },
+  "256gb amazon fold8 galaxy lavanda samsung|9200": {
+   "achadosdotb": "2026-12-03T23:20:23.754507+00:00"
+  },
   "25l agua gamer gb500 legion mochila resistente|200": {
    "achadosdotb": "2026-12-03T21:30:27.836438+00:00"
   },
@@ -3309,6 +3323,9 @@
   },
   "50mp a57 ai camera galaxy samsung|1700": {
    "achadosdotb": "2026-12-03T23:10:37.744953+00:00"
+  },
+  "50w caixa go ip67 lg som xboom xg9s|780": {
+   "achadosdotb": "2026-12-03T23:20:23.755453+00:00"
   },
   "513l electrolux freezer horizontal|3620": {
    "gurudaspromos": "2026-12-03T17:50:42.075893+00:00"
@@ -3533,31 +3550,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:10:20.901125+00:00"
+   "ultimo_ok": "2026-12-03T23:20:20.512750+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:10:20.483434+00:00"
+   "ultimo_ok": "2026-12-03T23:20:19.880220+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:10:21.314893+00:00"
+   "ultimo_ok": "2026-12-03T23:20:22.883948+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:10:21.508792+00:00"
+   "ultimo_ok": "2026-12-03T23:20:23.484388+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:10:21.734805+00:00"
+   "ultimo_ok": "2026-12-03T23:20:23.740698+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:10:21.114358+00:00"
+   "ultimo_ok": "2026-12-03T23:20:22.239652+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:10:20.683707+00:00"
+   "ultimo_ok": "2026-12-03T23:20:20.136612+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3568,7 +3585,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-03T20:10:37-03:00",
+ "ultima_execucao": "2026-12-03T20:20:24-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3900,7 +3917,9 @@
    "achadosdotb/13501",
    "achadosdotb/13502",
    "achadosdotb/13503",
-   "achadosdotb/13504"
+   "achadosdotb/13504",
+   "achadosdotb/13505",
+   "achadosdotb/13506"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4248,7 +4267,8 @@
    "gurudaspromos/53443",
    "gurudaspromos/53444",
    "gurudaspromos/53445",
-   "gurudaspromos/53446"
+   "gurudaspromos/53446",
+   "gurudaspromos/53447"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -4890,7 +4910,9 @@
    "pelandobr/104241",
    "pelandobr/104242",
    "pelandobr/104243",
-   "pelandobr/104244"
+   "pelandobr/104244",
+   "pelandobr/104245",
+   "pelandobr/104246"
   ]
  }
 }
