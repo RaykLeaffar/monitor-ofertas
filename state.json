@@ -32,6 +32,7 @@
   "magalu": {
    "BLACKAE7": "2026-12-02T17:05:10.923266+00:00",
    "CUPOMFRAN10": "2026-12-02T20:20:35.949863+00:00",
+   "CUPOMLU20": "2026-12-03T03:00:29.704015+00:00",
    "CUPOMMAGALU99": "2026-12-03T01:30:27.733988+00:00",
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
    "MAGALU200": "2026-12-02T22:50:23.669842+00:00",
@@ -1886,23 +1887,23 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T02:50:22.496985+00:00"
+   "ultimo_ok": "2026-12-03T03:00:30.846660+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T02:50:22.019179+00:00"
+   "ultimo_ok": "2026-12-03T03:00:30.356875+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T02:50:22.968172+00:00"
+   "ultimo_ok": "2026-12-03T03:00:31.354674+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T02:50:22.736116+00:00"
+   "ultimo_ok": "2026-12-03T03:00:31.097889+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T02:50:22.243593+00:00"
+   "ultimo_ok": "2026-12-03T03:00:30.588004+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -1910,7 +1911,7 @@
    "ultimo_ok": "2026-12-03T02:40:29.247248+00:00"
   }
  },
- "ultima_execucao": "2026-12-02T23:50:22-03:00",
+ "ultima_execucao": "2026-12-03T00:00:31-03:00",
  "ultimo_resumo": "2026-12-02",
  "vistos": {
   "achadosdotb": [
@@ -2050,7 +2051,9 @@
    "achadosdotb/13375",
    "achadosdotb/13376",
    "achadosdotb/13377",
-   "achadosdotb/13378"
+   "achadosdotb/13378",
+   "achadosdotb/13379",
+   "achadosdotb/13380"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
