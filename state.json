@@ -24,7 +24,7 @@
    "U4GUST": "2026-12-02T18:20:20.527003+00:00"
   },
   "amazon": {
-   "15IMPERDIVEL": "2026-12-02T18:50:35.852910+00:00",
+   "15IMPERDIVEL": "2026-12-03T13:20:29.250867+00:00",
    "25IMPERDIVEL": "2026-12-03T12:40:28.064680+00:00",
    "IMPERDIVEL30": "2026-12-02T23:10:21.130571+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
@@ -50,7 +50,7 @@
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
-   "CASAMELI": "2026-12-03T13:10:18.813795+00:00",
+   "CASAMELI": "2026-12-03T13:20:29.250867+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T11:20:35.759909+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
    "ECONOMIATOTAL": "2026-12-02T21:40:23.971283+00:00",
@@ -60,7 +60,7 @@
    "IKMELI": "2026-12-03T13:10:18.813795+00:00",
    "LARCOMESTILO": "2026-12-02T17:05:10.923266+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
-   "MELIMX": "2026-12-03T13:00:35.689349+00:00",
+   "MELIMX": "2026-12-03T13:20:29.250867+00:00",
    "MELISUPERCLUB": "2026-12-03T11:30:25.957011+00:00",
    "MELIVIP35": "2026-12-03T01:10:20.768021+00:00",
    "MODADIVA": "2026-12-02T17:40:20.732558+00:00",
@@ -1923,12 +1923,22 @@
     "2026-12-03T13:10+00:00",
     3161.01
    ]
+  ],
+  "roupas|2 basica camisetas reserva": [
+   [
+    "2026-12-03T13:20+00:00",
+    89.99
+   ]
   ]
  },
  "radar_normal": {
   "10kg capacidade conta dar pra roupa semana suja": {
    "dado": null,
    "quando": "2026-12-03T13:10:25.956902+00:00"
+  },
+  "2 basica camisetas reserva": {
+   "dado": null,
+   "quando": "2026-12-03T13:20:31.598146+00:00"
   },
   "ate dessa karcher mais pressao sentir sujeira teimosa vai": {
    "dado": null,
@@ -1960,11 +1970,17 @@
   "14kg lavar maquina philco|1400": {
    "gurudaspromos": "2026-12-03T13:10:25.635206+00:00"
   },
+  "16 256 apple gb iphone|4680": {
+   "pechinchou": "2026-12-03T13:20:30.922528+00:00"
+  },
   "165hz 1ms 32 g5 gamer monitor odyssey qhd|900": {
    "pelandobr": "2026-12-03T13:10:25.205784+00:00"
   },
   "1tb 2 2280 nvme plus sandisk ssd|860": {
    "achadosdotb": "2026-12-03T12:50:24.532759+00:00"
+  },
+  "2 basica camisetas reserva|80": {
+   "pechinchou": "2026-12-03T13:20:30.923362+00:00"
   },
   "300w 4 5 bluetooth boombox caixa extreme pbx01|800": {
    "pechinchou": "2026-12-03T12:46:32.281921+00:00"
@@ -1987,6 +2003,9 @@
   "ate dessa karcher mais pressao sentir sujeira teimosa|280": {
    "gurudaspromos": "2026-12-03T13:00:39.563549+00:00"
   },
+  "automatica cafeteira coracoes lov tres|300": {
+   "pelandobr": "2026-12-03T13:20:30.920885+00:00"
+  },
   "bonito encarar estudos grande notebook potencia pra rotina|3160": {
    "gurudaspromos": "2026-12-03T13:10:25.211134+00:00"
   },
@@ -2003,31 +2022,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:10:19.758023+00:00"
+   "ultimo_ok": "2026-12-03T13:20:30.087688+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:10:19.332875+00:00"
+   "ultimo_ok": "2026-12-03T13:20:29.682734+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:10:20.198574+00:00"
+   "ultimo_ok": "2026-12-03T13:20:30.520980+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:10:20.396392+00:00"
+   "ultimo_ok": "2026-12-03T13:20:30.702479+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:10:20.603525+00:00"
+   "ultimo_ok": "2026-12-03T13:20:30.904700+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:10:19.974189+00:00"
+   "ultimo_ok": "2026-12-03T13:20:30.316636+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T13:10:19.533076+00:00"
+   "ultimo_ok": "2026-12-03T13:20:29.869094+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2036,7 +2055,7 @@
   }
  },
  "telegram": {},
- "ultima_execucao": "2026-12-03T10:10:25-03:00",
+ "ultima_execucao": "2026-12-03T10:20:31-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "europa": {
@@ -2242,7 +2261,8 @@
    "achadosdotb/13398",
    "achadosdotb/13399",
    "achadosdotb/13400",
-   "achadosdotb/13401"
+   "achadosdotb/13401",
+   "achadosdotb/13403"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -2479,7 +2499,8 @@
    "gurudaspromos/53349",
    "gurudaspromos/53350",
    "gurudaspromos/53351",
-   "gurudaspromos/53352"
+   "gurudaspromos/53352",
+   "gurudaspromos/53353"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -2756,7 +2777,10 @@
    "pechinchou/243781",
    "pechinchou/243782",
    "pechinchou/243783",
-   "pechinchou/243784"
+   "pechinchou/243784",
+   "pechinchou/243785",
+   "pechinchou/243786",
+   "pechinchou/243787"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -2932,7 +2956,9 @@
    "pelandobr/104148",
    "pelandobr/104149",
    "pelandobr/104150",
-   "pelandobr/104151"
+   "pelandobr/104151",
+   "pelandobr/104152",
+   "pelandobr/104153"
   ]
  }
 }
