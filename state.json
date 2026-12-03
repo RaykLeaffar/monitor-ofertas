@@ -76,7 +76,7 @@
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
    "MAGALU200": "2026-12-02T22:50:23.669842+00:00",
    "MERCADO10": "2026-12-03T16:30:31.205693+00:00",
-   "MOTOROLA200": "2026-12-02T23:50:19.358255+00:00",
+   "MOTOROLA200": "2026-12-03T17:30:31.146073+00:00",
    "NOT300": "2026-12-03T15:50:23.131221+00:00",
    "PERF30": "2026-12-02T14:17:13.493251+00:00",
    "RELOGIO200": "2026-12-03T17:20:24.165019+00:00",
@@ -89,7 +89,7 @@
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
    "CASAMELI": "2026-12-03T17:20:24.165019+00:00",
-   "CONECTAMELI": "2026-12-03T13:30:30.341947+00:00",
+   "CONECTAMELI": "2026-12-03T17:30:31.146073+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T16:10:24.545999+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
    "DISPON": "2026-12-03T16:50:26.107883+00:00",
@@ -2073,6 +2073,12 @@
     5171.16
    ]
   ],
+  "eletronicos|256gb 70 completo edge fusion motorola resistente": [
+   [
+    "2026-12-03T17:30+00:00",
+    1697.2
+   ]
+  ],
   "eletronicos|32gb 40mm armazenamento design galaxy watch8": [
    [
     "2026-12-03T17:20+00:00",
@@ -2095,6 +2101,12 @@
    [
     "2026-12-03T13:10+00:00",
     3161.01
+   ]
+  ],
+  "eletronicos|complicacao favorito fio sem seu som": [
+   [
+    "2026-12-03T17:30+00:00",
+    185.4
    ]
   ],
   "games|179 97 elite fisica midia ps5 resistance sniper": [
@@ -2247,6 +2259,17 @@
    "dado": null,
    "quando": "2026-12-03T16:00:39.848377+00:00"
   },
+  "256gb 70 completo edge fusion motorola resistente": {
+   "dado": {
+    "atual": 1998.9,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/celular/celular-motorola-edge-70-fusion-5g-256gb-8-gb",
+    "min40": 1998.9,
+    "nome": "Celular Motorola Edge 70 Fusion 5G 256GB 8 GB",
+    "normal": 2159.1
+   },
+   "quando": "2026-12-03T17:30:34.271211+00:00"
+  },
   "32 40 off pena philco roku smart tv vale": {
    "dado": null,
    "quando": "2026-12-03T16:50:28.832493+00:00"
@@ -2345,6 +2368,10 @@
    "dado": null,
    "quando": "2026-12-03T14:10:27.834601+00:00"
   },
+  "complicacao favorito fio sem seu som": {
+   "dado": null,
+   "quando": "2026-12-03T17:30:35.201776+00:00"
+  },
   "cozinha ganhar panela pra pressao tempo": {
    "dado": null,
    "quando": "2026-12-03T17:00:56.075730+00:00"
@@ -2378,6 +2405,9 @@
   },
   "0 250gb 3500mb m2 netac nvme pcie3 ssd|160": {
    "pelandobr": "2026-12-03T14:20:25.592920+00:00"
+  },
+  "0 260hz 27 3ms 5 asus fast full|760": {
+   "pelandobr": "2026-12-03T17:30:33.118717+00:00"
   },
   "000 12 ar btu condicionado frio hi inverter|1560": {
    "pechinchou": "2026-12-03T14:40:31.958945+00:00"
@@ -2519,6 +2549,9 @@
   },
   "256gb 4gb 50mp g17 moto motorola ram smartphone|800": {
    "pelandobr": "2026-12-03T15:10:34.929068+00:00"
+  },
+  "256gb 70 completo edge fusion motorola resistente|1700": {
+   "achadosdotb": "2026-12-03T17:30:33.120074+00:00"
   },
   "27 27g411b awzm bivolt full gamer hd lg|580": {
    "pelandobr": "2026-12-03T17:00:53.851429+00:00"
@@ -2688,6 +2721,9 @@
   "chup4 farmacia|60": {
    "gurudaspromos": "2026-12-03T14:10:27.394818+00:00"
   },
+  "complicacao favorito fio sem seu som|180": {
+   "gurudaspromos": "2026-12-03T17:30:34.278721+00:00"
+  },
   "controle g7 gamesir one se series xbox|200": {
    "pelandobr": "2026-12-03T14:00:39.500516+00:00"
   },
@@ -2725,31 +2761,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:20:25.478185+00:00"
+   "ultimo_ok": "2026-12-03T17:30:32.184384+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:20:24.866927+00:00"
+   "ultimo_ok": "2026-12-03T17:30:31.698970+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:20:26.114552+00:00"
+   "ultimo_ok": "2026-12-03T17:30:32.652215+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:20:26.396080+00:00"
+   "ultimo_ok": "2026-12-03T17:30:32.877101+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:20:26.666871+00:00"
+   "ultimo_ok": "2026-12-03T17:30:33.091019+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:20:25.780325+00:00"
+   "ultimo_ok": "2026-12-03T17:30:32.419892+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T17:20:25.168131+00:00"
+   "ultimo_ok": "2026-12-03T17:30:31.927133+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -2760,7 +2796,7 @@
  "telegram": {
   "offset": 617969502
  },
- "ultima_execucao": "2026-12-03T14:20:28-03:00",
+ "ultima_execucao": "2026-12-03T14:30:35-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3030,7 +3066,9 @@
    "achadosdotb/13444",
    "achadosdotb/13445",
    "achadosdotb/13446",
-   "achadosdotb/13447"
+   "achadosdotb/13447",
+   "achadosdotb/13448",
+   "achadosdotb/13449"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3322,7 +3360,9 @@
    "gurudaspromos/53398",
    "gurudaspromos/53399",
    "gurudaspromos/53400",
-   "gurudaspromos/53401"
+   "gurudaspromos/53401",
+   "gurudaspromos/53402",
+   "gurudaspromos/53403"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3882,7 +3922,8 @@
    "pelandobr/104186",
    "pelandobr/104187",
    "pelandobr/104188",
-   "pelandobr/104189"
+   "pelandobr/104189",
+   "pelandobr/104190"
   ]
  }
 }
