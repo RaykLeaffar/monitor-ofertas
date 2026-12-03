@@ -46,7 +46,7 @@
    "AFFBF05": "2026-12-03T00:40:22.626945+00:00",
    "AFFBF07": "2026-12-02T18:30:26.484003+00:00",
    "AFFBF08": "2026-12-02T20:30:30.586978+00:00",
-   "BLACK800": "2026-12-03T19:10:34.211212+00:00",
+   "BLACK800": "2026-12-03T19:20:24.216544+00:00",
    "BLACKAE10": "2026-12-02T19:10:24.353057+00:00",
    "BLACKAE12": "2026-12-02T14:17:13.493251+00:00",
    "BLACKAE3": "2026-12-02T22:50:23.669842+00:00",
@@ -2143,6 +2143,12 @@
     3161.01
    ]
   ],
+  "eletronicos|book4 galaxy leve notebook potente samsung": [
+   [
+    "2026-12-03T19:20+00:00",
+    4094.1
+   ]
+  ],
   "eletronicos|complicacao favorito fio sem seu som": [
    [
     "2026-12-03T17:30+00:00",
@@ -2460,6 +2466,17 @@
    "dado": null,
    "quando": "2026-12-03T13:10:25.634935+00:00"
   },
+  "book4 galaxy leve notebook potente samsung": {
+   "dado": {
+    "atual": 3057.84,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/notebook/notebook-samsung-book-np750xgj-kg7br-intel-pentium-u300-15-6-8gb-ssd-256-gb-windows-11",
+    "min40": 1999,
+    "nome": "Notebook Samsung Galaxy Book4 Intel Pentium U300 15,6\" 8GB SSD 256GB Windows 11 NP750XGJ-KG7BR",
+    "normal": 3059.1
+   },
+   "quando": "2026-12-03T19:20:29.928923+00:00"
+  },
   "botafogo camisa ii masculina mizuno": {
    "dado": null,
    "quando": "2026-12-03T15:20:29.459551+00:00"
@@ -2563,6 +2580,9 @@
   },
   "1 512gb 80 camera huawei polegada pro pura|3280": {
    "achadosdotb": "2026-12-03T15:20:29.461390+00:00"
+  },
+  "10 12gb 200 256gb 50 5000mah 50mp 5g|4420": {
+   "pechinchou": "2026-12-03T19:20:29.930581+00:00"
   },
   "10 aluminio antiaderente externo interno jogo max panelas|180": {
    "pechinchou": "2026-12-03T16:30:33.278384+00:00"
@@ -2777,6 +2797,9 @@
   "40mm cores galaxy samsung smartwatch watch8|880": {
    "pelandobr": "2026-12-03T17:50:42.073378+00:00"
   },
+  "40mm galaxy grafite samsung smartwatch watch8|880": {
+   "pelandobr": "2026-12-03T19:20:28.250627+00:00"
+  },
   "43 aiwa android borda full hd smart tv|1220": {
    "pelandobr": "2026-12-03T17:20:26.689153+00:00"
   },
@@ -2915,6 +2938,9 @@
   "bonito encarar estudos grande notebook potencia pra rotina|3160": {
    "gurudaspromos": "2026-12-03T13:10:25.211134+00:00"
   },
+  "book4 galaxy leve notebook potente samsung|4100": {
+   "achadosdotb": "2026-12-03T19:20:28.251495+00:00"
+  },
   "botafogo camisa ii masculina mizuno|100": {
    "pelandobr": "2026-12-03T15:20:28.791565+00:00"
   },
@@ -2966,6 +2992,9 @@
   "essa estofados limpeza merecem sofa tapete|420": {
    "gurudaspromos": "2026-12-03T13:00:38.389493+00:00"
   },
+  "g403 gamer hero logitech mouse rgb|180": {
+   "achadosdotb": "2026-12-03T19:20:29.929829+00:00"
+  },
   "galaxy memoria s26 samsung smartphone|4160": {
    "pelandobr": "2026-12-03T14:30:30.403470+00:00"
   },
@@ -2985,31 +3014,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T19:10:35.565105+00:00"
+   "ultimo_ok": "2026-12-03T19:20:25.930489+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T19:10:34.906928+00:00"
+   "ultimo_ok": "2026-12-03T19:20:25.175129+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T19:10:36.199196+00:00"
+   "ultimo_ok": "2026-12-03T19:20:26.724747+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T19:10:36.497413+00:00"
+   "ultimo_ok": "2026-12-03T19:20:27.842660+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T19:10:36.802831+00:00"
+   "ultimo_ok": "2026-12-03T19:20:28.227942+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T19:10:35.874074+00:00"
+   "ultimo_ok": "2026-12-03T19:20:26.324848+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T19:10:35.222483+00:00"
+   "ultimo_ok": "2026-12-03T19:20:25.535076+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3020,7 +3049,7 @@
  "telegram": {
   "offset": 617969502
  },
- "ultima_execucao": "2026-12-03T16:11:02-03:00",
+ "ultima_execucao": "2026-12-03T16:20:29-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3305,7 +3334,9 @@
    "achadosdotb/13459",
    "achadosdotb/13460",
    "achadosdotb/13461",
-   "achadosdotb/13462"
+   "achadosdotb/13462",
+   "achadosdotb/13463",
+   "achadosdotb/13464"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -3617,7 +3648,8 @@
    "gurudaspromos/53414",
    "gurudaspromos/53415",
    "gurudaspromos/53416",
-   "gurudaspromos/53417"
+   "gurudaspromos/53417",
+   "gurudaspromos/53418"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -3683,9 +3715,6 @@
    "passageirodeprimeira/29955"
   ],
   "pechinchou": [
-   "pechinchou/243401",
-   "pechinchou/243402",
-   "pechinchou/243403",
    "pechinchou/243404",
    "pechinchou/243405",
    "pechinchou/243406",
@@ -3982,7 +4011,10 @@
    "pechinchou/243864",
    "pechinchou/243865",
    "pechinchou/243866",
-   "pechinchou/243867"
+   "pechinchou/243867",
+   "pechinchou/243868",
+   "pechinchou/243869",
+   "pechinchou/243870"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -4213,7 +4245,9 @@
    "pelandobr/104203",
    "pelandobr/104204",
    "pelandobr/104205",
-   "pelandobr/104206"
+   "pelandobr/104206",
+   "pelandobr/104207",
+   "pelandobr/104208"
   ]
  }
 }
