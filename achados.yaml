@@ -1,0 +1,5 @@
+# Achados da varredura diária do Claude (rotina na nuvem, 1 vez por dia).
+# A rotina reescreve este arquivo; o monitor manda no Telegram cada achado novo uma única vez.
+# Campos: id (único), tipo (item | viagem | radar | aviso), titulo, preco, loja, link,
+#         item_id (de produtos.yaml, quando for item da lista), rota (de viagens.yaml), detalhe, fonte, data.
+achados: []

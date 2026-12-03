@@ -452,6 +452,50 @@ def rodar_compras(estado, cfg, notif, sess, forcar: bool):
             print(f"[compras] {c['nome'][:40]}: {type(erro).__name__}")
 
 
+def rodar_achados(estado, cfg, notif, caminho: Path):
+    """Achados da varredura diária do Claude (rotina na nuvem grava achados.yaml; aqui eles vão pro Telegram)."""
+    dados = _yaml(caminho)
+    enviados = estado.setdefault("achados_enviados", {})
+    e = html.escape
+    for a in dados.get("achados") or []:
+        aid = str(a.get("id") or "")
+        if not aid or aid in enviados:
+            continue
+        tipo = a.get("tipo", "radar")
+        item = next((i for i in cfg.get("itens", []) if i["id"] == a.get("item_id")), None)
+        linhas = [f"🔎 <b>Varredura do Claude</b> · {e(str(a.get('titulo', '')))}"]
+        if a.get("preco"):
+            p = f"<b>{preco.brl(float(a['preco']))}</b>"
+            if item:
+                p += f" (alvo {preco.brl(item['alvo'])})"
+            if a.get("loja"):
+                p += f" · {e(str(a['loja']))}"
+            linhas.append(p)
+        if a.get("detalhe"):
+            linhas.append(e(str(a["detalhe"])))
+        if a.get("fonte"):
+            linhas.append(f"Fonte: {e(str(a['fonte']))}")
+        if a.get("link"):
+            linhas.append(f"<a href=\"{e(str(a['link']), quote=True)}\">ver oferta</a>")
+        msg = "
+".join(linhas)
+        if tipo == "aviso":
+            ok = notif.enviar(msg)
+        else:
+            botoes = {"item": "lista", "viagem": "viagem"}.get(tipo, "radar")
+            destino = "radar" if botoes == "radar" else "lista"
+            ok = interacao.alertar(
+                estado, notif, msg, chave=f"achado|{aid}", tipo=botoes, destino=destino, repetir=False,
+                dados={"nome": (item or {}).get("nome") or str(a.get("titulo", ""))[:80],
+                       "preco": float(a.get("preco") or 0), "item_id": a.get("item_id"),
+                       "link": a.get("link"), "termo": None if item else str(a.get("titulo", ""))[:80],
+                       "rota": a.get("rota"), "chave_produto": f"achado|{aid}"})
+        if ok:
+            enviados[aid] = datetime.now(timezone.utc).isoformat()
+    corte = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat()
+    estado["achados_enviados"] = {k: v for k, v in enviados.items() if v >= corte}
+
+
 def _yaml(caminho):
     if caminho and Path(caminho).exists():
         return yaml.safe_load(Path(caminho).read_text(encoding="utf-8")) or {}
@@ -497,6 +541,8 @@ def main(argv=None):
     quase = lambda *x, **k: registrar_quase(estado, *x, **k)  # noqa: E731
     radar.rodar(estado, _yaml(a.radar), cupons_cfg, notif, novos, sess, quase)
     viagens.rodar(estado, _yaml(a.viagens), notif, novos, sess, quase)
+    if not a.fixtures:
+        rodar_achados(estado, cfg, notif, RAIZ / "achados.yaml")
     interacao.repetir_pendentes(estado, notif)
     interacao.encerrar_compras(estado, notif)
     resumo_diario(estado, cfg, notif, a.resumo)

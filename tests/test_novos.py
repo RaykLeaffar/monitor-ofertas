@@ -330,3 +330,19 @@ def test_bot_adicionado_a_grupo_avisa_o_numero():
         "new_chat_member": {"status": "member"}}}]
     interacao.processar_atualizacoes(estado, n, [])
     assert "<code>-1001234</code>" in n.enviadas[0]
+
+
+def test_achados_da_varredura(tmp_path):
+    arq = tmp_path / "achados.yaml"
+    arq.write_text(yaml.safe_dump({"achados": [
+        {"id": "a1", "tipo": "item", "item_id": "ps5-digital", "titulo": "PS5 Digital na KaBuM", "preco": 3399,
+         "loja": "KaBuM", "link": "https://k", "detalhe": "Pix", "fonte": "site da KaBuM"},
+        {"id": "a2", "tipo": "aviso", "titulo": "cupons.yaml atualizado: 3 cupons novos"}]}), encoding="utf-8")
+    estado, n = {}, notif()
+    cfg = {"itens": [{"id": "ps5-digital", "nome": "PS5 Digital", "alvo": 3500}]}
+    principal.rodar_achados(estado, cfg, n, arq)
+    assert n.enviadas[0].startswith("🔎 <b>Varredura do Claude</b> · PS5 Digital na KaBuM")
+    assert "<b>R$ 3.399</b> (alvo R$ 3.500) · KaBuM" in n.enviadas[0] and n.envios[0]["botoes"] == "lista"
+    assert len(n.enviadas) == 2
+    principal.rodar_achados(estado, cfg, n, arq)
+    assert len(n.enviadas) == 2  # não repete
