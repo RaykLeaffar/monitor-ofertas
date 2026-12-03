@@ -413,6 +413,10 @@ def resumo_diario(estado, cfg, notif, forcar: bool):
         for q in quase_radar:
             linhas.append(f"• {q['nota']} · {e(q['nome'][:70])}: {preco.brl(q['final'])} (normal "
                           f"{preco.brl(q['normal'])}) · <a href=\"{e(q['link'], quote=True)}\">oferta</a>")
+    varredura = _yaml(RAIZ / "achados.yaml")
+    if varredura.get("resumo"):
+        linhas.append(f"\n🔎 <b>Varredura do Claude</b> ({e(str(varredura.get('ultima_varredura', '')))}): "
+                      f"{e(str(varredura['resumo']))[:600]}")
     ativas = [c for _, c in interacao.compras_ativas(estado)]
     if ativas:
         linhas.append("🛒 Vigiando compras: " + e(", ".join(c["nome"][:40] for c in ativas)))
