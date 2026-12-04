@@ -275,6 +275,7 @@
    "MERCADO10": "2026-12-03T16:30:31.205693+00:00",
    "MOTOROLA200": "2026-12-03T17:30:31.146073+00:00",
    "NOT300": "2026-12-03T15:50:23.131221+00:00",
+   "PAYDAYELETRO300": "2026-12-04T22:30:29.134759+00:00",
    "PERF30": "2026-12-02T14:17:13.493251+00:00",
    "PROMO10": "2026-12-04T20:20:26.000865+00:00",
    "RELOGIO200": "2026-12-03T17:20:24.165019+00:00",
@@ -2684,6 +2685,12 @@
     6454.0
    ]
   ],
+  "eletronicos|512gb 5g 8 desbloqueado fold galaxy samsung": [
+   [
+    "2026-12-04T22:30+00:00",
+    9449.1
+   ]
+  ],
   "eletronicos|5g aproveitar pra precinho samsung voce": [
    [
     "2026-12-04T11:30+00:00",
@@ -3619,6 +3626,17 @@
    },
    "quando": "2026-12-04T15:41:02.164804+00:00"
   },
+  "512gb 5g 8 desbloqueado fold galaxy samsung": {
+   "dado": {
+    "atual": 10799.1,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-z-fold8-5g-512gb",
+    "min40": 10799.1,
+    "nome": "Celular Samsung Galaxy Z Fold8 5G 512GB",
+    "normal": 12239.1
+   },
+   "quando": "2026-12-04T22:30:32.382778+00:00"
+  },
   "5g aproveitar pra precinho samsung voce": {
    "dado": null,
    "quando": "2026-12-04T11:30:33.862042+00:00"
@@ -4338,6 +4356,9 @@
   "450w caixa philips portabilidade potencia som tax3000m|1040": {
    "achadosdotb": "2026-12-04T21:00:42.460247+00:00"
   },
+  "476 brastemp brm60ak duplex free frost geladeira inox|2980": {
+   "pechinchou": "2026-12-04T22:30:32.383473+00:00"
+  },
   "480l autosense duplex efficient electrolux free frost geladeira|3440": {
    "pechinchou": "2026-12-04T13:50:26.187952+00:00"
   },
@@ -4412,6 +4433,9 @@
   },
   "512 a17 apple fi gb ipad mini pro|6460": {
    "gurudaspromos": "2026-12-04T15:41:00.738985+00:00"
+  },
+  "512gb 5g 8 desbloqueado fold galaxy samsung|9440": {
+   "achadosdotb": "2026-12-04T22:30:31.211702+00:00"
   },
   "512gb 8gb pad poco x1 xiaomi|2240": {
    "achadosdotb": "2026-12-04T12:50:29.917810+00:00"
@@ -4527,9 +4551,6 @@
   "audio elite headset imersivo latencia ps5 pulse zero|760": {
    "achadosdotb": "2026-12-04T16:30:27.152988+00:00"
   },
-  "avancada brilhante galaxy ia s26 samsung tela|3800": {
-   "achadosdotb": "2026-12-03T22:20:38.246076+00:00"
-  },
   "bahia camisa ii masculina puma torcedor|180": {
    "pelandobr": "2026-12-04T20:00:39.198485+00:00"
   },
@@ -4621,31 +4642,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T22:20:23.069975+00:00"
+   "ultimo_ok": "2026-12-04T22:30:30.237918+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T22:20:22.515775+00:00"
+   "ultimo_ok": "2026-12-04T22:30:29.763985+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T22:20:23.614694+00:00"
+   "ultimo_ok": "2026-12-04T22:30:30.728839+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T22:20:23.884246+00:00"
+   "ultimo_ok": "2026-12-04T22:30:30.943574+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T22:20:24.141569+00:00"
+   "ultimo_ok": "2026-12-04T22:30:31.188399+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T22:20:23.346485+00:00"
+   "ultimo_ok": "2026-12-04T22:30:30.484426+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T22:20:22.781880+00:00"
+   "ultimo_ok": "2026-12-04T22:30:29.987214+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4656,7 +4677,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-04T19:20:24-03:00",
+ "ultima_execucao": "2026-12-04T19:30:32-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4791,7 +4812,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13364",
    "achadosdotb/13365",
    "achadosdotb/13366",
    "achadosdotb/13367",
@@ -5090,7 +5110,8 @@
    "achadosdotb/13663",
    "achadosdotb/13664",
    "achadosdotb/13665",
-   "achadosdotb/13666"
+   "achadosdotb/13666",
+   "achadosdotb/13667"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5190,7 +5211,6 @@
    "cupons_desconto/85057"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53285",
    "gurudaspromos/53286",
    "gurudaspromos/53287",
    "gurudaspromos/53288",
@@ -5489,7 +5509,8 @@
    "gurudaspromos/53581",
    "gurudaspromos/53582",
    "gurudaspromos/53583",
-   "gurudaspromos/53584"
+   "gurudaspromos/53584",
+   "gurudaspromos/53585"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5598,7 +5619,6 @@
    "passageirodeprimeira/29979"
   ],
   "pechinchou": [
-   "pechinchou/243834",
    "pechinchou/243835",
    "pechinchou/243836",
    "pechinchou/243837",
@@ -5897,7 +5917,8 @@
    "pechinchou/244130",
    "pechinchou/244131",
    "pechinchou/244132",
-   "pechinchou/244133"
+   "pechinchou/244133",
+   "pechinchou/244134"
   ],
   "pelandobr": [
    "pelandobr/104065",
