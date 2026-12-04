@@ -161,7 +161,7 @@
    "MELISUPERCLUB": "2026-12-03T11:30:25.957011+00:00",
    "MELIVIP35": "2026-12-03T01:10:20.768021+00:00",
    "MERCADO": "2026-12-03T13:30:30.341947+00:00",
-   "MEUDESCONTO": "2026-12-04T00:00:33.075129+00:00",
+   "MEUDESCONTO": "2026-12-04T01:00:55.010219+00:00",
    "MODADIVA": "2026-12-02T17:40:20.732558+00:00",
    "MODODIVA": "2026-12-03T16:10:24.545999+00:00",
    "MUNDOINFANTIL": "2026-12-04T00:40:30.280510+00:00",
@@ -3208,6 +3208,9 @@
   "2 4 baba baby eletronica fio maxi monitor|180": {
    "pechinchou": "2026-12-03T21:20:26.619298+00:00"
   },
+  "2 40mm 4ghz bluetooth drivers fio fuxi gamer|220": {
+   "pelandobr": "2026-12-04T01:00:56.837629+00:00"
+  },
   "2 59 barato encore essential fica jbl livre|1240": {
    "achadosdotb": "2026-12-03T15:10:34.932080+00:00"
   },
@@ -3683,31 +3686,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:50:24.127749+00:00"
+   "ultimo_ok": "2026-12-04T01:00:55.972473+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:50:23.691276+00:00"
+   "ultimo_ok": "2026-12-04T01:00:55.548330+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:50:24.538510+00:00"
+   "ultimo_ok": "2026-12-04T01:00:56.409880+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:50:24.724496+00:00"
+   "ultimo_ok": "2026-12-04T01:00:56.615759+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:50:24.924378+00:00"
+   "ultimo_ok": "2026-12-04T01:00:56.818755+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:50:24.337667+00:00"
+   "ultimo_ok": "2026-12-04T01:00:56.188015+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:50:23.895273+00:00"
+   "ultimo_ok": "2026-12-04T01:00:55.749309+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3718,7 +3721,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-03T21:50:25-03:00",
+ "ultima_execucao": "2026-12-03T22:00:56-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -4069,7 +4072,9 @@
    "achadosdotb/13520",
    "achadosdotb/13521",
    "achadosdotb/13522",
-   "achadosdotb/13523"
+   "achadosdotb/13523",
+   "achadosdotb/13524",
+   "achadosdotb/13525"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4433,7 +4438,8 @@
    "gurudaspromos/53456",
    "gurudaspromos/53457",
    "gurudaspromos/53458",
-   "gurudaspromos/53459"
+   "gurudaspromos/53459",
+   "gurudaspromos/53460"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5081,7 +5087,8 @@
    "pelandobr/104247",
    "pelandobr/104248",
    "pelandobr/104249",
-   "pelandobr/104250"
+   "pelandobr/104250",
+   "pelandobr/104251"
   ]
  }
 }
