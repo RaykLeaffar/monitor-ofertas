@@ -177,7 +177,7 @@
    "CUPOMMANTA": "2026-12-03T20:20:21.150028+00:00",
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
    "LU50": "2026-12-04T13:10:27.485588+00:00",
-   "MAGALU200": "2026-12-04T03:00:35.166858+00:00",
+   "MAGALU200": "2026-12-04T14:20:21.703159+00:00",
    "MAGALU300": "2026-12-04T12:00:34.570991+00:00",
    "MERCADO10": "2026-12-03T16:30:31.205693+00:00",
    "MOTOROLA200": "2026-12-03T17:30:31.146073+00:00",
@@ -224,12 +224,12 @@
    "MEUDESCONTO": "2026-12-04T01:00:55.010219+00:00",
    "MODADIVA": "2026-12-02T17:40:20.732558+00:00",
    "MODODIVA": "2026-12-04T12:10:22.200512+00:00",
-   "MUNDOINFANTIL": "2026-12-04T00:40:30.280510+00:00",
+   "MUNDOINFANTIL": "2026-12-04T14:20:21.703159+00:00",
    "NOVO": "2026-12-03T12:30:27.899129+00:00",
    "OBRAPRO": "2026-12-04T12:00:34.570991+00:00",
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
    "OFFPRAVC30": "2026-12-04T12:30:28.383680+00:00",
-   "PROMOTECHCASA": "2026-12-04T14:10:23.227168+00:00",
+   "PROMOTECHCASA": "2026-12-04T14:20:21.703159+00:00",
    "RELAMPAGO": "2026-12-04T13:20:26.643987+00:00",
    "RENO16OPPO": "2026-12-04T00:00:33.075129+00:00",
    "SOECONOMIA25": "2026-12-03T15:00:40.160871+00:00",
@@ -906,12 +906,6 @@
    "ultimos": [
     {
      "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582070281",
-     "preco": 2834.1,
-     "quando": "2026-12-04T10:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1581455032",
      "preco": 2879.1,
      "quando": "2026-12-04T10:10-03:00"
@@ -1083,6 +1077,12 @@
      "link": "https://www.buscape.com.br/lead?oid=1582972818",
      "preco": 4042.73,
      "quando": "2026-12-04T11:10-03:00"
+    },
+    {
+     "fonte": "@pechinchou",
+     "link": "https://t.me/pechinchou/244036",
+     "preco": 1984.0,
+     "quando": "2026-12-04T11:20-03:00"
     }
    ]
   },
@@ -3636,6 +3636,9 @@
   "144hz 27 699 ips lg monitor ultragear|700": {
    "achadosdotb": "2026-12-04T00:30:38.607890+00:00"
   },
+  "144hz 27 full gamer hd ips lg monitor|620": {
+   "pelandobr": "2026-12-04T14:20:23.819894+00:00"
+  },
   "144hz 4k 85 google qled smart tcl tv|6200": {
    "achadosdotb": "2026-12-04T00:00:35.210518+00:00"
   },
@@ -3671,6 +3674,9 @@
   },
   "18000 ar btus condicionado inverter midea split|2740": {
    "pelandobr": "2026-12-03T23:41:02.707236+00:00"
+  },
+  "180hz 1ms 27 400 asus fast gamer hdr|1160": {
+   "pelandobr": "2026-12-04T14:20:23.819504+00:00"
   },
   "19 aco cirurgico fogao gas inducao inox jogo|260": {
    "pechinchou": "2026-12-03T19:40:49.828097+00:00"
@@ -3741,6 +3747,12 @@
   },
   "2026 26 4k 7 75 75qned70bsa ai bluetooth|4500": {
    "pechinchou": "2026-12-03T20:00:38.802862+00:00"
+  },
+  "2027 4k 55 ai oled s85h samsung vision|5640": {
+   "achadosdotb": "2026-12-04T14:20:23.820908+00:00"
+  },
+  "20591 4 5l 720 effect panela pressao tramontina|160": {
+   "pechinchou": "2026-12-04T14:20:23.826606+00:00"
   },
   "20l facil limpa micro ondas philco pintura pmo23b|400": {
    "pechinchou": "2026-12-03T16:50:29.447528+00:00"
@@ -4257,31 +4269,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:10:24.395451+00:00"
+   "ultimo_ok": "2026-12-04T14:20:22.833732+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:10:23.911848+00:00"
+   "ultimo_ok": "2026-12-04T14:20:22.318048+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:10:24.912293+00:00"
+   "ultimo_ok": "2026-12-04T14:20:23.340047+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:10:25.125639+00:00"
+   "ultimo_ok": "2026-12-04T14:20:23.564674+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:10:25.337373+00:00"
+   "ultimo_ok": "2026-12-04T14:20:23.802324+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:10:24.632294+00:00"
+   "ultimo_ok": "2026-12-04T14:20:23.085224+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:10:24.133481+00:00"
+   "ultimo_ok": "2026-12-04T14:20:22.554306+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4292,7 +4304,7 @@
  "telegram": {
   "offset": 617969516
  },
- "ultima_execucao": "2026-12-04T11:10:42-03:00",
+ "ultima_execucao": "2026-12-04T11:20:23-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -4394,8 +4406,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13284",
-   "achadosdotb/13285",
    "achadosdotb/13287",
    "achadosdotb/13288",
    "achadosdotb/13289",
@@ -4693,7 +4703,9 @@
    "achadosdotb/13585",
    "achadosdotb/13586",
    "achadosdotb/13587",
-   "achadosdotb/13588"
+   "achadosdotb/13588",
+   "achadosdotb/13589",
+   "achadosdotb/13590"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4781,7 +4793,6 @@
    "cupons_desconto/85045"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53197",
    "gurudaspromos/53198",
    "gurudaspromos/53199",
    "gurudaspromos/53200",
@@ -5080,7 +5091,8 @@
    "gurudaspromos/53504",
    "gurudaspromos/53505",
    "gurudaspromos/53506",
-   "gurudaspromos/53507"
+   "gurudaspromos/53507",
+   "gurudaspromos/53508"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5170,9 +5182,6 @@
    "passageirodeprimeira/29968"
   ],
   "pechinchou": [
-   "pechinchou/243736",
-   "pechinchou/243737",
-   "pechinchou/243738",
    "pechinchou/243739",
    "pechinchou/243740",
    "pechinchou/243741",
@@ -5469,11 +5478,12 @@
    "pechinchou/244032",
    "pechinchou/244033",
    "pechinchou/244034",
-   "pechinchou/244035"
+   "pechinchou/244035",
+   "pechinchou/244036",
+   "pechinchou/244037",
+   "pechinchou/244038"
   ],
   "pelandobr": [
-   "pelandobr/103891",
-   "pelandobr/103892",
    "pelandobr/103893",
    "pelandobr/103894",
    "pelandobr/103895",
@@ -5771,7 +5781,9 @@
    "pelandobr/104289",
    "pelandobr/104290",
    "pelandobr/104291",
-   "pelandobr/104292"
+   "pelandobr/104292",
+   "pelandobr/104293",
+   "pelandobr/104294"
   ]
  }
 }
