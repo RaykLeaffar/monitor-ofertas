@@ -93,7 +93,7 @@
    "BLACKAE10": "2026-12-02T19:10:24.353057+00:00",
    "BLACKAE12": "2026-12-03T21:50:25.644591+00:00",
    "BLACKAE3": "2026-12-02T22:50:23.669842+00:00",
-   "BLACKAE4": "2026-12-04T00:30:36.399926+00:00",
+   "BLACKAE4": "2026-12-04T02:20:25.924015+00:00",
    "BLACKAE7": "2026-12-01T16:50:40.812423+00:00",
    "BLACKAE8": "2026-12-01T17:12:26.247432+00:00",
    "CYBERAE3": "2026-12-03T14:00:37.049926+00:00",
@@ -2107,6 +2107,12 @@
     264.0
    ]
   ],
+  "eletrodomesticos|8 blf08bb brastemp lava loucas serv": [
+   [
+    "2026-12-04T02:20+00:00",
+    1395.68
+   ]
+  ],
   "eletrodomesticos|ate dessa karcher mais pressao sentir sujeira teimosa vai": [
    [
     "2026-12-03T13:00+00:00",
@@ -2183,6 +2189,12 @@
    [
     "2026-12-03T13:40+00:00",
     728.0
+   ]
+  ],
+  "eletronicos|128gb 4gb a07 ram samsung smartphone verde": [
+   [
+    "2026-12-04T02:20+00:00",
+    680.0
    ]
   ],
   "eletronicos|128gb 5000mah 5g a27 amoled galaxy samsung super": [
@@ -2285,6 +2297,12 @@
    [
     "2026-12-03T21:40+00:00",
     1660.6
+   ]
+  ],
+  "eletronicos|android gamepad gamer iphone usb": [
+   [
+    "2026-12-04T02:20+00:00",
+    151.88
    ]
   ],
   "eletronicos|baratinho garantir motorola pra seu voce": [
@@ -2631,6 +2649,10 @@
    "dado": null,
    "quando": "2026-12-03T13:40:31.432171+00:00"
   },
+  "128gb 4gb a07 ram samsung smartphone verde": {
+   "dado": null,
+   "quando": "2026-12-04T02:20:31.336321+00:00"
+  },
   "128gb 5000mah 5g a27 amoled galaxy samsung super": {
    "dado": null,
    "quando": "2026-12-03T16:00:40.283436+00:00"
@@ -2842,6 +2864,17 @@
    "dado": null,
    "quando": "2026-12-03T16:50:29.987581+00:00"
   },
+  "8 blf08bb brastemp lava loucas serv": {
+   "dado": {
+    "atual": 1745.9,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-8-servicos-brastemp-blf08bb",
+    "min40": 1322.0910000000001,
+    "nome": "Lava-louças 8 Serviços Brastemp BLF08BB",
+    "normal": 1472.4
+   },
+   "quando": "2026-12-04T02:20:30.706717+00:00"
+  },
   "8 esse galaxy olha watch": {
    "dado": null,
    "quando": "2026-12-03T21:40:42.966849+00:00"
@@ -2876,6 +2909,10 @@
   "ainda ceramico completa cozinha lindas mais panelas revestimento": {
    "dado": null,
    "quando": "2026-12-03T17:03:41.559754+00:00"
+  },
+  "android gamepad gamer iphone usb": {
+   "dado": null,
+   "quando": "2026-12-04T02:20:29.275160+00:00"
   },
   "ate dessa karcher mais pressao sentir sujeira teimosa vai": {
    "dado": null,
@@ -3169,6 +3206,9 @@
   },
   "128gb 4gb 6000mah a08 galaxy ram samsung verde|720": {
    "achadosdotb": "2026-12-03T13:40:30.855936+00:00"
+  },
+  "128gb 4gb a07 ram samsung smartphone verde|680": {
+   "achadosdotb": "2026-12-04T02:20:30.707832+00:00"
   },
   "128gb 5000mah 5g a27 amoled galaxy samsung super|1160": {
    "achadosdotb": "2026-12-03T16:00:39.849442+00:00"
@@ -3563,6 +3603,9 @@
   "8 ar digital fritadeira janela patbrela tela touch|260": {
    "pechinchou": "2026-12-03T16:50:29.448176+00:00"
   },
+  "8 blf08bb brastemp lava loucas serv|1400": {
+   "achadosdotb": "2026-12-04T02:20:29.275694+00:00"
+  },
   "8 esse galaxy olha watch|1660": {
    "gurudaspromos": "2026-12-03T21:40:42.631003+00:00"
   },
@@ -3610,6 +3653,9 @@
   },
   "amoled esportivo fit3 galaxy samsung smartwatch|200": {
    "achadosdotb": "2026-12-03T20:00:38.800227+00:00"
+  },
+  "android gamepad gamer iphone usb|160": {
+   "achadosdotb": "2026-12-04T02:20:28.450441+00:00"
   },
   "angel bau box cama casal colchao ensacadas molas|400": {
    "cupons_desconto": "2026-12-03T12:46:32.278087+00:00"
@@ -3771,31 +3817,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:10:33.794155+00:00"
+   "ultimo_ok": "2026-12-04T02:20:27.259648+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:10:33.163253+00:00"
+   "ultimo_ok": "2026-12-04T02:20:26.671776+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:10:34.427834+00:00"
+   "ultimo_ok": "2026-12-04T02:20:27.865001+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:10:34.729633+00:00"
+   "ultimo_ok": "2026-12-04T02:20:28.141321+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:10:35.036967+00:00"
+   "ultimo_ok": "2026-12-04T02:20:28.423299+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:10:34.117011+00:00"
+   "ultimo_ok": "2026-12-04T02:20:27.566416+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:10:33.461163+00:00"
+   "ultimo_ok": "2026-12-04T02:20:26.949382+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3806,7 +3852,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-03T23:11:00-03:00",
+ "ultima_execucao": "2026-12-03T23:20:31-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -4173,7 +4219,10 @@
    "achadosdotb/13536",
    "achadosdotb/13537",
    "achadosdotb/13538",
-   "achadosdotb/13539"
+   "achadosdotb/13539",
+   "achadosdotb/13540",
+   "achadosdotb/13541",
+   "achadosdotb/13542"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4619,7 +4668,6 @@
    "passageirodeprimeira/29960"
   ],
   "pechinchou": [
-   "pechinchou/243675",
    "pechinchou/243676",
    "pechinchou/243677",
    "pechinchou/243678",
@@ -4918,7 +4966,8 @@
    "pechinchou/243971",
    "pechinchou/243972",
    "pechinchou/243973",
-   "pechinchou/243974"
+   "pechinchou/243974",
+   "pechinchou/243975"
   ],
   "pelandobr": [
    "pelandobr/103876",
