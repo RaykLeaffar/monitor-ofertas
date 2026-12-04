@@ -242,7 +242,7 @@
   "amazon": {
    "15IMPERDIVEL": "2026-12-04T20:50:20.738240+00:00",
    "15OFF": "2026-12-04T11:30:29.468004+00:00",
-   "25IMPERDIVEL": "2026-12-04T21:40:19.670536+00:00",
+   "25IMPERDIVEL": "2026-12-04T23:50:22.514662+00:00",
    "IMPERDIVEL30": "2026-12-04T19:50:25.220358+00:00",
    "PORTO15OFF": "2026-12-04T11:30:29.468004+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
@@ -269,7 +269,7 @@
    "CUPOMMAGALU99": "2026-12-03T01:30:27.733988+00:00",
    "CUPOMMANTA": "2026-12-03T20:20:21.150028+00:00",
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
-   "LU350": "2026-12-04T16:40:19.783080+00:00",
+   "LU350": "2026-12-04T23:50:22.514662+00:00",
    "LU50": "2026-12-04T13:10:27.485588+00:00",
    "MAGALU": "2026-12-04T15:20:30.781381+00:00",
    "MAGALU200": "2026-12-04T14:40:20.912698+00:00",
@@ -2887,6 +2887,12 @@
     1537.99
    ]
   ],
+  "informatica|15 16gb 5 512gb asus core ram ssd vivobook": [
+   [
+    "2026-12-04T23:50+00:00",
+    3484.15
+   ]
+  ],
   "informatica|165hz 32 curvo g5 gamer monitor odyssey qhd samsung": [
    [
     "2026-12-04T21:20+00:00",
@@ -3336,6 +3342,17 @@
   "12gb 256gb 5g galaxy ram s26 samsung violeta": {
    "dado": null,
    "quando": "2026-12-03T14:00:40.501194+00:00"
+  },
+  "15 16gb 5 512gb asus core ram ssd vivobook": {
+   "dado": {
+    "atual": 3771.18,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/notebook/notebook-asus-vivobook-15-m1502ya-nj612-amd-ryzen-7-5825u-15-16gb-ssd-512-gb-linux",
+    "min40": 3654.15,
+    "nome": "Notebook Asus VivoBook 15 AMD Ryzen 7 5825U 15,6\" 16GB SSD 512GB Linux M1502YA-NJ612",
+    "normal": 3834.68
+   },
+   "quando": "2026-12-04T23:50:26.916414+00:00"
   },
   "15 512 5825u 7 8 amd asus gb m1502ya nj611 notebook ram ryzen ssd vivobook": {
    "dado": {
@@ -4052,9 +4069,6 @@
   "0 2 4 4tb 512gb netac nvme pcie|1540": {
    "achadosdotb": "2026-12-04T08:10:53.585572+00:00"
   },
-  "0 350w 4 cinema dolby dts soundbar sua|320": {
-   "achadosdotb": "2026-12-03T23:50:25.622139+00:00"
-  },
   "000 12 6 ate botoes dpi fio g305|160": {
    "cupons_desconto": "2026-12-04T20:40:49.423260+00:00"
   },
@@ -4075,6 +4089,9 @@
   },
   "1 2 240hz 27 dell dp full hd|880": {
    "pelandobr": "2026-12-04T21:20:26.560118+00:00"
+  },
+  "10 12gb 2 200 256gb 50 5000mah 50mp|4440": {
+   "pechinchou": "2026-12-04T23:50:26.917548+00:00"
   },
   "100hz 1ms 27 amd dp frameless freesync full|580": {
    "pechinchou": "2026-12-04T22:40:51.344400+00:00"
@@ -4166,6 +4183,9 @@
   "128gb g06 marinho moto motorola smartphone|660": {
    "pechinchou": "2026-12-04T20:00:39.948272+00:00"
   },
+  "12gb 256gb 5g ai celular ram s26 samsung|4100": {
+   "pelandobr": "2026-12-04T23:50:24.986068+00:00"
+  },
   "12gb 256gb 5g edge fusion motorola ram smartphone|1700": {
    "pelandobr": "2026-12-04T12:20:29.462676+00:00"
   },
@@ -4196,6 +4216,9 @@
   "14kg consul cwn14ab eco lavar maquina modo|1420": {
    "pechinchou": "2026-12-04T00:41:00.459431+00:00"
   },
+  "15 16gb 5 512gb asus core ram ssd|3480": {
+   "achadosdotb": "2026-12-04T23:50:24.991815+00:00"
+  },
   "15 16gb 512gb 6 i5 notebook samsung ssd|3640": {
    "pelandobr": "2026-12-04T15:41:00.726977+00:00"
   },
@@ -4207,6 +4230,9 @@
   },
   "16 512gb amoled armazenamento oppo reno tela|4880": {
    "achadosdotb": "2026-12-04T00:00:35.213065+00:00"
+  },
+  "16 512gb asus i7 keepos ssd vivobook|3360": {
+   "achadosdotb": "2026-12-04T23:50:24.990374+00:00"
   },
   "163 45 530bt amazon barato despenca fica jbl|160": {
    "achadosdotb": "2026-12-04T23:30:29.573475+00:00"
@@ -4222,9 +4248,6 @@
   },
   "1700w 8 air dako fryer funcoes inox touch|220": {
    "pelandobr": "2026-12-04T16:40:42.197551+00:00"
-  },
-  "18000 ar btus condicionado inverter midea split|2740": {
-   "pelandobr": "2026-12-03T23:41:02.707236+00:00"
   },
   "1800w 220v 5l 9 air fryer glass paf95a|280": {
    "pechinchou": "2026-12-04T19:50:27.755622+00:00"
@@ -4703,31 +4726,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:40:20.047350+00:00"
+   "ultimo_ok": "2026-12-04T23:50:23.825392+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:40:19.589226+00:00"
+   "ultimo_ok": "2026-12-04T23:50:23.233648+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:40:20.527284+00:00"
+   "ultimo_ok": "2026-12-04T23:50:24.423240+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:40:20.734382+00:00"
+   "ultimo_ok": "2026-12-04T23:50:24.684520+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:40:20.954419+00:00"
+   "ultimo_ok": "2026-12-04T23:50:24.959514+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:40:20.299453+00:00"
+   "ultimo_ok": "2026-12-04T23:50:24.129113+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:40:19.806906+00:00"
+   "ultimo_ok": "2026-12-04T23:50:23.509574+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4738,7 +4761,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-04T20:40:39-03:00",
+ "ultima_execucao": "2026-12-04T20:50:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -4873,8 +4896,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13375",
-   "achadosdotb/13376",
    "achadosdotb/13377",
    "achadosdotb/13378",
    "achadosdotb/13379",
@@ -5172,7 +5193,9 @@
    "achadosdotb/13674",
    "achadosdotb/13675",
    "achadosdotb/13676",
-   "achadosdotb/13677"
+   "achadosdotb/13677",
+   "achadosdotb/13678",
+   "achadosdotb/13679"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5275,7 +5298,6 @@
    "cupons_desconto/85060"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53294",
    "gurudaspromos/53295",
    "gurudaspromos/53296",
    "gurudaspromos/53297",
@@ -5574,7 +5596,8 @@
    "gurudaspromos/53590",
    "gurudaspromos/53591",
    "gurudaspromos/53592",
-   "gurudaspromos/53593"
+   "gurudaspromos/53593",
+   "gurudaspromos/53594"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5684,7 +5707,6 @@
    "passageirodeprimeira/29979"
   ],
   "pechinchou": [
-   "pechinchou/243850",
    "pechinchou/243851",
    "pechinchou/243852",
    "pechinchou/243853",
@@ -5983,11 +6005,10 @@
    "pechinchou/244146",
    "pechinchou/244147",
    "pechinchou/244148",
-   "pechinchou/244149"
+   "pechinchou/244149",
+   "pechinchou/244150"
   ],
   "pelandobr": [
-   "pelandobr/104069",
-   "pelandobr/104070",
    "pelandobr/104071",
    "pelandobr/104072",
    "pelandobr/104073",
@@ -6285,7 +6306,9 @@
    "pelandobr/104365",
    "pelandobr/104366",
    "pelandobr/104367",
-   "pelandobr/104368"
+   "pelandobr/104368",
+   "pelandobr/104369",
+   "pelandobr/104370"
   ]
  }
 }
