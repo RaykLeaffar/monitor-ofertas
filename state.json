@@ -143,7 +143,7 @@
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
    "CASAMELI": "2026-12-03T17:20:24.165019+00:00",
-   "CONECTAMELI": "2026-12-04T00:50:23.146106+00:00",
+   "CONECTAMELI": "2026-12-04T02:30:24.298829+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T22:10:38.245377+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
    "DESCONTOMELIDEZ": "2026-12-03T21:40:20.201650+00:00",
@@ -2269,6 +2269,12 @@
     879.1
    ]
   ],
+  "eletronicos|3gb 64gb 7 infantil minions ram tablet": [
+   [
+    "2026-12-04T02:30+00:00",
+    425.0
+   ]
+  ],
   "eletronicos|41 controle livre mercado off shock xbox": [
    [
     "2026-12-04T00:50+00:00",
@@ -2776,6 +2782,17 @@
   "32gb 40mm armazenamento design galaxy watch8": {
    "dado": null,
    "quando": "2026-12-03T17:20:28.340536+00:00"
+  },
+  "3gb 64gb 7 infantil minions ram tablet": {
+   "dado": {
+    "atual": 501.27,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/tablet-ipad/tablet-infantil-multilaser-nb414-7-64gb-4gb-ram-android-13-go-editi",
+    "min40": 312.48900000000003,
+    "nome": "Tablet Infantil Multilaser Nb414 7 64Gb  - 4Gb Ram Android 13 Go Editi",
+    "normal": 501.27
+   },
+   "quando": "2026-12-04T02:30:28.083607+00:00"
   },
   "4 4k 50 50u7066 60 78g aoc dled fi hdmi hdr10 hz roku smart tv uhd usb wi": {
    "dado": {
@@ -3441,6 +3458,9 @@
   "3d 5 9k elegoo impressora mars ultra|1760": {
    "pelandobr": "2026-12-03T18:10:39.042340+00:00"
   },
+  "3gb 64gb 7 infantil minions ram tablet|420": {
+   "achadosdotb": "2026-12-04T02:30:26.321955+00:00"
+  },
   "4 4k 50 50u7066 60 78g aoc dled|1500": {
    "pechinchou": "2026-12-03T15:20:30.913011+00:00"
   },
@@ -3723,6 +3743,9 @@
   "brown fio husky mecanico nomadic rgb sem teclado|260": {
    "achadosdotb": "2026-12-03T21:00:35.819508+00:00"
   },
+  "brutal demons desafio fisica midia ps5 remasterizado souls|160": {
+   "achadosdotb": "2026-12-04T02:30:28.085891+00:00"
+  },
   "bucal cool enxaguante listerine mint|40": {
    "gurudaspromos": "2026-12-03T13:50:28.211472+00:00"
   },
@@ -3817,31 +3840,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:20:27.259648+00:00"
+   "ultimo_ok": "2026-12-04T02:30:25.404892+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:20:26.671776+00:00"
+   "ultimo_ok": "2026-12-04T02:30:24.922550+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:20:27.865001+00:00"
+   "ultimo_ok": "2026-12-04T02:30:25.871779+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:20:28.141321+00:00"
+   "ultimo_ok": "2026-12-04T02:30:26.085918+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:20:28.423299+00:00"
+   "ultimo_ok": "2026-12-04T02:30:26.308758+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:20:27.566416+00:00"
+   "ultimo_ok": "2026-12-04T02:30:25.635337+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:20:26.949382+00:00"
+   "ultimo_ok": "2026-12-04T02:30:25.142163+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3852,7 +3875,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-03T23:20:31-03:00",
+ "ultima_execucao": "2026-12-03T23:30:28-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3924,7 +3947,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13129",
    "achadosdotb/13130",
    "achadosdotb/13131",
    "achadosdotb/13132",
@@ -4222,7 +4244,9 @@
    "achadosdotb/13539",
    "achadosdotb/13540",
    "achadosdotb/13541",
-   "achadosdotb/13542"
+   "achadosdotb/13542",
+   "achadosdotb/13543",
+   "achadosdotb/13544"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
