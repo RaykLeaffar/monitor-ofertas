@@ -246,7 +246,7 @@
    "IMPERDIVEL30": "2026-12-04T19:50:25.220358+00:00",
    "PORTO15OFF": "2026-12-04T11:30:29.468004+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
-   "SAMSUNG100": "2026-12-02T14:17:13.493251+00:00",
+   "SAMSUNG100": "2026-12-04T21:00:40.806341+00:00",
    "SAMSUNG200": "2026-12-03T22:20:35.062864+00:00",
    "SAMSUNG5": "2026-12-03T23:10:19.950357+00:00",
    "SAMSUNGSMART": "2026-12-04T11:40:20.941622+00:00",
@@ -2664,6 +2664,12 @@
     316.01
    ]
   ],
+  "eletronicos|4g 693 a17 boa camera eficiente galaxy samsung tela": [
+   [
+    "2026-12-04T21:00+00:00",
+    693.0
+   ]
+  ],
   "eletronicos|50w caixa go ip67 lg som xboom xg9s": [
    [
     "2026-12-03T23:20+00:00",
@@ -3518,6 +3524,10 @@
    "dado": null,
    "quando": "2026-12-03T19:50:41.883076+00:00"
   },
+  "4g 693 a17 boa camera eficiente galaxy samsung tela": {
+   "dado": null,
+   "quando": "2026-12-04T21:00:43.074586+00:00"
+  },
   "4k 60 black friday philco roku smart tv": {
    "dado": null,
    "quando": "2026-12-03T17:10:46.376826+00:00"
@@ -4270,15 +4280,6 @@
   "410b aplicativo biometria bluetooth digital fechadura sobrepor yale|260": {
    "pechinchou": "2026-12-04T19:30:33.964774+00:00"
   },
-  "43 43a4nv fhd hisense imersivo qualidade smart som|1400": {
-   "achadosdotb": "2026-12-03T20:50:26.408084+00:00"
-  },
-  "43 43a4nv fhd hisense polegadas regional smart tv|1400": {
-   "pechinchou": "2026-12-03T20:50:26.409262+00:00"
-  },
-  "43 43a4nvv bivolt bluetooth dled fi full hd|1140": {
-   "pechinchou": "2026-12-03T21:00:37.196012+00:00"
-  },
   "43 aiwa android full hd smart tv|1260": {
    "pelandobr": "2026-12-04T13:30:45.542818+00:00"
   },
@@ -4294,8 +4295,14 @@
   "437l by geladeira inox inverter philco prf535i side|3000": {
    "pechinchou": "2026-12-04T03:40:41.659358+00:00"
   },
+  "450w caixa philips portabilidade potencia som tax3000m|1040": {
+   "achadosdotb": "2026-12-04T21:00:42.460247+00:00"
+  },
   "480l autosense duplex efficient electrolux free frost geladeira|3440": {
    "pechinchou": "2026-12-04T13:50:26.187952+00:00"
+  },
+  "4g 693 a17 boa camera eficiente galaxy samsung|700": {
+   "achadosdotb": "2026-12-04T21:00:42.461230+00:00"
   },
   "4gb 50mp 5200 6 64gb 8gb 9 ai|560": {
    "pechinchou": "2026-12-03T22:50:24.507670+00:00"
@@ -4314,9 +4321,6 @@
   },
   "4k 65 qled smart tcl tv uhd|3440": {
    "gurudaspromos": "2026-12-04T20:50:22.792772+00:00"
-  },
-  "4k 65 samsung smart super tv|3580": {
-   "achadosdotb": "2026-12-03T20:50:26.406947+00:00"
   },
   "4k 75 75qned70bsa led lg mini qned qned70|4460": {
    "achadosdotb": "2026-12-04T16:40:42.200868+00:00"
@@ -4396,9 +4400,6 @@
   "7 compacto duinb hd hdmi lcd monitor tela|160": {
    "achadosdotb": "2026-12-04T13:40:48.823279+00:00"
   },
-  "75 brown mecanico redragon rgb teclado vili|220": {
-   "achadosdotb": "2026-12-03T21:00:36.745049+00:00"
-  },
   "76h 780nc bateria jbl potente som tune|380": {
    "achadosdotb": "2026-12-04T19:10:51.904714+00:00"
   },
@@ -4428,9 +4429,6 @@
   },
   "a57 aproveita cupom desconto galaxy garante seu|1700": {
    "gurudaspromos": "2026-12-04T12:10:39.957006+00:00"
-  },
-  "abir aspirador lidar mapeamento robo succao uv x9|880": {
-   "pelandobr": "2026-12-03T21:00:35.818399+00:00"
   },
   "acb08 adega electrolux opcoes todas vinho|580": {
    "pelandobr": "2026-12-04T14:00:42.323223+00:00"
@@ -4494,9 +4492,6 @@
   },
   "bom estudar pra precinho samsung tablet|1120": {
    "gurudaspromos": "2026-12-04T01:11:03.146935+00:00"
-  },
-  "brown fio husky mecanico nomadic rgb sem teclado|260": {
-   "achadosdotb": "2026-12-03T21:00:35.819508+00:00"
   },
   "brutal demons desafio fisica midia ps5 remasterizado souls|160": {
    "achadosdotb": "2026-12-04T02:30:28.085891+00:00"
@@ -4571,31 +4566,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:50:21.832336+00:00"
+   "ultimo_ok": "2026-12-04T21:00:41.656584+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:50:21.359502+00:00"
+   "ultimo_ok": "2026-12-04T21:00:41.262873+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:50:22.329832+00:00"
+   "ultimo_ok": "2026-12-04T21:00:42.068674+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:50:22.545144+00:00"
+   "ultimo_ok": "2026-12-04T21:00:42.252840+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:50:22.771666+00:00"
+   "ultimo_ok": "2026-12-04T21:00:42.443023+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:50:22.072634+00:00"
+   "ultimo_ok": "2026-12-04T21:00:41.871522+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:50:21.590639+00:00"
+   "ultimo_ok": "2026-12-04T21:00:41.453512+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4606,7 +4601,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-04T17:50:25-03:00",
+ "ultima_execucao": "2026-12-04T18:00:43-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4741,9 +4736,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13353",
-   "achadosdotb/13354",
-   "achadosdotb/13355",
    "achadosdotb/13356",
    "achadosdotb/13357",
    "achadosdotb/13358",
@@ -5040,7 +5032,10 @@
    "achadosdotb/13652",
    "achadosdotb/13653",
    "achadosdotb/13654",
-   "achadosdotb/13655"
+   "achadosdotb/13655",
+   "achadosdotb/13656",
+   "achadosdotb/13657",
+   "achadosdotb/13658"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5140,7 +5135,6 @@
    "cupons_desconto/85057"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53271",
    "gurudaspromos/53272",
    "gurudaspromos/53273",
    "gurudaspromos/53274",
@@ -5439,7 +5433,8 @@
    "gurudaspromos/53567",
    "gurudaspromos/53568",
    "gurudaspromos/53569",
-   "gurudaspromos/53570"
+   "gurudaspromos/53570",
+   "gurudaspromos/53571"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5849,7 +5844,6 @@
    "pechinchou/244105"
   ],
   "pelandobr": [
-   "pelandobr/104053",
    "pelandobr/104054",
    "pelandobr/104055",
    "pelandobr/104056",
@@ -6148,7 +6142,8 @@
    "pelandobr/104349",
    "pelandobr/104350",
    "pelandobr/104351",
-   "pelandobr/104352"
+   "pelandobr/104352",
+   "pelandobr/104353"
   ]
  }
 }
