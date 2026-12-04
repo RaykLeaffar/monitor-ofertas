@@ -194,7 +194,7 @@
    "15IMPERDIVEL": "2026-12-04T12:20:27.107545+00:00",
    "15OFF": "2026-12-04T11:30:29.468004+00:00",
    "25IMPERDIVEL": "2026-12-03T21:40:20.201650+00:00",
-   "IMPERDIVEL30": "2026-12-04T12:00:34.570991+00:00",
+   "IMPERDIVEL30": "2026-12-04T16:20:22.399538+00:00",
    "PORTO15OFF": "2026-12-04T11:30:29.468004+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
    "SAMSUNG100": "2026-12-02T14:17:13.493251+00:00",
@@ -274,7 +274,7 @@
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
    "OFFPRAVC30": "2026-12-04T12:30:28.383680+00:00",
    "PAGUEMENOSJA": "2026-12-04T16:10:35.275330+00:00",
-   "PROMOTECHCASA": "2026-12-04T15:00:34.040568+00:00",
+   "PROMOTECHCASA": "2026-12-04T16:20:22.399538+00:00",
    "RELAMPAGO": "2026-12-04T13:20:26.643987+00:00",
    "RENO16OPPO": "2026-12-04T00:00:33.075129+00:00",
    "SOECONOMIA25": "2026-12-03T15:00:40.160871+00:00",
@@ -2170,6 +2170,12 @@
     210.32
    ]
   ],
+  "casa|astra cadeira conforto ergonomica versatilidade": [
+   [
+    "2026-12-04T16:20+00:00",
+    604.0
+   ]
+  ],
   "casa|cantinho estudos ou seu trabalho": [
    [
     "2026-12-03T16:40+00:00",
@@ -2306,6 +2312,12 @@
    [
     "2026-12-03T14:10+00:00",
     255.0
+   ]
+  ],
+  "eletrodomesticos|calor chega passar": [
+   [
+    "2026-12-04T16:20+00:00",
+    2210.68
    ]
   ],
   "eletrodomesticos|calor combina nao voce": [
@@ -3432,6 +3444,10 @@
    "dado": null,
    "quando": "2026-12-04T02:20:29.275160+00:00"
   },
+  "astra cadeira conforto ergonomica versatilidade": {
+   "dado": null,
+   "quando": "2026-12-04T16:20:25.372894+00:00"
+  },
   "ate dessa karcher mais pressao sentir sujeira teimosa vai": {
    "dado": null,
    "quando": "2026-12-03T13:00:40.202867+00:00"
@@ -3504,6 +3520,10 @@
   "buds3 cancelamento fe galaxy imersivo ruido som": {
    "dado": null,
    "quando": "2026-12-03T21:40:42.622771+00:00"
+  },
+  "calor chega passar": {
+   "dado": null,
+   "quando": "2026-12-04T16:20:25.878828+00:00"
   },
   "calor combina nao voce": {
    "dado": null,
@@ -3779,6 +3799,9 @@
   },
   "144 4k 85 85p8l bluetooth google hdr10 hz|6200": {
    "pechinchou": "2026-12-03T23:30:31.924106+00:00"
+  },
+  "144hz 1ms 24 24u411b awzm ips lg monitor|500": {
+   "pelandobr": "2026-12-04T16:20:24.590781+00:00"
   },
   "144hz 27 699 ips lg monitor ultragear|700": {
    "achadosdotb": "2026-12-04T00:30:38.607890+00:00"
@@ -4268,6 +4291,9 @@
   "angel bau box cama casal colchao ensacadas molas|400": {
    "cupons_desconto": "2026-12-04T12:50:29.138962+00:00"
   },
+  "astra cadeira conforto ergonomica versatilidade|600": {
+   "achadosdotb": "2026-12-04T16:20:24.597608+00:00"
+  },
   "audio clips conforto jbl livre soundgear|600": {
    "achadosdotb": "2026-12-03T20:11:07.417235+00:00"
   },
@@ -4292,6 +4318,9 @@
   "bem boa feito ferramenta gosta pra quem servico|200": {
    "gurudaspromos": "2026-12-03T18:40:48.356637+00:00"
   },
+  "black controle fio midnight ps5 sem|380": {
+   "achadosdotb": "2026-12-04T16:20:25.374000+00:00"
+  },
   "bluetooth caixa go lg regional som xboom xg8t|620": {
    "pechinchou": "2026-12-03T18:20:36.994852+00:00"
   },
@@ -4309,6 +4338,9 @@
   },
   "buds3 cancelamento fe galaxy imersivo ruido som|540": {
    "achadosdotb": "2026-12-03T21:40:42.155936+00:00"
+  },
+  "calor chega passar|2220": {
+   "gurudaspromos": "2026-12-04T16:20:25.379238+00:00"
   },
   "calor combina nao voce|1760": {
    "gurudaspromos": "2026-12-03T20:20:24.019790+00:00"
@@ -4380,31 +4412,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:10:36.646264+00:00"
+   "ultimo_ok": "2026-12-04T16:20:23.521109+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:10:35.978894+00:00"
+   "ultimo_ok": "2026-12-04T16:20:23.029493+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:10:37.261643+00:00"
+   "ultimo_ok": "2026-12-04T16:20:24.123416+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:10:37.558880+00:00"
+   "ultimo_ok": "2026-12-04T16:20:24.326876+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:10:37.858789+00:00"
+   "ultimo_ok": "2026-12-04T16:20:24.566544+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:10:36.955939+00:00"
+   "ultimo_ok": "2026-12-04T16:20:23.771253+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:10:36.274643+00:00"
+   "ultimo_ok": "2026-12-04T16:20:23.262966+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4415,7 +4447,7 @@
  "telegram": {
   "offset": 617969528
  },
- "ultima_execucao": "2026-12-04T13:11:02-03:00",
+ "ultima_execucao": "2026-12-04T13:20:25-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4546,9 +4578,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13310",
-   "achadosdotb/13311",
-   "achadosdotb/13312",
    "achadosdotb/13313",
    "achadosdotb/13314",
    "achadosdotb/13315",
@@ -4845,7 +4874,10 @@
    "achadosdotb/13608",
    "achadosdotb/13609",
    "achadosdotb/13610",
-   "achadosdotb/13611"
+   "achadosdotb/13611",
+   "achadosdotb/13612",
+   "achadosdotb/13613",
+   "achadosdotb/13614"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4936,10 +4968,6 @@
    "cupons_desconto/85048"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53223",
-   "gurudaspromos/53224",
-   "gurudaspromos/53225",
-   "gurudaspromos/53226",
    "gurudaspromos/53227",
    "gurudaspromos/53228",
    "gurudaspromos/53229",
@@ -5235,7 +5263,11 @@
    "gurudaspromos/53519",
    "gurudaspromos/53520",
    "gurudaspromos/53521",
-   "gurudaspromos/53522"
+   "gurudaspromos/53522",
+   "gurudaspromos/53523",
+   "gurudaspromos/53524",
+   "gurudaspromos/53525",
+   "gurudaspromos/53526"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5330,8 +5362,6 @@
    "passageirodeprimeira/29972"
   ],
   "pechinchou": [
-   "pechinchou/243754",
-   "pechinchou/243755",
    "pechinchou/243756",
    "pechinchou/243757",
    "pechinchou/243758",
@@ -5629,11 +5659,11 @@
    "pechinchou/244050",
    "pechinchou/244051",
    "pechinchou/244052",
-   "pechinchou/244053"
+   "pechinchou/244053",
+   "pechinchou/244054",
+   "pechinchou/244055"
   ],
   "pelandobr": [
-   "pelandobr/104007",
-   "pelandobr/104008",
    "pelandobr/104009",
    "pelandobr/104010",
    "pelandobr/104011",
@@ -5931,7 +5961,9 @@
    "pelandobr/104309",
    "pelandobr/104310",
    "pelandobr/104311",
-   "pelandobr/104312"
+   "pelandobr/104312",
+   "pelandobr/104313",
+   "pelandobr/104314"
   ]
  }
 }
