@@ -181,7 +181,7 @@
   "netshoes": {
    "ACHADO": "2026-12-03T22:50:22.547132+00:00",
    "ENERGIA": "2026-12-04T01:20:21.172861+00:00",
-   "PECHINCHOU": "2026-12-04T00:40:30.280510+00:00",
+   "PECHINCHOU": "2026-12-04T11:20:23.468006+00:00",
    "REDUZA": "2026-12-03T20:20:21.150028+00:00"
   },
   "outras": {
@@ -2112,6 +2112,12 @@
     1135.25
    ]
   ],
+  "eletrodomesticos|43 full hd samsung smart tv": [
+   [
+    "2026-12-04T11:20+00:00",
+    1569.9
+   ]
+  ],
   "eletrodomesticos|4k 60 black friday philco roku smart tv": [
    [
     "2026-12-03T17:10+00:00",
@@ -2891,6 +2897,10 @@
    "dado": null,
    "quando": "2026-12-03T13:40:31.759938+00:00"
   },
+  "43 full hd samsung smart tv": {
+   "dado": null,
+   "quando": "2026-12-04T11:20:27.419819+00:00"
+  },
   "483 ark gabinete mesh the": {
    "dado": null,
    "quando": "2026-12-03T19:50:41.883076+00:00"
@@ -3584,6 +3594,9 @@
   "40 black friday full hd hisense smart tv|1320": {
    "achadosdotb": "2026-12-03T18:10:39.043332+00:00"
   },
+  "401 401bmfffs airflow black flex free frost geladeira|2620": {
+   "pechinchou": "2026-12-04T11:20:27.420397+00:00"
+  },
   "40mm cores galaxy samsung smartwatch watch8|880": {
    "pelandobr": "2026-12-03T17:50:42.073378+00:00"
   },
@@ -3610,6 +3623,9 @@
   },
   "43 bluetooth dled fi full hd hisense smart|1140": {
    "gurudaspromos": "2026-12-03T13:40:31.434842+00:00"
+  },
+  "43 full hd samsung smart tv|1560": {
+   "achadosdotb": "2026-12-04T11:20:26.288780+00:00"
   },
   "437l by geladeira inox inverter philco prf535i side|3000": {
    "pechinchou": "2026-12-04T03:40:41.659358+00:00"
@@ -3957,31 +3973,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:10:25.063157+00:00"
+   "ultimo_ok": "2026-12-04T11:20:24.948499+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:10:24.354145+00:00"
+   "ultimo_ok": "2026-12-04T11:20:24.279629+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:10:25.774548+00:00"
+   "ultimo_ok": "2026-12-04T11:20:25.627116+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:10:26.099770+00:00"
+   "ultimo_ok": "2026-12-04T11:20:25.928704+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:10:26.419883+00:00"
+   "ultimo_ok": "2026-12-04T11:20:26.253592+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:10:25.423593+00:00"
+   "ultimo_ok": "2026-12-04T11:20:25.286953+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:10:24.675019+00:00"
+   "ultimo_ok": "2026-12-04T11:20:24.593988+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3992,7 +4008,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-04T08:10:50-03:00",
+ "ultima_execucao": "2026-12-04T08:20:27-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -4068,7 +4084,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13144",
    "achadosdotb/13145",
    "achadosdotb/13146",
    "achadosdotb/13147",
@@ -4367,7 +4382,8 @@
    "achadosdotb/13555",
    "achadosdotb/13556",
    "achadosdotb/13557",
-   "achadosdotb/13558"
+   "achadosdotb/13558",
+   "achadosdotb/13559"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4739,7 +4755,8 @@
    "gurudaspromos/53464",
    "gurudaspromos/53465",
    "gurudaspromos/53466",
-   "gurudaspromos/53467"
+   "gurudaspromos/53467",
+   "gurudaspromos/53468"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -4815,9 +4832,6 @@
    "passageirodeprimeira/29961"
   ],
   "pechinchou": [
-   "pechinchou/243688",
-   "pechinchou/243689",
-   "pechinchou/243690",
    "pechinchou/243691",
    "pechinchou/243692",
    "pechinchou/243693",
@@ -5114,7 +5128,10 @@
    "pechinchou/243984",
    "pechinchou/243985",
    "pechinchou/243986",
-   "pechinchou/243987"
+   "pechinchou/243987",
+   "pechinchou/243988",
+   "pechinchou/243989",
+   "pechinchou/243990"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -5404,7 +5421,9 @@
    "pelandobr/104262",
    "pelandobr/104263",
    "pelandobr/104264",
-   "pelandobr/104265"
+   "pelandobr/104265",
+   "pelandobr/104266",
+   "pelandobr/104267"
   ]
  }
 }
