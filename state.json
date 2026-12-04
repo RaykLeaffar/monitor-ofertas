@@ -8,7 +8,8 @@
   "product13187334|lava-loucas-10|1997": "2026-12-01T17:21:49.088551+00:00",
   "product13416167|lava-loucas-10|2199": "2026-12-01T17:21:49.648161+00:00",
   "product5666026|lava-loucas-10|1999": "2026-12-03T14:40:28.245949+00:00",
-  "viagem|passageirodeprimeira/29959|europa": "2026-12-03T20:50:27.935067+00:00"
+  "viagem|passageirodeprimeira/29959|europa": "2026-12-03T20:50:27.935067+00:00",
+  "viagem|passageirodeprimeira/29962|buenos-aires": "2026-12-04T11:50:26.757661+00:00"
  },
  "alertas": {
   "4d75062b85": {
@@ -34,6 +35,25 @@
    "status": "expirado",
    "tipo": "lista",
    "ultimo": "2026-12-03T15:40:35.434507+00:00"
+  },
+  "7cc57e08a9": {
+   "ativo_ate": "2026-12-04T17:42:38+00:00",
+   "chave": "viagem|passageirodeprimeira/29962|buenos-aires",
+   "chave_produto": "viagem|buenos-aires|718",
+   "destino": "lista",
+   "enviado": "2026-12-04T11:50:26.757644+00:00",
+   "ids": [
+    29
+   ],
+   "link": "https://passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas/",
+   "msg": "✈️ <b>Recife → Buenos Aires — R$ 718 por pessoa</b> (teto R$ 1.100)\nGatilho: ≤ teto de R$ 1.100\n23 mil milhas Smiles × R$ 16 = R$ 368 + ~R$ 350 de taxas = <b>R$ 718</b> por pessoa (milheiro: valor-alvo do programa (sem promoção ativa vista)), contra R$ 2.294 em dinheiro ✅\nTotal para 4: ~R$ 2.872\n📉 Recorde conhecido: menor recente R$ 1.806\n📅 Conferir se há datas em abril ou agosto de 2027\n👥 Conferir 4 lugares nas datas.\n<i>Hora de viajar Trecho para Buenos Aires a partir de 23 mil milhas Smiles + taxas</i>\nFonte: @passageirodeprimeira · <a href=\"https://t.me/passageirodeprimeira/29962\">post</a> · <a href=\"https://passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas/\">matéria/oferta</a>",
+   "nome": "Recife → Buenos Aires",
+   "preco": 718.0,
+   "rep": 0,
+   "rota": "buenos-aires",
+   "status": "pendente",
+   "tipo": "viagem",
+   "ultimo": "2026-12-04T11:50:26.757652+00:00"
   },
   "c573fc3457": {
    "ativo_ate": null,
@@ -3730,6 +3750,9 @@
   "4k 65 samsung smart super tv|3580": {
    "achadosdotb": "2026-12-03T20:50:26.406947+00:00"
   },
+  "4k 85 casa cinema p7l qled smart tcl|5720": {
+   "achadosdotb": "2026-12-04T11:50:24.936136+00:00"
+  },
   "4k emeet ia pixy ptz webcam|400": {
    "achadosdotb": "2026-12-03T14:20:25.595482+00:00"
   },
@@ -3769,6 +3792,9 @@
   "513l electrolux freezer horizontal|3620": {
    "gurudaspromos": "2026-12-03T17:50:42.075893+00:00"
   },
+  "52 amazon bluetooth chamadas desconto iowodo smartwatch tem|200": {
+   "achadosdotb": "2026-12-04T11:50:24.937516+00:00"
+  },
   "5g 70 edge fusion motorola|1700": {
    "gurudaspromos": "2026-12-03T16:10:34.203135+00:00"
   },
@@ -3792,6 +3818,9 @@
   },
   "60 barato eficiente gamer jax pro redragon teclado|160": {
    "achadosdotb": "2026-12-04T00:40:59.738745+00:00"
+  },
+  "60h anc anker bluetooth fone ipx5 ouvido p40i|280": {
+   "pelandobr": "2026-12-04T11:50:24.927716+00:00"
   },
   "64 alloy core desconto hyperx relampago rgb teclado|180": {
    "achadosdotb": "2026-12-04T00:20:23.319246+00:00"
@@ -4040,31 +4069,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:40:22.011767+00:00"
+   "ultimo_ok": "2026-12-04T11:50:23.939123+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:40:21.535613+00:00"
+   "ultimo_ok": "2026-12-04T11:50:23.440139+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:40:22.470257+00:00"
+   "ultimo_ok": "2026-12-04T11:50:24.423516+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:40:22.680515+00:00"
+   "ultimo_ok": "2026-12-04T11:50:24.640841+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:40:22.901074+00:00"
+   "ultimo_ok": "2026-12-04T11:50:24.896273+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:40:22.242096+00:00"
+   "ultimo_ok": "2026-12-04T11:50:24.185831+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:40:21.763059+00:00"
+   "ultimo_ok": "2026-12-04T11:50:23.667192+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4075,7 +4104,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-04T08:40:37-03:00",
+ "ultima_execucao": "2026-12-04T08:50:26-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -4083,19 +4112,23 @@
     [
      "2026-12-03",
      2294.0
+    ],
+    [
+     "2026-12-04",
+     718.0
     ]
    ],
    "melhor": {
-    "link": "https://t.me/melhoresdestinos/20546",
+    "link": "https://t.me/passageirodeprimeira/29962",
     "nome": "Recife → Buenos Aires",
-    "quando": "2026-12-03T13:30+00:00",
-    "valor": 2294.0
+    "quando": "2026-12-04T11:50+00:00",
+    "valor": 718.0
    },
    "ultimo": {
-    "link": "https://t.me/melhoresdestinos/20546",
+    "link": "https://t.me/passageirodeprimeira/29962",
     "nome": "Recife → Buenos Aires",
-    "quando": "2026-12-03T13:30+00:00",
-    "valor": 2294.0
+    "quando": "2026-12-04T11:50+00:00",
+    "valor": 718.0
    }
   },
   "europa": {
@@ -4147,12 +4180,14 @@
   "https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/": {
    "datas": "?",
    "quando": "2026-12-03T20:50:27.117252+00:00"
+  },
+  "https://passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas/": {
+   "datas": "?",
+   "quando": "2026-12-04T11:50:25.710632+00:00"
   }
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13148",
-   "achadosdotb/13149",
    "achadosdotb/13150",
    "achadosdotb/13151",
    "achadosdotb/13152",
@@ -4450,7 +4485,9 @@
    "achadosdotb/13559",
    "achadosdotb/13560",
    "achadosdotb/13561",
-   "achadosdotb/13562"
+   "achadosdotb/13562",
+   "achadosdotb/13563",
+   "achadosdotb/13564"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4831,7 +4868,8 @@
    "gurudaspromos/53473",
    "gurudaspromos/53474",
    "gurudaspromos/53475",
-   "gurudaspromos/53476"
+   "gurudaspromos/53476",
+   "gurudaspromos/53477"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -4905,13 +4943,10 @@
    "passageirodeprimeira/29958",
    "passageirodeprimeira/29959",
    "passageirodeprimeira/29960",
-   "passageirodeprimeira/29961"
+   "passageirodeprimeira/29961",
+   "passageirodeprimeira/29962"
   ],
   "pechinchou": [
-   "pechinchou/243696",
-   "pechinchou/243697",
-   "pechinchou/243698",
-   "pechinchou/243699",
    "pechinchou/243700",
    "pechinchou/243701",
    "pechinchou/243702",
@@ -5207,7 +5242,11 @@
    "pechinchou/243992",
    "pechinchou/243993",
    "pechinchou/243994",
-   "pechinchou/243995"
+   "pechinchou/243995",
+   "pechinchou/243996",
+   "pechinchou/243997",
+   "pechinchou/243998",
+   "pechinchou/243999"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -5502,7 +5541,9 @@
    "pelandobr/104267",
    "pelandobr/104268",
    "pelandobr/104269",
-   "pelandobr/104270"
+   "pelandobr/104270",
+   "pelandobr/104271",
+   "pelandobr/104272"
   ]
  }
 }
