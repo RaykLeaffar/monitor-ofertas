@@ -10,7 +10,8 @@
   "product5666026|lava-loucas-10|1999": "2026-12-03T14:40:28.245949+00:00",
   "viagem|melhoresdestinos/20561|europa": "2026-12-04T12:40:56.965459+00:00",
   "viagem|passageirodeprimeira/29959|europa": "2026-12-03T20:50:27.935067+00:00",
-  "viagem|passageirodeprimeira/29962|buenos-aires": "2026-12-04T11:50:26.757661+00:00"
+  "viagem|passageirodeprimeira/29962|buenos-aires": "2026-12-04T11:50:26.757661+00:00",
+  "viagem|passageirodeprimeira/29969|america-sul-campanha": "2026-12-04T14:30:28.568139+00:00"
  },
  "alertas": {
   "4d75062b85": {
@@ -101,6 +102,25 @@
    "tipo": "radar",
    "ultimo": "2026-12-03T22:00:40.174246+00:00"
   },
+  "d8436ac05a": {
+   "ativo_ate": "2026-12-04T20:23:42+00:00",
+   "chave": "viagem|passageirodeprimeira/29969|america-sul-campanha",
+   "chave_produto": "viagem|america-sul-campanha|926",
+   "destino": "lista",
+   "enviado": "2026-12-04T14:30:28.568113+00:00",
+   "ids": [
+    45
+   ],
+   "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas/",
+   "msg": "✈️ <b>Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul) — R$ 926 por pessoa</b> (teto R$ 1.000)\nGatilho: ≤ teto de R$ 1.000\n36 mil milhas Smiles × R$ 16 = R$ 576 + ~R$ 350 de taxas = <b>R$ 926</b> por pessoa (milheiro: valor-alvo do programa (sem promoção ativa vista))\nTotal para 4: ~R$ 3.704\n📉 Recorde conhecido: Gol vendeu internacional ida e volta por R$ 999 (nov/2026)\n📅 Conferir se há datas em abril ou agosto de 2027\n👥 Conferir 4 lugares nas datas.\n<i>5 sugestões de voos internacionais a partir de 36 mil milhas Smiles + taxas</i>\nFonte: @passageirodeprimeira · <a href=\"https://t.me/passageirodeprimeira/29969\">post</a> · <a href=\"https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas/\">matéria/oferta</a>",
+   "nome": "Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul)",
+   "preco": 926.0,
+   "rep": 0,
+   "rota": "america-sul-campanha",
+   "status": "pendente",
+   "tipo": "viagem",
+   "ultimo": "2026-12-04T14:30:28.568131+00:00"
+  },
   "f40cc35b2b": {
    "ativo_ate": "2026-12-04T02:41:29+00:00",
    "chave": "viagem|passageirodeprimeira/29959|europa",
@@ -190,7 +210,7 @@
   },
   "mercadolivre": {
    "1XMELI": "2026-12-03T16:50:26.107883+00:00",
-   "6OMELI": "2026-12-04T13:30:42.992334+00:00",
+   "6OMELI": "2026-12-04T14:30:24.493677+00:00",
    "ACHEINOMELI": "2026-12-04T11:30:29.468004+00:00",
    "ACHEIOFF": "2026-12-04T00:10:19.939696+00:00",
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
@@ -229,7 +249,7 @@
    "OBRAPRO": "2026-12-04T12:00:34.570991+00:00",
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
    "OFFPRAVC30": "2026-12-04T12:30:28.383680+00:00",
-   "PROMOTECHCASA": "2026-12-04T14:20:21.703159+00:00",
+   "PROMOTECHCASA": "2026-12-04T14:30:24.493677+00:00",
    "RELAMPAGO": "2026-12-04T13:20:26.643987+00:00",
    "RENO16OPPO": "2026-12-04T00:00:33.075129+00:00",
    "SOECONOMIA25": "2026-12-03T15:00:40.160871+00:00",
@@ -3447,9 +3467,6 @@
   "0 2 4 4tb 512gb netac nvme pcie|1540": {
    "achadosdotb": "2026-12-04T08:10:53.585572+00:00"
   },
-  "0 250gb 3500mb m2 netac nvme pcie3 ssd|160": {
-   "pelandobr": "2026-12-03T14:20:25.592920+00:00"
-  },
   "0 260hz 27 3ms 5 asus fast full|760": {
    "pelandobr": "2026-12-03T17:30:33.118717+00:00"
   },
@@ -3476,9 +3493,6 @@
   },
   "1 100x 12gb 165hz 3 50mp 512gb 5g|4420": {
    "pechinchou": "2026-12-03T18:10:39.453054+00:00"
-  },
-  "1 12gb 144hz 256gb 50mp 5g 5k 70|1700": {
-   "pechinchou": "2026-12-03T14:20:26.289479+00:00"
   },
   "1 1400w 300l 500 alta aplicador compacta detergente|240": {
    "pechinchou": "2026-12-03T19:30:30.886067+00:00"
@@ -3724,6 +3738,9 @@
   "2 ark future gabinete geometric mesh model the|480": {
    "cupons_desconto": "2026-12-03T22:41:00.160875+00:00"
   },
+  "2 bluetooth caixa encore essential jbl partybox som|1080": {
+   "pechinchou": "2026-12-04T14:30:26.543606+00:00"
+  },
   "2 bluetooth caixa harman kardon luna som|600": {
    "pelandobr": "2026-12-04T00:50:24.942266+00:00"
   },
@@ -3833,6 +3850,9 @@
   "30h bateria clipe esportivo fone ows|160": {
    "achadosdotb": "2026-12-04T00:50:25.704453+00:00"
   },
+  "32 32s5155 78g aoc dolby hd hdmi led|780": {
+   "pechinchou": "2026-12-04T14:30:26.544044+00:00"
+  },
   "32 32v45ss ai audio hd hg inteligencia multicanal|980": {
    "pechinchou": "2026-12-03T18:30:33.452345+00:00"
   },
@@ -3856,6 +3876,9 @@
   },
   "33 amazon barato effect fica gamesir hall lite|160": {
    "achadosdotb": "2026-12-04T03:10:56.927596+00:00"
+  },
+  "347bmfffs 347l free frost geladeira hq inverse inverter|2440": {
+   "pechinchou": "2026-12-04T14:30:26.544500+00:00"
   },
   "3d 5 9k elegoo impressora mars ultra|1760": {
    "pelandobr": "2026-12-03T18:10:39.042340+00:00"
@@ -3965,17 +3988,11 @@
   "4k 60hz hagibis hdmi kvm switch usb|200": {
    "achadosdotb": "2026-12-03T20:11:06.671054+00:00"
   },
-  "4k 65 65u7esg hisense polegadas smart tv|3900": {
-   "pechinchou": "2026-12-03T14:20:26.296398+00:00"
-  },
   "4k 65 samsung smart super tv|3580": {
    "achadosdotb": "2026-12-03T20:50:26.406947+00:00"
   },
   "4k 85 casa cinema p7l qled smart tcl|5720": {
    "achadosdotb": "2026-12-04T11:50:24.936136+00:00"
-  },
-  "4k emeet ia pixy ptz webcam|400": {
-   "achadosdotb": "2026-12-03T14:20:25.595482+00:00"
   },
   "5 88l acendimento automatico bivolt bocas fogao forno|740": {
    "pechinchou": "2026-12-04T13:50:26.186163+00:00"
@@ -4121,6 +4138,9 @@
   "adidas move tenis vl|160": {
    "pelandobr": "2026-12-03T14:50:27.272528+00:00"
   },
+  "agua electrolux gelada pe15p pura purificador|460": {
+   "achadosdotb": "2026-12-04T14:30:26.543002+00:00"
+  },
   "agua filtrada geladinha toque|460": {
    "gurudaspromos": "2026-12-03T16:00:40.291647+00:00"
   },
@@ -4202,9 +4222,6 @@
   "cantinho estudos ou seu trabalho|160": {
    "gurudaspromos": "2026-12-03T16:40:30.514411+00:00"
   },
-  "casal colchao d33 espuma gazin|660": {
-   "gurudaspromos": "2026-12-03T14:20:26.297920+00:00"
-  },
   "casual low masculino puma rebound tenis v6|160": {
    "pechinchou": "2026-12-03T22:30:35.263442+00:00"
   },
@@ -4269,31 +4286,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:20:22.833732+00:00"
+   "ultimo_ok": "2026-12-04T14:30:25.592594+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:20:22.318048+00:00"
+   "ultimo_ok": "2026-12-04T14:30:25.070113+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:20:23.340047+00:00"
+   "ultimo_ok": "2026-12-04T14:30:26.060150+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:20:23.564674+00:00"
+   "ultimo_ok": "2026-12-04T14:30:26.289452+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:20:23.802324+00:00"
+   "ultimo_ok": "2026-12-04T14:30:26.520719+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:20:23.085224+00:00"
+   "ultimo_ok": "2026-12-04T14:30:25.826477+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:20:22.554306+00:00"
+   "ultimo_ok": "2026-12-04T14:30:25.320760+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4304,9 +4321,29 @@
  "telegram": {
   "offset": 617969516
  },
- "ultima_execucao": "2026-12-04T11:20:23-03:00",
+ "ultima_execucao": "2026-12-04T11:30:28-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
+  "america-sul-campanha": {
+   "hist": [
+    [
+     "2026-12-04",
+     926.0
+    ]
+   ],
+   "melhor": {
+    "link": "https://t.me/passageirodeprimeira/29969",
+    "nome": "Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul)",
+    "quando": "2026-12-04T14:30+00:00",
+    "valor": 926.0
+   },
+   "ultimo": {
+    "link": "https://t.me/passageirodeprimeira/29969",
+    "nome": "Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul)",
+    "quando": "2026-12-04T14:30+00:00",
+    "valor": 926.0
+   }
+  },
   "buenos-aires": {
    "hist": [
     [
@@ -4390,6 +4427,10 @@
    "quando": "2026-12-04T13:20:32.033536+00:00",
    "texto": ""
   },
+  "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas/": {
+   "datas": "?",
+   "quando": "2026-12-04T14:30:27.471825+00:00"
+  },
   "https://passageirodeprimeira.com/azul-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-c6-bank-2/": {
    "datas": "?",
    "quando": "2026-12-04T12:50:30.585597+00:00",
@@ -4406,8 +4447,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13287",
-   "achadosdotb/13288",
    "achadosdotb/13289",
    "achadosdotb/13290",
    "achadosdotb/13291",
@@ -4705,7 +4744,9 @@
    "achadosdotb/13587",
    "achadosdotb/13588",
    "achadosdotb/13589",
-   "achadosdotb/13590"
+   "achadosdotb/13590",
+   "achadosdotb/13591",
+   "achadosdotb/13592"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4793,7 +4834,6 @@
    "cupons_desconto/85045"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53198",
    "gurudaspromos/53199",
    "gurudaspromos/53200",
    "gurudaspromos/53201",
@@ -5092,7 +5132,8 @@
    "gurudaspromos/53505",
    "gurudaspromos/53506",
    "gurudaspromos/53507",
-   "gurudaspromos/53508"
+   "gurudaspromos/53508",
+   "gurudaspromos/53509"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5179,13 +5220,10 @@
    "passageirodeprimeira/29965",
    "passageirodeprimeira/29966",
    "passageirodeprimeira/29967",
-   "passageirodeprimeira/29968"
+   "passageirodeprimeira/29968",
+   "passageirodeprimeira/29969"
   ],
   "pechinchou": [
-   "pechinchou/243739",
-   "pechinchou/243740",
-   "pechinchou/243741",
-   "pechinchou/243742",
    "pechinchou/243743",
    "pechinchou/243744",
    "pechinchou/243745",
@@ -5481,10 +5519,13 @@
    "pechinchou/244035",
    "pechinchou/244036",
    "pechinchou/244037",
-   "pechinchou/244038"
+   "pechinchou/244038",
+   "pechinchou/244039",
+   "pechinchou/244040",
+   "pechinchou/244041",
+   "pechinchou/244042"
   ],
   "pelandobr": [
-   "pelandobr/103893",
    "pelandobr/103894",
    "pelandobr/103895",
    "pelandobr/103896",
@@ -5783,7 +5824,8 @@
    "pelandobr/104291",
    "pelandobr/104292",
    "pelandobr/104293",
-   "pelandobr/104294"
+   "pelandobr/104294",
+   "pelandobr/104295"
   ]
  }
 }
