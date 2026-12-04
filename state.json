@@ -282,7 +282,7 @@
    "PROMO10": "2026-12-04T20:20:26.000865+00:00",
    "RELOGIO200": "2026-12-03T17:20:24.165019+00:00",
    "S26OFF100": "2026-12-04T18:30:26.509390+00:00",
-   "SEULAR100": "2026-12-04T17:00:34.038848+00:00",
+   "SEULAR100": "2026-12-04T22:50:24.034322+00:00",
    "SEULAR50": "2026-12-04T22:20:21.817620+00:00",
    "TEL300": "2026-12-04T15:30:27.796156+00:00",
    "TEMGOLDENOVO": "2026-12-03T01:20:20.161504+00:00",
@@ -2231,6 +2231,12 @@
     237.0
    ]
   ],
+  "casa|3 4 austin casal correr espelho gavetas guarda madesa portas roupa": [
+   [
+    "2026-12-04T22:50+00:00",
+    1795.0
+   ]
+  ],
   "casa|ainda ceramico completa cozinha lindas mais panelas revestimento": [
    [
     "2026-12-03T17:03+00:00",
@@ -3093,6 +3099,12 @@
     226.0
    ]
   ],
+  "roupas|adidas masculino path plr tenis": [
+   [
+    "2026-12-04T22:50+00:00",
+    224.99
+   ]
+  ],
   "roupas|adidas move tenis vl": [
    [
     "2026-12-03T14:50+00:00",
@@ -3496,6 +3508,17 @@
    "dado": null,
    "quando": "2026-12-04T11:40:37.111828+00:00"
   },
+  "3 4 austin casal correr espelho gavetas guarda madesa portas roupa": {
+   "dado": {
+    "atual": 1444.99,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/guarda-roupas-armario/guarda-roupa-casal-4-portas-3-gavetas-austin-madesa",
+    "min40": 1334.43,
+    "nome": "Guarda-Roupa Casal 4 Portas 3 Gavetas Austin Madesa",
+    "normal": 1381.53
+   },
+   "quando": "2026-12-04T22:50:29.249491+00:00"
+  },
   "3 8 aparelho barbear carga gillette laminas mach3": {
    "dado": {
     "atual": 26.99,
@@ -3763,6 +3786,10 @@
   "adidas gamechaser masculino tenis": {
    "dado": null,
    "quando": "2026-12-03T17:40:44.057602+00:00"
+  },
+  "adidas masculino path plr tenis": {
+   "dado": null,
+   "quando": "2026-12-04T22:50:27.654688+00:00"
   },
   "adidas move tenis vl": {
    "dado": null,
@@ -4034,9 +4061,6 @@
   "1 128gb 259 5g a37 amazon galaxy|1260": {
    "achadosdotb": "2026-12-04T20:50:22.792173+00:00"
   },
-  "1 1500w 2 40 ap aspirador cycle mondial|160": {
-   "gurudaspromos": "2026-12-03T22:50:25.333843+00:00"
-  },
   "1 2 240hz 27 dell dp full hd|880": {
    "pelandobr": "2026-12-04T21:20:26.560118+00:00"
   },
@@ -4093,9 +4117,6 @@
   },
   "128 15 a16 apple bionic gb iphone|3500": {
    "achadosdotb": "2026-12-04T16:30:28.583713+00:00"
-  },
-  "128 16e apple gb iphone|3040": {
-   "pechinchou": "2026-12-03T22:50:24.506705+00:00"
   },
   "128gb 14pol 1tb gold multi notebook nuvem pentium|1600": {
    "achadosdotb": "2026-12-04T01:30:29.853865+00:00"
@@ -4215,9 +4236,6 @@
   "2 acao classica espacial fox nintendo star switch|260": {
    "achadosdotb": "2026-12-04T02:50:30.977998+00:00"
   },
-  "2 ark future gabinete geometric mesh model the|480": {
-   "cupons_desconto": "2026-12-03T22:41:00.160875+00:00"
-  },
   "2 bluetooth caixa encore essential jbl partybox som|1060": {
    "pechinchou": "2026-12-04T21:20:27.751705+00:00"
   },
@@ -4247,6 +4265,9 @@
   },
   "20591 4 5l 720 effect panela pressao tramontina|160": {
    "pechinchou": "2026-12-04T14:20:23.826606+00:00"
+  },
+  "20h 50 anker caixa flutuante ip67 off portatil|160": {
+   "achadosdotb": "2026-12-04T22:50:27.657804+00:00"
   },
   "220 coifa depurador glass pco60g philco volts|540": {
    "cupons_desconto": "2026-12-04T20:50:22.789359+00:00"
@@ -4302,6 +4323,9 @@
   "2d apoio bari blidshop cabeca cadeira ergonomica escritorio|240": {
    "gurudaspromos": "2026-12-04T01:30:30.577811+00:00",
    "pechinchou": "2026-12-04T11:40:36.614309+00:00"
+  },
+  "3 4 austin casal correr espelho gavetas guarda|1800": {
+   "pechinchou": "2026-12-04T22:50:27.658791+00:00"
   },
   "3 8 aparelho barbear carga gillette laminas mach3|40": {
    "pechinchou": "2026-12-04T12:00:37.701023+00:00"
@@ -4396,9 +4420,6 @@
   "4g 693 a17 boa camera eficiente galaxy samsung|700": {
    "achadosdotb": "2026-12-04T21:00:42.461230+00:00"
   },
-  "4gb 50mp 5200 6 64gb 8gb 9 ai|560": {
-   "pechinchou": "2026-12-03T22:50:24.507670+00:00"
-  },
   "4k 50 7 ai led lg mini qned|2500": {
    "achadosdotb": "2026-12-04T13:40:49.402273+00:00"
   },
@@ -4447,9 +4468,6 @@
   "500mk2 bar jbl|2020": {
    "pelandobr": "2026-12-04T22:00:37.185250+00:00"
   },
-  "5060 512gb 8gb acer nitro ram rtx ssd|7020": {
-   "achadosdotb": "2026-12-03T22:41:00.163560+00:00"
-  },
   "50mp a57 ai camera galaxy samsung|1700": {
    "achadosdotb": "2026-12-03T23:10:37.744953+00:00"
   },
@@ -4479,9 +4497,6 @@
   },
   "5l 7 fritadeira inox oster transparente visor|380": {
    "pelandobr": "2026-12-04T12:50:29.139266+00:00"
-  },
-  "6 adidas grafite masculino rosa runfalcon tenis|200": {
-   "pechinchou": "2026-12-03T22:50:24.508393+00:00"
   },
   "6 amendoa casal easy espelho guarda off pes|600": {
    "pechinchou": "2026-12-04T15:50:24.760922+00:00"
@@ -4540,9 +4555,6 @@
   "adidas boost run tenis|220": {
    "pechinchou": "2026-12-04T15:30:32.333248+00:00"
   },
-  "adidas breaknet tenis|180": {
-   "cupons_desconto": "2026-12-03T22:40:58.371428+00:00"
-  },
   "adidas cadarcos cloudfoam flex masculino tenis|180": {
    "pechinchou": "2026-12-04T00:40:59.740680+00:00"
   },
@@ -4554,6 +4566,9 @@
   },
   "adidas duramo rc2 tenis|180": {
    "gurudaspromos": "2026-12-04T22:00:38.005819+00:00"
+  },
+  "adidas masculino path plr tenis|220": {
+   "cupons_desconto": "2026-12-04T22:50:26.436006+00:00"
   },
   "agua electrolux gelada pe15p pura purificador|460": {
    "achadosdotb": "2026-12-04T14:30:26.543002+00:00"
@@ -4673,31 +4688,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T22:40:23.986176+00:00"
+   "ultimo_ok": "2026-12-04T22:50:25.303866+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T22:40:23.363866+00:00"
+   "ultimo_ok": "2026-12-04T22:50:24.718475+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T22:40:24.631445+00:00"
+   "ultimo_ok": "2026-12-04T22:50:25.879177+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T22:40:24.919966+00:00"
+   "ultimo_ok": "2026-12-04T22:50:26.135746+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T22:40:25.236050+00:00"
+   "ultimo_ok": "2026-12-04T22:50:26.401378+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T22:40:24.304007+00:00"
+   "ultimo_ok": "2026-12-04T22:50:25.600895+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T22:40:23.657554+00:00"
+   "ultimo_ok": "2026-12-04T22:50:24.999461+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4708,7 +4723,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-04T19:40:52-03:00",
+ "ultima_execucao": "2026-12-04T19:50:29-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4843,7 +4858,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13367",
    "achadosdotb/13368",
    "achadosdotb/13369",
    "achadosdotb/13370",
@@ -5142,7 +5156,8 @@
    "achadosdotb/13666",
    "achadosdotb/13667",
    "achadosdotb/13668",
-   "achadosdotb/13669"
+   "achadosdotb/13669",
+   "achadosdotb/13670"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5239,10 +5254,12 @@
    "cupons_desconto/85054",
    "cupons_desconto/85055",
    "cupons_desconto/85056",
-   "cupons_desconto/85057"
+   "cupons_desconto/85057",
+   "cupons_desconto/85058",
+   "cupons_desconto/85059",
+   "cupons_desconto/85060"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53288",
    "gurudaspromos/53289",
    "gurudaspromos/53290",
    "gurudaspromos/53291",
@@ -5541,7 +5558,8 @@
    "gurudaspromos/53584",
    "gurudaspromos/53585",
    "gurudaspromos/53586",
-   "gurudaspromos/53587"
+   "gurudaspromos/53587",
+   "gurudaspromos/53588"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5651,7 +5669,6 @@
    "passageirodeprimeira/29979"
   ],
   "pechinchou": [
-   "pechinchou/243838",
    "pechinchou/243839",
    "pechinchou/243840",
    "pechinchou/243841",
@@ -5950,10 +5967,10 @@
    "pechinchou/244134",
    "pechinchou/244135",
    "pechinchou/244136",
-   "pechinchou/244137"
+   "pechinchou/244137",
+   "pechinchou/244138"
   ],
   "pelandobr": [
-   "pelandobr/104065",
    "pelandobr/104066",
    "pelandobr/104067",
    "pelandobr/104068",
@@ -6252,7 +6269,8 @@
    "pelandobr/104361",
    "pelandobr/104362",
    "pelandobr/104363",
-   "pelandobr/104364"
+   "pelandobr/104364",
+   "pelandobr/104365"
   ]
  }
 }
