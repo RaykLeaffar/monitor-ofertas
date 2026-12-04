@@ -211,7 +211,7 @@
    "U4GUST": "2026-12-02T18:20:20.527003+00:00"
   },
   "amazon": {
-   "15IMPERDIVEL": "2026-12-04T12:20:27.107545+00:00",
+   "15IMPERDIVEL": "2026-12-04T17:30:25.794993+00:00",
    "15OFF": "2026-12-04T11:30:29.468004+00:00",
    "25IMPERDIVEL": "2026-12-04T16:30:25.309101+00:00",
    "IMPERDIVEL30": "2026-12-04T16:20:22.399538+00:00",
@@ -3909,6 +3909,9 @@
   "165hz 34 curvo gamer monitor qhd ultrawide|1140": {
    "achadosdotb": "2026-12-04T02:00:31.708798+00:00"
   },
+  "17 1tb amazon cosmico iphone laranja pro|10300": {
+   "achadosdotb": "2026-12-04T17:30:27.932099+00:00"
+  },
   "1700w 8 air dako fryer funcoes inox touch|220": {
    "pelandobr": "2026-12-04T16:40:42.197551+00:00"
   },
@@ -3987,9 +3990,6 @@
   },
   "240w 301 amazon caixa lg som stage xboom|840": {
    "achadosdotb": "2026-12-04T13:30:45.544438+00:00"
-  },
-  "256 4 5g dual g47 gb grafite moto|1240": {
-   "pechinchou": "2026-12-03T17:20:28.341441+00:00"
   },
   "256gb 5g bluetooth buds fone galaxy ouvido prata|3640": {
    "pechinchou": "2026-12-04T12:00:38.302814+00:00"
@@ -4186,6 +4186,9 @@
   },
   "5 88l acendimento automatico bivolt bocas fogao forno|740": {
    "pechinchou": "2026-12-04T13:50:26.186163+00:00"
+  },
+  "5 airpods cancelamento pratico premium ruido|1100": {
+   "achadosdotb": "2026-12-04T17:30:27.931460+00:00"
   },
   "5 amazfit bateria bip duradoura grande smartwatch tela|380": {
    "achadosdotb": "2026-12-04T16:30:28.582989+00:00"
@@ -4452,31 +4455,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:20:25.953694+00:00"
+   "ultimo_ok": "2026-12-04T17:30:26.917568+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:20:25.413299+00:00"
+   "ultimo_ok": "2026-12-04T17:30:26.410033+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:20:26.720880+00:00"
+   "ultimo_ok": "2026-12-04T17:30:27.443466+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:20:26.969311+00:00"
+   "ultimo_ok": "2026-12-04T17:30:27.670382+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:20:27.218544+00:00"
+   "ultimo_ok": "2026-12-04T17:30:27.915569+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:20:26.224635+00:00"
+   "ultimo_ok": "2026-12-04T17:30:27.181106+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:20:25.676190+00:00"
+   "ultimo_ok": "2026-12-04T17:30:26.639827+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4485,9 +4488,9 @@
   }
  },
  "telegram": {
-  "offset": 617969528
+  "offset": 617969529
  },
- "ultima_execucao": "2026-12-04T14:20:30-03:00",
+ "ultima_execucao": "2026-12-04T14:30:27-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4552,10 +4555,10 @@
     "valor": 1056.0
    },
    "ultimo": {
-    "link": "https://t.me/melhoresdestinos/20568",
+    "link": "https://t.me/melhoresdestinos/20569",
     "nome": "Recife/Nordeste → Europa",
-    "quando": "2026-12-04T17:20+00:00",
-    "valor": 1905.0
+    "quando": "2026-12-04T17:30+00:00",
+    "valor": 3850.0
    }
   },
   "pacote-america-sul": {
@@ -4622,8 +4625,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13323",
-   "achadosdotb/13324",
    "achadosdotb/13325",
    "achadosdotb/13326",
    "achadosdotb/13327",
@@ -4921,7 +4922,9 @@
    "achadosdotb/13621",
    "achadosdotb/13622",
    "achadosdotb/13623",
-   "achadosdotb/13624"
+   "achadosdotb/13624",
+   "achadosdotb/13625",
+   "achadosdotb/13626"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5015,7 +5018,6 @@
    "cupons_desconto/85051"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53239",
    "gurudaspromos/53240",
    "gurudaspromos/53241",
    "gurudaspromos/53242",
@@ -5314,7 +5316,8 @@
    "gurudaspromos/53535",
    "gurudaspromos/53536",
    "gurudaspromos/53537",
-   "gurudaspromos/53538"
+   "gurudaspromos/53538",
+   "gurudaspromos/53539"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5360,7 +5363,8 @@
    "melhoresdestinos/20565",
    "melhoresdestinos/20566",
    "melhoresdestinos/20567",
-   "melhoresdestinos/20568"
+   "melhoresdestinos/20568",
+   "melhoresdestinos/20569"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -5413,9 +5417,6 @@
    "passageirodeprimeira/29974"
   ],
   "pechinchou": [
-   "pechinchou/243766",
-   "pechinchou/243767",
-   "pechinchou/243768",
    "pechinchou/243769",
    "pechinchou/243770",
    "pechinchou/243771",
@@ -5712,10 +5713,12 @@
    "pechinchou/244062",
    "pechinchou/244063",
    "pechinchou/244064",
-   "pechinchou/244065"
+   "pechinchou/244065",
+   "pechinchou/244066",
+   "pechinchou/244067",
+   "pechinchou/244068"
   ],
   "pelandobr": [
-   "pelandobr/104025",
    "pelandobr/104026",
    "pelandobr/104027",
    "pelandobr/104028",
@@ -6014,7 +6017,8 @@
    "pelandobr/104321",
    "pelandobr/104322",
    "pelandobr/104323",
-   "pelandobr/104324"
+   "pelandobr/104324",
+   "pelandobr/104325"
   ]
  }
 }
