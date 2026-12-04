@@ -193,7 +193,7 @@
   "amazon": {
    "15IMPERDIVEL": "2026-12-04T12:20:27.107545+00:00",
    "15OFF": "2026-12-04T11:30:29.468004+00:00",
-   "25IMPERDIVEL": "2026-12-03T21:40:20.201650+00:00",
+   "25IMPERDIVEL": "2026-12-04T16:30:25.309101+00:00",
    "IMPERDIVEL30": "2026-12-04T16:20:22.399538+00:00",
    "PORTO15OFF": "2026-12-04T11:30:29.468004+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
@@ -243,7 +243,7 @@
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
    "CASAMELI": "2026-12-03T17:20:24.165019+00:00",
    "CONECTAMELI": "2026-12-04T14:40:20.912698+00:00",
-   "CUIDADOESSENCIAL": "2026-12-04T12:10:22.200512+00:00",
+   "CUIDADOESSENCIAL": "2026-12-04T16:30:25.309101+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
    "DESCONTOJUSTO": "2026-12-04T12:40:24.827473+00:00",
    "DESCONTOMELIDEZ": "2026-12-03T21:40:20.201650+00:00",
@@ -251,6 +251,7 @@
    "ECONOMIATOTAL": "2026-12-02T21:40:23.971283+00:00",
    "ECONOMIZEI22": "2026-12-04T13:50:23.681361+00:00",
    "EEMELI": "2026-12-03T15:40:24.320466+00:00",
+   "EXCLUSIVONOMELI": "2026-12-04T16:30:25.309101+00:00",
    "FORTUNADEZEMBRO": "2026-12-04T13:20:26.643987+00:00",
    "GLOWUP": "2026-12-02T19:00:33.478330+00:00",
    "HOMETECH": "2026-12-01T17:21:44.459110+00:00",
@@ -299,6 +300,7 @@
    "25JBL": "2026-12-02T18:00:35.116477+00:00",
    "CUMULUS2": "2026-12-02T17:05:10.923266+00:00",
    "MERCADO": "2026-12-04T00:50:23.146106+00:00",
+   "NOT300": "2026-12-04T16:30:25.309101+00:00",
    "OFERTANETS": "2026-12-02T20:20:35.949863+00:00",
    "PECHINCHOU": "2026-12-02T21:40:23.971283+00:00",
    "PRESENTES20": "2026-12-02T17:05:10.923266+00:00",
@@ -2374,6 +2376,12 @@
     548.99
    ]
   ],
+  "eletronicos|128 15 a16 apple bionic gb iphone": [
+   [
+    "2026-12-04T16:30+00:00",
+    3499.0
+   ]
+  ],
   "eletronicos|128gb 14pol 1tb gold multi notebook nuvem pentium ultra": [
    [
     "2026-12-04T01:30+00:00",
@@ -2456,6 +2464,12 @@
    [
     "2026-12-03T14:00+00:00",
     3889.0
+   ]
+  ],
+  "eletronicos|15 512 5825u 7 8 amd asus gb m1502ya nj611 notebook ram ryzen ssd vivobook": [
+   [
+    "2026-12-04T16:30+00:00",
+    2949.37
    ]
   ],
   "eletronicos|16 256 8gb a18 apple gb iphone ram": [
@@ -3002,6 +3016,10 @@
    "dado": null,
    "quando": "2026-12-04T01:41:17.738591+00:00"
   },
+  "128 15 a16 apple bionic gb iphone": {
+   "dado": null,
+   "quando": "2026-12-04T16:30:28.964659+00:00"
+  },
   "128gb 14pol 1tb gold multi notebook nuvem pentium ultra": {
    "dado": null,
    "quando": "2026-12-04T01:30:30.572485+00:00"
@@ -3071,6 +3089,17 @@
   "12gb 256gb 5g galaxy ram s26 samsung violeta": {
    "dado": null,
    "quando": "2026-12-03T14:00:40.501194+00:00"
+  },
+  "15 512 5825u 7 8 amd asus gb m1502ya nj611 notebook ram ryzen ssd vivobook": {
+   "dado": {
+    "atual": 3399.15,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/notebook/notebook-asus-vivobook-15-m1502ya-nj611-amd-ryzen-7-5825u-15-8gb-ssd-512-gb-linux",
+    "min40": 2999,
+    "nome": "Notebook Asus VivoBook 15 AMD Ryzen 7 5825U 15,6\" 8GB SSD 512GB Linux M1502YA-NJ611",
+    "normal": 3399.15
+   },
+   "quando": "2026-12-04T16:30:28.582033+00:00"
   },
   "16 256 8gb a18 apple gb iphone ram": {
    "dado": null,
@@ -3743,6 +3772,9 @@
   "127v 600va apc bivolt essencial nobreak protecao|320": {
    "achadosdotb": "2026-12-03T17:20:26.692008+00:00"
   },
+  "128 15 a16 apple bionic gb iphone|3500": {
+   "achadosdotb": "2026-12-04T16:30:28.583713+00:00"
+  },
   "128 16e apple gb iphone|3040": {
    "pechinchou": "2026-12-03T22:50:24.506705+00:00"
   },
@@ -3824,6 +3856,12 @@
   "15 16gb 512gb 6 i5 notebook samsung ssd|4100": {
    "pelandobr": "2026-12-03T19:40:49.822077+00:00"
   },
+  "15 2 ate bluetooth caixa encore essential horas|1060": {
+   "pechinchou": "2026-12-04T16:30:28.965596+00:00"
+  },
+  "15 512 5825u 7 8 amd asus gb|2940": {
+   "achadosdotb": "2026-12-04T16:30:27.153796+00:00"
+  },
   "16 256gb aqui iphone olha seu|5180": {
    "gurudaspromos": "2026-12-03T17:00:56.076376+00:00"
   },
@@ -3857,9 +3895,6 @@
   "1tb 2 2280 nvme plus sandisk ssd|860": {
    "achadosdotb": "2026-12-03T12:50:24.532759+00:00",
    "pelandobr": "2026-12-04T12:30:30.378253+00:00"
-  },
-  "1tb 2 3 800mb portatil sandisk ssd usb|860": {
-   "achadosdotb": "2026-12-03T16:20:29.273770+00:00"
   },
   "2 38 canvas chron nike sb tam tenis|160": {
    "pelandobr": "2026-12-03T18:30:32.212974+00:00"
@@ -4039,6 +4074,9 @@
   "4 alcas antiaderente antitermico ceramico dust edition jogo|300": {
    "pechinchou": "2026-12-04T03:40:41.658970+00:00"
   },
+  "4 aquecimento cooktop fogao inducao mesa suggar zonas|840": {
+   "pechinchou": "2026-12-04T16:30:28.965131+00:00"
+  },
   "4 bluetooth ergonomico fio logitech master mouse mx|440": {
    "pelandobr": "2026-12-04T15:41:00.729593+00:00"
   },
@@ -4077,9 +4115,6 @@
   },
   "43 aiwa android borda full hd smart tv|1220": {
    "pelandobr": "2026-12-03T17:20:26.689153+00:00"
-  },
-  "43 aiwa android full hd polegadas smart tv|1260": {
-   "achadosdotb": "2026-12-03T16:20:29.274726+00:00"
   },
   "43 aiwa android full hd smart tv|1260": {
    "pelandobr": "2026-12-04T13:30:45.542818+00:00"
@@ -4137,6 +4172,9 @@
   },
   "5 88l acendimento automatico bivolt bocas fogao forno|740": {
    "pechinchou": "2026-12-04T13:50:26.186163+00:00"
+  },
+  "5 amazfit bateria bip duradoura grande smartwatch tela|380": {
+   "achadosdotb": "2026-12-04T16:30:28.582989+00:00"
   },
   "5 amoled esporte garmin saude vivoactive|2060": {
    "achadosdotb": "2026-12-04T00:20:23.317488+00:00"
@@ -4297,6 +4335,9 @@
   "audio clips conforto jbl livre soundgear|600": {
    "achadosdotb": "2026-12-03T20:11:07.417235+00:00"
   },
+  "audio elite headset imersivo latencia ps5 pulse zero|760": {
+   "achadosdotb": "2026-12-04T16:30:27.152988+00:00"
+  },
   "auto controle dualsense edicao fio grand limitada sem|600": {
    "pechinchou": "2026-12-03T20:00:38.803546+00:00"
   },
@@ -4412,31 +4453,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:20:23.521109+00:00"
+   "ultimo_ok": "2026-12-04T16:30:26.276921+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:20:23.029493+00:00"
+   "ultimo_ok": "2026-12-04T16:30:25.828786+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:20:24.123416+00:00"
+   "ultimo_ok": "2026-12-04T16:30:26.722334+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:20:24.326876+00:00"
+   "ultimo_ok": "2026-12-04T16:30:26.921661+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:20:24.566544+00:00"
+   "ultimo_ok": "2026-12-04T16:30:27.133090+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:20:23.771253+00:00"
+   "ultimo_ok": "2026-12-04T16:30:26.511104+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:20:23.262966+00:00"
+   "ultimo_ok": "2026-12-04T16:30:26.032521+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4447,7 +4488,7 @@
  "telegram": {
   "offset": 617969528
  },
- "ultima_execucao": "2026-12-04T13:20:25-03:00",
+ "ultima_execucao": "2026-12-04T13:30:28-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4578,11 +4619,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13313",
-   "achadosdotb/13314",
-   "achadosdotb/13315",
-   "achadosdotb/13316",
-   "achadosdotb/13317",
    "achadosdotb/13318",
    "achadosdotb/13319",
    "achadosdotb/13320",
@@ -4877,7 +4913,12 @@
    "achadosdotb/13611",
    "achadosdotb/13612",
    "achadosdotb/13613",
-   "achadosdotb/13614"
+   "achadosdotb/13614",
+   "achadosdotb/13615",
+   "achadosdotb/13616",
+   "achadosdotb/13617",
+   "achadosdotb/13618",
+   "achadosdotb/13619"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4968,10 +5009,6 @@
    "cupons_desconto/85048"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53227",
-   "gurudaspromos/53228",
-   "gurudaspromos/53229",
-   "gurudaspromos/53230",
    "gurudaspromos/53231",
    "gurudaspromos/53232",
    "gurudaspromos/53233",
@@ -5267,7 +5304,11 @@
    "gurudaspromos/53523",
    "gurudaspromos/53524",
    "gurudaspromos/53525",
-   "gurudaspromos/53526"
+   "gurudaspromos/53526",
+   "gurudaspromos/53527",
+   "gurudaspromos/53528",
+   "gurudaspromos/53529",
+   "gurudaspromos/53530"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5359,11 +5400,10 @@
    "passageirodeprimeira/29969",
    "passageirodeprimeira/29970",
    "passageirodeprimeira/29971",
-   "passageirodeprimeira/29972"
+   "passageirodeprimeira/29972",
+   "passageirodeprimeira/29973"
   ],
   "pechinchou": [
-   "pechinchou/243756",
-   "pechinchou/243757",
    "pechinchou/243758",
    "pechinchou/243759",
    "pechinchou/243760",
@@ -5661,10 +5701,11 @@
    "pechinchou/244052",
    "pechinchou/244053",
    "pechinchou/244054",
-   "pechinchou/244055"
+   "pechinchou/244055",
+   "pechinchou/244056",
+   "pechinchou/244057"
   ],
   "pelandobr": [
-   "pelandobr/104009",
    "pelandobr/104010",
    "pelandobr/104011",
    "pelandobr/104012",
@@ -5963,7 +6004,8 @@
    "pelandobr/104311",
    "pelandobr/104312",
    "pelandobr/104313",
-   "pelandobr/104314"
+   "pelandobr/104314",
+   "pelandobr/104315"
   ]
  }
 }
