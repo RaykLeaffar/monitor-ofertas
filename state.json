@@ -818,10 +818,10 @@
    "dia": {
     "data": "2026-12-04",
     "min": {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/caixa-de-som-bluetooth/caixa-de-som-bluetooth-jbl-boombox-4",
-     "preco": 2149.0,
-     "quando": "2026-12-04T00:10-03:00"
+     "fonte": "@achadosdotb",
+     "link": "https://t.me/achadosdotb/13554",
+     "preco": 1903.48,
+     "quando": "2026-12-04T00:50-03:00"
     }
    },
    "min": {
@@ -831,12 +831,6 @@
     "quando": "2026-12-02T17:10-03:00"
    },
    "ultimos": [
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1580105194",
-     "preco": 2619.9,
-     "quando": "2026-12-03T23:40-03:00"
-    },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1578989747",
@@ -1010,6 +1004,12 @@
      "link": "https://www.buscape.com.br/lead?oid=1579736855",
      "preco": 2899.9,
      "quando": "2026-12-04T00:40-03:00"
+    },
+    {
+     "fonte": "@achadosdotb",
+     "link": "https://t.me/achadosdotb/13554",
+     "preco": 1903.48,
+     "quando": "2026-12-04T00:50-03:00"
     }
    ]
   },
@@ -2009,7 +2009,18 @@
    ]
   }
  },
- "quase": [],
+ "quase": [
+  {
+   "data": "2026-12-04",
+   "fonte": "@achadosdotb",
+   "link": "https://tecno.click/7yt",
+   "nome": "JBL Boombox 4",
+   "nota": null,
+   "teto": 1750.0,
+   "tipo": "item",
+   "valor": 1903.48
+  }
+ ],
  "radar_alertados": {
   "radar|200ml 70 absorcao alta cuid fps hidrata hidratacao|40|amazon": {
    "final": 49.99,
@@ -3911,31 +3922,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T03:40:19.540148+00:00"
+   "ultimo_ok": "2026-12-04T03:50:25.955271+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T03:40:19.074875+00:00"
+   "ultimo_ok": "2026-12-04T03:50:25.375329+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T03:40:20.032169+00:00"
+   "ultimo_ok": "2026-12-04T03:50:26.529040+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T03:40:20.286828+00:00"
+   "ultimo_ok": "2026-12-04T03:50:26.786665+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T03:40:20.512578+00:00"
+   "ultimo_ok": "2026-12-04T03:50:27.054714+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T03:40:19.793979+00:00"
+   "ultimo_ok": "2026-12-04T03:50:26.240851+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T03:40:19.291984+00:00"
+   "ultimo_ok": "2026-12-04T03:50:25.671465+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3946,7 +3957,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-04T00:40:41-03:00",
+ "ultima_execucao": "2026-12-04T00:50:27-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -4018,7 +4029,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13139",
    "achadosdotb/13140",
    "achadosdotb/13141",
    "achadosdotb/13142",
@@ -4317,7 +4327,8 @@
    "achadosdotb/13550",
    "achadosdotb/13551",
    "achadosdotb/13552",
-   "achadosdotb/13553"
+   "achadosdotb/13553",
+   "achadosdotb/13554"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
