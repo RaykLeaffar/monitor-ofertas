@@ -127,7 +127,7 @@
    "15IMPERDIVEL": "2026-12-03T17:00:51.594107+00:00",
    "15OFF": "2026-12-04T11:30:29.468004+00:00",
    "25IMPERDIVEL": "2026-12-03T21:40:20.201650+00:00",
-   "IMPERDIVEL30": "2026-12-03T23:40:35.758600+00:00",
+   "IMPERDIVEL30": "2026-12-04T12:00:34.570991+00:00",
    "PORTO15OFF": "2026-12-04T11:30:29.468004+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
    "SAMSUNG100": "2026-12-02T14:17:13.493251+00:00",
@@ -150,6 +150,7 @@
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
    "LU50": "2026-12-03T21:40:20.201650+00:00",
    "MAGALU200": "2026-12-04T03:00:35.166858+00:00",
+   "MAGALU300": "2026-12-04T12:00:34.570991+00:00",
    "MERCADO10": "2026-12-03T16:30:31.205693+00:00",
    "MOTOROLA200": "2026-12-03T17:30:31.146073+00:00",
    "NOT300": "2026-12-03T15:50:23.131221+00:00",
@@ -191,7 +192,7 @@
    "MODODIVA": "2026-12-03T16:10:24.545999+00:00",
    "MUNDOINFANTIL": "2026-12-04T00:40:30.280510+00:00",
    "NOVO": "2026-12-03T12:30:27.899129+00:00",
-   "OBRAPRO": "2026-12-03T19:30:28.055616+00:00",
+   "OBRAPRO": "2026-12-04T12:00:34.570991+00:00",
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
    "RENO16OPPO": "2026-12-04T00:00:33.075129+00:00",
    "SOECONOMIA25": "2026-12-03T15:00:40.160871+00:00",
@@ -205,7 +206,7 @@
   "netshoes": {
    "ACHADO": "2026-12-03T22:50:22.547132+00:00",
    "ENERGIA": "2026-12-04T01:20:21.172861+00:00",
-   "PECHINCHOU": "2026-12-04T11:20:23.468006+00:00",
+   "PECHINCHOU": "2026-12-04T12:00:34.570991+00:00",
    "REDUZA": "2026-12-03T20:20:21.150028+00:00"
   },
   "outras": {
@@ -2460,10 +2461,22 @@
     215.99
    ]
   ],
+  "games|amazon complete edition ghost of ps5 yotei": [
+   [
+    "2026-12-04T12:00+00:00",
+    273.9
+   ]
+  ],
   "higiene|200ml 70 absorcao alta cuid fps hidrata hidratacao muito nivea pantenol prolongada protecao protect ": [
    [
     "2026-12-03T22:00+00:00",
     0.25
+   ]
+  ],
+  "higiene|3 8 aparelho barbear carga gillette laminas mach3": [
+   [
+    "2026-12-04T12:00+00:00",
+    0.6942
    ]
   ],
   "higiene|bucal cool enxaguante listerine mint": [
@@ -2909,6 +2922,17 @@
    "dado": null,
    "quando": "2026-12-04T11:40:37.111828+00:00"
   },
+  "3 8 aparelho barbear carga gillette laminas mach3": {
+   "dado": {
+    "atual": 26.99,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/barbeadores-depiladores-e-laminas-descartaveis/aparelho-de-barbear-gillette-mach3-sensitive-1-carga",
+    "min40": 19.548,
+    "nome": "Aparelho de Barbear Gillette Mach3 Sensitive + 1 Carga",
+    "normal": 24.49
+   },
+   "quando": "2026-12-04T12:00:38.302194+00:00"
+  },
   "32 40 off pena philco roku smart tv vale": {
    "dado": null,
    "quando": "2026-12-03T16:50:28.832493+00:00"
@@ -3084,6 +3108,10 @@
   "ainda ceramico completa cozinha lindas mais panelas revestimento": {
    "dado": null,
    "quando": "2026-12-03T17:03:41.559754+00:00"
+  },
+  "amazon complete edition ghost of ps5 yotei": {
+   "dado": null,
+   "quando": "2026-12-04T12:00:37.700083+00:00"
   },
   "android gamepad gamer iphone usb": {
    "dado": null,
@@ -3319,6 +3347,9 @@
   },
   "10kg invertplus lava lavagem philco seca smart|2400": {
    "pechinchou": "2026-12-03T14:40:31.959510+00:00"
+  },
+  "10mp 12 12gb 2 256gb 4000mah 50 5g|3200": {
+   "pechinchou": "2026-12-04T12:00:38.306365+00:00"
   },
   "11 16gb 5 512gb 5625u amd fe16 fhd|4380": {
    "gurudaspromos": "2026-12-03T13:30:33.366186+00:00"
@@ -3575,6 +3606,9 @@
   "256gb 4gb 50mp g17 moto motorola ram smartphone|800": {
    "pelandobr": "2026-12-03T15:10:34.929068+00:00"
   },
+  "256gb 5g bluetooth buds fone galaxy ouvido prata|3640": {
+   "pechinchou": "2026-12-04T12:00:38.302814+00:00"
+  },
   "256gb 70 completo edge fusion motorola resistente|1700": {
    "achadosdotb": "2026-12-03T17:30:33.120074+00:00"
   },
@@ -3614,6 +3648,9 @@
   },
   "3 7 desempenho ideapad lenovo portabilidade ryzen slim|3200": {
    "achadosdotb": "2026-12-03T16:10:33.595124+00:00"
+  },
+  "3 8 aparelho barbear carga gillette laminas mach3|40": {
+   "pechinchou": "2026-12-04T12:00:37.701023+00:00"
   },
   "3 ideapad lenovo leveza notebook performance slim|3160": {
    "achadosdotb": "2026-12-03T15:50:25.022919+00:00"
@@ -3894,6 +3931,9 @@
   "ainda ceramico completa cozinha lindas mais panelas revestimento|220": {
    "gurudaspromos": "2026-12-03T17:03:40.279554+00:00"
   },
+  "amazon complete edition ghost of ps5 yotei|280": {
+   "achadosdotb": "2026-12-04T12:00:36.686245+00:00"
+  },
   "amoled esportivo fit3 galaxy samsung smartwatch|200": {
    "achadosdotb": "2026-12-03T20:00:38.800227+00:00"
   },
@@ -4069,31 +4109,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:50:23.939123+00:00"
+   "ultimo_ok": "2026-12-04T12:00:35.678806+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:50:23.440139+00:00"
+   "ultimo_ok": "2026-12-04T12:00:35.194450+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:50:24.423516+00:00"
+   "ultimo_ok": "2026-12-04T12:00:36.218479+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:50:24.640841+00:00"
+   "ultimo_ok": "2026-12-04T12:00:36.445225+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:50:24.896273+00:00"
+   "ultimo_ok": "2026-12-04T12:00:36.670863+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:50:24.185831+00:00"
+   "ultimo_ok": "2026-12-04T12:00:35.937868+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:50:23.667192+00:00"
+   "ultimo_ok": "2026-12-04T12:00:35.425831+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4102,9 +4142,9 @@
   }
  },
  "telegram": {
-  "offset": 617969506
+  "offset": 617969509
  },
- "ultima_execucao": "2026-12-04T08:50:26-03:00",
+ "ultima_execucao": "2026-12-04T09:00:38-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -4188,7 +4228,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13150",
    "achadosdotb/13151",
    "achadosdotb/13152",
    "achadosdotb/13252",
@@ -4487,7 +4526,8 @@
    "achadosdotb/13561",
    "achadosdotb/13562",
    "achadosdotb/13563",
-   "achadosdotb/13564"
+   "achadosdotb/13564",
+   "achadosdotb/13565"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4572,8 +4612,6 @@
    "cupons_desconto/85042"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53069",
-   "gurudaspromos/53070",
    "gurudaspromos/53071",
    "gurudaspromos/53072",
    "gurudaspromos/53073",
@@ -4869,7 +4907,11 @@
    "gurudaspromos/53474",
    "gurudaspromos/53475",
    "gurudaspromos/53476",
-   "gurudaspromos/53477"
+   "gurudaspromos/53477",
+   "gurudaspromos/53478",
+   "gurudaspromos/53479",
+   "gurudaspromos/53480",
+   "gurudaspromos/53481"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -4947,11 +4989,6 @@
    "passageirodeprimeira/29962"
   ],
   "pechinchou": [
-   "pechinchou/243700",
-   "pechinchou/243701",
-   "pechinchou/243702",
-   "pechinchou/243703",
-   "pechinchou/243704",
    "pechinchou/243705",
    "pechinchou/243706",
    "pechinchou/243707",
@@ -5246,7 +5283,12 @@
    "pechinchou/243996",
    "pechinchou/243997",
    "pechinchou/243998",
-   "pechinchou/243999"
+   "pechinchou/243999",
+   "pechinchou/244000",
+   "pechinchou/244001",
+   "pechinchou/244002",
+   "pechinchou/244003",
+   "pechinchou/244004"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -5543,7 +5585,8 @@
    "pelandobr/104269",
    "pelandobr/104270",
    "pelandobr/104271",
-   "pelandobr/104272"
+   "pelandobr/104272",
+   "pelandobr/104273"
   ]
  }
 }
