@@ -4314,6 +4314,9 @@
   "4k 85 casa cinema p7l qled smart tcl|5720": {
    "achadosdotb": "2026-12-04T11:50:24.936136+00:00"
   },
+  "5 8 aspirador c20 cm eufy potente robo|2720": {
+   "pelandobr": "2026-12-04T20:30:34.729586+00:00"
+  },
   "5 88l acendimento automatico bivolt bocas fogao forno|740": {
    "pechinchou": "2026-12-04T13:50:26.186163+00:00"
   },
@@ -4558,31 +4561,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:20:27.463959+00:00"
+   "ultimo_ok": "2026-12-04T20:30:33.716717+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:20:26.801897+00:00"
+   "ultimo_ok": "2026-12-04T20:30:33.207817+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:20:28.098502+00:00"
+   "ultimo_ok": "2026-12-04T20:30:34.226587+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:20:28.389928+00:00"
+   "ultimo_ok": "2026-12-04T20:30:34.454130+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:20:28.690408+00:00"
+   "ultimo_ok": "2026-12-04T20:30:34.694918+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:20:27.787723+00:00"
+   "ultimo_ok": "2026-12-04T20:30:33.972642+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:20:27.106718+00:00"
+   "ultimo_ok": "2026-12-04T20:30:33.441993+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4593,7 +4596,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-04T17:20:30-03:00",
+ "ultima_execucao": "2026-12-04T17:30:34-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4728,7 +4731,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13349",
    "achadosdotb/13350",
    "achadosdotb/13351",
    "achadosdotb/13352",
@@ -5027,7 +5029,8 @@
    "achadosdotb/13648",
    "achadosdotb/13649",
    "achadosdotb/13650",
-   "achadosdotb/13651"
+   "achadosdotb/13651",
+   "achadosdotb/13652"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5124,7 +5127,6 @@
    "cupons_desconto/85054"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53267",
    "gurudaspromos/53268",
    "gurudaspromos/53269",
    "gurudaspromos/53270",
@@ -5423,7 +5425,8 @@
    "gurudaspromos/53563",
    "gurudaspromos/53564",
    "gurudaspromos/53565",
-   "gurudaspromos/53566"
+   "gurudaspromos/53566",
+   "gurudaspromos/53567"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5832,8 +5835,6 @@
    "pechinchou/244105"
   ],
   "pelandobr": [
-   "pelandobr/104048",
-   "pelandobr/104049",
    "pelandobr/104050",
    "pelandobr/104051",
    "pelandobr/104052",
@@ -6131,7 +6132,9 @@
    "pelandobr/104344",
    "pelandobr/104345",
    "pelandobr/104346",
-   "pelandobr/104347"
+   "pelandobr/104347",
+   "pelandobr/104348",
+   "pelandobr/104349"
   ]
  }
 }
