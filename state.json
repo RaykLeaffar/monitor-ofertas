@@ -10,11 +10,31 @@
   "product13416167|lava-loucas-10|2199": "2026-12-01T17:21:49.648161+00:00",
   "product5666026|lava-loucas-10|1999": "2026-12-03T14:40:28.245949+00:00",
   "viagem|melhoresdestinos/20561|europa": "2026-12-04T12:40:56.965459+00:00",
+  "viagem|melhoresdestinos/20568|europa": "2026-12-04T17:20:30.206043+00:00",
   "viagem|passageirodeprimeira/29959|europa": "2026-12-03T20:50:27.935067+00:00",
   "viagem|passageirodeprimeira/29962|buenos-aires": "2026-12-04T11:50:26.757661+00:00",
   "viagem|passageirodeprimeira/29969|america-sul-campanha": "2026-12-04T14:30:28.568139+00:00"
  },
  "alertas": {
+  "0daf24467a": {
+   "ativo_ate": "2026-12-04T23:12:55+00:00",
+   "chave": "viagem|melhoresdestinos/20568|europa",
+   "chave_produto": "viagem|europa|1905",
+   "destino": "lista",
+   "enviado": "2026-12-04T17:20:30.206019+00:00",
+   "ids": [
+    55
+   ],
+   "link": "https://melhores.la/3VPv4G",
+   "msg": "✈️ 💎 <b>EXCEPCIONAL</b> <b>Recife/Nordeste → Europa — R$ 1.905 por pessoa</b> (teto R$ 2.700)\nGatilho: ≤ teto de R$ 2.700\nTotal para 4: ~R$ 7.620\n📉 Recorde conhecido: Nordeste → Europa a partir de R$ 2.733 (2025); Madri R$ 2.663 (2025)\n📅 A matéria cita datas em abril/agosto de 2027 ✅\n👥 Conferir 4 lugares nas datas.\n<i>Caribe barato</i>\nFonte: @melhoresdestinos · <a href=\"https://t.me/melhoresdestinos/20568\">post</a> · <a href=\"https://melhores.la/3VPv4G\">matéria/oferta</a>",
+   "nome": "Recife/Nordeste → Europa",
+   "preco": 1905.0,
+   "rep": 0,
+   "rota": "europa",
+   "status": "pendente",
+   "tipo": "viagem",
+   "ultimo": "2026-12-04T17:20:30.206033+00:00"
+  },
   "15a63cb260": {
    "ativo_ate": null,
    "chave": "milhas|passageirodeprimeira/29972",
@@ -3754,9 +3774,6 @@
   "11 book galaxy go notebook portabilidade samsung windows|2180": {
    "achadosdotb": "2026-12-04T01:20:23.227063+00:00"
   },
-  "110v 11kg bldc lava midea seca titanium|2480": {
-   "pelandobr": "2026-12-03T17:10:44.947668+00:00"
-  },
   "11l 1400w agua aqp20 aspirador electrolux po sopro|220": {
    "pechinchou": "2026-12-04T16:50:24.079417+00:00"
   },
@@ -3792,9 +3809,6 @@
   },
   "127v 3 5 air fritadeira fryer itatiaia litros|160": {
    "pechinchou": "2026-12-04T13:30:46.358520+00:00"
-  },
-  "127v 600va apc bivolt essencial nobreak protecao|320": {
-   "achadosdotb": "2026-12-03T17:20:26.692008+00:00"
   },
   "128 15 a16 apple bionic gb iphone|3500": {
    "achadosdotb": "2026-12-04T16:30:28.583713+00:00"
@@ -4062,9 +4076,6 @@
   "32 dar polegadas pra setup seu telao upgrade|880": {
    "gurudaspromos": "2026-12-04T11:30:32.172465+00:00"
   },
-  "32gb 40mm armazenamento design galaxy watch8|880": {
-   "achadosdotb": "2026-12-03T17:20:26.693165+00:00"
-  },
   "33 amazon barato effect fica gamesir hall lite|160": {
    "achadosdotb": "2026-12-04T03:10:56.927596+00:00"
   },
@@ -4119,9 +4130,6 @@
   "43 43a4nvv bivolt bluetooth dled fi full hd|1140": {
    "pechinchou": "2026-12-03T21:00:37.196012+00:00"
   },
-  "43 aiwa android borda full hd smart tv|1220": {
-   "pelandobr": "2026-12-03T17:20:26.689153+00:00"
-  },
   "43 aiwa android full hd smart tv|1260": {
    "pelandobr": "2026-12-04T13:30:45.542818+00:00"
   },
@@ -4163,9 +4171,6 @@
   },
   "4k 58 audio dolby fi hdr10 led p58vik|2320": {
    "pechinchou": "2026-12-04T14:10:42.390370+00:00"
-  },
-  "4k 60 black friday philco roku smart tv|2640": {
-   "achadosdotb": "2026-12-03T17:10:44.950475+00:00"
   },
   "4k 60hz hagibis hdmi kvm switch usb|200": {
    "achadosdotb": "2026-12-03T20:11:06.671054+00:00"
@@ -4277,6 +4282,9 @@
   },
   "90 mecanico redragon rgb sion switches tateis teclado|260": {
    "achadosdotb": "2026-12-03T23:30:31.913349+00:00"
+  },
+  "90cm coifa control inox oster parede touch|1380": {
+   "pelandobr": "2026-12-04T17:20:27.252752+00:00"
   },
   "a520m am4 amd mae matx msi placa pro|300": {
    "pelandobr": "2026-12-03T18:00:40.221715+00:00"
@@ -4444,31 +4452,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:10:20.296009+00:00"
+   "ultimo_ok": "2026-12-04T17:20:25.953694+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:10:19.823255+00:00"
+   "ultimo_ok": "2026-12-04T17:20:25.413299+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:10:20.767677+00:00"
+   "ultimo_ok": "2026-12-04T17:20:26.720880+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:10:20.967246+00:00"
+   "ultimo_ok": "2026-12-04T17:20:26.969311+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:10:21.188580+00:00"
+   "ultimo_ok": "2026-12-04T17:20:27.218544+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:10:20.535407+00:00"
+   "ultimo_ok": "2026-12-04T17:20:26.224635+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:10:20.033217+00:00"
+   "ultimo_ok": "2026-12-04T17:20:25.676190+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4479,7 +4487,7 @@
  "telegram": {
   "offset": 617969528
  },
- "ultima_execucao": "2026-12-04T14:10:39-03:00",
+ "ultima_execucao": "2026-12-04T14:20:30-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4544,10 +4552,10 @@
     "valor": 1056.0
    },
    "ultimo": {
-    "link": "https://t.me/melhoresdestinos/20566",
+    "link": "https://t.me/melhoresdestinos/20568",
     "nome": "Recife/Nordeste → Europa",
-    "quando": "2026-12-04T15:10+00:00",
-    "valor": 4755.0
+    "quando": "2026-12-04T17:20+00:00",
+    "valor": 1905.0
    }
   },
   "pacote-america-sul": {
@@ -4576,6 +4584,10 @@
   }
  },
  "viagens_materias": {
+  "https://melhores.la/3VPv4G": {
+   "datas": "sim",
+   "quando": "2026-12-04T17:20:29.228769+00:00"
+  },
   "https://melhores.la/Cxz2ci": {
    "datas": "?",
    "quando": "2026-12-04T12:40:55.725399+00:00"
@@ -4610,7 +4622,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13322",
    "achadosdotb/13323",
    "achadosdotb/13324",
    "achadosdotb/13325",
@@ -4909,7 +4920,8 @@
    "achadosdotb/13620",
    "achadosdotb/13621",
    "achadosdotb/13622",
-   "achadosdotb/13623"
+   "achadosdotb/13623",
+   "achadosdotb/13624"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5003,7 +5015,6 @@
    "cupons_desconto/85051"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53238",
    "gurudaspromos/53239",
    "gurudaspromos/53240",
    "gurudaspromos/53241",
@@ -5302,7 +5313,8 @@
    "gurudaspromos/53534",
    "gurudaspromos/53535",
    "gurudaspromos/53536",
-   "gurudaspromos/53537"
+   "gurudaspromos/53537",
+   "gurudaspromos/53538"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5347,7 +5359,8 @@
    "melhoresdestinos/20564",
    "melhoresdestinos/20565",
    "melhoresdestinos/20566",
-   "melhoresdestinos/20567"
+   "melhoresdestinos/20567",
+   "melhoresdestinos/20568"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -5400,8 +5413,6 @@
    "passageirodeprimeira/29974"
   ],
   "pechinchou": [
-   "pechinchou/243764",
-   "pechinchou/243765",
    "pechinchou/243766",
    "pechinchou/243767",
    "pechinchou/243768",
@@ -5699,11 +5710,11 @@
    "pechinchou/244060",
    "pechinchou/244061",
    "pechinchou/244062",
-   "pechinchou/244063"
+   "pechinchou/244063",
+   "pechinchou/244064",
+   "pechinchou/244065"
   ],
   "pelandobr": [
-   "pelandobr/104023",
-   "pelandobr/104024",
    "pelandobr/104025",
    "pelandobr/104026",
    "pelandobr/104027",
@@ -6001,7 +6012,9 @@
    "pelandobr/104319",
    "pelandobr/104320",
    "pelandobr/104321",
-   "pelandobr/104322"
+   "pelandobr/104322",
+   "pelandobr/104323",
+   "pelandobr/104324"
   ]
  }
 }
