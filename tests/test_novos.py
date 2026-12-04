@@ -366,3 +366,17 @@ def test_buscape_produto_com_voltagens_misturadas():
     assert novo is None or principal._tensao(novo["nome"]) != "110"
     if novo:
         assert novo["preco"] > 1998.8
+
+
+def test_clique_funciona_com_segredo_com_quebra_de_linha(monkeypatch):
+    """04/12/2026: os cliques eram descartados como 'de outra conversa'."""
+    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "x")
+    monkeypatch.setenv("TELEGRAM_CHAT_ID", "12345\n")
+    n = Notificador(simular=False)
+    estado = {"alertas": {"abc": {"tipo": "lista", "ids": [], "status": "pendente"}}}
+    n.atualizacoes = lambda off: [{"update_id": 9, "callback_query": {
+        "id": "q", "data": "vi:abc", "from": {"id": 12345},
+        "message": {"chat": {"id": 12345}, "message_id": 3}}}]
+    n._post = lambda *a, **k: {"ok": True}
+    interacao.processar_atualizacoes(estado, n, [])
+    assert estado["alertas"]["abc"]["status"] == "visto"

@@ -118,20 +118,27 @@ def limite_queda(pago: float) -> float:
 def processar_atualizacoes(estado, notif, cfg_itens: list):
     meta = estado.setdefault("telegram", {})
     ups = notif.atualizacoes(meta.get("offset"))
-    permitidos = {str(c) for c in notif.chats.values() if c}
+    permitidos = {str(c).strip() for c in notif.chats.values() if c}
+    conta = {"cliques": 0, "aplicados": 0, "outro_chat": 0, "sem_alerta": 0, "mensagens": 0}
     for up in ups:
         meta["offset"] = up["update_id"] + 1
         if "callback_query" in up:
+            conta["cliques"] += 1
             q = up["callback_query"]
-            chat_id = str(((q.get("message") or {}).get("chat") or {}).get("id"))
-            if chat_id not in permitidos:
+            chat_id = str(((q.get("message") or {}).get("chat") or {}).get("id")).strip()
+            # o clique vale se veio da conversa da LISTA/RADAR ou de quem é o dono da conversa
+            de_quem = str((q.get("from") or {}).get("id")).strip()
+            if chat_id not in permitidos and de_quem not in permitidos:
+                conta["outro_chat"] += 1
                 continue
             acao, _, aid = (q.get("data") or "").partition(":")
             a = estado.get("alertas", {}).get(aid)
             msg_id = (q.get("message") or {}).get("message_id")
             if not a:
+                conta["sem_alerta"] += 1
                 notif.responder_clique(q["id"], "Este alerta já saiu do histórico (mais de 8 dias).")
                 continue
+            conta["aplicados"] += 1
             notif.responder_clique(q["id"], _clique(estado, notif, a, acao, chat_id, msg_id, aid))
         elif "my_chat_member" in up:
             chat = up["my_chat_member"].get("chat") or {}
@@ -142,9 +149,15 @@ def processar_atualizacoes(estado, notif, cfg_itens: list):
                              f"<code>{chat.get('id')}</code> (segredo TELEGRAM_RADAR_CHAT_ID no GitHub).")
         elif "message" in up:
             m = up["message"]
-            if str(m.get("chat", {}).get("id")) != str(notif.chat):
+            conta["mensagens"] += 1
+            if str(m.get("chat", {}).get("id")).strip() != str(notif.chat).strip():
                 continue
             _comando(estado, notif, (m.get("text") or "").strip(), cfg_itens)
+    if ups:
+        # sem números de conversa no log: o repositório é público
+        print(f"[telegram] {len(ups)} atualizações · cliques {conta['cliques']} (aplicados {conta['aplicados']}, "
+              f"de outra conversa {conta['outro_chat']}, alerta fora do histórico {conta['sem_alerta']}) · "
+              f"mensagens {conta['mensagens']}")
 
 
 def _clique(estado, notif, a, acao, chat_id, msg_id, aid) -> str:

@@ -24,9 +24,10 @@ def teclado(tipo: str | None, aid: str | None):
 
 class Notificador:
     def __init__(self, simular: bool):
-        self.token = os.environ.get("TELEGRAM_BOT_TOKEN")
-        self.chats = {"lista": os.environ.get("TELEGRAM_CHAT_ID"),
-                      "radar": os.environ.get("TELEGRAM_RADAR_CHAT_ID") or None}
+        # strip(): um espaço ou quebra de linha no segredo fazia todo clique parecer "de outra conversa"
+        self.token = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip() or None
+        self.chats = {"lista": (os.environ.get("TELEGRAM_CHAT_ID") or "").strip() or None,
+                      "radar": (os.environ.get("TELEGRAM_RADAR_CHAT_ID") or "").strip() or None}
         self.simular = simular or not (self.token and self.chats["lista"])
         self.enviadas = []   # textos, na ordem (usado nos testes e no modo simulação)
         self.envios = []     # detalhes: destino, botões, fixar
