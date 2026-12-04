@@ -311,7 +311,7 @@
    "LARCOMESTILO": "2026-12-02T17:05:10.923266+00:00",
    "LEVEAGORA35": "2026-12-04T18:00:33.291294+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
-   "M4MELI": "2026-12-04T18:20:23.587438+00:00",
+   "M4MELI": "2026-12-04T19:30:29.253282+00:00",
    "MELIF6": "2026-12-04T19:00:34.929878+00:00",
    "MELIMX": "2026-12-03T14:10:20.507985+00:00",
    "MELIOFF18": "2026-12-03T23:50:23.263490+00:00",
@@ -3026,6 +3026,12 @@
     94.99
    ]
   ],
+  "roupas|calca feminina hering jeans skinny": [
+   [
+    "2026-12-04T19:30+00:00",
+    94.0
+   ]
+  ],
   "roupas|calca feminina hering mom used": [
    [
     "2026-12-04T19:00+00:00",
@@ -3727,6 +3733,17 @@
    "dado": null,
    "quando": "2026-12-03T21:40:42.622771+00:00"
   },
+  "calca feminina hering jeans skinny": {
+   "dado": {
+    "atual": 170.99,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/calca/calca-jeans-feminina-super-skinny-com-elastano-hering",
+    "min40": 137.2,
+    "nome": "Calça Jeans Feminina Super Skinny Com Elastano - Hering",
+    "normal": 137.2
+   },
+   "quando": "2026-12-04T19:30:33.960253+00:00"
+  },
   "calca feminina hering mom used": {
    "dado": null,
    "quando": "2026-12-04T19:00:38.275035+00:00"
@@ -3851,9 +3868,6 @@
   "0 350w 4 cinema dolby dts soundbar sua|320": {
    "achadosdotb": "2026-12-03T23:50:25.622139+00:00"
   },
-  "005631 16000dpi 16k 6 910 botoes g403 gamer|180": {
-   "cupons_desconto": "2026-12-03T19:30:30.880348+00:00"
-  },
   "00s adidas campus originals tenis|380": {
    "pelandobr": "2026-12-03T19:50:39.660765+00:00"
   },
@@ -3866,9 +3880,6 @@
   "1 110v 15 2l arno bar bico cafeteira|600": {
    "cupons_desconto": "2026-12-04T16:50:24.067242+00:00"
   },
-  "1 1400w 300l 500 alta aplicador compacta detergente|240": {
-   "pechinchou": "2026-12-03T19:30:30.886067+00:00"
-  },
   "1 1500w 2 40 ap aspirador cycle mondial|160": {
    "gurudaspromos": "2026-12-03T22:50:25.333843+00:00"
   },
@@ -3877,9 +3888,6 @@
   },
   "10 12 12gb 256gb 3 50 5g 6|3800": {
    "pechinchou": "2026-12-03T21:40:42.628244+00:00"
-  },
-  "10 12gb 200 256gb 50 5000mah 50mp 5g|4420": {
-   "pechinchou": "2026-12-03T19:20:29.930581+00:00"
   },
   "100eb 21h bateria bluetooth fone mob touch waaw|160": {
    "achadosdotb": "2026-12-03T22:11:05.146787+00:00"
@@ -4092,6 +4100,9 @@
   "200w 909 caixa dr sabala som|1120": {
    "achadosdotb": "2026-12-04T17:40:39.709278+00:00"
   },
+  "2025 amazon hd ofertao roku stick streaming|200": {
+   "achadosdotb": "2026-12-04T19:30:33.961417+00:00"
+  },
   "2026 26 4k 7 75 75qned70bsa ai bluetooth|4500": {
    "pechinchou": "2026-12-03T20:00:38.802862+00:00"
   },
@@ -4219,11 +4230,11 @@
   "401 401bmfffs airflow black flex free frost geladeira|2620": {
    "pechinchou": "2026-12-04T11:20:27.420397+00:00"
   },
-  "40mm galaxy grafite samsung smartwatch watch8|880": {
-   "pelandobr": "2026-12-03T19:20:28.250627+00:00"
-  },
   "41 controle livre mercado off shock xbox|320": {
    "achadosdotb": "2026-12-04T00:50:24.943006+00:00"
+  },
+  "410b aplicativo biometria bluetooth digital fechadura sobrepor yale|260": {
+   "pechinchou": "2026-12-04T19:30:33.964774+00:00"
   },
   "43 43a4nv fhd hisense imersivo qualidade smart som|1400": {
    "achadosdotb": "2026-12-03T20:50:26.408084+00:00"
@@ -4266,9 +4277,6 @@
   },
   "4k 50 be50hx crystal samsung smart tv uhd|2300": {
    "pechinchou": "2026-12-03T20:30:48.865987+00:00"
-  },
-  "4k 55 ai conectividade lg nano smart tv|2640": {
-   "achadosdotb": "2026-12-03T19:30:30.884984+00:00"
   },
   "4k 55 ai ia oled samsung tv vision|5860": {
    "achadosdotb": "2026-12-04T13:00:41.069921+00:00"
@@ -4462,9 +4470,6 @@
   "bom estudar pra precinho samsung tablet|1120": {
    "gurudaspromos": "2026-12-04T01:11:03.146935+00:00"
   },
-  "book4 galaxy leve notebook potente samsung|4100": {
-   "achadosdotb": "2026-12-03T19:20:28.251495+00:00"
-  },
   "brown fio husky mecanico nomadic rgb sem teclado|260": {
    "achadosdotb": "2026-12-03T21:00:35.819508+00:00"
   },
@@ -4473,6 +4478,9 @@
   },
   "buds3 cancelamento fe galaxy imersivo ruido som|540": {
    "achadosdotb": "2026-12-03T21:40:42.155936+00:00"
+  },
+  "calca feminina hering jeans skinny|100": {
+   "pelandobr": "2026-12-04T19:30:32.002262+00:00"
   },
   "calca feminina hering mom used|100": {
    "pelandobr": "2026-12-04T19:00:37.453650+00:00"
@@ -4522,9 +4530,6 @@
   "fisico last of part ps5 the us|160": {
    "achadosdotb": "2026-12-04T02:40:44.497127+00:00"
   },
-  "g403 gamer hero logitech mouse rgb|180": {
-   "achadosdotb": "2026-12-03T19:20:29.929829+00:00"
-  },
   "hein precinho|240": {
    "gurudaspromos": "2026-12-04T13:30:47.254889+00:00"
   },
@@ -4544,31 +4549,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T19:20:23.444057+00:00"
+   "ultimo_ok": "2026-12-04T19:30:30.705451+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T19:20:22.955048+00:00"
+   "ultimo_ok": "2026-12-04T19:30:30.048847+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T19:20:23.949554+00:00"
+   "ultimo_ok": "2026-12-04T19:30:31.361782+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T19:20:24.172605+00:00"
+   "ultimo_ok": "2026-12-04T19:30:31.667419+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T19:20:24.409777+00:00"
+   "ultimo_ok": "2026-12-04T19:30:31.979319+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T19:20:23.697217+00:00"
+   "ultimo_ok": "2026-12-04T19:30:31.038567+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T19:20:23.183433+00:00"
+   "ultimo_ok": "2026-12-04T19:30:30.358312+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4577,9 +4582,9 @@
   }
  },
  "telegram": {
-  "offset": 617969534
+  "offset": 617969536
  },
- "ultima_execucao": "2026-12-04T16:20:26-03:00",
+ "ultima_execucao": "2026-12-04T16:30:33-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4714,9 +4719,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13340",
-   "achadosdotb/13341",
-   "achadosdotb/13342",
    "achadosdotb/13343",
    "achadosdotb/13344",
    "achadosdotb/13345",
@@ -5013,7 +5015,10 @@
    "achadosdotb/13638",
    "achadosdotb/13639",
    "achadosdotb/13640",
-   "achadosdotb/13641"
+   "achadosdotb/13641",
+   "achadosdotb/13642",
+   "achadosdotb/13643",
+   "achadosdotb/13644"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5110,7 +5115,6 @@
    "cupons_desconto/85054"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53259",
    "gurudaspromos/53260",
    "gurudaspromos/53261",
    "gurudaspromos/53262",
@@ -5409,7 +5413,8 @@
    "gurudaspromos/53555",
    "gurudaspromos/53556",
    "gurudaspromos/53557",
-   "gurudaspromos/53558"
+   "gurudaspromos/53558",
+   "gurudaspromos/53559"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5458,7 +5463,8 @@
    "melhoresdestinos/20568",
    "melhoresdestinos/20569",
    "melhoresdestinos/20570",
-   "melhoresdestinos/20571"
+   "melhoresdestinos/20571",
+   "melhoresdestinos/20572"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -5512,10 +5518,6 @@
    "passageirodeprimeira/29975"
   ],
   "pechinchou": [
-   "pechinchou/243794",
-   "pechinchou/243795",
-   "pechinchou/243796",
-   "pechinchou/243797",
    "pechinchou/243798",
    "pechinchou/243799",
    "pechinchou/243800",
@@ -5811,11 +5813,13 @@
    "pechinchou/244090",
    "pechinchou/244091",
    "pechinchou/244092",
-   "pechinchou/244093"
+   "pechinchou/244093",
+   "pechinchou/244094",
+   "pechinchou/244095",
+   "pechinchou/244096",
+   "pechinchou/244097"
   ],
   "pelandobr": [
-   "pelandobr/104039",
-   "pelandobr/104040",
    "pelandobr/104041",
    "pelandobr/104042",
    "pelandobr/104043",
@@ -6113,7 +6117,9 @@
    "pelandobr/104335",
    "pelandobr/104336",
    "pelandobr/104337",
-   "pelandobr/104338"
+   "pelandobr/104338",
+   "pelandobr/104339",
+   "pelandobr/104340"
   ]
  }
 }
