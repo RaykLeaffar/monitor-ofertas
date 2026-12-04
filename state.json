@@ -25,17 +25,18 @@
    "ids": [
     55,
     57,
-    59
+    59,
+    61
    ],
    "link": "https://melhores.la/3VPv4G",
    "msg": "✈️ 💎 <b>EXCEPCIONAL</b> <b>Recife/Nordeste → Europa — R$ 1.905 por pessoa</b> (teto R$ 2.700)\nGatilho: ≤ teto de R$ 2.700\nTotal para 4: ~R$ 7.620\n📉 Recorde conhecido: Nordeste → Europa a partir de R$ 2.733 (2025); Madri R$ 2.663 (2025)\n📅 A matéria cita datas em abril/agosto de 2027 ✅\n👥 Conferir 4 lugares nas datas.\n<i>Caribe barato</i>\nFonte: @melhoresdestinos · <a href=\"https://t.me/melhoresdestinos/20568\">post</a> · <a href=\"https://melhores.la/3VPv4G\">matéria/oferta</a>",
    "nome": "Recife/Nordeste → Europa",
    "preco": 1905.0,
-   "rep": 2,
+   "rep": 3,
    "rota": "europa",
    "status": "pendente",
    "tipo": "viagem",
-   "ultimo": "2026-12-04T18:00:37.031505+00:00"
+   "ultimo": "2026-12-04T18:20:28.490506+00:00"
   },
   "15a63cb260": {
    "ativo_ate": null,
@@ -253,7 +254,8 @@
    "TEL300": "2026-12-04T15:30:27.796156+00:00",
    "TEMGOLDENOVO": "2026-12-03T01:20:20.161504+00:00",
    "TRAVESSEIRO": "2026-12-02T18:30:26.484003+00:00",
-   "UD10": "2026-12-04T15:50:21.946286+00:00"
+   "UD10": "2026-12-04T15:50:21.946286+00:00",
+   "UD20": "2026-12-04T18:20:23.587438+00:00"
   },
   "mercadolivre": {
    "1XMELI": "2026-12-03T16:50:26.107883+00:00",
@@ -283,6 +285,7 @@
    "LARCOMESTILO": "2026-12-02T17:05:10.923266+00:00",
    "LEVEAGORA35": "2026-12-04T18:00:33.291294+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
+   "M4MELI": "2026-12-04T18:20:23.587438+00:00",
    "MELIMX": "2026-12-03T14:10:20.507985+00:00",
    "MELIOFF18": "2026-12-03T23:50:23.263490+00:00",
    "MELIOFF35": "2026-12-04T01:50:18.481251+00:00",
@@ -2545,6 +2548,12 @@
     1119.0
    ]
   ],
+  "eletronicos|256gb 5g a27 desempenho estilo galaxy samsung": [
+   [
+    "2026-12-04T18:20+00:00",
+    1699.2
+   ]
+  ],
   "eletronicos|256gb 5g desempenho galaxy ia s25 top": [
    [
     "2026-12-04T15:30+00:00",
@@ -3249,6 +3258,17 @@
   "24 despenca hd livre mercado philco preco roku smart tv": {
    "dado": null,
    "quando": "2026-12-03T21:40:40.957360+00:00"
+  },
+  "256gb 5g a27 desempenho estilo galaxy samsung": {
+   "dado": {
+    "atual": 1699.0,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-a27-5g-256gb-8-gb",
+    "min40": 1567.4,
+    "nome": "Celular Samsung Galaxy A27 5G 256GB 8 GB",
+    "normal": 1698.99
+   },
+   "quando": "2026-12-04T18:20:27.338794+00:00"
   },
   "256gb 5g desempenho galaxy ia s25 top": {
    "dado": {
@@ -4002,6 +4022,9 @@
   "2 cabeceira casamia gavetas mdf mesa nature|220": {
    "achadosdotb": "2026-12-04T08:20:23.828168+00:00"
   },
+  "200hz 27 ips lg monitor ultragear|840": {
+   "achadosdotb": "2026-12-04T18:20:25.968691+00:00"
+  },
   "200ml 70 absorcao alta cuid fps hidrata hidratacao|40": {
    "pechinchou": "2026-12-03T22:00:37.742759+00:00"
   },
@@ -4028,6 +4051,9 @@
   },
   "256 apple duo estelar gb iphone|18700": {
    "pechinchou": "2026-12-04T17:50:27.419596+00:00"
+  },
+  "256gb 5g a27 desempenho estilo galaxy samsung|1700": {
+   "achadosdotb": "2026-12-04T18:20:25.969780+00:00"
   },
   "256gb 5g bluetooth buds fone galaxy ouvido prata|3640": {
    "pechinchou": "2026-12-04T12:00:38.302814+00:00"
@@ -4472,31 +4498,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T18:10:23.906902+00:00"
+   "ultimo_ok": "2026-12-04T18:20:24.857003+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T18:10:23.327956+00:00"
+   "ultimo_ok": "2026-12-04T18:20:24.286226+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T18:10:24.518442+00:00"
+   "ultimo_ok": "2026-12-04T18:20:25.442215+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T18:10:24.783596+00:00"
+   "ultimo_ok": "2026-12-04T18:20:25.689452+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T18:10:25.063528+00:00"
+   "ultimo_ok": "2026-12-04T18:20:25.944007+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T18:10:24.217123+00:00"
+   "ultimo_ok": "2026-12-04T18:20:25.144324+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T18:10:23.604457+00:00"
+   "ultimo_ok": "2026-12-04T18:20:24.548963+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4507,7 +4533,7 @@
  "telegram": {
   "offset": 617969531
  },
- "ultima_execucao": "2026-12-04T15:10:48-03:00",
+ "ultima_execucao": "2026-12-04T15:20:28-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4642,9 +4668,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13329",
-   "achadosdotb/13330",
-   "achadosdotb/13331",
    "achadosdotb/13332",
    "achadosdotb/13333",
    "achadosdotb/13334",
@@ -4941,7 +4964,10 @@
    "achadosdotb/13627",
    "achadosdotb/13628",
    "achadosdotb/13629",
-   "achadosdotb/13630"
+   "achadosdotb/13630",
+   "achadosdotb/13631",
+   "achadosdotb/13632",
+   "achadosdotb/13633"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5035,7 +5061,6 @@
    "cupons_desconto/85051"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53249",
    "gurudaspromos/53250",
    "gurudaspromos/53251",
    "gurudaspromos/53252",
@@ -5334,7 +5359,8 @@
    "gurudaspromos/53545",
    "gurudaspromos/53546",
    "gurudaspromos/53547",
-   "gurudaspromos/53548"
+   "gurudaspromos/53548",
+   "gurudaspromos/53549"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5435,11 +5461,6 @@
    "passageirodeprimeira/29974"
   ],
   "pechinchou": [
-   "pechinchou/243778",
-   "pechinchou/243779",
-   "pechinchou/243780",
-   "pechinchou/243781",
-   "pechinchou/243782",
    "pechinchou/243783",
    "pechinchou/243784",
    "pechinchou/243785",
@@ -5734,10 +5755,14 @@
    "pechinchou/244074",
    "pechinchou/244075",
    "pechinchou/244076",
-   "pechinchou/244077"
+   "pechinchou/244077",
+   "pechinchou/244078",
+   "pechinchou/244079",
+   "pechinchou/244080",
+   "pechinchou/244081",
+   "pechinchou/244082"
   ],
   "pelandobr": [
-   "pelandobr/104028",
    "pelandobr/104029",
    "pelandobr/104030",
    "pelandobr/104031",
@@ -6036,7 +6061,8 @@
    "pelandobr/104324",
    "pelandobr/104325",
    "pelandobr/104326",
-   "pelandobr/104327"
+   "pelandobr/104327",
+   "pelandobr/104328"
   ]
  }
 }
