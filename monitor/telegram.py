@@ -49,7 +49,9 @@ class Notificador:
                         return r.json()
                     except Exception:  # noqa: BLE001 - resposta sem JSON ainda é sucesso
                         return {"ok": True}
-                print(f"Telegram recusou {metodo} ({r.status_code}): {r.text[:200]}", file=sys.stderr)
+                # esperados: o clique só é lido até 10 min depois, e o mesmo botão tocado várias vezes
+                if not any(t in r.text for t in ("query is too old", "message is not modified")):
+                    print(f"Telegram recusou {metodo} ({r.status_code}): {r.text[:200]}", file=sys.stderr)
                 if r.status_code == 429:
                     espera = r.json().get("parameters", {}).get("retry_after", 5)
                 elif r.status_code >= 500:
