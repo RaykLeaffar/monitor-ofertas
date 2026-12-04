@@ -125,7 +125,7 @@
    "CUPOMMANTA": "2026-12-03T20:20:21.150028+00:00",
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
    "LU50": "2026-12-03T21:40:20.201650+00:00",
-   "MAGALU200": "2026-12-02T22:50:23.669842+00:00",
+   "MAGALU200": "2026-12-04T00:00:33.075129+00:00",
    "MERCADO10": "2026-12-03T16:30:31.205693+00:00",
    "MOTOROLA200": "2026-12-03T17:30:31.146073+00:00",
    "NOT300": "2026-12-03T15:50:23.131221+00:00",
@@ -159,12 +159,13 @@
    "MELISUPERCLUB": "2026-12-03T11:30:25.957011+00:00",
    "MELIVIP35": "2026-12-03T01:10:20.768021+00:00",
    "MERCADO": "2026-12-03T13:30:30.341947+00:00",
-   "MEUDESCONTO": "2026-12-03T23:40:35.758600+00:00",
+   "MEUDESCONTO": "2026-12-04T00:00:33.075129+00:00",
    "MODADIVA": "2026-12-02T17:40:20.732558+00:00",
    "MODODIVA": "2026-12-03T16:10:24.545999+00:00",
-   "MUNDOINFANTIL": "2026-12-03T21:30:25.994507+00:00",
+   "MUNDOINFANTIL": "2026-12-04T00:00:33.075129+00:00",
    "NOVO": "2026-12-03T12:30:27.899129+00:00",
    "OBRAPRO": "2026-12-03T19:30:28.055616+00:00",
+   "RENO16OPPO": "2026-12-04T00:00:33.075129+00:00",
    "SOECONOMIA25": "2026-12-03T15:00:40.160871+00:00",
    "SUPERDESCONTO": "2026-12-02T17:05:10.923266+00:00",
    "TECHMELI": "2026-12-02T23:10:21.130571+00:00",
@@ -2197,6 +2198,12 @@
     5171.16
    ]
   ],
+  "eletronicos|16 512gb amoled armazenamento oppo reno tela": [
+   [
+    "2026-12-04T00:00+00:00",
+    4877.0
+   ]
+  ],
   "eletronicos|2 8 astra elite gamer mini redmagic tablet": [
    [
     "2026-12-03T21:50+00:00",
@@ -2587,6 +2594,10 @@
   "16 256gb aqui iphone olha seu": {
    "dado": null,
    "quando": "2026-12-03T17:00:56.527193+00:00"
+  },
+  "16 512gb amoled armazenamento oppo reno tela": {
+   "dado": null,
+   "quando": "2026-12-04T00:00:35.985060+00:00"
   },
   "179 97 elite fisica midia ps5 resistance sniper": {
    "dado": null,
@@ -3058,6 +3069,9 @@
   "128gb 5g 6gb a27 galaxy ram samsung|1160": {
    "gurudaspromos": "2026-12-03T14:50:28.237489+00:00"
   },
+  "128gb 5g a57 escuro fit3 galaxy grafite samsung|1640": {
+   "pechinchou": "2026-12-04T00:00:35.986057+00:00"
+  },
   "128gb 8gb bar c14 celeron lumina notebook positivo|1740": {
    "gurudaspromos": "2026-12-03T19:00:41.609710+00:00"
   },
@@ -3082,6 +3096,9 @@
   "144 4k 85 85p8l bluetooth google hdr10 hz|6200": {
    "pechinchou": "2026-12-03T23:30:31.924106+00:00"
   },
+  "144hz 4k 85 google qled smart tcl tv|6200": {
+   "achadosdotb": "2026-12-04T00:00:35.210518+00:00"
+  },
   "14kg lavar maquina philco|1400": {
    "gurudaspromos": "2026-12-03T13:10:25.635206+00:00"
   },
@@ -3096,6 +3113,9 @@
   },
   "16 256gb aqui iphone olha seu|5180": {
    "gurudaspromos": "2026-12-03T17:00:56.076376+00:00"
+  },
+  "16 512gb amoled armazenamento oppo reno tela|4880": {
+   "achadosdotb": "2026-12-04T00:00:35.213065+00:00"
   },
   "165hz 1ms 32 g5 gamer monitor odyssey qhd|900": {
    "pelandobr": "2026-12-03T13:10:25.205784+00:00"
@@ -3587,31 +3607,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:50:24.637535+00:00"
+   "ultimo_ok": "2026-12-04T00:00:34.188512+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:50:23.846919+00:00"
+   "ultimo_ok": "2026-12-04T00:00:33.687891+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:50:25.120700+00:00"
+   "ultimo_ok": "2026-12-04T00:00:34.712755+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:50:25.348581+00:00"
+   "ultimo_ok": "2026-12-04T00:00:34.934612+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:50:25.594152+00:00"
+   "ultimo_ok": "2026-12-04T00:00:35.183463+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:50:24.889505+00:00"
+   "ultimo_ok": "2026-12-04T00:00:34.461389+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-03T23:50:24.380101+00:00"
+   "ultimo_ok": "2026-12-04T00:00:33.916787+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3622,7 +3642,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-03T20:50:26-03:00",
+ "ultima_execucao": "2026-12-03T21:00:36-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3961,7 +3981,9 @@
    "achadosdotb/13508",
    "achadosdotb/13509",
    "achadosdotb/13510",
-   "achadosdotb/13511"
+   "achadosdotb/13511",
+   "achadosdotb/13512",
+   "achadosdotb/13513"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4314,7 +4336,8 @@
    "gurudaspromos/53448",
    "gurudaspromos/53449",
    "gurudaspromos/53450",
-   "gurudaspromos/53451"
+   "gurudaspromos/53451",
+   "gurudaspromos/53452"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -4388,10 +4411,6 @@
    "passageirodeprimeira/29960"
   ],
   "pechinchou": [
-   "pechinchou/243649",
-   "pechinchou/243650",
-   "pechinchou/243651",
-   "pechinchou/243652",
    "pechinchou/243653",
    "pechinchou/243654",
    "pechinchou/243655",
@@ -4687,7 +4706,11 @@
    "pechinchou/243945",
    "pechinchou/243946",
    "pechinchou/243947",
-   "pechinchou/243948"
+   "pechinchou/243948",
+   "pechinchou/243949",
+   "pechinchou/243950",
+   "pechinchou/243951",
+   "pechinchou/243952"
   ],
   "pelandobr": [
    "pelandobr/103876",
