@@ -2,8 +2,8 @@
 # A rotina reescreve este arquivo; o monitor manda no Telegram cada achado novo uma única vez.
 # Campos: id (único), tipo (item | viagem | radar | aviso), titulo, preco, loja, link,
 #         item_id (de produtos.yaml, quando for item da lista), rota (de viagens.yaml), detalhe, fonte, data.
-ultima_varredura: "2026-12-03 16:30"   # AAAA-MM-DD HH:MM (a rotina atualiza todo dia)
-resumo: "37 buscas/aberturas. Menor preço visto (alvo): PS5 R$ 4.355 (3.500); X20 Pro R$ 3.856 (3.300); S40 R$ 1.605 bivolt (850); lava-louças 10 R$ 2.439 em 220 V (2.300; a BLF10BB de R$ 1.999 no Magalu é 110 V, não vale); lava-louças 14 R$ 2.779 (2.400); Boombox 4 R$ 2.190 (1.750); Boombox 3 R$ 1.799 (1.500); Midea Ecomaster R$ 2.393 (1.700); Gree G-Side R$ 2.350 (1.800). Mudou: referência Boombox 3 baixou para R$ 1.386. Sem viagem nem cupom confirmados. Sem acesso útil: Zoom (busca sem produto), sites de cias aéreas/cruzeiros pela WebSearch só trouxe preços antigos."
+ultima_varredura: "2026-12-04 12:00"   # AAAA-MM-DD HH:MM (a rotina atualiza todo dia)
+resumo: "31 buscas/aberturas. Menor preço visto (alvo): PS5 R$ 4.355 (3.500); X20 Pro R$ 3.856 em 220 V (3.300); S40 R$ 1.244 na Magalu, voltagem não confirmada (850); lava-louças 10 R$ 2.439 em 220 V (2.300; BLF10BB R$ 1.999 é 110 V); lava-louças 14 R$ 2.689 (2.400); Boombox 4 R$ 2.149 (1.750); Boombox 3 R$ 1.799 (1.500); Midea Ecomaster R$ 2.393 (1.700); Gree G-Side R$ 2.350 (1.800). Nada no alvo. Sem mudança em cupons nem referências (X20 Pro segue sem referência: canais e web sem preço confiável). Viagens: só preços de tabela acima do teto (TAP Recife–Lisboa R$ 4.099, fora de abril). Sem acesso útil: Zoom, sites de cias aéreas e cruzeiros (WebSearch só trouxe revendedores), cupons sem validade confirmada."
 achados:
   - id: 2026-12-03-aviso-varredura
     tipo: aviso
