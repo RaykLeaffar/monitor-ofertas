@@ -2028,6 +2028,12 @@
   }
  },
  "radar_hist": {
+  "casa|2 cabeceira casamia gavetas mdf mesa nature": [
+   [
+    "2026-12-04T08:20+00:00",
+    225.78
+   ]
+  ],
   "casa|ainda ceramico completa cozinha lindas mais panelas revestimento": [
    [
     "2026-12-03T17:03+00:00",
@@ -2782,6 +2788,10 @@
    "dado": null,
    "quando": "2026-12-03T16:40:30.509344+00:00"
   },
+  "2 cabeceira casamia gavetas mdf mesa nature": {
+   "dado": null,
+   "quando": "2026-12-04T08:20:24.800904+00:00"
+  },
   "20 75hz alto falantes gamer monitor novantes": {
    "dado": null,
    "quando": "2026-12-03T16:00:39.848377+00:00"
@@ -3436,6 +3446,9 @@
   "2 bravely default fairy flying hd remaster switch|220": {
    "achadosdotb": "2026-12-03T16:40:29.912057+00:00"
   },
+  "2 cabeceira casamia gavetas mdf mesa nature|220": {
+   "achadosdotb": "2026-12-04T08:20:23.828168+00:00"
+  },
   "2 complete edition fisica lies midia of switch|480": {
    "achadosdotb": "2026-12-03T16:30:33.276536+00:00"
   },
@@ -3935,31 +3948,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T08:10:28.212429+00:00"
+   "ultimo_ok": "2026-12-04T08:20:22.912025+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T08:10:27.552882+00:00"
+   "ultimo_ok": "2026-12-04T08:20:22.451177+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T08:10:28.885866+00:00"
+   "ultimo_ok": "2026-12-04T08:20:23.361452+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T08:10:29.222463+00:00"
+   "ultimo_ok": "2026-12-04T08:20:23.582059+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T08:10:29.542323+00:00"
+   "ultimo_ok": "2026-12-04T08:20:23.796905+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T08:10:28.569449+00:00"
+   "ultimo_ok": "2026-12-04T08:20:23.144572+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T08:10:27.864928+00:00"
+   "ultimo_ok": "2026-12-04T08:20:22.659109+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3970,7 +3983,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-04T05:10:54-03:00",
+ "ultima_execucao": "2026-12-04T05:20:24-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -4042,7 +4055,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13142",
    "achadosdotb/13143",
    "achadosdotb/13144",
    "achadosdotb/13145",
@@ -4341,7 +4353,8 @@
    "achadosdotb/13553",
    "achadosdotb/13554",
    "achadosdotb/13555",
-   "achadosdotb/13556"
+   "achadosdotb/13556",
+   "achadosdotb/13557"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
