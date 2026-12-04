@@ -3,6 +3,7 @@
   "2026-12-03-aviso-varredura": "2026-12-03T18:00:41.359704+00:00"
  },
  "alertados": {
+  "milhas|passageirodeprimeira/29972": "2026-12-04T16:00:41.508234+00:00",
   "offer1279878637|lava-loucas-10|2439": "2026-12-01T17:21:50.220262+00:00",
   "product10421246|lava-loucas-14|1999": "2026-12-01T17:21:51.146478+00:00",
   "product13187334|lava-loucas-10|1997": "2026-12-01T17:21:49.088551+00:00",
@@ -14,6 +15,22 @@
   "viagem|passageirodeprimeira/29969|america-sul-campanha": "2026-12-04T14:30:28.568139+00:00"
  },
  "alertas": {
+  "15a63cb260": {
+   "ativo_ate": null,
+   "chave": "milhas|passageirodeprimeira/29972",
+   "destino": "lista",
+   "enviado": "2026-12-04T16:00:41.508210+00:00",
+   "ids": [
+    53
+   ],
+   "msg": "✈️💳 <b>Milheiro barato: Azul Fidelidade a R$ 11,34</b> (alvo R$ 13)\nR$ 22,68 o milheiro de origem ÷ (1 + 100% de bônus na transferência) = R$ 11,34 · &quot;até&quot;: o bônus máximo costuma exigir clube/assinatura\n<i>Último dia Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo</i>\nPara 4 pessoas, multiplique as milhas da emissão por 4.\nFonte: @passageirodeprimeira · <a href=\"https://t.me/passageirodeprimeira/29972\">post</a>",
+   "nome": "milhas Azul Fidelidade",
+   "preco": 11.34,
+   "rep": 0,
+   "status": "enviado",
+   "tipo": "viagem",
+   "ultimo": "2026-12-04T16:00:41.508227+00:00"
+  },
   "4d75062b85": {
    "ativo_ate": "2026-12-03T17:20:27.890762+00:00",
    "chave": "product5666026|lava-loucas-10|1999",
@@ -267,7 +284,7 @@
    "TVMELI": "2026-12-03T17:50:39.496226+00:00",
    "UPGRADEHOME": "2026-12-03T03:10:32.821671+00:00",
    "VALEAPENANOML": "2026-12-04T11:40:20.941622+00:00",
-   "VFMELI": "2026-12-04T15:30:27.796156+00:00",
+   "VFMELI": "2026-12-04T16:00:37.016579+00:00",
    "WJMELI": "2026-12-04T12:40:24.827473+00:00"
   },
   "netshoes": {
@@ -300,9 +317,9 @@
  "inicio": "2026-12-03",
  "milheiro": {
   "azul": {
-   "custo": 35.0,
-   "link": "https://t.me/melhoresdestinos/20563",
-   "quando": "2026-12-04T13:20:32.033882+00:00"
+   "custo": 11.34,
+   "link": "https://t.me/passageirodeprimeira/29972",
+   "quando": "2026-12-04T16:00:40.363546+00:00"
   },
   "livelo": {
    "custo": 22.68,
@@ -3609,6 +3626,9 @@
   "02 43 aiwa android audio aws bl borda|1260": {
    "pechinchou": "2026-12-04T12:40:54.081069+00:00"
   },
+  "05 30w aiwa app caixa livres maos som|280": {
+   "achadosdotb": "2026-12-04T16:00:39.330232+00:00"
+  },
   "07 100w aiwa caixa partybox pb rgb som|660": {
    "achadosdotb": "2026-12-03T18:00:40.223075+00:00"
   },
@@ -3656,9 +3676,6 @@
   },
   "110v 11kg bldc lava midea seca titanium|2480": {
    "pelandobr": "2026-12-03T17:10:44.947668+00:00"
-  },
-  "11kg 16 eco lava philco pls11c programas seca|2400": {
-   "pelandobr": "2026-12-03T15:50:25.021015+00:00"
   },
   "12 5 512 8 gb gen motorola ram|4420": {
    "achadosdotb": "2026-12-03T17:40:42.546939+00:00"
@@ -3862,9 +3879,6 @@
   "2 complete edition fisica lies midia of switch|480": {
    "achadosdotb": "2026-12-03T16:30:33.276536+00:00"
   },
-  "20 75hz alto falantes gamer monitor novantes|240": {
-   "achadosdotb": "2026-12-03T16:00:39.034803+00:00"
-  },
   "200ml 70 absorcao alta cuid fps hidrata hidratacao|40": {
    "pechinchou": "2026-12-03T22:00:37.742759+00:00"
   },
@@ -3958,9 +3972,6 @@
   },
   "3 anc buds fe galaxy|540": {
    "achadosdotb": "2026-12-04T13:10:45.491770+00:00"
-  },
-  "3 ideapad lenovo leveza notebook performance slim|3160": {
-   "achadosdotb": "2026-12-03T15:50:25.022919+00:00"
   },
   "30h bateria clipe esportivo fone ows|160": {
    "achadosdotb": "2026-12-04T00:50:25.704453+00:00"
@@ -4082,9 +4093,6 @@
   "4k 50 be50hx crystal samsung smart tv uhd|2300": {
    "pechinchou": "2026-12-03T20:30:48.865987+00:00"
   },
-  "4k 50 crystal samsung smart tv uhd|2300": {
-   "achadosdotb": "2026-12-03T16:00:39.031928+00:00"
-  },
   "4k 55 ai conectividade lg nano smart tv|2640": {
    "achadosdotb": "2026-12-03T19:30:30.884984+00:00"
   },
@@ -4111,9 +4119,6 @@
   },
   "5 amoled esporte garmin saude vivoactive|2060": {
    "achadosdotb": "2026-12-04T00:20:23.317488+00:00"
-  },
-  "5 aspirador k800 laser modos pano passa robo|680": {
-   "pelandobr": "2026-12-03T15:50:25.020698+00:00"
   },
   "5 bocas cooktop flex inducao pct05ifp philco zona|1800": {
    "gurudaspromos": "2026-12-03T16:50:29.988804+00:00"
@@ -4389,31 +4394,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:50:22.946751+00:00"
+   "ultimo_ok": "2026-12-04T16:00:38.223821+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:50:22.472098+00:00"
+   "ultimo_ok": "2026-12-04T16:00:37.667844+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:50:23.452636+00:00"
+   "ultimo_ok": "2026-12-04T16:00:38.774557+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:50:23.659666+00:00"
+   "ultimo_ok": "2026-12-04T16:00:39.038965+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:50:23.878617+00:00"
+   "ultimo_ok": "2026-12-04T16:00:39.311365+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:50:23.194752+00:00"
+   "ultimo_ok": "2026-12-04T16:00:38.509895+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:50:22.685293+00:00"
+   "ultimo_ok": "2026-12-04T16:00:37.925802+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4424,7 +4429,7 @@
  "telegram": {
   "offset": 617969527
  },
- "ultima_execucao": "2026-12-04T12:50:24-03:00",
+ "ultima_execucao": "2026-12-04T13:00:41-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4546,12 +4551,15 @@
   "https://passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas/": {
    "datas": "?",
    "quando": "2026-12-04T11:50:25.710632+00:00"
+  },
+  "https://passageirodeprimeira.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo/": {
+   "datas": "?",
+   "quando": "2026-12-04T16:00:40.363164+00:00",
+   "texto": ""
   }
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13306",
-   "achadosdotb/13307",
    "achadosdotb/13308",
    "achadosdotb/13309",
    "achadosdotb/13310",
@@ -4849,7 +4857,9 @@
    "achadosdotb/13604",
    "achadosdotb/13605",
    "achadosdotb/13606",
-   "achadosdotb/13607"
+   "achadosdotb/13607",
+   "achadosdotb/13608",
+   "achadosdotb/13609"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4940,7 +4950,6 @@
    "cupons_desconto/85048"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53209",
    "gurudaspromos/53210",
    "gurudaspromos/53211",
    "gurudaspromos/53223",
@@ -5239,7 +5248,8 @@
    "gurudaspromos/53516",
    "gurudaspromos/53517",
    "gurudaspromos/53518",
-   "gurudaspromos/53519"
+   "gurudaspromos/53519",
+   "gurudaspromos/53520"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5330,7 +5340,8 @@
    "passageirodeprimeira/29968",
    "passageirodeprimeira/29969",
    "passageirodeprimeira/29970",
-   "passageirodeprimeira/29971"
+   "passageirodeprimeira/29971",
+   "passageirodeprimeira/29972"
   ],
   "pechinchou": [
    "pechinchou/243754",
@@ -5635,7 +5646,6 @@
    "pechinchou/244053"
   ],
   "pelandobr": [
-   "pelandobr/104004",
    "pelandobr/104005",
    "pelandobr/104006",
    "pelandobr/104007",
@@ -5934,7 +5944,8 @@
    "pelandobr/104306",
    "pelandobr/104307",
    "pelandobr/104308",
-   "pelandobr/104309"
+   "pelandobr/104309",
+   "pelandobr/104310"
   ]
  }
 }
