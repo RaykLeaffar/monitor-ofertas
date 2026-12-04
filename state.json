@@ -215,7 +215,7 @@
    "15IMPERDIVEL": "2026-12-04T17:30:25.794993+00:00",
    "15OFF": "2026-12-04T11:30:29.468004+00:00",
    "25IMPERDIVEL": "2026-12-04T16:30:25.309101+00:00",
-   "IMPERDIVEL30": "2026-12-04T16:20:22.399538+00:00",
+   "IMPERDIVEL30": "2026-12-04T17:54:26.235337+00:00",
    "PORTO15OFF": "2026-12-04T11:30:29.468004+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
    "SAMSUNG100": "2026-12-02T14:17:13.493251+00:00",
@@ -2651,6 +2651,12 @@
     151.88
    ]
   ],
+  "eletronicos|atrapalhando chamadas fio musica podcasts sem": [
+   [
+    "2026-12-04T17:54+00:00",
+    185.4
+   ]
+  ],
   "eletronicos|baratex tablet": [
    [
     "2026-12-04T13:30+00:00",
@@ -3567,6 +3573,10 @@
    "dado": null,
    "quando": "2026-12-03T13:00:40.202867+00:00"
   },
+  "atrapalhando chamadas fio musica podcasts sem": {
+   "dado": null,
+   "quando": "2026-12-04T17:54:29.792884+00:00"
+  },
   "ax3000 deco link mesh roteador tp x50": {
    "dado": {
     "atual": 499.0,
@@ -3758,9 +3768,6 @@
   "00s adidas campus originals tenis|380": {
    "pelandobr": "2026-12-03T19:50:39.660765+00:00"
   },
-  "02 43 aiwa android audio aws bl borda|1220": {
-   "pechinchou": "2026-12-03T17:50:42.074831+00:00"
-  },
   "02 43 aiwa android audio aws bl borda|1260": {
    "pechinchou": "2026-12-04T12:40:54.081069+00:00"
   },
@@ -3889,6 +3896,9 @@
   },
   "12gb 4g 50mp camera g17 moto motorola|700": {
    "achadosdotb": "2026-12-03T20:11:06.670200+00:00"
+  },
+  "12v bosch furadeira leve parafusadeira rapida|200": {
+   "achadosdotb": "2026-12-04T17:54:28.869802+00:00"
   },
   "14 245kf 24mb 2ghz 4 5 cache core|700": {
    "pelandobr": "2026-12-03T18:10:39.041563+00:00"
@@ -4147,9 +4157,6 @@
   "401 401bmfffs airflow black flex free frost geladeira|2620": {
    "pechinchou": "2026-12-04T11:20:27.420397+00:00"
   },
-  "40mm cores galaxy samsung smartwatch watch8|880": {
-   "pelandobr": "2026-12-03T17:50:42.073378+00:00"
-  },
   "40mm galaxy grafite samsung smartwatch watch8|880": {
    "pelandobr": "2026-12-03T19:20:28.250627+00:00"
   },
@@ -4194,9 +4201,6 @@
   },
   "4k 50 ai hd lg smart thinq tv|2120": {
    "achadosdotb": "2026-12-04T15:00:35.923391+00:00"
-  },
-  "4k 50 audio dolby fi hdr10 led p50vik|1860": {
-   "pechinchou": "2026-12-03T17:50:42.075338+00:00"
   },
   "4k 50 be50hx crystal samsung smart tv uhd|2300": {
    "pechinchou": "2026-12-03T20:30:48.865987+00:00"
@@ -4260,9 +4264,6 @@
   },
   "512gb 8gb pad poco x1 xiaomi|2240": {
    "achadosdotb": "2026-12-04T12:50:29.917810+00:00"
-  },
-  "513l electrolux freezer horizontal|3620": {
-   "gurudaspromos": "2026-12-03T17:50:42.075893+00:00"
   },
   "52 amazon bluetooth chamadas desconto iowodo smartwatch tem|200": {
    "achadosdotb": "2026-12-04T11:50:24.937516+00:00"
@@ -4374,6 +4375,9 @@
   },
   "astra cadeira conforto ergonomica versatilidade|600": {
    "achadosdotb": "2026-12-04T16:20:24.597608+00:00"
+  },
+  "atrapalhando chamadas fio musica podcasts sem|180": {
+   "gurudaspromos": "2026-12-04T17:54:28.870838+00:00"
   },
   "audio clips conforto jbl livre soundgear|600": {
    "achadosdotb": "2026-12-03T20:11:07.417235+00:00"
@@ -4490,31 +4494,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:50:24.780780+00:00"
+   "ultimo_ok": "2026-12-04T17:54:27.618149+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:50:24.184364+00:00"
+   "ultimo_ok": "2026-12-04T17:54:26.967911+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:50:25.354245+00:00"
+   "ultimo_ok": "2026-12-04T17:54:28.250470+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:50:25.625474+00:00"
+   "ultimo_ok": "2026-12-04T17:54:28.539535+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:50:25.884502+00:00"
+   "ultimo_ok": "2026-12-04T17:54:28.838074+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:50:25.057627+00:00"
+   "ultimo_ok": "2026-12-04T17:54:27.937566+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:50:24.472580+00:00"
+   "ultimo_ok": "2026-12-04T17:54:27.274926+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4525,7 +4529,7 @@
  "telegram": {
   "offset": 617969530
  },
- "ultima_execucao": "2026-12-04T14:50:28-03:00",
+ "ultima_execucao": "2026-12-04T14:54:29-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4660,7 +4664,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13327",
    "achadosdotb/13328",
    "achadosdotb/13329",
    "achadosdotb/13330",
@@ -4959,7 +4962,8 @@
    "achadosdotb/13625",
    "achadosdotb/13626",
    "achadosdotb/13627",
-   "achadosdotb/13628"
+   "achadosdotb/13628",
+   "achadosdotb/13629"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5053,7 +5057,6 @@
    "cupons_desconto/85051"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53246",
    "gurudaspromos/53247",
    "gurudaspromos/53248",
    "gurudaspromos/53249",
@@ -5352,7 +5355,8 @@
    "gurudaspromos/53542",
    "gurudaspromos/53543",
    "gurudaspromos/53544",
-   "gurudaspromos/53545"
+   "gurudaspromos/53545",
+   "gurudaspromos/53546"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5452,7 +5456,6 @@
    "passageirodeprimeira/29974"
   ],
   "pechinchou": [
-   "pechinchou/243775",
    "pechinchou/243776",
    "pechinchou/243777",
    "pechinchou/243778",
@@ -5751,7 +5754,8 @@
    "pechinchou/244071",
    "pechinchou/244072",
    "pechinchou/244073",
-   "pechinchou/244074"
+   "pechinchou/244074",
+   "pechinchou/244075"
   ],
   "pelandobr": [
    "pelandobr/104028",
