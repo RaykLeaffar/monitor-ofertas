@@ -143,7 +143,7 @@
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
    "CASAMELI": "2026-12-03T17:20:24.165019+00:00",
-   "CONECTAMELI": "2026-12-03T22:50:22.547132+00:00",
+   "CONECTAMELI": "2026-12-04T00:50:23.146106+00:00",
    "CUIDADOESSENCIAL": "2026-12-03T22:10:38.245377+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
    "DESCONTOMELIDEZ": "2026-12-03T21:40:20.201650+00:00",
@@ -186,6 +186,7 @@
    "25IMPERDIVEL": "2026-12-01T16:50:40.812423+00:00",
    "25JBL": "2026-12-02T18:00:35.116477+00:00",
    "CUMULUS2": "2026-12-02T17:05:10.923266+00:00",
+   "MERCADO": "2026-12-04T00:50:23.146106+00:00",
    "OFERTANETS": "2026-12-02T20:20:35.949863+00:00",
    "PECHINCHOU": "2026-12-02T21:40:23.971283+00:00",
    "PRESENTES20": "2026-12-02T17:05:10.923266+00:00",
@@ -2236,6 +2237,12 @@
     879.1
    ]
   ],
+  "eletronicos|41 controle livre mercado off shock xbox": [
+   [
+    "2026-12-04T00:50+00:00",
+    316.01
+   ]
+  ],
   "eletronicos|50w caixa go ip67 lg som xboom xg9s": [
    [
     "2026-12-03T23:20+00:00",
@@ -2718,6 +2725,10 @@
   "40 black friday full hd hisense smart tv": {
    "dado": null,
    "quando": "2026-12-03T18:10:39.449188+00:00"
+  },
+  "41 controle livre mercado off shock xbox": {
+   "dado": null,
+   "quando": "2026-12-04T00:50:25.703725+00:00"
   },
   "43 bluetooth dled fi full hd hisense smart tv wi": {
    "dado": null,
@@ -3215,6 +3226,9 @@
   "2 basica camisetas reserva|80": {
    "pechinchou": "2026-12-03T13:20:30.923362+00:00"
   },
+  "2 bluetooth caixa harman kardon luna som|600": {
+   "pelandobr": "2026-12-04T00:50:24.942266+00:00"
+  },
   "2 bravely default fairy flying hd remaster switch|220": {
    "achadosdotb": "2026-12-03T16:40:29.912057+00:00"
   },
@@ -3290,6 +3304,9 @@
   "300w 4 5 bluetooth boombox caixa extreme pbx01|800": {
    "pechinchou": "2026-12-03T12:46:32.281921+00:00"
   },
+  "30h bateria clipe esportivo fone ows|160": {
+   "achadosdotb": "2026-12-04T00:50:25.704453+00:00"
+  },
   "32 32s5155 78g aoc roku smart tv|780": {
    "pechinchou": "2026-12-03T13:30:33.364465+00:00"
   },
@@ -3331,6 +3348,9 @@
   },
   "40mm galaxy grafite samsung smartwatch watch8|880": {
    "pelandobr": "2026-12-03T19:20:28.250627+00:00"
+  },
+  "41 controle livre mercado off shock xbox|320": {
+   "achadosdotb": "2026-12-04T00:50:24.943006+00:00"
   },
   "43 43a4nv fhd hisense imersivo qualidade smart som|1400": {
    "achadosdotb": "2026-12-03T20:50:26.408084+00:00"
@@ -3663,31 +3683,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:40:31.622360+00:00"
+   "ultimo_ok": "2026-12-04T00:50:24.127749+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:40:31.017350+00:00"
+   "ultimo_ok": "2026-12-04T00:50:23.691276+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:40:32.254018+00:00"
+   "ultimo_ok": "2026-12-04T00:50:24.538510+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:40:32.532064+00:00"
+   "ultimo_ok": "2026-12-04T00:50:24.724496+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:40:32.820505+00:00"
+   "ultimo_ok": "2026-12-04T00:50:24.924378+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:40:31.943812+00:00"
+   "ultimo_ok": "2026-12-04T00:50:24.337667+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:40:31.300252+00:00"
+   "ultimo_ok": "2026-12-04T00:50:23.895273+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3698,7 +3718,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-03T21:41:00-03:00",
+ "ultima_execucao": "2026-12-03T21:50:25-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -4047,7 +4067,9 @@
    "achadosdotb/13518",
    "achadosdotb/13519",
    "achadosdotb/13520",
-   "achadosdotb/13521"
+   "achadosdotb/13521",
+   "achadosdotb/13522",
+   "achadosdotb/13523"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4126,7 +4148,10 @@
    "cupons_desconto/85036",
    "cupons_desconto/85037",
    "cupons_desconto/85038",
-   "cupons_desconto/85039"
+   "cupons_desconto/85039",
+   "cupons_desconto/85040",
+   "cupons_desconto/85041",
+   "cupons_desconto/85042"
   ],
   "gurudaspromos": [
    "gurudaspromos/53069",
@@ -4407,7 +4432,8 @@
    "gurudaspromos/53455",
    "gurudaspromos/53456",
    "gurudaspromos/53457",
-   "gurudaspromos/53458"
+   "gurudaspromos/53458",
+   "gurudaspromos/53459"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -4481,7 +4507,6 @@
    "passageirodeprimeira/29960"
   ],
   "pechinchou": [
-   "pechinchou/243665",
    "pechinchou/243666",
    "pechinchou/243667",
    "pechinchou/243668",
@@ -4780,7 +4805,8 @@
    "pechinchou/243961",
    "pechinchou/243962",
    "pechinchou/243963",
-   "pechinchou/243964"
+   "pechinchou/243964",
+   "pechinchou/243965"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -5054,7 +5080,8 @@
    "pelandobr/104246",
    "pelandobr/104247",
    "pelandobr/104248",
-   "pelandobr/104249"
+   "pelandobr/104249",
+   "pelandobr/104250"
   ]
  }
 }
