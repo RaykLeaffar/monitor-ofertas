@@ -125,7 +125,7 @@
    "U4GUST": "2026-12-02T18:20:20.527003+00:00"
   },
   "amazon": {
-   "15IMPERDIVEL": "2026-12-03T17:00:51.594107+00:00",
+   "15IMPERDIVEL": "2026-12-04T12:20:27.107545+00:00",
    "15OFF": "2026-12-04T11:30:29.468004+00:00",
    "25IMPERDIVEL": "2026-12-03T21:40:20.201650+00:00",
    "IMPERDIVEL30": "2026-12-04T12:00:34.570991+00:00",
@@ -3458,6 +3458,9 @@
   "128gb a57 galaxy samsung|1640": {
    "achadosdotb": "2026-12-04T03:00:37.915172+00:00"
   },
+  "12gb 256gb 5g edge fusion motorola ram smartphone|1700": {
+   "pelandobr": "2026-12-04T12:20:29.462676+00:00"
+  },
   "12gb 256gb 5g galaxy prata ram s25|3200": {
    "achadosdotb": "2026-12-03T20:41:09.168652+00:00"
   },
@@ -4126,31 +4129,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T12:10:23.276601+00:00"
+   "ultimo_ok": "2026-12-04T12:20:28.344608+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T12:10:22.786991+00:00"
+   "ultimo_ok": "2026-12-04T12:20:27.775593+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T12:10:23.779676+00:00"
+   "ultimo_ok": "2026-12-04T12:20:28.894654+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T12:10:24.000576+00:00"
+   "ultimo_ok": "2026-12-04T12:20:29.177058+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T12:10:24.220867+00:00"
+   "ultimo_ok": "2026-12-04T12:20:29.435408+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T12:10:23.520274+00:00"
+   "ultimo_ok": "2026-12-04T12:20:28.623709+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T12:10:23.008385+00:00"
+   "ultimo_ok": "2026-12-04T12:20:28.044392+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4159,9 +4162,9 @@
   }
  },
  "telegram": {
-  "offset": 617969509
+  "offset": 617969510
  },
- "ultima_execucao": "2026-12-04T09:10:41-03:00",
+ "ultima_execucao": "2026-12-04T09:20:29-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -4193,6 +4196,10 @@
     [
      "2026-12-03",
      1230.0
+    ],
+    [
+     "2026-12-04",
+     3708.0
     ]
    ],
    "melhor": {
@@ -4202,10 +4209,10 @@
     "valor": 1230.0
    },
    "ultimo": {
-    "link": "https://t.me/passageirodeprimeira/29959",
+    "link": "https://t.me/melhoresdestinos/20560",
     "nome": "Recife/Nordeste → Europa",
-    "quando": "2026-12-03T20:50+00:00",
-    "valor": 1230.0
+    "quando": "2026-12-04T12:20+00:00",
+    "valor": 3708.0
    }
   },
   "pacote-america-sul": {
@@ -4245,8 +4252,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13151",
-   "achadosdotb/13152",
    "achadosdotb/13252",
    "achadosdotb/13253",
    "achadosdotb/13254",
@@ -4544,7 +4549,9 @@
    "achadosdotb/13562",
    "achadosdotb/13563",
    "achadosdotb/13564",
-   "achadosdotb/13565"
+   "achadosdotb/13565",
+   "achadosdotb/13566",
+   "achadosdotb/13567"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4629,7 +4636,6 @@
    "cupons_desconto/85042"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53074",
    "gurudaspromos/53075",
    "gurudaspromos/53076",
    "gurudaspromos/53077",
@@ -4928,7 +4934,8 @@
    "gurudaspromos/53481",
    "gurudaspromos/53482",
    "gurudaspromos/53483",
-   "gurudaspromos/53484"
+   "gurudaspromos/53484",
+   "gurudaspromos/53485"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -4965,7 +4972,8 @@
    "melhoresdestinos/20556",
    "melhoresdestinos/20557",
    "melhoresdestinos/20558",
-   "melhoresdestinos/20559"
+   "melhoresdestinos/20559",
+   "melhoresdestinos/20560"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -5006,7 +5014,6 @@
    "passageirodeprimeira/29962"
   ],
   "pechinchou": [
-   "pechinchou/243705",
    "pechinchou/243706",
    "pechinchou/243707",
    "pechinchou/243708",
@@ -5305,7 +5312,8 @@
    "pechinchou/244001",
    "pechinchou/244002",
    "pechinchou/244003",
-   "pechinchou/244004"
+   "pechinchou/244004",
+   "pechinchou/244005"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -5604,7 +5612,9 @@
    "pelandobr/104271",
    "pelandobr/104272",
    "pelandobr/104273",
-   "pelandobr/104274"
+   "pelandobr/104274",
+   "pelandobr/104275",
+   "pelandobr/104276"
   ]
  }
 }
