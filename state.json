@@ -132,7 +132,8 @@
    "fonte": "@cupons_desconto",
    "ids": [
     63,
-    65
+    65,
+    67
    ],
    "item_id": "lava-loucas-10",
    "link": "https://promoby.me/d148mxvrcabt",
@@ -140,10 +141,10 @@
    "msg": "💎 <b>EXCEPCIONAL</b> <b>Lava-louças 10 serviços — R$ 1.998,80 final</b> (alvo R$ 2.300)\nMagazine Luiza: R$ 1.998,80\nFrete: não informado (confira no carrinho)\n🏆 <b>Menor preço do último ano!</b> O recorde anterior era R$ 2.199, 2026, loja Electrolux, LL10X, caso isolado\n<i>Lava-louças Brastemp 10 Serviços BLF10BB Branca</i>\nFonte: @cupons_desconto · 15:40 · <a href=\"https://t.me/cupons_desconto/85053\">post</a> · <a href=\"https://promoby.me/d148mxvrcabt\">oferta</a>",
    "nome": "Lava-louças 10 serviços",
    "preco": 1998.8,
-   "rep": 1,
+   "rep": 2,
    "status": "pendente",
    "tipo": "lista",
-   "ultimo": "2026-12-04T19:00:39.331456+00:00"
+   "ultimo": "2026-12-04T19:20:26.120816+00:00"
   },
   "c573fc3457": {
    "ativo_ate": null,
@@ -240,7 +241,7 @@
   "amazon": {
    "15IMPERDIVEL": "2026-12-04T17:30:25.794993+00:00",
    "15OFF": "2026-12-04T11:30:29.468004+00:00",
-   "25IMPERDIVEL": "2026-12-04T16:30:25.309101+00:00",
+   "25IMPERDIVEL": "2026-12-04T19:20:22.403583+00:00",
    "IMPERDIVEL30": "2026-12-04T18:30:26.509390+00:00",
    "PORTO15OFF": "2026-12-04T11:30:29.468004+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
@@ -3049,6 +3050,12 @@
     296.0
    ]
   ],
+  "roupas|lifestyle masculino park puma tenis": [
+   [
+    "2026-12-04T19:20+00:00",
+    224.0
+   ]
+  ],
   "roupas|low masculino puma rebound tenis v6": [
    [
     "2026-12-04T17:50+00:00",
@@ -3803,6 +3810,10 @@
    "dado": null,
    "quando": "2026-12-03T17:40:44.476862+00:00"
   },
+  "lifestyle masculino park puma tenis": {
+   "dado": null,
+   "quando": "2026-12-04T19:20:25.167249+00:00"
+  },
   "limpa louca menos pra trabalho voce": {
    "dado": null,
    "quando": "2026-12-04T01:41:18.223831+00:00"
@@ -4075,6 +4086,9 @@
   "200ml 70 absorcao alta cuid fps hidrata hidratacao|40": {
    "pechinchou": "2026-12-03T22:00:37.742759+00:00"
   },
+  "200mp camera galaxy ia s26 samsung ultra|5800": {
+   "achadosdotb": "2026-12-04T19:20:25.168896+00:00"
+  },
   "200w 909 caixa dr sabala som|1120": {
    "achadosdotb": "2026-12-04T17:40:39.709278+00:00"
   },
@@ -4116,9 +4130,6 @@
   },
   "256gb 5g estilo galaxy poder s25 samsung ultra|4440": {
    "achadosdotb": "2026-12-04T15:10:44.657007+00:00"
-  },
-  "256gb aliexpress galaxy ofertao s25 samsung ultra|4400": {
-   "achadosdotb": "2026-12-03T19:11:00.684280+00:00"
   },
   "256gb amazon fold8 galaxy lavanda samsung|9200": {
    "achadosdotb": "2026-12-03T23:20:23.754507+00:00"
@@ -4517,6 +4528,9 @@
   "hein precinho|240": {
    "gurudaspromos": "2026-12-04T13:30:47.254889+00:00"
   },
+  "lifestyle masculino park puma tenis|220": {
+   "pelandobr": "2026-12-04T19:20:24.444983+00:00"
+  },
   "limpa louca menos pra trabalho voce|920": {
    "gurudaspromos": "2026-12-04T01:41:17.742894+00:00"
   },
@@ -4530,31 +4544,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T19:10:28.186332+00:00"
+   "ultimo_ok": "2026-12-04T19:20:23.444057+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T19:10:27.614295+00:00"
+   "ultimo_ok": "2026-12-04T19:20:22.955048+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T19:10:28.757496+00:00"
+   "ultimo_ok": "2026-12-04T19:20:23.949554+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T19:10:29.013100+00:00"
+   "ultimo_ok": "2026-12-04T19:20:24.172605+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T19:10:29.292553+00:00"
+   "ultimo_ok": "2026-12-04T19:20:24.409777+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T19:10:28.468139+00:00"
+   "ultimo_ok": "2026-12-04T19:20:23.697217+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T19:10:27.892462+00:00"
+   "ultimo_ok": "2026-12-04T19:20:23.183433+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4565,7 +4579,7 @@
  "telegram": {
   "offset": 617969534
  },
- "ultima_execucao": "2026-12-04T16:10:51-03:00",
+ "ultima_execucao": "2026-12-04T16:20:26-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4700,7 +4714,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13339",
    "achadosdotb/13340",
    "achadosdotb/13341",
    "achadosdotb/13342",
@@ -4999,7 +5012,8 @@
    "achadosdotb/13637",
    "achadosdotb/13638",
    "achadosdotb/13639",
-   "achadosdotb/13640"
+   "achadosdotb/13640",
+   "achadosdotb/13641"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5096,7 +5110,6 @@
    "cupons_desconto/85054"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53258",
    "gurudaspromos/53259",
    "gurudaspromos/53260",
    "gurudaspromos/53261",
@@ -5395,7 +5408,8 @@
    "gurudaspromos/53554",
    "gurudaspromos/53555",
    "gurudaspromos/53556",
-   "gurudaspromos/53557"
+   "gurudaspromos/53557",
+   "gurudaspromos/53558"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5443,7 +5457,8 @@
    "melhoresdestinos/20567",
    "melhoresdestinos/20568",
    "melhoresdestinos/20569",
-   "melhoresdestinos/20570"
+   "melhoresdestinos/20570",
+   "melhoresdestinos/20571"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -5497,7 +5512,6 @@
    "passageirodeprimeira/29975"
   ],
   "pechinchou": [
-   "pechinchou/243793",
    "pechinchou/243794",
    "pechinchou/243795",
    "pechinchou/243796",
@@ -5796,11 +5810,10 @@
    "pechinchou/244089",
    "pechinchou/244090",
    "pechinchou/244091",
-   "pechinchou/244092"
+   "pechinchou/244092",
+   "pechinchou/244093"
   ],
   "pelandobr": [
-   "pelandobr/104037",
-   "pelandobr/104038",
    "pelandobr/104039",
    "pelandobr/104040",
    "pelandobr/104041",
@@ -6098,7 +6111,9 @@
    "pelandobr/104333",
    "pelandobr/104334",
    "pelandobr/104335",
-   "pelandobr/104336"
+   "pelandobr/104336",
+   "pelandobr/104337",
+   "pelandobr/104338"
   ]
  }
 }
