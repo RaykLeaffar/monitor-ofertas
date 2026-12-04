@@ -4300,9 +4300,6 @@
   "256gb 5g estilo galaxy poder s25 samsung ultra|4440": {
    "achadosdotb": "2026-12-04T15:10:44.657007+00:00"
   },
-  "256gb amazon fold8 galaxy lavanda samsung|9200": {
-   "achadosdotb": "2026-12-03T23:20:23.754507+00:00"
-  },
   "256gb buds4 celular fone galaxy ouvido s25 samsung|3640": {
    "pelandobr": "2026-12-04T12:10:39.955657+00:00"
   },
@@ -4369,6 +4366,9 @@
   },
   "4 aquecimento cooktop fogao inducao mesa suggar zonas|840": {
    "pechinchou": "2026-12-04T16:30:28.965131+00:00"
+  },
+  "4 bivolt bocas cooktop itatiaia vidro|280": {
+   "pelandobr": "2026-12-04T23:20:26.731619+00:00"
   },
   "4 bluetooth ergonomico fio logitech master mouse mx|440": {
    "pelandobr": "2026-12-04T15:41:00.729593+00:00"
@@ -4471,9 +4471,6 @@
   },
   "500mk2 bar jbl|2020": {
    "pelandobr": "2026-12-04T22:00:37.185250+00:00"
-  },
-  "50w caixa go ip67 lg som xboom xg9s|780": {
-   "achadosdotb": "2026-12-03T23:20:23.755453+00:00"
   },
   "512 5g 70 atinge desde edge gb lancamento|2800": {
    "achadosdotb": "2026-12-04T21:40:38.146298+00:00"
@@ -4664,6 +4661,9 @@
   "fisico last of part ps5 the us|160": {
    "achadosdotb": "2026-12-04T02:40:44.497127+00:00"
   },
+  "hd qled smart toshiba tv|980": {
+   "gurudaspromos": "2026-12-04T23:20:26.743957+00:00"
+  },
   "hein precinho|240": {
    "gurudaspromos": "2026-12-04T13:30:47.254889+00:00"
   },
@@ -4689,31 +4689,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:10:27.578872+00:00"
+   "ultimo_ok": "2026-12-04T23:20:25.709029+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:10:27.025886+00:00"
+   "ultimo_ok": "2026-12-04T23:20:25.114153+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:10:28.126281+00:00"
+   "ultimo_ok": "2026-12-04T23:20:26.229543+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:10:28.372656+00:00"
+   "ultimo_ok": "2026-12-04T23:20:26.466636+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:10:28.616105+00:00"
+   "ultimo_ok": "2026-12-04T23:20:26.708164+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:10:27.863342+00:00"
+   "ultimo_ok": "2026-12-04T23:20:25.982244+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:10:27.283417+00:00"
+   "ultimo_ok": "2026-12-04T23:20:25.357539+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4724,7 +4724,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-04T20:10:47-03:00",
+ "ultima_execucao": "2026-12-04T20:20:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -4859,8 +4859,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13371",
-   "achadosdotb/13372",
    "achadosdotb/13373",
    "achadosdotb/13374",
    "achadosdotb/13375",
@@ -5158,7 +5156,9 @@
    "achadosdotb/13670",
    "achadosdotb/13671",
    "achadosdotb/13672",
-   "achadosdotb/13673"
+   "achadosdotb/13673",
+   "achadosdotb/13674",
+   "achadosdotb/13675"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5261,7 +5261,6 @@
    "cupons_desconto/85060"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53292",
    "gurudaspromos/53293",
    "gurudaspromos/53294",
    "gurudaspromos/53295",
@@ -5560,7 +5559,8 @@
    "gurudaspromos/53588",
    "gurudaspromos/53589",
    "gurudaspromos/53590",
-   "gurudaspromos/53591"
+   "gurudaspromos/53591",
+   "gurudaspromos/53592"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5972,7 +5972,6 @@
    "pechinchou/244144"
   ],
   "pelandobr": [
-   "pelandobr/104068",
    "pelandobr/104069",
    "pelandobr/104070",
    "pelandobr/104071",
@@ -6271,7 +6270,8 @@
    "pelandobr/104364",
    "pelandobr/104365",
    "pelandobr/104366",
-   "pelandobr/104367"
+   "pelandobr/104367",
+   "pelandobr/104368"
   ]
  }
 }
