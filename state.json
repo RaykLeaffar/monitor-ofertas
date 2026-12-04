@@ -266,7 +266,7 @@
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
    "CASAMELI": "2026-12-03T17:20:24.165019+00:00",
    "CONECTAMELI": "2026-12-04T14:40:20.912698+00:00",
-   "CUIDADOESSENCIAL": "2026-12-04T16:30:25.309101+00:00",
+   "CUIDADOESSENCIAL": "2026-12-04T17:50:23.524957+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
    "DESCONTOJUSTO": "2026-12-04T12:40:24.827473+00:00",
    "DESCONTOMELIDEZ": "2026-12-03T21:40:20.201650+00:00",
@@ -292,7 +292,7 @@
    "MEUDESCONTO": "2026-12-04T01:00:55.010219+00:00",
    "MODADIVA": "2026-12-02T17:40:20.732558+00:00",
    "MODODIVA": "2026-12-04T12:10:22.200512+00:00",
-   "MUNDOINFANTIL": "2026-12-04T14:20:21.703159+00:00",
+   "MUNDOINFANTIL": "2026-12-04T17:50:23.524957+00:00",
    "NOVO": "2026-12-03T12:30:27.899129+00:00",
    "OBRAPRO": "2026-12-04T12:00:34.570991+00:00",
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
@@ -315,7 +315,7 @@
   "netshoes": {
    "ACHADO": "2026-12-03T22:50:22.547132+00:00",
    "ENERGIA": "2026-12-04T01:20:21.172861+00:00",
-   "PECHINCHOU": "2026-12-04T12:00:34.570991+00:00",
+   "PECHINCHOU": "2026-12-04T17:50:23.524957+00:00",
    "REDUZA": "2026-12-03T20:20:21.150028+00:00"
   },
   "outras": {
@@ -2991,6 +2991,12 @@
     296.0
    ]
   ],
+  "roupas|low masculino puma rebound tenis v6": [
+   [
+    "2026-12-04T17:50+00:00",
+    170.0
+   ]
+  ],
   "roupas|mizuno neo tenis vortex": [
    [
     "2026-12-03T23:30+00:00",
@@ -3001,6 +3007,12 @@
    [
     "2026-12-04T13:20+00:00",
     129.8
+   ]
+  ],
+  "suplementos|900g concentrado max refil titanium whey": [
+   [
+    "2026-12-04T17:50+00:00",
+    140.9333
    ]
   ]
  },
@@ -3489,6 +3501,17 @@
    "dado": null,
    "quando": "2026-12-04T13:30:47.252331+00:00"
   },
+  "900g concentrado max refil titanium whey": {
+   "dado": {
+    "atual": 169.9,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/suplementos/whey-protein-max-titanium-100-whey-refil-morango-900g-900g",
+    "min40": 169.9,
+    "nome": "Whey Protein Max Titanium 100% Whey Refil Morango 900g 900g",
+    "normal": 169.9
+   },
+   "quando": "2026-12-04T17:50:28.723062+00:00"
+  },
   "a57 aproveita cupom desconto galaxy garante seu": {
    "dado": null,
    "quando": "2026-12-04T12:10:40.432012+00:00"
@@ -3696,6 +3719,10 @@
    "dado": null,
    "quando": "2026-12-04T01:41:18.223831+00:00"
   },
+  "low masculino puma rebound tenis v6": {
+   "dado": null,
+   "quando": "2026-12-04T17:50:27.418771+00:00"
+  },
   "mizuno neo tenis vortex": {
    "dado": null,
    "quando": "2026-12-03T23:30:31.906894+00:00"
@@ -3784,9 +3811,6 @@
   },
   "11l 1400w agua aqp20 aspirador electrolux po sopro|220": {
    "pechinchou": "2026-12-04T16:50:24.079417+00:00"
-  },
-  "12 5 512 8 gb gen motorola ram|4420": {
-   "achadosdotb": "2026-12-03T17:40:42.546939+00:00"
   },
   "120 4k 50 50pqg7811 atmos bluetooth comando dolby|2000": {
    "pechinchou": "2026-12-03T18:00:40.223883+00:00"
@@ -4002,6 +4026,9 @@
   "240w 301 amazon caixa lg som stage xboom|840": {
    "achadosdotb": "2026-12-04T13:30:45.544438+00:00"
   },
+  "256 apple duo estelar gb iphone|18700": {
+   "pechinchou": "2026-12-04T17:50:27.419596+00:00"
+  },
   "256gb 5g bluetooth buds fone galaxy ouvido prata|3640": {
    "pechinchou": "2026-12-04T12:00:38.302814+00:00"
   },
@@ -4140,6 +4167,9 @@
   },
   "43 aiwa android full hd smart tv|1260": {
    "pelandobr": "2026-12-04T13:30:45.542818+00:00"
+  },
+  "43 bivolt full hd led philips smart titan|1500": {
+   "pechinchou": "2026-12-04T17:50:27.420825+00:00"
   },
   "43 full hd samsung smart tv|1560": {
    "achadosdotb": "2026-12-04T11:20:26.288780+00:00"
@@ -4294,6 +4324,9 @@
   "90 mecanico redragon rgb sion switches tateis teclado|260": {
    "achadosdotb": "2026-12-03T23:30:31.913349+00:00"
   },
+  "900g concentrado max refil titanium whey|120": {
+   "gurudaspromos": "2026-12-04T17:50:27.424765+00:00"
+  },
   "90cm coifa control inox oster parede touch|1380": {
    "pelandobr": "2026-12-04T17:20:27.252752+00:00"
   },
@@ -4320,9 +4353,6 @@
   },
   "adidas camisa flamengo iii masculina vermelho|180": {
    "pelandobr": "2026-12-04T17:00:35.962013+00:00"
-  },
-  "adidas gamechaser masculino tenis|220": {
-   "pechinchou": "2026-12-03T17:40:42.894033+00:00"
   },
   "agua electrolux gelada pe15p pura purificador|460": {
    "achadosdotb": "2026-12-04T14:30:26.543002+00:00"
@@ -4444,14 +4474,14 @@
   "g403 gamer hero logitech mouse rgb|180": {
    "achadosdotb": "2026-12-03T19:20:29.929829+00:00"
   },
-  "gamer merece nivel pra setup seu subir tela|260": {
-   "gurudaspromos": "2026-12-03T17:40:44.058566+00:00"
-  },
   "hein precinho|240": {
    "gurudaspromos": "2026-12-04T13:30:47.254889+00:00"
   },
   "limpa louca menos pra trabalho voce|920": {
    "gurudaspromos": "2026-12-04T01:41:17.742894+00:00"
+  },
+  "low masculino puma rebound tenis v6|160": {
+   "pechinchou": "2026-12-04T17:50:25.922884+00:00"
   },
   "mizuno neo tenis vortex|280": {
    "pelandobr": "2026-12-03T23:30:30.736900+00:00"
@@ -4460,31 +4490,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:40:22.310429+00:00"
+   "ultimo_ok": "2026-12-04T17:50:24.780780+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:40:21.857575+00:00"
+   "ultimo_ok": "2026-12-04T17:50:24.184364+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:40:22.754277+00:00"
+   "ultimo_ok": "2026-12-04T17:50:25.354245+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:40:22.958092+00:00"
+   "ultimo_ok": "2026-12-04T17:50:25.625474+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:40:23.187470+00:00"
+   "ultimo_ok": "2026-12-04T17:50:25.884502+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:40:22.538782+00:00"
+   "ultimo_ok": "2026-12-04T17:50:25.057627+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T17:40:22.072184+00:00"
+   "ultimo_ok": "2026-12-04T17:50:24.472580+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4493,9 +4523,9 @@
   }
  },
  "telegram": {
-  "offset": 617969529
+  "offset": 617969530
  },
- "ultima_execucao": "2026-12-04T14:40:44-03:00",
+ "ultima_execucao": "2026-12-04T14:50:28-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4630,7 +4660,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13326",
    "achadosdotb/13327",
    "achadosdotb/13328",
    "achadosdotb/13329",
@@ -4929,7 +4958,8 @@
    "achadosdotb/13624",
    "achadosdotb/13625",
    "achadosdotb/13626",
-   "achadosdotb/13627"
+   "achadosdotb/13627",
+   "achadosdotb/13628"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5023,10 +5053,6 @@
    "cupons_desconto/85051"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53242",
-   "gurudaspromos/53243",
-   "gurudaspromos/53244",
-   "gurudaspromos/53245",
    "gurudaspromos/53246",
    "gurudaspromos/53247",
    "gurudaspromos/53248",
@@ -5322,7 +5348,11 @@
    "gurudaspromos/53538",
    "gurudaspromos/53539",
    "gurudaspromos/53540",
-   "gurudaspromos/53541"
+   "gurudaspromos/53541",
+   "gurudaspromos/53542",
+   "gurudaspromos/53543",
+   "gurudaspromos/53544",
+   "gurudaspromos/53545"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5422,12 +5452,6 @@
    "passageirodeprimeira/29974"
   ],
   "pechinchou": [
-   "pechinchou/243769",
-   "pechinchou/243770",
-   "pechinchou/243771",
-   "pechinchou/243772",
-   "pechinchou/243773",
-   "pechinchou/243774",
    "pechinchou/243775",
    "pechinchou/243776",
    "pechinchou/243777",
@@ -5721,10 +5745,15 @@
    "pechinchou/244065",
    "pechinchou/244066",
    "pechinchou/244067",
-   "pechinchou/244068"
+   "pechinchou/244068",
+   "pechinchou/244069",
+   "pechinchou/244070",
+   "pechinchou/244071",
+   "pechinchou/244072",
+   "pechinchou/244073",
+   "pechinchou/244074"
   ],
   "pelandobr": [
-   "pelandobr/104027",
    "pelandobr/104028",
    "pelandobr/104029",
    "pelandobr/104030",
@@ -6023,7 +6052,8 @@
    "pelandobr/104323",
    "pelandobr/104324",
    "pelandobr/104325",
-   "pelandobr/104326"
+   "pelandobr/104326",
+   "pelandobr/104327"
   ]
  }
 }
