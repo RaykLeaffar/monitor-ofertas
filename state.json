@@ -2153,6 +2153,12 @@
     4427.3
    ]
   ],
+  "eletronicos|128gb 14pol 1tb gold multi notebook nuvem pentium ultra": [
+   [
+    "2026-12-04T01:30+00:00",
+    1599.0
+   ]
+  ],
   "eletronicos|128gb 4g 50mp 5200mah 759 g17 moto": [
    [
     "2026-12-04T00:30+00:00",
@@ -2582,6 +2588,10 @@
   "120 4k 50 50pqg7811 atmos bluetooth comando dolby dts hdr10 hz philips qled smart titan tv uhd voz vrr": {
    "dado": null,
    "quando": "2026-12-03T18:00:40.924253+00:00"
+  },
+  "128gb 14pol 1tb gold multi notebook nuvem pentium ultra": {
+   "dado": null,
+   "quando": "2026-12-04T01:30:30.572485+00:00"
   },
   "128gb 4g 50mp 5200mah 759 g17 moto": {
    "dado": null,
@@ -3103,6 +3113,9 @@
   "128 16e apple gb iphone|3040": {
    "pechinchou": "2026-12-03T22:50:24.506705+00:00"
   },
+  "128gb 14pol 1tb gold multi notebook nuvem pentium|1600": {
+   "achadosdotb": "2026-12-04T01:30:29.853865+00:00"
+  },
   "128gb 40mm 5g a57 bt galaxy grafite watch8|2220": {
    "pechinchou": "2026-12-03T16:40:30.512473+00:00"
   },
@@ -3294,6 +3307,9 @@
   },
   "278 2a 4 99 airtag apple geracao pack|280": {
    "achadosdotb": "2026-12-03T18:10:39.450340+00:00"
+  },
+  "2d apoio bari blidshop cabeca cadeira ergonomica escritorio|240": {
+   "gurudaspromos": "2026-12-04T01:30:30.577811+00:00"
   },
   "2l 4 air bfr37 britania fritadeira fryer|180": {
    "pelandobr": "2026-12-03T18:30:33.449081+00:00"
@@ -3695,31 +3711,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T01:20:22.277303+00:00"
+   "ultimo_ok": "2026-12-04T01:30:28.862534+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T01:20:21.760402+00:00"
+   "ultimo_ok": "2026-12-04T01:30:28.337339+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T01:20:22.747365+00:00"
+   "ultimo_ok": "2026-12-04T01:30:29.366667+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T01:20:22.972193+00:00"
+   "ultimo_ok": "2026-12-04T01:30:29.597663+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T01:20:23.213833+00:00"
+   "ultimo_ok": "2026-12-04T01:30:29.826524+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T01:20:22.517734+00:00"
+   "ultimo_ok": "2026-12-04T01:30:29.115423+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T01:20:22.013411+00:00"
+   "ultimo_ok": "2026-12-04T01:30:28.583270+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3730,7 +3746,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-03T22:20:23-03:00",
+ "ultima_execucao": "2026-12-03T22:30:30-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -4088,7 +4104,9 @@
    "achadosdotb/13527",
    "achadosdotb/13528",
    "achadosdotb/13529",
-   "achadosdotb/13530"
+   "achadosdotb/13530",
+   "achadosdotb/13531",
+   "achadosdotb/13532"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4456,7 +4474,8 @@
    "gurudaspromos/53460",
    "gurudaspromos/53461",
    "gurudaspromos/53462",
-   "gurudaspromos/53463"
+   "gurudaspromos/53463",
+   "gurudaspromos/53464"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
