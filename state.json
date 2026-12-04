@@ -275,6 +275,7 @@
    "MOTOROLA200": "2026-12-03T17:30:31.146073+00:00",
    "NOT300": "2026-12-03T15:50:23.131221+00:00",
    "PERF30": "2026-12-02T14:17:13.493251+00:00",
+   "PROMO10": "2026-12-04T20:20:26.000865+00:00",
    "RELOGIO200": "2026-12-03T17:20:24.165019+00:00",
    "S26OFF100": "2026-12-04T18:30:26.509390+00:00",
    "SEULAR100": "2026-12-04T17:00:34.038848+00:00",
@@ -325,7 +326,7 @@
    "MEUDESCONTO": "2026-12-04T01:00:55.010219+00:00",
    "MODADIVA": "2026-12-02T17:40:20.732558+00:00",
    "MODODIVA": "2026-12-04T12:10:22.200512+00:00",
-   "MUNDOINFANTIL": "2026-12-04T17:50:23.524957+00:00",
+   "MUNDOINFANTIL": "2026-12-04T20:20:26.000865+00:00",
    "NOVO": "2026-12-03T12:30:27.899129+00:00",
    "OBRAPRO": "2026-12-04T12:00:34.570991+00:00",
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
@@ -2429,6 +2430,12 @@
     313.48
    ]
   ],
+  "eletronicos|1 100 16 arzopa fhd monitor portatil srgb z1c": [
+   [
+    "2026-12-04T20:20+00:00",
+    469.2
+   ]
+  ],
   "eletronicos|1 512gb 80 camera huawei polegada pro pura": [
    [
     "2026-12-03T15:20+00:00",
@@ -2909,6 +2916,12 @@
     489.0
    ]
   ],
+  "informatica|bebe cuidar hora mais tranquilidade": [
+   [
+    "2026-12-04T20:20+00:00",
+    178.39
+   ]
+  ],
   "informatica|brown fio husky mecanico nomadic rgb sem teclado": [
    [
     "2026-12-03T21:00+00:00",
@@ -3125,6 +3138,10 @@
     "normal": 388.05
    },
    "quando": "2026-12-03T19:50:41.114004+00:00"
+  },
+  "1 100 16 arzopa fhd monitor portatil srgb z1c": {
+   "dado": null,
+   "quando": "2026-12-04T20:20:29.486815+00:00"
   },
   "1 3 aspirador perola robo w90 wap": {
    "dado": null,
@@ -3698,6 +3715,10 @@
    "dado": null,
    "quando": "2026-12-03T20:20:25.499251+00:00"
   },
+  "bebe cuidar hora mais tranquilidade": {
+   "dado": null,
+   "quando": "2026-12-04T20:20:30.070076+00:00"
+  },
   "bem boa feito ferramenta gosta pra quem servico": {
    "dado": null,
    "quando": "2026-12-03T18:40:48.698752+00:00"
@@ -3889,6 +3910,9 @@
   "05 30w aiwa app caixa livres maos som|280": {
    "achadosdotb": "2026-12-04T16:00:39.330232+00:00"
   },
+  "1 100 16 arzopa fhd monitor portatil srgb|460": {
+   "achadosdotb": "2026-12-04T20:20:28.726408+00:00"
+  },
   "1 110v 15 2l arno bar bico cafeteira|600": {
    "cupons_desconto": "2026-12-04T16:50:24.067242+00:00"
   },
@@ -3999,9 +4023,6 @@
   },
   "12gb 256gb 5g galaxy prata ram s25|3200": {
    "achadosdotb": "2026-12-03T20:41:09.168652+00:00"
-  },
-  "12gb 4g 50mp camera g17 moto motorola|700": {
-   "achadosdotb": "2026-12-03T20:11:06.670200+00:00"
   },
   "12v bosch furadeira leve parafusadeira rapida|200": {
    "achadosdotb": "2026-12-04T17:54:28.869802+00:00"
@@ -4191,9 +4212,6 @@
   "32 32s5155 78g aoc dolby hd hdmi led|780": {
    "pechinchou": "2026-12-04T14:30:26.544044+00:00"
   },
-  "32 75hz freesync full hd monitor samsung|880": {
-   "achadosdotb": "2026-12-03T20:20:24.014174+00:00"
-  },
   "32 aoc black friday hd roku smart tv|780": {
    "achadosdotb": "2026-12-04T13:30:45.545249+00:00"
   },
@@ -4286,9 +4304,6 @@
   },
   "4k 58 audio dolby fi hdr10 led p58vik|2320": {
    "pechinchou": "2026-12-04T14:10:42.390370+00:00"
-  },
-  "4k 60hz hagibis hdmi kvm switch usb|200": {
-   "achadosdotb": "2026-12-03T20:11:06.671054+00:00"
   },
   "4k 65 samsung smart super tv|3580": {
    "achadosdotb": "2026-12-03T20:50:26.406947+00:00"
@@ -4443,9 +4458,6 @@
   "atrapalhando chamadas fio musica podcasts sem|180": {
    "gurudaspromos": "2026-12-04T17:54:28.870838+00:00"
   },
-  "audio clips conforto jbl livre soundgear|600": {
-   "achadosdotb": "2026-12-03T20:11:07.417235+00:00"
-  },
   "audio elite headset imersivo latencia ps5 pulse zero|760": {
    "achadosdotb": "2026-12-04T16:30:27.152988+00:00"
   },
@@ -4461,8 +4473,8 @@
   "baratex tablet|400": {
    "gurudaspromos": "2026-12-04T13:30:47.255256+00:00"
   },
-  "baratinho garantir motorola pra seu voce|640": {
-   "gurudaspromos": "2026-12-03T20:20:24.778108+00:00"
+  "bebe cuidar hora mais tranquilidade|180": {
+   "gurudaspromos": "2026-12-04T20:20:29.487630+00:00"
   },
   "black controle fio midnight ps5 sem|380": {
    "achadosdotb": "2026-12-04T16:20:25.374000+00:00"
@@ -4487,9 +4499,6 @@
   },
   "calor chega passar|2220": {
    "gurudaspromos": "2026-12-04T16:20:25.379238+00:00"
-  },
-  "calor combina nao voce|1760": {
-   "gurudaspromos": "2026-12-03T20:20:24.019790+00:00"
   },
   "cancelamento fone imersivo ldac p31i ruido soundcore|280": {
    "achadosdotb": "2026-12-04T01:20:23.228146+00:00"
@@ -4549,31 +4558,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:10:22.725655+00:00"
+   "ultimo_ok": "2026-12-04T20:20:27.463959+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:10:22.200547+00:00"
+   "ultimo_ok": "2026-12-04T20:20:26.801897+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:10:23.262419+00:00"
+   "ultimo_ok": "2026-12-04T20:20:28.098502+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:10:23.498807+00:00"
+   "ultimo_ok": "2026-12-04T20:20:28.389928+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:10:23.741027+00:00"
+   "ultimo_ok": "2026-12-04T20:20:28.690408+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:10:22.985799+00:00"
+   "ultimo_ok": "2026-12-04T20:20:27.787723+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:10:22.444753+00:00"
+   "ultimo_ok": "2026-12-04T20:20:27.106718+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4584,7 +4593,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-04T17:10:40-03:00",
+ "ultima_execucao": "2026-12-04T17:20:30-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4719,8 +4728,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13347",
-   "achadosdotb/13348",
    "achadosdotb/13349",
    "achadosdotb/13350",
    "achadosdotb/13351",
@@ -5018,7 +5025,9 @@
    "achadosdotb/13646",
    "achadosdotb/13647",
    "achadosdotb/13648",
-   "achadosdotb/13649"
+   "achadosdotb/13649",
+   "achadosdotb/13650",
+   "achadosdotb/13651"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5115,8 +5124,6 @@
    "cupons_desconto/85054"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53265",
-   "gurudaspromos/53266",
    "gurudaspromos/53267",
    "gurudaspromos/53268",
    "gurudaspromos/53269",
@@ -5414,7 +5421,9 @@
    "gurudaspromos/53561",
    "gurudaspromos/53562",
    "gurudaspromos/53563",
-   "gurudaspromos/53564"
+   "gurudaspromos/53564",
+   "gurudaspromos/53565",
+   "gurudaspromos/53566"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5823,8 +5832,6 @@
    "pechinchou/244105"
   ],
   "pelandobr": [
-   "pelandobr/104046",
-   "pelandobr/104047",
    "pelandobr/104048",
    "pelandobr/104049",
    "pelandobr/104050",
@@ -6122,7 +6129,9 @@
    "pelandobr/104342",
    "pelandobr/104343",
    "pelandobr/104344",
-   "pelandobr/104345"
+   "pelandobr/104345",
+   "pelandobr/104346",
+   "pelandobr/104347"
   ]
  }
 }
