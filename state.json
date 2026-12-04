@@ -111,17 +111,18 @@
    "ids": [
     45,
     47,
-    49
+    49,
+    51
    ],
    "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas/",
    "msg": "✈️ <b>Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul) — R$ 926 por pessoa</b> (teto R$ 1.000)\nGatilho: ≤ teto de R$ 1.000\n36 mil milhas Smiles × R$ 16 = R$ 576 + ~R$ 350 de taxas = <b>R$ 926</b> por pessoa (milheiro: valor-alvo do programa (sem promoção ativa vista))\nTotal para 4: ~R$ 3.704\n📉 Recorde conhecido: Gol vendeu internacional ida e volta por R$ 999 (nov/2026)\n📅 Conferir se há datas em abril ou agosto de 2027\n👥 Conferir 4 lugares nas datas.\n<i>5 sugestões de voos internacionais a partir de 36 mil milhas Smiles + taxas</i>\nFonte: @passageirodeprimeira · <a href=\"https://t.me/passageirodeprimeira/29969\">post</a> · <a href=\"https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas/\">matéria/oferta</a>",
    "nome": "Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul)",
    "preco": 926.0,
-   "rep": 2,
+   "rep": 3,
    "rota": "america-sul-campanha",
    "status": "pendente",
    "tipo": "viagem",
-   "ultimo": "2026-12-04T15:10:46.900048+00:00"
+   "ultimo": "2026-12-04T15:30:34.027906+00:00"
   },
   "f40cc35b2b": {
    "ativo_ate": "2026-12-04T02:41:29+00:00",
@@ -209,7 +210,7 @@
    "NOT300": "2026-12-03T15:50:23.131221+00:00",
    "PERF30": "2026-12-02T14:17:13.493251+00:00",
    "RELOGIO200": "2026-12-03T17:20:24.165019+00:00",
-   "TEL300": "2026-12-03T20:40:39.684724+00:00",
+   "TEL300": "2026-12-04T15:30:27.796156+00:00",
    "TEMGOLDENOVO": "2026-12-03T01:20:20.161504+00:00",
    "TRAVESSEIRO": "2026-12-02T18:30:26.484003+00:00"
   },
@@ -265,7 +266,7 @@
    "TVMELI": "2026-12-03T17:50:39.496226+00:00",
    "UPGRADEHOME": "2026-12-03T03:10:32.821671+00:00",
    "VALEAPENANOML": "2026-12-04T11:40:20.941622+00:00",
-   "VFMELI": "2026-12-04T15:10:20.845781+00:00",
+   "VFMELI": "2026-12-04T15:30:27.796156+00:00",
    "WJMELI": "2026-12-04T12:40:24.827473+00:00"
   },
   "netshoes": {
@@ -2444,6 +2445,12 @@
     5111.96
    ]
   ],
+  "eletronicos|256gb 5g desempenho galaxy ia s25 top": [
+   [
+    "2026-12-04T15:30+00:00",
+    3199.0
+   ]
+  ],
   "eletronicos|256gb 5g estilo galaxy poder s25 samsung ultra": [
    [
     "2026-12-04T15:10+00:00",
@@ -2810,6 +2817,12 @@
     427.0
    ]
   ],
+  "roupas|adidas boost run tenis": [
+   [
+    "2026-12-04T15:30+00:00",
+    224.0
+   ]
+  ],
   "roupas|adidas breaknet tenis": [
    [
     "2026-12-03T22:41+00:00",
@@ -3080,6 +3093,17 @@
    "dado": null,
    "quando": "2026-12-03T21:40:40.957360+00:00"
   },
+  "256gb 5g desempenho galaxy ia s25 top": {
+   "dado": {
+    "atual": 3499.0,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-5g-256gb-12-gb",
+    "min40": 3409,
+    "nome": "Celular Samsung Galaxy S25 5G 256GB 12 GB",
+    "normal": 3742.0
+   },
+   "quando": "2026-12-04T15:30:32.326567+00:00"
+  },
   "256gb 5g estilo galaxy poder s25 samsung ultra": {
    "dado": {
     "atual": 4798.8,
@@ -3308,6 +3332,10 @@
   "a57 aproveita cupom desconto galaxy garante seu": {
    "dado": null,
    "quando": "2026-12-04T12:10:40.432012+00:00"
+  },
+  "adidas boost run tenis": {
+   "dado": null,
+   "quando": "2026-12-04T15:30:32.923467+00:00"
   },
   "adidas breaknet tenis": {
    "dado": {
@@ -3594,9 +3622,6 @@
   "11kg 16 eco lava philco pls11c programas seca|2400": {
    "pelandobr": "2026-12-03T15:50:25.021015+00:00"
   },
-  "12 256 70 8500 dimensity edge extreme gb|3000": {
-   "achadosdotb": "2026-12-03T15:30:32.229501+00:00"
-  },
   "12 5 512 8 gb gen motorola ram|4420": {
    "achadosdotb": "2026-12-03T17:40:42.546939+00:00"
   },
@@ -3614,6 +3639,9 @@
   },
   "120hz 16 16gb 32mp 512gb 5g 6 64mp|1680": {
    "pelandobr": "2026-12-04T11:10:50.416573+00:00"
+  },
+  "120hz 1ms 27 acer gamer ips monitor nitro|580": {
+   "achadosdotb": "2026-12-04T15:30:32.328548+00:00"
   },
   "120hz 1ms aoc fhd monitor|320": {
    "gurudaspromos": "2026-12-04T14:40:39.225411+00:00"
@@ -3713,9 +3741,6 @@
   },
   "15 16gb 512gb 6 i5 notebook samsung ssd|4100": {
    "pelandobr": "2026-12-03T19:40:49.822077+00:00"
-  },
-  "16 256 8gb a18 apple gb iphone ram|4680": {
-   "achadosdotb": "2026-12-03T15:30:31.515457+00:00"
   },
   "16 256gb aqui iphone olha seu|5180": {
    "gurudaspromos": "2026-12-03T17:00:56.076376+00:00"
@@ -3825,6 +3850,12 @@
   },
   "256gb 5g bluetooth buds fone galaxy ouvido prata|3640": {
    "pechinchou": "2026-12-04T12:00:38.302814+00:00"
+  },
+  "256gb 5g celular galaxy s25 samsung ultra|4260": {
+   "pelandobr": "2026-12-04T15:30:30.144765+00:00"
+  },
+  "256gb 5g desempenho galaxy ia s25 top|3200": {
+   "achadosdotb": "2026-12-04T15:30:30.145753+00:00"
   },
   "256gb 5g estilo galaxy poder s25 samsung ultra|4440": {
    "achadosdotb": "2026-12-04T15:10:44.657007+00:00"
@@ -4148,6 +4179,9 @@
   "acompanhar desempenho pra qualidade tecnologia voce|1700": {
    "gurudaspromos": "2026-12-03T16:10:34.203588+00:00"
   },
+  "adidas boost run tenis|220": {
+   "pechinchou": "2026-12-04T15:30:32.333248+00:00"
+  },
   "adidas breaknet tenis|180": {
    "cupons_desconto": "2026-12-03T22:40:58.371428+00:00"
   },
@@ -4302,31 +4336,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:20:32.154669+00:00"
+   "ultimo_ok": "2026-12-04T15:30:29.038352+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:20:31.541937+00:00"
+   "ultimo_ok": "2026-12-04T15:30:28.487223+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:20:32.760710+00:00"
+   "ultimo_ok": "2026-12-04T15:30:29.598487+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:20:33.033130+00:00"
+   "ultimo_ok": "2026-12-04T15:30:29.867781+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:20:33.319886+00:00"
+   "ultimo_ok": "2026-12-04T15:30:30.124446+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:20:32.466097+00:00"
+   "ultimo_ok": "2026-12-04T15:30:29.322618+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:20:31.825552+00:00"
+   "ultimo_ok": "2026-12-04T15:30:28.750289+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4337,7 +4371,7 @@
  "telegram": {
   "offset": 617969521
  },
- "ultima_execucao": "2026-12-04T12:20:33-03:00",
+ "ultima_execucao": "2026-12-04T12:30:34-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4463,8 +4497,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13299",
-   "achadosdotb/13300",
    "achadosdotb/13301",
    "achadosdotb/13302",
    "achadosdotb/13303",
@@ -4762,7 +4794,9 @@
    "achadosdotb/13598",
    "achadosdotb/13599",
    "achadosdotb/13600",
-   "achadosdotb/13601"
+   "achadosdotb/13601",
+   "achadosdotb/13602",
+   "achadosdotb/13603"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4853,7 +4887,6 @@
    "cupons_desconto/85048"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53206",
    "gurudaspromos/53207",
    "gurudaspromos/53208",
    "gurudaspromos/53209",
@@ -5152,7 +5185,8 @@
    "gurudaspromos/53513",
    "gurudaspromos/53514",
    "gurudaspromos/53515",
-   "gurudaspromos/53516"
+   "gurudaspromos/53516",
+   "gurudaspromos/53517"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5242,11 +5276,10 @@
    "passageirodeprimeira/29967",
    "passageirodeprimeira/29968",
    "passageirodeprimeira/29969",
-   "passageirodeprimeira/29970"
+   "passageirodeprimeira/29970",
+   "passageirodeprimeira/29971"
   ],
   "pechinchou": [
-   "pechinchou/243748",
-   "pechinchou/243749",
    "pechinchou/243750",
    "pechinchou/243751",
    "pechinchou/243752",
@@ -5544,10 +5577,11 @@
    "pechinchou/244044",
    "pechinchou/244045",
    "pechinchou/244046",
-   "pechinchou/244047"
+   "pechinchou/244047",
+   "pechinchou/244048",
+   "pechinchou/244049"
   ],
   "pelandobr": [
-   "pelandobr/103999",
    "pelandobr/104000",
    "pelandobr/104001",
    "pelandobr/104002",
@@ -5846,7 +5880,8 @@
    "pelandobr/104301",
    "pelandobr/104302",
    "pelandobr/104303",
-   "pelandobr/104304"
+   "pelandobr/104304",
+   "pelandobr/104305"
   ]
  }
 }
