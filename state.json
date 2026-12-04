@@ -3954,31 +3954,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T10:40:26.025182+00:00"
+   "ultimo_ok": "2026-12-04T10:50:24.757076+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T10:40:25.402186+00:00"
+   "ultimo_ok": "2026-12-04T10:50:24.131214+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T10:40:26.658791+00:00"
+   "ultimo_ok": "2026-12-04T10:50:25.365466+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T10:40:26.948305+00:00"
+   "ultimo_ok": "2026-12-04T10:50:25.645352+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T10:40:27.243323+00:00"
+   "ultimo_ok": "2026-12-04T10:50:25.943651+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T10:40:26.358102+00:00"
+   "ultimo_ok": "2026-12-04T10:50:25.072543+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T10:40:25.688849+00:00"
+   "ultimo_ok": "2026-12-04T10:50:24.422094+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3989,7 +3989,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-04T07:40:54-03:00",
+ "ultima_execucao": "2026-12-04T07:50:26-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -4806,9 +4806,6 @@
    "passageirodeprimeira/29960"
   ],
   "pechinchou": [
-   "pechinchou/243682",
-   "pechinchou/243683",
-   "pechinchou/243684",
    "pechinchou/243685",
    "pechinchou/243686",
    "pechinchou/243687",
@@ -5105,7 +5102,10 @@
    "pechinchou/243978",
    "pechinchou/243979",
    "pechinchou/243980",
-   "pechinchou/243981"
+   "pechinchou/243981",
+   "pechinchou/243982",
+   "pechinchou/243983",
+   "pechinchou/243984"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -5390,7 +5390,9 @@
    "pelandobr/104257",
    "pelandobr/104258",
    "pelandobr/104259",
-   "pelandobr/104260"
+   "pelandobr/104260",
+   "pelandobr/104261",
+   "pelandobr/104262"
   ]
  }
 }
