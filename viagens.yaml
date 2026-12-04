@@ -22,6 +22,8 @@ passagens:
     destinos: [europa, madri, madrid, lisboa, porto, paris, roma, milao, barcelona, londres, amsterda*,
       frankfurt, munique, berlim, viena, praga, zurique, atenas, veneza, florenca, bruxelas, dublin,
       portugal, espanha, franca, italia, alemanha, holanda, grecia]
+    excluir: ["porto seguro", "porto alegre", "porto de galinhas", "porto velho", "porto belo", "porto nacional",
+      "roma (", "paris (", "praia de"]   # destinos nacionais com nome parecido
     teto: 2700
     excepcional: 2000
     normal: 4000

@@ -380,3 +380,25 @@ def test_clique_funciona_com_segredo_com_quebra_de_linha(monkeypatch):
     n._post = lambda *a, **k: {"ok": True}
     interacao.processar_atualizacoes(estado, n, [])
     assert estado["alertas"]["abc"]["status"] == "visto"
+
+
+@pytest.mark.parametrize("txt", [
+    "Bom preço!\n\n Passagens para Porto Seguro a partir de R$ 456 saindo de São Paulo ida e volta",
+    "Hora de viajar! Trecho para Buenos Aires a partir de 23 mil milhas Smiles + taxas",
+    "5 sugestões de voos internacionais a partir de 36 mil milhas Smiles + taxas",
+])
+def test_posts_reais_que_geraram_alerta_falso(monkeypatch, txt):
+    """04/12/2026: Porto Seguro virou Europa; milhas calculadas com o milheiro-alvo sem promoção."""
+    monkeypatch.setattr(viagens, "datas_da_materia", lambda *a: "?")
+    n = notif()
+    viagens.rodar({}, VIAGENS, n, [_post(txt, pid="x/1")], None, lambda *a, **k: None)
+    assert not n.enviadas
+
+
+def test_trecho_e_so_ida(monkeypatch):
+    monkeypatch.setattr(viagens, "datas_da_materia", lambda *a: "?")
+    n = notif()
+    viagens.rodar({}, VIAGENS, n, [_post("Azul oferece trecho para Porto a partir de R$ 1.230 ou 87 mil pontos + taxas",
+                                         canal="passageirodeprimeira", pid="p/9")], None, lambda *a, **k: None)
+    assert n.enviadas and "R$ 2.460 por pessoa" in n.enviadas[0] and "EXCEPCIONAL" not in n.enviadas[0]
+    assert viagens.so_ida(viagens.texto.norm("voos ida e volta por trecho")) is False

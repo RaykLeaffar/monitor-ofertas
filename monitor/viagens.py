@@ -54,14 +54,25 @@ def tipo_post(n: str) -> str | None:
 def rota(lista, n):
     especificas = [r for r in lista if not r.get("generico")]
     for r in especificas + [r for r in lista if r.get("generico")]:
-        if _algum(r["destinos"], n):
+        # "excluir" tira falsos destinos: Porto Seguro/Porto Alegre não são Porto (Portugal)
+        n_rota = n
+        for t in r.get("excluir", []) or []:
+            n_rota = itens._regex(t).sub(" ", n_rota)
+        if _algum(r["destinos"], n_rota):
             return r
     return None
 
 
+def so_ida(n: str) -> bool:
+    """'Trecho para Porto a partir de R$ 1.230' é preço de só uma perna."""
+    if re.search(r"\bida e volta\b", n):
+        return False
+    return bool(re.search(r"\b(trechos?|so ida|somente ida|apenas ida)\b", n))
+
+
 def origem(cfg, n) -> tuple[str | None, bool]:
     """(cidade de origem, é do Nordeste/várias cidades?)"""
-    m = re.search(r"(?:saindo|partindo|saidas?)\s+(?:de|do|da)\s+([a-z ]{3,30}?)(?:\s+(?:para|por|a partir|em|com|ate)\b|[,.!:\n]|$)", n) \
+    m = re.search(r"(?:saindo|partindo|saidas?)\s+(?:de|do|da)\s+([a-z ]{3,30}?)(?:\s+(?:para|por|a partir|em|com|ate|ida|e volta)\b|[,.!:\n]|$)", n) \
         or re.search(r"\b(?:voos?|passagens?)\s+(?:diretos?\s+)?(?:de|do|da)\s+([a-z ]{3,25}?)\s+(?:para|pra|a)\b", n)
     if not m:
         return None, True  # sem origem no post: costuma ser "várias cidades"
@@ -193,7 +204,7 @@ def avaliar_post(estado, cfg, notif, post, sess, registrar_quase):
     nts = noites(n)
     cidade, do_nordeste = origem(cfg, n)
     if tipo == "passagem":
-        if re.search(r"\b(o trecho|so ida|somente ida|cada trecho|por trecho)\b", n) and not conta_milhas:
+        if so_ida(n) and not conta_milhas:
             valor *= 2
             linhas_extra.append("preço era por trecho: dobrei para ida e volta")
         if not do_nordeste:
@@ -274,11 +285,11 @@ def custo_milhas(estado, cfg, r, mil, prog_txt, n):
     melhor = (estado.get("milheiro", {}).get(prog) or {})
     if melhor and melhor.get("quando", "") >= (agora() - timedelta(days=30)).isoformat():
         milheiro, de_onde = melhor["custo"], f"melhor compra vista em 30 dias ({melhor['quando'][:10]})"
-    elif p.get("alvo"):
-        milheiro, de_onde = float(p["alvo"]), "valor-alvo do programa (sem promoção ativa vista)"
     else:
-        return None
-    ida_volta = mil * 2 if re.search(r"\b(o trecho|cada trecho|por trecho)\b", n) else mil
+        # sem promoção de compra vista: o custo real é o preço cheio (o alvo é só um desejo)
+        milheiro = float(m.get("preco_base_milheiro", 70))
+        de_onde = "preço cheio, sem promoção de compra de milhas nos últimos 30 dias"
+    ida_volta = mil * 2 if so_ida(n) else mil
     regiao = "america-sul" if r["id"] in ("buenos-aires", "santiago", "montevideu", "colombia", "peru-america-sul",
                                           "america-sul-campanha") else "internacional"
     taxas = float(m.get("taxas_estimadas", {}).get(regiao, 450))
