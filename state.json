@@ -192,7 +192,7 @@
   },
   "magalu": {
    "BLACKAE7": "2026-12-02T17:05:10.923266+00:00",
-   "CUPOMAPPNATALINO": "2026-12-04T15:40:38.039635+00:00",
+   "CUPOMAPPNATALINO": "2026-12-04T15:50:21.946286+00:00",
    "CUPOMDIACARRINHO": "2026-12-04T13:20:26.643987+00:00",
    "CUPOMDIAFERRO": "2026-12-03T13:10:18.813795+00:00",
    "CUPOMFRAN10": "2026-12-02T20:20:35.949863+00:00",
@@ -212,7 +212,8 @@
    "RELOGIO200": "2026-12-03T17:20:24.165019+00:00",
    "TEL300": "2026-12-04T15:30:27.796156+00:00",
    "TEMGOLDENOVO": "2026-12-03T01:20:20.161504+00:00",
-   "TRAVESSEIRO": "2026-12-02T18:30:26.484003+00:00"
+   "TRAVESSEIRO": "2026-12-02T18:30:26.484003+00:00",
+   "UD10": "2026-12-04T15:50:21.946286+00:00"
   },
   "mercadolivre": {
    "1XMELI": "2026-12-03T16:50:26.107883+00:00",
@@ -2349,6 +2350,12 @@
     1599.0
    ]
   ],
+  "eletronicos|128gb 1640 a57 fit3 galaxy prata smartband": [
+   [
+    "2026-12-04T15:50+00:00",
+    1640.0
+   ]
+  ],
   "eletronicos|128gb 43 5g despenca g47 livre mercado moto motorola off preco": [
    [
     "2026-12-04T14:50+00:00",
@@ -2467,6 +2474,12 @@
    [
     "2026-12-03T19:11+00:00",
     4399.0
+   ]
+  ],
+  "eletronicos|256gb camera galaxy potencia s25 samsung top ultra": [
+   [
+    "2026-12-04T15:50+00:00",
+    4265.0
    ]
   ],
   "eletronicos|3 anc buds fe galaxy": [
@@ -2963,6 +2976,10 @@
    "dado": null,
    "quando": "2026-12-04T01:30:30.572485+00:00"
   },
+  "128gb 1640 a57 fit3 galaxy prata smartband": {
+   "dado": null,
+   "quando": "2026-12-04T15:50:24.759315+00:00"
+  },
   "128gb 43 5g despenca g47 livre mercado moto motorola off preco": {
    "dado": null,
    "quando": "2026-12-04T14:50:26.133121+00:00"
@@ -3142,6 +3159,10 @@
     "normal": 4910.55
    },
    "quando": "2026-12-03T19:11:02.228598+00:00"
+  },
+  "256gb camera galaxy potencia s25 samsung top ultra": {
+   "dado": null,
+   "quando": "2026-12-04T15:50:24.357493+00:00"
   },
   "26 27 camisa ii masculina palmeiras puma torcedor": {
    "dado": null,
@@ -3690,6 +3711,9 @@
   "128gb 14pol 1tb gold multi notebook nuvem pentium|1600": {
    "achadosdotb": "2026-12-04T01:30:29.853865+00:00"
   },
+  "128gb 1640 a57 fit3 galaxy prata smartband|1640": {
+   "achadosdotb": "2026-12-04T15:50:24.358829+00:00"
+  },
   "128gb 40mm 5g a57 bt galaxy grafite watch8|2220": {
    "pechinchou": "2026-12-03T16:40:30.512473+00:00"
   },
@@ -3891,6 +3915,9 @@
   },
   "256gb buds4 celular fone galaxy ouvido s25 samsung|3640": {
    "pelandobr": "2026-12-04T12:10:39.955657+00:00"
+  },
+  "256gb camera galaxy potencia s25 samsung top ultra|4260": {
+   "achadosdotb": "2026-12-04T15:50:23.915011+00:00"
   },
   "256gb cartao microsd nintendo samsung switch|360": {
    "pelandobr": "2026-12-04T10:30:28.783833+00:00"
@@ -4142,6 +4169,9 @@
   "6 adidas grafite masculino rosa runfalcon tenis|200": {
    "pechinchou": "2026-12-03T22:50:24.508393+00:00"
   },
+  "6 amendoa casal easy espelho guarda off pes|600": {
+   "pechinchou": "2026-12-04T15:50:24.760922+00:00"
+  },
   "6 asics dynablast laranja masculino tenis|420": {
    "pechinchou": "2026-12-04T01:50:20.222574+00:00"
   },
@@ -4359,31 +4389,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:40:39.197622+00:00"
+   "ultimo_ok": "2026-12-04T15:50:22.946751+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:40:38.665642+00:00"
+   "ultimo_ok": "2026-12-04T15:50:22.472098+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:40:39.745447+00:00"
+   "ultimo_ok": "2026-12-04T15:50:23.452636+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:40:39.975366+00:00"
+   "ultimo_ok": "2026-12-04T15:50:23.659666+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:40:40.232229+00:00"
+   "ultimo_ok": "2026-12-04T15:50:23.878617+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:40:39.483641+00:00"
+   "ultimo_ok": "2026-12-04T15:50:23.194752+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T15:40:38.901200+00:00"
+   "ultimo_ok": "2026-12-04T15:50:22.685293+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4394,7 +4424,7 @@
  "telegram": {
   "offset": 617969527
  },
- "ultima_execucao": "2026-12-04T12:41:02-03:00",
+ "ultima_execucao": "2026-12-04T12:50:24-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4520,8 +4550,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13303",
-   "achadosdotb/13305",
    "achadosdotb/13306",
    "achadosdotb/13307",
    "achadosdotb/13308",
@@ -4819,7 +4847,9 @@
    "achadosdotb/13602",
    "achadosdotb/13603",
    "achadosdotb/13604",
-   "achadosdotb/13605"
+   "achadosdotb/13605",
+   "achadosdotb/13606",
+   "achadosdotb/13607"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4910,7 +4940,6 @@
    "cupons_desconto/85048"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53208",
    "gurudaspromos/53209",
    "gurudaspromos/53210",
    "gurudaspromos/53211",
@@ -5209,7 +5238,8 @@
    "gurudaspromos/53515",
    "gurudaspromos/53516",
    "gurudaspromos/53517",
-   "gurudaspromos/53518"
+   "gurudaspromos/53518",
+   "gurudaspromos/53519"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5303,9 +5333,6 @@
    "passageirodeprimeira/29971"
   ],
   "pechinchou": [
-   "pechinchou/243751",
-   "pechinchou/243752",
-   "pechinchou/243753",
    "pechinchou/243754",
    "pechinchou/243755",
    "pechinchou/243756",
@@ -5602,11 +5629,12 @@
    "pechinchou/244047",
    "pechinchou/244048",
    "pechinchou/244049",
-   "pechinchou/244050"
+   "pechinchou/244050",
+   "pechinchou/244051",
+   "pechinchou/244052",
+   "pechinchou/244053"
   ],
   "pelandobr": [
-   "pelandobr/104002",
-   "pelandobr/104003",
    "pelandobr/104004",
    "pelandobr/104005",
    "pelandobr/104006",
@@ -5904,7 +5932,9 @@
    "pelandobr/104304",
    "pelandobr/104305",
    "pelandobr/104306",
-   "pelandobr/104307"
+   "pelandobr/104307",
+   "pelandobr/104308",
+   "pelandobr/104309"
   ]
  }
 }
