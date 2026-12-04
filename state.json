@@ -44,17 +44,18 @@
    "enviado": "2026-12-04T11:50:26.757644+00:00",
    "ids": [
     29,
-    31
+    31,
+    33
    ],
    "link": "https://passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas/",
    "msg": "✈️ <b>Recife → Buenos Aires — R$ 718 por pessoa</b> (teto R$ 1.100)\nGatilho: ≤ teto de R$ 1.100\n23 mil milhas Smiles × R$ 16 = R$ 368 + ~R$ 350 de taxas = <b>R$ 718</b> por pessoa (milheiro: valor-alvo do programa (sem promoção ativa vista)), contra R$ 2.294 em dinheiro ✅\nTotal para 4: ~R$ 2.872\n📉 Recorde conhecido: menor recente R$ 1.806\n📅 Conferir se há datas em abril ou agosto de 2027\n👥 Conferir 4 lugares nas datas.\n<i>Hora de viajar Trecho para Buenos Aires a partir de 23 mil milhas Smiles + taxas</i>\nFonte: @passageirodeprimeira · <a href=\"https://t.me/passageirodeprimeira/29962\">post</a> · <a href=\"https://passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas/\">matéria/oferta</a>",
    "nome": "Recife → Buenos Aires",
    "preco": 718.0,
-   "rep": 1,
+   "rep": 2,
    "rota": "buenos-aires",
    "status": "pendente",
    "tipo": "viagem",
-   "ultimo": "2026-12-04T12:10:41.355291+00:00"
+   "ultimo": "2026-12-04T12:30:33.637258+00:00"
   },
   "c573fc3457": {
    "ativo_ate": null,
@@ -195,6 +196,7 @@
    "NOVO": "2026-12-03T12:30:27.899129+00:00",
    "OBRAPRO": "2026-12-04T12:00:34.570991+00:00",
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
+   "OFFPRAVC30": "2026-12-04T12:30:28.383680+00:00",
    "RENO16OPPO": "2026-12-04T00:00:33.075129+00:00",
    "SOECONOMIA25": "2026-12-03T15:00:40.160871+00:00",
    "SUPERDESCONTO": "2026-12-02T17:05:10.923266+00:00",
@@ -2516,6 +2518,12 @@
     189.0
    ]
   ],
+  "informatica|1tb 2 2280 nvme plus sandisk ssd": [
+   [
+    "2026-12-04T12:30+00:00",
+    854.0
+   ]
+  ],
   "informatica|2 acao classica espacial fox nintendo star switch": [
    [
     "2026-12-04T02:50+00:00",
@@ -2851,6 +2859,17 @@
   "19 fmaxx hdmi led monitor mq19v vesa vga": {
    "dado": null,
    "quando": "2026-12-04T02:00:32.658214+00:00"
+  },
+  "1tb 2 2280 nvme plus sandisk ssd": {
+   "dado": {
+    "atual": 1049.89,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/hd/ssd-kingston-nv3-1tb-m-2-2280-nvme-snv3s-1000g",
+    "min40": 273.11,
+    "nome": "SSD Kingston NV3 1TB M.2 2280 NVMe SNV3S/1000G",
+    "normal": 973.0
+   },
+   "quando": "2026-12-04T12:30:31.558187+00:00"
   },
   "2 38 canvas chron nike sb tam tenis unissex": {
    "dado": null,
@@ -3540,7 +3559,8 @@
    "gurudaspromos": "2026-12-03T18:50:30.020601+00:00"
   },
   "1tb 2 2280 nvme plus sandisk ssd|860": {
-   "achadosdotb": "2026-12-03T12:50:24.532759+00:00"
+   "achadosdotb": "2026-12-03T12:50:24.532759+00:00",
+   "pelandobr": "2026-12-04T12:30:30.378253+00:00"
   },
   "1tb 2 3 800mb portatil sandisk ssd usb|860": {
    "achadosdotb": "2026-12-03T16:20:29.273770+00:00"
@@ -4129,31 +4149,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T12:20:28.344608+00:00"
+   "ultimo_ok": "2026-12-04T12:30:29.474053+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T12:20:27.775593+00:00"
+   "ultimo_ok": "2026-12-04T12:30:28.893545+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T12:20:28.894654+00:00"
+   "ultimo_ok": "2026-12-04T12:30:29.922525+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T12:20:29.177058+00:00"
+   "ultimo_ok": "2026-12-04T12:30:30.132746+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T12:20:29.435408+00:00"
+   "ultimo_ok": "2026-12-04T12:30:30.355747+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T12:20:28.623709+00:00"
+   "ultimo_ok": "2026-12-04T12:30:29.695335+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T12:20:28.044392+00:00"
+   "ultimo_ok": "2026-12-04T12:30:29.101686+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4164,7 +4184,7 @@
  "telegram": {
   "offset": 617969510
  },
- "ultima_execucao": "2026-12-04T09:20:29-03:00",
+ "ultima_execucao": "2026-12-04T09:30:33-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -4636,7 +4656,6 @@
    "cupons_desconto/85042"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53075",
    "gurudaspromos/53076",
    "gurudaspromos/53077",
    "gurudaspromos/53078",
@@ -4935,7 +4954,8 @@
    "gurudaspromos/53482",
    "gurudaspromos/53483",
    "gurudaspromos/53484",
-   "gurudaspromos/53485"
+   "gurudaspromos/53485",
+   "gurudaspromos/53486"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5011,12 +5031,10 @@
    "passageirodeprimeira/29959",
    "passageirodeprimeira/29960",
    "passageirodeprimeira/29961",
-   "passageirodeprimeira/29962"
+   "passageirodeprimeira/29962",
+   "passageirodeprimeira/29963"
   ],
   "pechinchou": [
-   "pechinchou/243706",
-   "pechinchou/243707",
-   "pechinchou/243708",
    "pechinchou/243709",
    "pechinchou/243710",
    "pechinchou/243711",
@@ -5313,10 +5331,12 @@
    "pechinchou/244002",
    "pechinchou/244003",
    "pechinchou/244004",
-   "pechinchou/244005"
+   "pechinchou/244005",
+   "pechinchou/244006",
+   "pechinchou/244007",
+   "pechinchou/244008"
   ],
   "pelandobr": [
-   "pelandobr/103876",
    "pelandobr/103877",
    "pelandobr/103878",
    "pelandobr/103879",
@@ -5614,7 +5634,9 @@
    "pelandobr/104273",
    "pelandobr/104274",
    "pelandobr/104275",
-   "pelandobr/104276"
+   "pelandobr/104276",
+   "pelandobr/104277",
+   "pelandobr/104278"
   ]
  }
 }
