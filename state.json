@@ -250,7 +250,7 @@
    "OBRAPRO": "2026-12-04T12:00:34.570991+00:00",
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
    "OFFPRAVC30": "2026-12-04T12:30:28.383680+00:00",
-   "PROMOTECHCASA": "2026-12-04T14:50:22.949278+00:00",
+   "PROMOTECHCASA": "2026-12-04T15:00:34.040568+00:00",
    "RELAMPAGO": "2026-12-04T13:20:26.643987+00:00",
    "RENO16OPPO": "2026-12-04T00:00:33.075129+00:00",
    "SOECONOMIA25": "2026-12-03T15:00:40.160871+00:00",
@@ -296,6 +296,11 @@
    "custo": 35.0,
    "link": "https://t.me/melhoresdestinos/20563",
    "quando": "2026-12-04T13:20:32.033882+00:00"
+  },
+  "livelo": {
+   "custo": 22.68,
+   "link": "https://t.me/passageirodeprimeira/29970",
+   "quando": "2026-12-04T15:00:36.582145+00:00"
   }
  },
  "paginas": {
@@ -2350,6 +2355,12 @@
     759.0
    ]
   ],
+  "eletronicos|128gb 4gb 5g g47 moto motorola ram": [
+   [
+    "2026-12-04T15:00+00:00",
+    989.1
+   ]
+  ],
   "eletronicos|128gb 4gb 6000mah a08 galaxy ram samsung verde": [
    [
     "2026-12-03T13:40+00:00",
@@ -2929,6 +2940,10 @@
   "128gb 4g 50mp 5200mah 759 g17 moto": {
    "dado": null,
    "quando": "2026-12-04T00:30:39.450981+00:00"
+  },
+  "128gb 4gb 5g g47 moto motorola ram": {
+   "dado": null,
+   "quando": "2026-12-04T15:00:36.565292+00:00"
   },
   "128gb 4gb 6000mah a08 galaxy ram samsung verde": {
    "dado": null,
@@ -3575,6 +3590,9 @@
   "12000 ar btus condicionado hisense inverter split|1680": {
    "pelandobr": "2026-12-04T10:10:36.202993+00:00"
   },
+  "120hz 128gb 4gb 50 5g 6 600 7|980": {
+   "pechinchou": "2026-12-04T15:00:35.930720+00:00"
+  },
   "120hz 128gb 4gb 50 5g 600 8gb boost|800": {
    "pechinchou": "2026-12-03T21:40:42.629664+00:00"
   },
@@ -3623,6 +3641,9 @@
   "128gb 4g 50mp 5200mah 759 g17 moto|760": {
    "achadosdotb": "2026-12-04T00:30:38.608797+00:00"
   },
+  "128gb 4gb 5g g47 moto motorola ram|980": {
+   "gurudaspromos": "2026-12-04T15:00:35.931093+00:00"
+  },
   "128gb 4gb a07 galaxy grande samsung smartphone tela|640": {
    "pechinchou": "2026-12-04T14:10:42.391176+00:00"
   },
@@ -3634,9 +3655,6 @@
   },
   "128gb 50mp 5g a37 camera galaxy samsung verde|1240": {
    "achadosdotb": "2026-12-04T11:40:36.201271+00:00"
-  },
-  "128gb 5g 6gb a27 galaxy ram samsung|1160": {
-   "gurudaspromos": "2026-12-03T14:50:28.237489+00:00"
   },
   "128gb 5g a57 escuro fit3 galaxy grafite samsung|1640": {
    "pechinchou": "2026-12-04T00:00:35.986057+00:00"
@@ -3976,6 +3994,9 @@
   "4k 50 7 ai led lg mini qned|2500": {
    "achadosdotb": "2026-12-04T13:40:49.402273+00:00"
   },
+  "4k 50 ai hd lg smart thinq tv|2120": {
+   "achadosdotb": "2026-12-04T15:00:35.923391+00:00"
+  },
   "4k 50 aoc fi hdmi hdr10 smart tv|1500": {
    "pelandobr": "2026-12-03T15:20:28.790977+00:00"
   },
@@ -4035,9 +4056,6 @@
   },
   "500g creatina growth monohidratada po sabor sem supplements|60": {
    "pechinchou": "2026-12-04T13:20:29.312958+00:00"
-  },
-  "500gb gen3 netac nv3000 nvme rapido ssd|160": {
-   "achadosdotb": "2026-12-03T14:50:27.951798+00:00"
   },
   "5030 balance new tenis|380": {
    "cupons_desconto": "2026-12-03T20:41:08.207906+00:00"
@@ -4153,14 +4171,14 @@
   "adidas gamechaser masculino tenis|220": {
    "pechinchou": "2026-12-03T17:40:42.894033+00:00"
   },
-  "adidas move tenis vl|160": {
-   "pelandobr": "2026-12-03T14:50:27.272528+00:00"
-  },
   "agua electrolux gelada pe15p pura purificador|460": {
    "achadosdotb": "2026-12-04T14:30:26.543002+00:00"
   },
   "agua filtrada geladinha toque|460": {
    "gurudaspromos": "2026-12-03T16:00:40.291647+00:00"
+  },
+  "agua fr600 ibbl purificador speciale|620": {
+   "pechinchou": "2026-12-04T15:00:35.930128+00:00"
   },
   "ainda ceramico completa cozinha lindas mais panelas revestimento|220": {
    "gurudaspromos": "2026-12-03T17:03:40.279554+00:00"
@@ -4301,31 +4319,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:50:24.068390+00:00"
+   "ultimo_ok": "2026-12-04T15:00:35.026665+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:50:23.579534+00:00"
+   "ultimo_ok": "2026-12-04T15:00:34.568157+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:50:24.552498+00:00"
+   "ultimo_ok": "2026-12-04T15:00:35.493902+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:50:24.766266+00:00"
+   "ultimo_ok": "2026-12-04T15:00:35.691974+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:50:25.014714+00:00"
+   "ultimo_ok": "2026-12-04T15:00:35.902767+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:50:24.311674+00:00"
+   "ultimo_ok": "2026-12-04T15:00:35.265201+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T14:50:23.822718+00:00"
+   "ultimo_ok": "2026-12-04T15:00:34.781535+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4334,9 +4352,9 @@
   }
  },
  "telegram": {
-  "offset": 617969517
+  "offset": 617969520
  },
- "ultima_execucao": "2026-12-04T11:50:27-03:00",
+ "ultima_execucao": "2026-12-04T12:00:36-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4462,8 +4480,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13292",
-   "achadosdotb/13293",
    "achadosdotb/13294",
    "achadosdotb/13295",
    "achadosdotb/13297",
@@ -4761,7 +4777,9 @@
    "achadosdotb/13592",
    "achadosdotb/13593",
    "achadosdotb/13594",
-   "achadosdotb/13595"
+   "achadosdotb/13595",
+   "achadosdotb/13596",
+   "achadosdotb/13597"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4852,7 +4870,6 @@
    "cupons_desconto/85048"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53201",
    "gurudaspromos/53202",
    "gurudaspromos/53203",
    "gurudaspromos/53204",
@@ -5151,7 +5168,8 @@
    "gurudaspromos/53508",
    "gurudaspromos/53509",
    "gurudaspromos/53510",
-   "gurudaspromos/53511"
+   "gurudaspromos/53511",
+   "gurudaspromos/53512"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5239,12 +5257,10 @@
    "passageirodeprimeira/29966",
    "passageirodeprimeira/29967",
    "passageirodeprimeira/29968",
-   "passageirodeprimeira/29969"
+   "passageirodeprimeira/29969",
+   "passageirodeprimeira/29970"
   ],
   "pechinchou": [
-   "pechinchou/243745",
-   "pechinchou/243746",
-   "pechinchou/243747",
    "pechinchou/243748",
    "pechinchou/243749",
    "pechinchou/243750",
@@ -5541,10 +5557,12 @@
    "pechinchou/244041",
    "pechinchou/244042",
    "pechinchou/244043",
-   "pechinchou/244044"
+   "pechinchou/244044",
+   "pechinchou/244045",
+   "pechinchou/244046",
+   "pechinchou/244047"
   ],
   "pelandobr": [
-   "pelandobr/103898",
    "pelandobr/103899",
    "pelandobr/103996",
    "pelandobr/103997",
@@ -5843,7 +5861,8 @@
    "pelandobr/104296",
    "pelandobr/104297",
    "pelandobr/104298",
-   "pelandobr/104299"
+   "pelandobr/104299",
+   "pelandobr/104300"
   ]
  }
 }
