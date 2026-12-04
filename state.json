@@ -105,12 +105,15 @@
   },
   "amazon": {
    "15IMPERDIVEL": "2026-12-03T17:00:51.594107+00:00",
+   "15OFF": "2026-12-04T11:30:29.468004+00:00",
    "25IMPERDIVEL": "2026-12-03T21:40:20.201650+00:00",
    "IMPERDIVEL30": "2026-12-03T23:40:35.758600+00:00",
+   "PORTO15OFF": "2026-12-04T11:30:29.468004+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
    "SAMSUNG100": "2026-12-02T14:17:13.493251+00:00",
    "SAMSUNG200": "2026-12-03T22:20:35.062864+00:00",
    "SAMSUNG5": "2026-12-03T23:10:19.950357+00:00",
+   "SAMSUNGSMART": "2026-12-04T11:30:29.468004+00:00",
    "SSG250": "2026-12-03T23:20:19.200816+00:00",
    "TAVALENDO20": "2026-12-03T22:00:35.054485+00:00",
    "TERMICOS15": "2026-12-03T11:00:39.009623+00:00",
@@ -138,6 +141,7 @@
   },
   "mercadolivre": {
    "1XMELI": "2026-12-03T16:50:26.107883+00:00",
+   "ACHEINOMELI": "2026-12-04T11:30:29.468004+00:00",
    "ACHEIOFF": "2026-12-04T00:10:19.939696+00:00",
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
@@ -2328,6 +2332,12 @@
     782.91
    ]
   ],
+  "eletronicos|5g aproveitar pra precinho samsung voce": [
+   [
+    "2026-12-04T11:30+00:00",
+    1599.3
+   ]
+  ],
   "eletronicos|5g bateria desempenho duradoura g37 moto": [
    [
     "2026-12-03T19:00+00:00",
@@ -2458,6 +2468,12 @@
    [
     "2026-12-03T16:00+00:00",
     247.09
+   ]
+  ],
+  "informatica|32 dar polegadas pra setup seu telao upgrade": [
+   [
+    "2026-12-04T11:30+00:00",
+    879.0
    ]
   ],
   "informatica|483 ark gabinete mesh the": [
@@ -2855,6 +2871,10 @@
    "dado": null,
    "quando": "2026-12-03T22:11:05.739428+00:00"
   },
+  "32 dar polegadas pra setup seu telao upgrade": {
+   "dado": null,
+   "quando": "2026-12-04T11:30:33.126246+00:00"
+  },
   "32gb 40mm armazenamento design galaxy watch8": {
    "dado": null,
    "quando": "2026-12-03T17:20:28.340536+00:00"
@@ -2936,6 +2956,10 @@
   "50w caixa go ip67 lg som xboom xg9s": {
    "dado": null,
    "quando": "2026-12-03T23:20:24.516245+00:00"
+  },
+  "5g aproveitar pra precinho samsung voce": {
+   "dado": null,
+   "quando": "2026-12-04T11:30:33.862042+00:00"
   },
   "5g bateria desempenho duradoura g37 moto": {
    "dado": null,
@@ -3561,6 +3585,9 @@
   "32 bixby h5000f hd samsung smart tv|1000": {
    "achadosdotb": "2026-12-03T22:11:05.147426+00:00"
   },
+  "32 dar polegadas pra setup seu telao upgrade|880": {
+   "gurudaspromos": "2026-12-04T11:30:32.172465+00:00"
+  },
   "32gb 40mm armazenamento design galaxy watch8|880": {
    "achadosdotb": "2026-12-03T17:20:26.693165+00:00"
   },
@@ -3713,6 +3740,9 @@
   },
   "5g 9 a57 barato fica galaxy livre mais|2440": {
    "achadosdotb": "2026-12-03T14:30:30.404681+00:00"
+  },
+  "5g aproveitar pra precinho samsung voce|1600": {
+   "gurudaspromos": "2026-12-04T11:30:33.128385+00:00"
   },
   "5g bateria desempenho duradoura g37 moto|900": {
    "achadosdotb": "2026-12-03T19:00:40.666095+00:00"
@@ -3973,31 +4003,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:20:24.948499+00:00"
+   "ultimo_ok": "2026-12-04T11:30:30.882494+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:20:24.279629+00:00"
+   "ultimo_ok": "2026-12-04T11:30:30.227924+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:20:25.627116+00:00"
+   "ultimo_ok": "2026-12-04T11:30:31.532894+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:20:25.928704+00:00"
+   "ultimo_ok": "2026-12-04T11:30:31.830885+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:20:26.253592+00:00"
+   "ultimo_ok": "2026-12-04T11:30:32.134084+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:20:25.286953+00:00"
+   "ultimo_ok": "2026-12-04T11:30:31.214373+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T11:20:24.593988+00:00"
+   "ultimo_ok": "2026-12-04T11:30:30.548452+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4008,7 +4038,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-04T08:20:27-03:00",
+ "ultima_execucao": "2026-12-04T08:30:33-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -4084,7 +4114,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13145",
    "achadosdotb/13146",
    "achadosdotb/13147",
    "achadosdotb/13148",
@@ -4383,7 +4412,8 @@
    "achadosdotb/13556",
    "achadosdotb/13557",
    "achadosdotb/13558",
-   "achadosdotb/13559"
+   "achadosdotb/13559",
+   "achadosdotb/13560"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4756,7 +4786,11 @@
    "gurudaspromos/53465",
    "gurudaspromos/53466",
    "gurudaspromos/53467",
-   "gurudaspromos/53468"
+   "gurudaspromos/53468",
+   "gurudaspromos/53469",
+   "gurudaspromos/53470",
+   "gurudaspromos/53471",
+   "gurudaspromos/53472"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -4792,7 +4826,8 @@
    "melhoresdestinos/20555",
    "melhoresdestinos/20556",
    "melhoresdestinos/20557",
-   "melhoresdestinos/20558"
+   "melhoresdestinos/20558",
+   "melhoresdestinos/20559"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -4832,8 +4867,6 @@
    "passageirodeprimeira/29961"
   ],
   "pechinchou": [
-   "pechinchou/243691",
-   "pechinchou/243692",
    "pechinchou/243693",
    "pechinchou/243694",
    "pechinchou/243695",
@@ -5131,7 +5164,9 @@
    "pechinchou/243987",
    "pechinchou/243988",
    "pechinchou/243989",
-   "pechinchou/243990"
+   "pechinchou/243990",
+   "pechinchou/243991",
+   "pechinchou/243992"
   ],
   "pelandobr": [
    "pelandobr/103876",
@@ -5423,7 +5458,9 @@
    "pelandobr/104264",
    "pelandobr/104265",
    "pelandobr/104266",
-   "pelandobr/104267"
+   "pelandobr/104267",
+   "pelandobr/104268",
+   "pelandobr/104269"
   ]
  }
 }
