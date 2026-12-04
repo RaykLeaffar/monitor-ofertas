@@ -2184,6 +2184,12 @@
     151.91
    ]
   ],
+  "casa|colocar espaco guarda leve ordem pra quarto roupa visual": [
+   [
+    "2026-12-04T16:50+00:00",
+    623.62
+   ]
+  ],
   "casa|cozinha ganhar panela pra pressao tempo": [
    [
     "2026-12-03T17:00+00:00",
@@ -2254,6 +2260,12 @@
    [
     "2026-12-03T15:20+00:00",
     1503.0
+   ]
+  ],
+  "eletrodomesticos|4 5l air fryer visor wap": [
+   [
+    "2026-12-04T16:50+00:00",
+    249.9
    ]
   ],
   "eletrodomesticos|40 black friday full hd hisense smart tv": [
@@ -3306,6 +3318,10 @@
    },
    "quando": "2026-12-03T15:20:32.086093+00:00"
   },
+  "4 5l air fryer visor wap": {
+   "dado": null,
+   "quando": "2026-12-04T16:50:25.407517+00:00"
+  },
   "40 black friday full hd hisense smart tv": {
    "dado": null,
    "quando": "2026-12-03T18:10:39.449188+00:00"
@@ -3592,6 +3608,10 @@
    "dado": null,
    "quando": "2026-12-04T14:50:25.749163+00:00"
   },
+  "colocar espaco guarda leve ordem pra quarto roupa visual": {
+   "dado": null,
+   "quando": "2026-12-04T16:50:25.025187+00:00"
+  },
   "complicacao favorito fio sem seu som": {
    "dado": null,
    "quando": "2026-12-03T17:30:35.201776+00:00"
@@ -3695,6 +3715,9 @@
   "1 100x 12gb 165hz 3 50mp 512gb 5g|4420": {
    "pechinchou": "2026-12-03T18:10:39.453054+00:00"
   },
+  "1 110v 15 2l arno bar bico cafeteira|600": {
+   "cupons_desconto": "2026-12-04T16:50:24.067242+00:00"
+  },
   "1 1400w 300l 500 alta aplicador compacta detergente|240": {
    "pechinchou": "2026-12-03T19:30:30.886067+00:00"
   },
@@ -3733,6 +3756,9 @@
   },
   "110v 11kg bldc lava midea seca titanium|2480": {
    "pelandobr": "2026-12-03T17:10:44.947668+00:00"
+  },
+  "11l 1400w agua aqp20 aspirador electrolux po sopro|220": {
+   "pechinchou": "2026-12-04T16:50:24.079417+00:00"
   },
   "12 5 512 8 gb gen motorola ram|4420": {
    "achadosdotb": "2026-12-03T17:40:42.546939+00:00"
@@ -4065,6 +4091,9 @@
   },
   "3gb 64gb 7 infantil minions ram tablet|420": {
    "achadosdotb": "2026-12-04T02:30:26.321955+00:00"
+  },
+  "4 5l air fryer visor wap|240": {
+   "gurudaspromos": "2026-12-04T16:50:25.025559+00:00"
   },
   "4 agile atlas bivolt bocas chama cooktop mega|260": {
    "pechinchou": "2026-12-03T16:50:29.988191+00:00"
@@ -4399,6 +4428,9 @@
   "colecionador edicao invincible ps5 vs|500": {
    "achadosdotb": "2026-12-04T14:50:25.046425+00:00"
   },
+  "colocar espaco guarda leve ordem pra quarto roupa|620": {
+   "gurudaspromos": "2026-12-04T16:50:24.080314+00:00"
+  },
   "complicacao favorito fio sem seu som|180": {
    "gurudaspromos": "2026-12-03T17:30:34.278721+00:00"
   },
@@ -4451,31 +4483,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:40:20.826542+00:00"
+   "ultimo_ok": "2026-12-04T16:50:22.672761+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:40:20.350714+00:00"
+   "ultimo_ok": "2026-12-04T16:50:22.186438+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:40:21.289341+00:00"
+   "ultimo_ok": "2026-12-04T16:50:23.114298+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:40:21.500176+00:00"
+   "ultimo_ok": "2026-12-04T16:50:23.813794+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:40:21.753418+00:00"
+   "ultimo_ok": "2026-12-04T16:50:24.045436+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:40:21.052289+00:00"
+   "ultimo_ok": "2026-12-04T16:50:22.892629+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T16:40:20.568423+00:00"
+   "ultimo_ok": "2026-12-04T16:50:22.421573+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4486,7 +4518,7 @@
  "telegram": {
   "offset": 617969528
  },
- "ultima_execucao": "2026-12-04T13:40:42-03:00",
+ "ultima_execucao": "2026-12-04T13:50:25-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4617,7 +4649,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13321",
    "achadosdotb/13322",
    "achadosdotb/13323",
    "achadosdotb/13324",
@@ -4916,7 +4947,8 @@
    "achadosdotb/13619",
    "achadosdotb/13620",
    "achadosdotb/13621",
-   "achadosdotb/13622"
+   "achadosdotb/13622",
+   "achadosdotb/13623"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5004,11 +5036,12 @@
    "cupons_desconto/85045",
    "cupons_desconto/85046",
    "cupons_desconto/85047",
-   "cupons_desconto/85048"
+   "cupons_desconto/85048",
+   "cupons_desconto/85049",
+   "cupons_desconto/85050",
+   "cupons_desconto/85051"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53234",
-   "gurudaspromos/53235",
    "gurudaspromos/53236",
    "gurudaspromos/53237",
    "gurudaspromos/53238",
@@ -5306,7 +5339,9 @@
    "gurudaspromos/53530",
    "gurudaspromos/53531",
    "gurudaspromos/53532",
-   "gurudaspromos/53533"
+   "gurudaspromos/53533",
+   "gurudaspromos/53534",
+   "gurudaspromos/53535"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5403,7 +5438,6 @@
    "passageirodeprimeira/29973"
   ],
   "pechinchou": [
-   "pechinchou/243758",
    "pechinchou/243759",
    "pechinchou/243760",
    "pechinchou/243761",
@@ -5702,11 +5736,10 @@
    "pechinchou/244054",
    "pechinchou/244055",
    "pechinchou/244056",
-   "pechinchou/244057"
+   "pechinchou/244057",
+   "pechinchou/244058"
   ],
   "pelandobr": [
-   "pelandobr/104012",
-   "pelandobr/104013",
    "pelandobr/104014",
    "pelandobr/104015",
    "pelandobr/104022",
@@ -6004,7 +6037,9 @@
    "pelandobr/104314",
    "pelandobr/104315",
    "pelandobr/104316",
-   "pelandobr/104317"
+   "pelandobr/104317",
+   "pelandobr/104318",
+   "pelandobr/104319"
   ]
  }
 }
