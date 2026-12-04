@@ -240,7 +240,7 @@
    "U4GUST": "2026-12-02T18:20:20.527003+00:00"
   },
   "amazon": {
-   "15IMPERDIVEL": "2026-12-04T17:30:25.794993+00:00",
+   "15IMPERDIVEL": "2026-12-04T20:50:20.738240+00:00",
    "15OFF": "2026-12-04T11:30:29.468004+00:00",
    "25IMPERDIVEL": "2026-12-04T19:20:22.403583+00:00",
    "IMPERDIVEL30": "2026-12-04T19:50:25.220358+00:00",
@@ -2352,6 +2352,12 @@
     2649.0
    ]
   ],
+  "eletrodomesticos|4k 65 qled smart tcl tv uhd": [
+   [
+    "2026-12-04T20:50+00:00",
+    3444.05
+   ]
+  ],
   "eletrodomesticos|4k 75 75qned70bsa led lg mini qned qned70 smart tv": [
    [
     "2026-12-04T16:40+00:00",
@@ -3520,6 +3526,10 @@
    "dado": null,
    "quando": "2026-12-03T20:11:07.416249+00:00"
   },
+  "4k 65 qled smart tcl tv uhd": {
+   "dado": null,
+   "quando": "2026-12-04T20:50:25.641748+00:00"
+  },
   "4k 75 75qned70bsa led lg mini qned qned70 smart tv": {
    "dado": null,
    "quando": "2026-12-04T16:40:42.699631+00:00"
@@ -3919,6 +3929,9 @@
   "1 110v 15 2l arno bar bico cafeteira|600": {
    "cupons_desconto": "2026-12-04T16:50:24.067242+00:00"
   },
+  "1 128gb 259 5g a37 amazon galaxy|1260": {
+   "achadosdotb": "2026-12-04T20:50:22.792173+00:00"
+  },
   "1 1500w 2 40 ap aspirador cycle mondial|160": {
    "gurudaspromos": "2026-12-03T22:50:25.333843+00:00"
   },
@@ -4023,9 +4036,6 @@
   },
   "12gb 256gb 5g edge fusion motorola ram smartphone|1700": {
    "pelandobr": "2026-12-04T12:20:29.462676+00:00"
-  },
-  "12gb 256gb 5g galaxy prata ram s25|3200": {
-   "achadosdotb": "2026-12-03T20:41:09.168652+00:00"
   },
   "12v bosch furadeira leve parafusadeira rapida|200": {
    "achadosdotb": "2026-12-04T17:54:28.869802+00:00"
@@ -4145,6 +4155,9 @@
   "20591 4 5l 720 effect panela pressao tramontina|160": {
    "pechinchou": "2026-12-04T14:20:23.826606+00:00"
   },
+  "220 coifa depurador glass pco60g philco volts|540": {
+   "cupons_desconto": "2026-12-04T20:50:22.789359+00:00"
+  },
   "23 360 amazon cooler core desconto kraken nzxt|500": {
    "achadosdotb": "2026-12-04T14:10:42.389611+00:00"
   },
@@ -4189,9 +4202,6 @@
   },
   "25l agua gamer gb500 legion mochila resistente|200": {
    "achadosdotb": "2026-12-03T21:30:27.836438+00:00"
-  },
-  "26 27 camisa ii masculina palmeiras puma torcedor|380": {
-   "pechinchou": "2026-12-03T20:41:10.093460+00:00"
   },
   "29 32 despenca hd livre mercado off preco|960": {
    "achadosdotb": "2026-12-04T12:50:29.140006+00:00"
@@ -4302,6 +4312,9 @@
   "4k 58 audio dolby fi hdr10 led p58vik|2320": {
    "pechinchou": "2026-12-04T14:10:42.390370+00:00"
   },
+  "4k 65 qled smart tcl tv uhd|3440": {
+   "gurudaspromos": "2026-12-04T20:50:22.792772+00:00"
+  },
   "4k 65 samsung smart super tv|3580": {
    "achadosdotb": "2026-12-03T20:50:26.406947+00:00"
   },
@@ -4334,9 +4347,6 @@
   },
   "500g creatina growth monohidratada po sabor sem supplements|60": {
    "pechinchou": "2026-12-04T13:20:29.312958+00:00"
-  },
-  "5030 balance new tenis|380": {
-   "cupons_desconto": "2026-12-03T20:41:08.207906+00:00"
   },
   "5060 512gb 8gb acer nitro ram rtx ssd|7020": {
    "achadosdotb": "2026-12-03T22:41:00.163560+00:00"
@@ -4561,31 +4571,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:40:27.690237+00:00"
+   "ultimo_ok": "2026-12-04T20:50:21.832336+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:40:27.136116+00:00"
+   "ultimo_ok": "2026-12-04T20:50:21.359502+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:40:28.266895+00:00"
+   "ultimo_ok": "2026-12-04T20:50:22.329832+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:40:28.533401+00:00"
+   "ultimo_ok": "2026-12-04T20:50:22.545144+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:40:28.797578+00:00"
+   "ultimo_ok": "2026-12-04T20:50:22.771666+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:40:27.975098+00:00"
+   "ultimo_ok": "2026-12-04T20:50:22.072634+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T20:40:27.402559+00:00"
+   "ultimo_ok": "2026-12-04T20:50:21.590639+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4596,7 +4606,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-04T17:40:49-03:00",
+ "ultima_execucao": "2026-12-04T17:50:25-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "america-sul-campanha": {
@@ -4731,7 +4741,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13352",
    "achadosdotb/13353",
    "achadosdotb/13354",
    "achadosdotb/13355",
@@ -5030,7 +5039,8 @@
    "achadosdotb/13651",
    "achadosdotb/13652",
    "achadosdotb/13653",
-   "achadosdotb/13654"
+   "achadosdotb/13654",
+   "achadosdotb/13655"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5125,10 +5135,11 @@
    "cupons_desconto/85052",
    "cupons_desconto/85053",
    "cupons_desconto/85054",
-   "cupons_desconto/85055"
+   "cupons_desconto/85055",
+   "cupons_desconto/85056",
+   "cupons_desconto/85057"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53270",
    "gurudaspromos/53271",
    "gurudaspromos/53272",
    "gurudaspromos/53273",
@@ -5427,7 +5438,8 @@
    "gurudaspromos/53566",
    "gurudaspromos/53567",
    "gurudaspromos/53568",
-   "gurudaspromos/53569"
+   "gurudaspromos/53569",
+   "gurudaspromos/53570"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5531,7 +5543,8 @@
    "passageirodeprimeira/29974",
    "passageirodeprimeira/29975",
    "passageirodeprimeira/29976",
-   "passageirodeprimeira/29977"
+   "passageirodeprimeira/29977",
+   "passageirodeprimeira/29978"
   ],
   "pechinchou": [
    "pechinchou/243806",
@@ -5836,8 +5849,6 @@
    "pechinchou/244105"
   ],
   "pelandobr": [
-   "pelandobr/104051",
-   "pelandobr/104052",
    "pelandobr/104053",
    "pelandobr/104054",
    "pelandobr/104055",
@@ -6135,7 +6146,9 @@
    "pelandobr/104347",
    "pelandobr/104348",
    "pelandobr/104349",
-   "pelandobr/104350"
+   "pelandobr/104350",
+   "pelandobr/104351",
+   "pelandobr/104352"
   ]
  }
 }
