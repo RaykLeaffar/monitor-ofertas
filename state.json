@@ -93,6 +93,7 @@
    "BLACKAE10": "2026-12-02T19:10:24.353057+00:00",
    "BLACKAE12": "2026-12-03T21:50:25.644591+00:00",
    "BLACKAE3": "2026-12-02T22:50:23.669842+00:00",
+   "BLACKAE4": "2026-12-04T00:30:36.399926+00:00",
    "BLACKAE7": "2026-12-01T16:50:40.812423+00:00",
    "BLACKAE8": "2026-12-01T17:12:26.247432+00:00",
    "CYBERAE3": "2026-12-03T14:00:37.049926+00:00",
@@ -2151,6 +2152,12 @@
     4427.3
    ]
   ],
+  "eletronicos|128gb 4g 50mp 5200mah 759 g17 moto": [
+   [
+    "2026-12-04T00:30+00:00",
+    759.0
+   ]
+  ],
   "eletronicos|128gb 4gb 6000mah a08 galaxy ram samsung verde": [
    [
     "2026-12-03T13:40+00:00",
@@ -2562,6 +2569,10 @@
   "120 4k 50 50pqg7811 atmos bluetooth comando dolby dts hdr10 hz philips qled smart titan tv uhd voz vrr": {
    "dado": null,
    "quando": "2026-12-03T18:00:40.924253+00:00"
+  },
+  "128gb 4g 50mp 5200mah 759 g17 moto": {
+   "dado": null,
+   "quando": "2026-12-04T00:30:39.450981+00:00"
   },
   "128gb 4gb 6000mah a08 galaxy ram samsung verde": {
    "dado": null,
@@ -3071,6 +3082,9 @@
   "128gb 40mm 5g a57 bt galaxy grafite watch8|2220": {
    "pechinchou": "2026-12-03T16:40:30.512473+00:00"
   },
+  "128gb 4g 50mp 5200mah 759 g17 moto|760": {
+   "achadosdotb": "2026-12-04T00:30:38.608797+00:00"
+  },
   "128gb 4gb 6000mah a08 galaxy ram samsung verde|720": {
    "achadosdotb": "2026-12-03T13:40:30.855936+00:00"
   },
@@ -3106,6 +3120,9 @@
   },
   "144 4k 85 85p8l bluetooth google hdr10 hz|6200": {
    "pechinchou": "2026-12-03T23:30:31.924106+00:00"
+  },
+  "144hz 27 699 ips lg monitor ultragear|700": {
+   "achadosdotb": "2026-12-04T00:30:38.607890+00:00"
   },
   "144hz 4k 85 google qled smart tcl tv|6200": {
    "achadosdotb": "2026-12-04T00:00:35.210518+00:00"
@@ -3624,31 +3641,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:20:22.365416+00:00"
+   "ultimo_ok": "2026-12-04T00:30:37.549780+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:20:21.880729+00:00"
+   "ultimo_ok": "2026-12-04T00:30:37.031686+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:20:22.846587+00:00"
+   "ultimo_ok": "2026-12-04T00:30:38.092379+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:20:23.058385+00:00"
+   "ultimo_ok": "2026-12-04T00:30:38.333856+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:20:23.293646+00:00"
+   "ultimo_ok": "2026-12-04T00:30:38.588465+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:20:22.602218+00:00"
+   "ultimo_ok": "2026-12-04T00:30:37.825279+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T00:20:22.099080+00:00"
+   "ultimo_ok": "2026-12-04T00:30:37.271701+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3659,7 +3676,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-03T21:20:24-03:00",
+ "ultima_execucao": "2026-12-03T21:30:39-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -4004,7 +4021,9 @@
    "achadosdotb/13514",
    "achadosdotb/13515",
    "achadosdotb/13516",
-   "achadosdotb/13517"
+   "achadosdotb/13517",
+   "achadosdotb/13518",
+   "achadosdotb/13519"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -4359,7 +4378,10 @@
    "gurudaspromos/53450",
    "gurudaspromos/53451",
    "gurudaspromos/53452",
-   "gurudaspromos/53453"
+   "gurudaspromos/53453",
+   "gurudaspromos/53454",
+   "gurudaspromos/53455",
+   "gurudaspromos/53456"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -4433,7 +4455,6 @@
    "passageirodeprimeira/29960"
   ],
   "pechinchou": [
-   "pechinchou/243657",
    "pechinchou/243658",
    "pechinchou/243659",
    "pechinchou/243660",
@@ -4732,7 +4753,8 @@
    "pechinchou/243953",
    "pechinchou/243954",
    "pechinchou/243955",
-   "pechinchou/243956"
+   "pechinchou/243956",
+   "pechinchou/243957"
   ],
   "pelandobr": [
    "pelandobr/103876",
