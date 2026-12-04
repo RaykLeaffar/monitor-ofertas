@@ -2401,6 +2401,12 @@
     189.0
    ]
   ],
+  "informatica|2 acao classica espacial fox nintendo star switch": [
+   [
+    "2026-12-04T02:50+00:00",
+    265.05
+   ]
+  ],
   "informatica|20 75hz alto falantes gamer monitor novantes": [
    [
     "2026-12-03T16:00+00:00",
@@ -2713,6 +2719,10 @@
   "2 8 astra elite gamer mini redmagic tablet": {
    "dado": null,
    "quando": "2026-12-03T21:50:29.671726+00:00"
+  },
+  "2 acao classica espacial fox nintendo star switch": {
+   "dado": null,
+   "quando": "2026-12-04T02:50:31.553478+00:00"
   },
   "2 basica camisetas reserva": {
    "dado": null,
@@ -3347,6 +3357,9 @@
   "2 8 astra elite gamer mini redmagic tablet|5120": {
    "achadosdotb": "2026-12-03T21:50:29.036937+00:00"
   },
+  "2 acao classica espacial fox nintendo star switch|260": {
+   "achadosdotb": "2026-12-04T02:50:30.977998+00:00"
+  },
   "2 ark future gabinete geometric mesh model the|480": {
    "cupons_desconto": "2026-12-03T22:41:00.160875+00:00"
   },
@@ -3843,31 +3856,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:40:27.968313+00:00"
+   "ultimo_ok": "2026-12-04T02:50:30.193203+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:40:27.512391+00:00"
+   "ultimo_ok": "2026-12-04T02:50:29.781235+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:40:28.428245+00:00"
+   "ultimo_ok": "2026-12-04T02:50:30.595476+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:40:28.634452+00:00"
+   "ultimo_ok": "2026-12-04T02:50:30.771428+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:40:28.853770+00:00"
+   "ultimo_ok": "2026-12-04T02:50:30.958442+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:40:28.208360+00:00"
+   "ultimo_ok": "2026-12-04T02:50:30.399448+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:40:27.726249+00:00"
+   "ultimo_ok": "2026-12-04T02:50:29.968199+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3878,7 +3891,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-03T23:40:44-03:00",
+ "ultima_execucao": "2026-12-03T23:50:31-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3950,9 +3963,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13132",
-   "achadosdotb/13133",
-   "achadosdotb/13134",
    "achadosdotb/13135",
    "achadosdotb/13136",
    "achadosdotb/13137",
@@ -4249,7 +4259,10 @@
    "achadosdotb/13543",
    "achadosdotb/13544",
    "achadosdotb/13545",
-   "achadosdotb/13546"
+   "achadosdotb/13546",
+   "achadosdotb/13547",
+   "achadosdotb/13548",
+   "achadosdotb/13549"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
