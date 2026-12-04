@@ -126,7 +126,7 @@
    "CUPOMMANTA": "2026-12-03T20:20:21.150028+00:00",
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
    "LU50": "2026-12-03T21:40:20.201650+00:00",
-   "MAGALU200": "2026-12-04T00:00:33.075129+00:00",
+   "MAGALU200": "2026-12-04T03:00:35.166858+00:00",
    "MERCADO10": "2026-12-03T16:30:31.205693+00:00",
    "MOTOROLA200": "2026-12-03T17:30:31.146073+00:00",
    "NOT300": "2026-12-03T15:50:23.131221+00:00",
@@ -2215,6 +2215,12 @@
     1747.0
    ]
   ],
+  "eletronicos|128gb a57 galaxy samsung": [
+   [
+    "2026-12-04T03:00+00:00",
+    1642.3
+   ]
+  ],
   "eletronicos|12gb 256gb 5g galaxy prata ram s25": [
    [
     "2026-12-03T20:41+00:00",
@@ -2683,6 +2689,17 @@
   "128gb 8gb bar c14 celeron lumina notebook positivo ram vision": {
    "dado": null,
    "quando": "2026-12-03T19:00:42.127274+00:00"
+  },
+  "128gb a57 galaxy samsung": {
+   "dado": {
+    "atual": 1799.0,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/celular/celular-samsung-a57-128gb-8-gb",
+    "min40": 1759.02,
+    "nome": "Celular Samsung A57 128GB 8 GB",
+    "normal": 1843.65
+   },
+   "quando": "2026-12-04T03:00:39.249983+00:00"
   },
   "12gb 256gb 5g galaxy prata ram s25": {
    "dado": null,
@@ -3249,6 +3266,9 @@
   "128gb 8gb bar c14 celeron lumina notebook positivo|1740": {
    "gurudaspromos": "2026-12-03T19:00:41.609710+00:00"
   },
+  "128gb a57 galaxy samsung|1640": {
+   "achadosdotb": "2026-12-04T03:00:37.915172+00:00"
+  },
   "12gb 256gb 5g galaxy prata ram s25|3200": {
    "achadosdotb": "2026-12-03T20:41:09.168652+00:00"
   },
@@ -3485,6 +3505,9 @@
   },
   "4 bocas cooktop even inducao midea pro|880": {
    "pechinchou": "2026-12-03T13:40:31.434490+00:00"
+  },
+  "4 fit huawei leveza pro resistencia smartwatch watch|1140": {
+   "achadosdotb": "2026-12-04T03:00:39.251388+00:00"
   },
   "40 black friday full hd hisense smart tv|1320": {
    "achadosdotb": "2026-12-03T18:10:39.043332+00:00"
@@ -3856,31 +3879,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:50:30.193203+00:00"
+   "ultimo_ok": "2026-12-04T03:00:36.675664+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:50:29.781235+00:00"
+   "ultimo_ok": "2026-12-04T03:00:36.037640+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:50:30.595476+00:00"
+   "ultimo_ok": "2026-12-04T03:00:37.308678+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:50:30.771428+00:00"
+   "ultimo_ok": "2026-12-04T03:00:37.596710+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:50:30.958442+00:00"
+   "ultimo_ok": "2026-12-04T03:00:37.888414+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:50:30.399448+00:00"
+   "ultimo_ok": "2026-12-04T03:00:36.997983+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T02:50:29.968199+00:00"
+   "ultimo_ok": "2026-12-04T03:00:36.333182+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -3891,7 +3914,7 @@
  "telegram": {
   "offset": 617969506
  },
- "ultima_execucao": "2026-12-03T23:50:31-03:00",
+ "ultima_execucao": "2026-12-04T00:00:39-03:00",
  "ultimo_resumo": "2026-12-03",
  "viagens": {
   "buenos-aires": {
@@ -3963,8 +3986,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13135",
-   "achadosdotb/13136",
    "achadosdotb/13137",
    "achadosdotb/13138",
    "achadosdotb/13139",
@@ -4262,7 +4283,9 @@
    "achadosdotb/13546",
    "achadosdotb/13547",
    "achadosdotb/13548",
-   "achadosdotb/13549"
+   "achadosdotb/13549",
+   "achadosdotb/13550",
+   "achadosdotb/13551"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
