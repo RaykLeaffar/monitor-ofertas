@@ -346,7 +346,7 @@
    "HOMETECH": "2026-12-01T17:21:44.459110+00:00",
    "IKMELI": "2026-12-03T14:00:37.049926+00:00",
    "LARCOMESTILO": "2026-12-02T17:05:10.923266+00:00",
-   "LARCONECTADO": "2026-12-05T16:40:24.578924+00:00",
+   "LARCONECTADO": "2026-12-05T17:00:30.570335+00:00",
    "LEVEAGORA35": "2026-12-04T18:00:33.291294+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
    "M4MELI": "2026-12-04T19:30:29.253282+00:00",
@@ -4644,6 +4644,20 @@
      "url": "https://t.me/gurudaspromos/50492"
     }
    ]
+  },
+  "espaco grande pequeno praticidade": {
+   "quando": "2026-12-05T17:00:33.321970+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-05",
+     "id": "gurudaspromos/53669",
+     "nome": "PEQUENO NO ESPAÇO, GRANDE NA PRATICIDADE",
+     "preco": 373.92,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/53669"
+    }
+   ]
   }
  },
  "radar_normal": {
@@ -5709,6 +5723,18 @@
    "normal": 8099.1,
    "nota": 60,
    "post": "https://t.me/achadosdotb/13423"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-05T17:00:33.321994+00:00",
+   "final": 373.92,
+   "link": "https://meli.la/2h6BLDa",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "PEQUENO NO ESPAÇO, GRANDE NA PRATICIDADE",
+   "normal": 373.92,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/53669"
   }
  ],
  "radar_vistos": {
@@ -5972,6 +5998,9 @@
   "256gb buds galaxy s25|3640": {
    "achadosdotb": "2026-12-05T16:12:26.787110+00:00"
   },
+  "256gb galaxy prata s25 samsung smartphone|3920": {
+   "pelandobr": "2026-12-05T17:00:32.690570+00:00"
+  },
   "267 90 amazon marvels ps5 wolverine|260": {
    "achadosdotb": "2026-12-05T15:30:34.122125+00:00"
   },
@@ -6013,9 +6042,6 @@
   },
   "4 5 af01 airfryer interna litros luz prosdocimo|240": {
    "gurudaspromos": "2026-12-05T13:20:24.379141+00:00"
-  },
-  "4 5l air fryer visor wap|240": {
-   "gurudaspromos": "2026-12-04T16:50:25.025559+00:00"
   },
   "4 6 anker bluetooth caixa cores go ip67|160": {
    "gurudaspromos": "2026-12-04T23:00:40.551216+00:00"
@@ -6230,6 +6256,9 @@
   "diversao dupla jogatina qualquer que transforma|4100": {
    "gurudaspromos": "2026-12-04T22:10:45.207366+00:00"
   },
+  "espaco grande pequeno praticidade|380": {
+   "gurudaspromos": "2026-12-05T17:00:32.696716+00:00"
+  },
   "favoritos filmes maratonar pra series suas tv|800": {
    "gurudaspromos": "2026-12-05T15:40:40.652058+00:00"
   },
@@ -6264,31 +6293,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T16:50:23.202989+00:00"
+   "ultimo_ok": "2026-12-05T17:00:31.694298+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T16:50:22.635191+00:00"
+   "ultimo_ok": "2026-12-05T17:00:31.197606+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T16:50:23.758259+00:00"
+   "ultimo_ok": "2026-12-05T17:00:32.196752+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T16:50:24.012535+00:00"
+   "ultimo_ok": "2026-12-05T17:00:32.441122+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T16:50:24.282114+00:00"
+   "ultimo_ok": "2026-12-05T17:00:32.672904+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T16:50:23.485105+00:00"
+   "ultimo_ok": "2026-12-05T17:00:31.945774+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T16:50:22.902675+00:00"
+   "ultimo_ok": "2026-12-05T17:00:31.424823+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -6299,7 +6328,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-05T13:50:24-03:00",
+ "ultima_execucao": "2026-12-05T14:00:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -6851,10 +6880,6 @@
    "cupons_desconto/85075"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53367",
-   "gurudaspromos/53368",
-   "gurudaspromos/53369",
-   "gurudaspromos/53370",
    "gurudaspromos/53371",
    "gurudaspromos/53372",
    "gurudaspromos/53373",
@@ -7150,7 +7175,11 @@
    "gurudaspromos/53663",
    "gurudaspromos/53664",
    "gurudaspromos/53665",
-   "gurudaspromos/53666"
+   "gurudaspromos/53666",
+   "gurudaspromos/53667",
+   "gurudaspromos/53668",
+   "gurudaspromos/53669",
+   "gurudaspromos/53670"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -7572,7 +7601,6 @@
    "pechinchou/244208"
   ],
   "pelandobr": [
-   "pelandobr/104134",
    "pelandobr/104135",
    "pelandobr/104136",
    "pelandobr/104137",
@@ -7871,7 +7899,8 @@
    "pelandobr/104430",
    "pelandobr/104431",
    "pelandobr/104432",
-   "pelandobr/104433"
+   "pelandobr/104433",
+   "pelandobr/104434"
   ]
  }
 }
