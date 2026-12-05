@@ -2344,6 +2344,12 @@
     1999.0
    ]
   ],
+  "eletrodomesticos|23l assistido descongelamento efficient electrolux me23b micro ondas": [
+   [
+    "2026-12-05T13:00+00:00",
+    366.0
+   ]
+  ],
   "eletrodomesticos|24 despenca hd livre mercado philco preco roku smart tv": [
    [
     "2026-12-03T21:40+00:00",
@@ -3648,6 +3654,10 @@
    "dado": null,
    "quando": "2026-12-04T17:40:40.053226+00:00"
   },
+  "23l assistido descongelamento efficient electrolux me23b micro ondas": {
+   "dado": null,
+   "quando": "2026-12-05T13:00:30.509235+00:00"
+  },
   "24 despenca hd livre mercado philco preco roku smart tv": {
    "dado": null,
    "quando": "2026-12-03T21:40:40.957360+00:00"
@@ -4606,7 +4616,8 @@
    "achadosdotb": "2026-12-04T14:10:42.389611+00:00"
   },
   "23l assistido descongelamento efficient electrolux me23b micro ondas|360": {
-   "pechinchou": "2026-12-05T12:40:40.049692+00:00"
+   "pechinchou": "2026-12-05T12:40:40.049692+00:00",
+   "pelandobr": "2026-12-05T13:00:29.248703+00:00"
   },
   "240w 301 amazon caixa lg som stage xboom|840": {
    "achadosdotb": "2026-12-04T13:30:45.544438+00:00"
@@ -4996,31 +5007,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T12:50:29.363773+00:00"
+   "ultimo_ok": "2026-12-05T13:00:28.251847+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T12:50:28.715012+00:00"
+   "ultimo_ok": "2026-12-05T13:00:27.736414+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T12:50:29.987374+00:00"
+   "ultimo_ok": "2026-12-05T13:00:28.766351+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T12:50:30.267632+00:00"
+   "ultimo_ok": "2026-12-05T13:00:28.998267+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T12:50:30.568269+00:00"
+   "ultimo_ok": "2026-12-05T13:00:29.232550+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T12:50:29.687756+00:00"
+   "ultimo_ok": "2026-12-05T13:00:28.526836+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T12:50:28.999959+00:00"
+   "ultimo_ok": "2026-12-05T13:00:27.974511+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -5031,7 +5042,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-05T09:50:30-03:00",
+ "ultima_execucao": "2026-12-05T10:00:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -5577,7 +5588,6 @@
    "cupons_desconto/85069"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53324",
    "gurudaspromos/53325",
    "gurudaspromos/53326",
    "gurudaspromos/53327",
@@ -5876,7 +5886,8 @@
    "gurudaspromos/53620",
    "gurudaspromos/53621",
    "gurudaspromos/53622",
-   "gurudaspromos/53623"
+   "gurudaspromos/53623",
+   "gurudaspromos/53624"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -6292,7 +6303,6 @@
    "pechinchou/244183"
   ],
   "pelandobr": [
-   "pelandobr/104107",
    "pelandobr/104108",
    "pelandobr/104109",
    "pelandobr/104110",
@@ -6591,7 +6601,8 @@
    "pelandobr/104403",
    "pelandobr/104404",
    "pelandobr/104405",
-   "pelandobr/104406"
+   "pelandobr/104406",
+   "pelandobr/104407"
   ]
  }
 }
