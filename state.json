@@ -4511,6 +4511,9 @@
   "220v 34000 500 aircore ar btus condicionado convencional|5540": {
    "pechinchou": "2026-12-04T22:00:37.998591+00:00"
   },
+  "220v 4 7200w bocas cooktop inducao mueller painel|700": {
+   "pelandobr": "2026-12-05T10:20:30.184004+00:00"
+  },
   "23 360 amazon cooler core desconto kraken nzxt|500": {
    "achadosdotb": "2026-12-04T14:10:42.389611+00:00"
   },
@@ -4604,6 +4607,9 @@
   },
   "347bmfffs 347l free frost geladeira hq inverse inverter|2440": {
    "pechinchou": "2026-12-04T14:30:26.544500+00:00"
+  },
+  "394l free frost geladeira inox inverter midea|2240": {
+   "pelandobr": "2026-12-05T10:20:30.183265+00:00"
   },
   "4 4k 50 fi haier hdmi smart tv|1660": {
    "achadosdotb": "2026-12-05T01:30:31.192084+00:00"
@@ -4927,31 +4933,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T10:10:21.524757+00:00"
+   "ultimo_ok": "2026-12-05T10:20:28.964131+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T10:10:20.988674+00:00"
+   "ultimo_ok": "2026-12-05T10:20:28.324068+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T10:10:22.046206+00:00"
+   "ultimo_ok": "2026-12-05T10:20:29.573103+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T10:10:22.309941+00:00"
+   "ultimo_ok": "2026-12-05T10:20:29.862812+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T10:10:22.555652+00:00"
+   "ultimo_ok": "2026-12-05T10:20:30.159488+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T10:10:21.804798+00:00"
+   "ultimo_ok": "2026-12-05T10:20:29.280281+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T10:10:21.223353+00:00"
+   "ultimo_ok": "2026-12-05T10:20:28.626396+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4962,7 +4968,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-05T07:10:39-03:00",
+ "ultima_execucao": "2026-12-05T07:20:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -6217,8 +6223,6 @@
    "pechinchou/244166"
   ],
   "pelandobr": [
-   "pelandobr/104082",
-   "pelandobr/104083",
    "pelandobr/104084",
    "pelandobr/104085",
    "pelandobr/104086",
@@ -6516,7 +6520,9 @@
    "pelandobr/104378",
    "pelandobr/104379",
    "pelandobr/104380",
-   "pelandobr/104381"
+   "pelandobr/104381",
+   "pelandobr/104382",
+   "pelandobr/104383"
   ]
  }
 }
