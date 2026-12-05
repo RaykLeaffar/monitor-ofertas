@@ -242,7 +242,7 @@
   "amazon": {
    "15IMPERDIVEL": "2026-12-05T00:50:21.481971+00:00",
    "15OFF": "2026-12-04T11:30:29.468004+00:00",
-   "25IMPERDIVEL": "2026-12-04T23:50:22.514662+00:00",
+   "25IMPERDIVEL": "2026-12-05T02:00:30.157581+00:00",
    "IMPERDIVEL30": "2026-12-04T19:50:25.220358+00:00",
    "PORTO15OFF": "2026-12-05T00:10:20.796387+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
@@ -2595,6 +2595,12 @@
     206.08
    ]
   ],
+  "eletronicos|14000lm full hd mini portatil projetor": [
+   [
+    "2026-12-05T02:00+00:00",
+    346.99
+   ]
+  ],
   "eletronicos|15 5 agil asus go leve notebook ryzen vivobook": [
    [
     "2026-12-05T00:00+00:00",
@@ -3412,6 +3418,10 @@
   "13000 4k 6 fi full hd hy320 lumens projetor wi": {
    "dado": null,
    "quando": "2026-12-05T00:40:52.135603+00:00"
+  },
+  "14000lm full hd mini portatil projetor": {
+   "dado": null,
+   "quando": "2026-12-05T02:00:33.693997+00:00"
   },
   "15 16gb 5 512gb asus core ram ssd vivobook": {
    "dado": {
@@ -4294,6 +4304,9 @@
   "1400 glass liquidificador mondial turbo|240": {
    "gurudaspromos": "2026-12-04T17:00:35.965344+00:00"
   },
+  "14000lm full hd mini portatil projetor|340": {
+   "achadosdotb": "2026-12-05T02:00:32.476473+00:00"
+  },
   "1400w 1500psi alta atacama black lavadora motor potencia|280": {
    "pechinchou": "2026-12-04T23:40:39.690605+00:00"
   },
@@ -4333,9 +4346,6 @@
   "165hz 32 curvo g5 gamer monitor odyssey qhd|1060": {
    "achadosdotb": "2026-12-04T21:20:26.561692+00:00"
   },
-  "165hz 34 curvo gamer monitor qhd ultrawide|1140": {
-   "achadosdotb": "2026-12-04T02:00:31.708798+00:00"
-  },
   "17 1tb amazon cosmico iphone laranja pro|10300": {
    "achadosdotb": "2026-12-04T17:30:27.932099+00:00"
   },
@@ -4350,9 +4360,6 @@
   },
   "180hz 1ms 27 400 asus fast gamer hdr|1160": {
    "pelandobr": "2026-12-04T14:20:23.819504+00:00"
-  },
-  "19 fmaxx hdmi led monitor mq19v vesa vga|180": {
-   "pechinchou": "2026-12-04T02:00:31.709636+00:00"
   },
   "1tb 2 2280 nvme plus sandisk ssd|860": {
    "achadosdotb": "2026-12-03T12:50:24.532759+00:00",
@@ -4411,6 +4418,9 @@
   },
   "256 apple duo estelar gb iphone|18700": {
    "pechinchou": "2026-12-04T17:50:27.419596+00:00"
+  },
+  "256gb 4g 4gb 50mp 5200 600 60hz 8gb|780": {
+   "pechinchou": "2026-12-05T02:00:33.695650+00:00"
   },
   "256gb 5g a27 desempenho estilo galaxy samsung|1700": {
    "achadosdotb": "2026-12-04T18:20:25.969780+00:00"
@@ -4647,9 +4657,6 @@
   "6 amendoa casal easy espelho guarda off pes|600": {
    "pechinchou": "2026-12-04T15:50:24.760922+00:00"
   },
-  "6 asics dynablast laranja masculino tenis|420": {
-   "pechinchou": "2026-12-04T01:50:20.222574+00:00"
-  },
   "60h anc anker bluetooth fone ipx5 ouvido p40i|280": {
    "pelandobr": "2026-12-04T11:50:24.927716+00:00"
   },
@@ -4773,6 +4780,9 @@
   "colocar espaco guarda leve ordem pra quarto roupa|620": {
    "gurudaspromos": "2026-12-04T16:50:24.080314+00:00"
   },
+  "confortavel g335 gamer headset leve logitech|320": {
+   "achadosdotb": "2026-12-05T02:00:33.694914+00:00"
+  },
   "cores eletrico forno pfe52p philco todas|380": {
    "pelandobr": "2026-12-04T13:40:48.819527+00:00"
   },
@@ -4822,31 +4832,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T01:50:19.392323+00:00"
+   "ultimo_ok": "2026-12-05T02:00:31.350416+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T01:50:18.964925+00:00"
+   "ultimo_ok": "2026-12-05T02:00:30.809429+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T01:50:19.819862+00:00"
+   "ultimo_ok": "2026-12-05T02:00:31.898685+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T01:50:20.005729+00:00"
+   "ultimo_ok": "2026-12-05T02:00:32.150706+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T01:50:20.204650+00:00"
+   "ultimo_ok": "2026-12-05T02:00:32.457966+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T01:50:19.610437+00:00"
+   "ultimo_ok": "2026-12-05T02:00:31.642766+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T01:50:19.174471+00:00"
+   "ultimo_ok": "2026-12-05T02:00:31.062998+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4857,7 +4867,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-04T22:50:20-03:00",
+ "ultima_execucao": "2026-12-04T23:00:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -4992,8 +5002,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13395",
-   "achadosdotb/13396",
    "achadosdotb/13397",
    "achadosdotb/13398",
    "achadosdotb/13399",
@@ -5291,7 +5299,9 @@
    "achadosdotb/13694",
    "achadosdotb/13695",
    "achadosdotb/13696",
-   "achadosdotb/13697"
+   "achadosdotb/13697",
+   "achadosdotb/13698",
+   "achadosdotb/13699"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5397,7 +5407,6 @@
    "cupons_desconto/85063"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53306",
    "gurudaspromos/53307",
    "gurudaspromos/53308",
    "gurudaspromos/53309",
@@ -5696,7 +5705,8 @@
    "gurudaspromos/53602",
    "gurudaspromos/53603",
    "gurudaspromos/53604",
-   "gurudaspromos/53605"
+   "gurudaspromos/53605",
+   "gurudaspromos/53606"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5806,7 +5816,6 @@
    "passageirodeprimeira/29979"
   ],
   "pechinchou": [
-   "pechinchou/243864",
    "pechinchou/243865",
    "pechinchou/243866",
    "pechinchou/243867",
@@ -6105,7 +6114,8 @@
    "pechinchou/244160",
    "pechinchou/244161",
    "pechinchou/244162",
-   "pechinchou/244163"
+   "pechinchou/244163",
+   "pechinchou/244164"
   ],
   "pelandobr": [
    "pelandobr/104080",
