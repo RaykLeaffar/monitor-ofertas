@@ -4636,9 +4636,6 @@
   "4 bocas cooktop essencial itatiaia|300": {
    "pechinchou": "2026-12-04T13:20:29.308725+00:00"
   },
-  "401 401bmfffs airflow black flex free frost geladeira|2620": {
-   "pechinchou": "2026-12-04T11:20:27.420397+00:00"
-  },
   "4050 acer atinge luiza magazine menor nitro preco|5500": {
    "achadosdotb": "2026-12-05T01:00:32.307456+00:00"
   },
@@ -4659,9 +4656,6 @@
   },
   "43 bivolt full hd led philips smart titan|1500": {
    "pechinchou": "2026-12-04T17:50:27.420825+00:00"
-  },
-  "43 full hd samsung smart tv|1560": {
-   "achadosdotb": "2026-12-04T11:20:26.288780+00:00"
   },
   "434l by free frost geladeira inverter philco prf43|3720": {
    "pechinchou": "2026-12-04T14:50:26.133796+00:00"
@@ -4837,6 +4831,9 @@
   "angel bau box cama casal colchao ensacadas molas|400": {
    "cupons_desconto": "2026-12-04T12:50:29.138962+00:00"
   },
+  "anker p30i soundcore|180": {
+   "achadosdotb": "2026-12-05T11:30:26.494925+00:00"
+  },
   "astra cadeira conforto ergonomica versatilidade|600": {
    "achadosdotb": "2026-12-04T16:20:24.597608+00:00"
   },
@@ -4940,31 +4937,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T11:20:21.192917+00:00"
+   "ultimo_ok": "2026-12-05T11:30:25.556304+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T11:20:20.602084+00:00"
+   "ultimo_ok": "2026-12-05T11:30:25.084902+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T11:20:21.785803+00:00"
+   "ultimo_ok": "2026-12-05T11:30:26.019180+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T11:20:22.061491+00:00"
+   "ultimo_ok": "2026-12-05T11:30:26.236604+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T11:20:22.340079+00:00"
+   "ultimo_ok": "2026-12-05T11:30:26.472525+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T11:20:21.511768+00:00"
+   "ultimo_ok": "2026-12-05T11:30:25.798080+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T11:20:20.885784+00:00"
+   "ultimo_ok": "2026-12-05T11:30:25.312603+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4975,7 +4972,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-05T08:20:22-03:00",
+ "ultima_execucao": "2026-12-05T08:30:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -5110,7 +5107,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13412",
    "achadosdotb/13413",
    "achadosdotb/13414",
    "achadosdotb/13415",
@@ -5409,7 +5405,8 @@
    "achadosdotb/13710",
    "achadosdotb/13711",
    "achadosdotb/13712",
-   "achadosdotb/13713"
+   "achadosdotb/13713",
+   "achadosdotb/13714"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5519,7 +5516,6 @@
    "cupons_desconto/85067"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53308",
    "gurudaspromos/53309",
    "gurudaspromos/53310",
    "gurudaspromos/53311",
@@ -5818,7 +5814,8 @@
    "gurudaspromos/53604",
    "gurudaspromos/53605",
    "gurudaspromos/53606",
-   "gurudaspromos/53607"
+   "gurudaspromos/53607",
+   "gurudaspromos/53608"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -6230,7 +6227,6 @@
    "pechinchou/244166"
   ],
   "pelandobr": [
-   "pelandobr/104094",
    "pelandobr/104095",
    "pelandobr/104096",
    "pelandobr/104097",
@@ -6529,7 +6525,8 @@
    "pelandobr/104390",
    "pelandobr/104391",
    "pelandobr/104392",
-   "pelandobr/104393"
+   "pelandobr/104393",
+   "pelandobr/104394"
   ]
  }
 }
