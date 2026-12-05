@@ -3871,6 +3871,29 @@
     }
    ]
   },
+  "127 220v baba camera eletronica fio noturna video visao voz": {
+   "quando": "2026-12-05T21:00:32.366211+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-07-03",
+     "id": "pechinchou/205274",
+     "nome": "Baba Eletronica Visão Noturna Vb603 Video Voz Camera S/ Fio Cor Branco 127/220v",
+     "preco": 169.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/205274"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-05",
+     "id": "gurudaspromos/53709",
+     "nome": "Baba Eletronica Visão Noturna Video Voz Camera S/ Fio Cor Branco 127/220V",
+     "preco": 167.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/53709"
+    }
+   ]
+  },
   "2 3 90g anti branqueador cada contra creme dental extra fluor fresh leve pague sensibilidade sensodyne tartaro": {
    "quando": "2026-12-05T20:30:26.481674+00:00",
    "regs": [
@@ -8567,6 +8590,18 @@
    "normal": 229.0,
    "nota": 55,
    "post": "https://t.me/pelandobr/104464"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-05T21:00:32.366243+00:00",
+   "final": 167.0,
+   "link": "https://meli.la/2sJDb4b",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Baba Eletronica Visão Noturna Video Voz Camera S/ Fio Cor Branco 127/220V",
+   "normal": 169.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/53709"
   }
  ],
  "radar_vistos": {
@@ -8645,6 +8680,9 @@
   },
   "120hz deixar fluidos jogos mais pra seus|360": {
    "gurudaspromos": "2026-12-05T19:10:52.307092+00:00"
+  },
+  "127 220v baba camera eletronica fio noturna video|160": {
+   "gurudaspromos": "2026-12-05T21:00:31.290923+00:00"
   },
   "127v 394l duplex free frost geladeira inverter midea|2160": {
    "gurudaspromos": "2026-12-05T13:10:43.264727+00:00"
@@ -9142,31 +9180,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T20:50:22.994557+00:00"
+   "ultimo_ok": "2026-12-05T21:00:30.067730+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T20:50:22.523745+00:00"
+   "ultimo_ok": "2026-12-05T21:00:29.489140+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T20:50:23.504600+00:00"
+   "ultimo_ok": "2026-12-05T21:00:30.674906+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T20:50:23.733361+00:00"
+   "ultimo_ok": "2026-12-05T21:00:30.978705+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T20:50:23.943653+00:00"
+   "ultimo_ok": "2026-12-05T21:00:31.268961+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T20:50:23.227141+00:00"
+   "ultimo_ok": "2026-12-05T21:00:30.353858+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T20:50:22.739799+00:00"
+   "ultimo_ok": "2026-12-05T21:00:29.766892+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -9177,7 +9215,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-05T17:50:24-03:00",
+ "ultima_execucao": "2026-12-05T18:00:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -9735,7 +9773,6 @@
    "cupons_desconto/85081"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53409",
    "gurudaspromos/53410",
    "gurudaspromos/53411",
    "gurudaspromos/53412",
@@ -10034,7 +10071,8 @@
    "gurudaspromos/53705",
    "gurudaspromos/53706",
    "gurudaspromos/53707",
-   "gurudaspromos/53708"
+   "gurudaspromos/53708",
+   "gurudaspromos/53709"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -10154,7 +10192,8 @@
    "passageirodeprimeira/29984",
    "passageirodeprimeira/29985",
    "passageirodeprimeira/29986",
-   "passageirodeprimeira/29987"
+   "passageirodeprimeira/29987",
+   "passageirodeprimeira/29988"
   ],
   "pechinchou": [
    "pechinchou/243959",
@@ -10459,8 +10498,6 @@
    "pechinchou/244258"
   ],
   "pelandobr": [
-   "pelandobr/104166",
-   "pelandobr/104167",
    "pelandobr/104168",
    "pelandobr/104169",
    "pelandobr/104170",
@@ -10758,7 +10795,9 @@
    "pelandobr/104462",
    "pelandobr/104463",
    "pelandobr/104464",
-   "pelandobr/104465"
+   "pelandobr/104465",
+   "pelandobr/104466",
+   "pelandobr/104467"
   ]
  }
 }
