@@ -264,7 +264,7 @@
    "15OFF": "2026-12-04T11:30:29.468004+00:00",
    "25IMPERDIVEL": "2026-12-05T02:00:30.157581+00:00",
    "BOOKS10OFF": "2026-12-05T08:50:22.525064+00:00",
-   "IMPERDIVEL30": "2026-12-05T13:50:23.113774+00:00",
+   "IMPERDIVEL30": "2026-12-05T15:00:33.122636+00:00",
    "PORTO15OFF": "2026-12-05T00:10:20.796387+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
    "SAMSUNG": "2026-12-05T13:50:23.113774+00:00",
@@ -346,7 +346,7 @@
    "HOMETECH": "2026-12-01T17:21:44.459110+00:00",
    "IKMELI": "2026-12-03T14:00:37.049926+00:00",
    "LARCOMESTILO": "2026-12-02T17:05:10.923266+00:00",
-   "LARCONECTADO": "2026-12-05T14:50:19.636418+00:00",
+   "LARCONECTADO": "2026-12-05T15:00:33.122636+00:00",
    "LEVEAGORA35": "2026-12-04T18:00:33.291294+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
    "M4MELI": "2026-12-04T19:30:29.253282+00:00",
@@ -359,10 +359,10 @@
    "MELIOFF18": "2026-12-03T23:50:23.263490+00:00",
    "MELIOFF35": "2026-12-04T01:50:18.481251+00:00",
    "MELIQJ": "2026-12-04T14:10:23.227168+00:00",
-   "MELISUPERCLUB": "2026-12-03T11:30:25.957011+00:00",
+   "MELISUPERCLUB": "2026-12-05T15:00:33.122636+00:00",
    "MELIVIP18": "2026-12-04T13:50:23.681361+00:00",
    "MELIVIP35": "2026-12-03T01:10:20.768021+00:00",
-   "MELIXV": "2026-12-05T14:10:19.233891+00:00",
+   "MELIXV": "2026-12-05T15:00:33.122636+00:00",
    "MERCADO": "2026-12-04T15:10:20.845781+00:00",
    "MEUDESCONTO": "2026-12-04T01:00:55.010219+00:00",
    "MODADIVA": "2026-12-02T17:40:20.732558+00:00",
@@ -2357,6 +2357,12 @@
     366.0
    ]
   ],
+  "eletrodomesticos|23l eficiente electrolux micro ondas": [
+   [
+    "2026-12-05T15:00+00:00",
+    366.43
+   ]
+  ],
   "eletrodomesticos|24 despenca hd livre mercado philco preco roku smart tv": [
    [
     "2026-12-03T21:40+00:00",
@@ -2877,6 +2883,12 @@
    [
     "2026-12-04T12:10+00:00",
     1709.1
+   ]
+  ],
+  "eletronicos|amoled atencao chama que tela": [
+   [
+    "2026-12-05T15:00+00:00",
+    275.08
    ]
   ],
   "eletronicos|android gamepad gamer iphone usb": [
@@ -3708,6 +3720,10 @@
    "dado": null,
    "quando": "2026-12-05T13:00:30.509235+00:00"
   },
+  "23l eficiente electrolux micro ondas": {
+   "dado": null,
+   "quando": "2026-12-05T15:00:36.632000+00:00"
+  },
   "24 despenca hd livre mercado philco preco roku smart tv": {
    "dado": null,
    "quando": "2026-12-03T21:40:40.957360+00:00"
@@ -4158,6 +4174,10 @@
    "dado": null,
    "quando": "2026-12-04T12:00:37.700083+00:00"
   },
+  "amoled atencao chama que tela": {
+   "dado": null,
+   "quando": "2026-12-05T15:00:37.680172+00:00"
+  },
   "android gamepad gamer iphone usb": {
    "dado": null,
    "quando": "2026-12-04T02:20:29.275160+00:00"
@@ -4498,9 +4518,6 @@
   "12000 220v ar btus condicionado frio hisense split|1560": {
    "pelandobr": "2026-12-04T21:50:25.019889+00:00"
   },
-  "120hz 128gb 4gb 50 5g 6 600 7|980": {
-   "pechinchou": "2026-12-04T15:00:35.930720+00:00"
-  },
   "120hz 1ms 27 acer gamer ips monitor nitro|580": {
    "achadosdotb": "2026-12-04T15:30:32.328548+00:00"
   },
@@ -4516,17 +4533,11 @@
   "128gb 1640 a57 fit3 galaxy prata smartband|1640": {
    "achadosdotb": "2026-12-04T15:50:24.358829+00:00"
   },
-  "128gb 43 5g despenca g47 livre mercado moto|980": {
-   "achadosdotb": "2026-12-04T14:50:25.750492+00:00"
-  },
   "128gb 4gb 50mp 6 7 a07 cam galaxy|720": {
    "pechinchou": "2026-12-04T19:00:38.290758+00:00"
   },
   "128gb 4gb 50mp 6 7 a17 galaxy ip54|700": {
    "pechinchou": "2026-12-05T00:00:35.981806+00:00"
-  },
-  "128gb 4gb 5g g47 moto motorola ram|980": {
-   "gurudaspromos": "2026-12-04T15:00:35.931093+00:00"
   },
   "128gb 4gb 6000mah 7 80s 94 agua bateria|760": {
    "pechinchou": "2026-12-05T12:40:40.533666+00:00"
@@ -4683,6 +4694,9 @@
   "23l efficient electrolux micro ondas|380": {
    "pelandobr": "2026-12-05T14:00:30.817274+00:00"
   },
+  "23l eficiente electrolux micro ondas|360": {
+   "achadosdotb": "2026-12-05T15:00:35.612802+00:00"
+  },
   "24gb 50mp 512gb 5g 70 camera edge fusion|2400": {
    "achadosdotb": "2026-12-05T02:10:38.213312+00:00"
   },
@@ -4797,9 +4811,6 @@
   "43 full hd led philips smart titan tv|1500": {
    "achadosdotb": "2026-12-05T13:30:35.338974+00:00"
   },
-  "434l by free frost geladeira inverter philco prf43|3720": {
-   "pechinchou": "2026-12-04T14:50:26.133796+00:00"
-  },
   "450w caixa philips portabilidade potencia som tax3000m|1040": {
    "achadosdotb": "2026-12-04T21:00:42.460247+00:00"
   },
@@ -4818,8 +4829,8 @@
   "4g 693 a17 boa camera eficiente galaxy samsung|700": {
    "achadosdotb": "2026-12-04T21:00:42.461230+00:00"
   },
-  "4k 50 ai hd lg smart thinq tv|2120": {
-   "achadosdotb": "2026-12-04T15:00:35.923391+00:00"
+  "4k 50 cores hisense imersivos qled som tv|2000": {
+   "achadosdotb": "2026-12-05T15:00:35.612398+00:00"
   },
   "4k 58 hdr10 philco roku smart tv uhd|2400": {
    "achadosdotb": "2026-12-05T01:10:39.865919+00:00"
@@ -4911,9 +4922,6 @@
   "agilidade espaco mais pc pro seu|880": {
    "gurudaspromos": "2026-12-05T12:30:29.750108+00:00"
   },
-  "agua fr600 ibbl purificador speciale|620": {
-   "pechinchou": "2026-12-04T15:00:35.930128+00:00"
-  },
   "ai dobravel iphone maior siri tela|18700": {
    "achadosdotb": "2026-12-04T20:40:49.432469+00:00"
   },
@@ -4922,6 +4930,9 @@
   },
   "akko fun60 magnetico pro teclado|180": {
    "pelandobr": "2026-12-05T11:50:29.385804+00:00"
+  },
+  "amoled atencao chama que tela|280": {
+   "gurudaspromos": "2026-12-05T15:00:36.640461+00:00"
   },
   "anker p30i soundcore|180": {
    "achadosdotb": "2026-12-05T11:30:26.494925+00:00"
@@ -4977,9 +4988,6 @@
   "cara esse sua|2400": {
    "gurudaspromos": "2026-12-04T20:40:49.433045+00:00"
   },
-  "colecionador edicao invincible ps5 vs|500": {
-   "achadosdotb": "2026-12-04T14:50:25.046425+00:00"
-  },
   "colocar espaco guarda leve ordem pra quarto roupa|620": {
    "gurudaspromos": "2026-12-04T16:50:24.080314+00:00"
   },
@@ -5026,31 +5034,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T14:50:20.698326+00:00"
+   "ultimo_ok": "2026-12-05T15:00:34.443644+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T14:50:20.233205+00:00"
+   "ultimo_ok": "2026-12-05T15:00:33.837148+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T14:50:21.145892+00:00"
+   "ultimo_ok": "2026-12-05T15:00:35.035501+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T14:50:21.366607+00:00"
+   "ultimo_ok": "2026-12-05T15:00:35.304279+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T14:50:21.579939+00:00"
+   "ultimo_ok": "2026-12-05T15:00:35.588411+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T14:50:20.922742+00:00"
+   "ultimo_ok": "2026-12-05T15:00:34.738853+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T14:50:20.457486+00:00"
+   "ultimo_ok": "2026-12-05T15:00:34.117283+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -5061,7 +5069,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-05T11:50:22-03:00",
+ "ultima_execucao": "2026-12-05T12:00:37-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -5196,8 +5204,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13427",
-   "achadosdotb/13428",
    "achadosdotb/13429",
    "achadosdotb/13430",
    "achadosdotb/13431",
@@ -5495,7 +5501,9 @@
    "achadosdotb/13724",
    "achadosdotb/13725",
    "achadosdotb/13726",
-   "achadosdotb/13727"
+   "achadosdotb/13727",
+   "achadosdotb/13728",
+   "achadosdotb/13729"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5610,11 +5618,6 @@
    "cupons_desconto/85072"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53339",
-   "gurudaspromos/53340",
-   "gurudaspromos/53341",
-   "gurudaspromos/53342",
-   "gurudaspromos/53343",
    "gurudaspromos/53344",
    "gurudaspromos/53345",
    "gurudaspromos/53346",
@@ -5909,7 +5912,12 @@
    "gurudaspromos/53635",
    "gurudaspromos/53636",
    "gurudaspromos/53637",
-   "gurudaspromos/53638"
+   "gurudaspromos/53638",
+   "gurudaspromos/53639",
+   "gurudaspromos/53640",
+   "gurudaspromos/53641",
+   "gurudaspromos/53642",
+   "gurudaspromos/53643"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -6027,9 +6035,6 @@
    "passageirodeprimeira/29982"
   ],
   "pechinchou": [
-   "pechinchou/243905",
-   "pechinchou/243906",
-   "pechinchou/243907",
    "pechinchou/243908",
    "pechinchou/243909",
    "pechinchou/243910",
@@ -6326,10 +6331,12 @@
    "pechinchou/244201",
    "pechinchou/244202",
    "pechinchou/244203",
-   "pechinchou/244204"
+   "pechinchou/244204",
+   "pechinchou/244205",
+   "pechinchou/244206",
+   "pechinchou/244207"
   ],
   "pelandobr": [
-   "pelandobr/104119",
    "pelandobr/104120",
    "pelandobr/104121",
    "pelandobr/104122",
@@ -6628,7 +6635,8 @@
    "pelandobr/104415",
    "pelandobr/104416",
    "pelandobr/104417",
-   "pelandobr/104418"
+   "pelandobr/104418",
+   "pelandobr/104419"
   ]
  }
 }
