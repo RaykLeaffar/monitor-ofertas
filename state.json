@@ -4613,9 +4613,6 @@
   "128 15 a16 apple bionic gb iphone|3500": {
    "achadosdotb": "2026-12-04T16:30:28.583713+00:00"
   },
-  "128gb 1640 a57 fit3 galaxy prata smartband|1640": {
-   "achadosdotb": "2026-12-04T15:50:24.358829+00:00"
-  },
   "128gb 4gb 50mp 6 7 a07 cam galaxy|720": {
    "pechinchou": "2026-12-04T19:00:38.290758+00:00"
   },
@@ -4939,6 +4936,9 @@
   "5 amazfit bateria bip duradoura grande smartwatch tela|380": {
    "achadosdotb": "2026-12-04T16:30:28.582989+00:00"
   },
+  "5 bocas cooktop essencial gas glp itatiaia|400": {
+   "gurudaspromos": "2026-12-05T16:00:31.394224+00:00"
+  },
   "5 bocas electrolux fogao inox|1900": {
    "gurudaspromos": "2026-12-05T01:20:24.040126+00:00"
   },
@@ -4962,9 +4962,6 @@
   },
   "5l 7 diamondtech fritadeira inox oster transparente visor|360": {
    "pechinchou": "2026-12-05T12:30:29.748527+00:00"
-  },
-  "6 amendoa casal easy espelho guarda off pes|600": {
-   "pechinchou": "2026-12-04T15:50:24.760922+00:00"
   },
   "76h 780nc bateria jbl potente som tune|380": {
    "achadosdotb": "2026-12-04T19:10:51.904714+00:00"
@@ -5123,31 +5120,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T15:50:22.552646+00:00"
+   "ultimo_ok": "2026-12-05T16:00:30.386789+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T15:50:22.079191+00:00"
+   "ultimo_ok": "2026-12-05T16:00:29.870862+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T15:50:23.046789+00:00"
+   "ultimo_ok": "2026-12-05T16:00:30.883513+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T15:50:23.262250+00:00"
+   "ultimo_ok": "2026-12-05T16:00:31.130375+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T15:50:23.468250+00:00"
+   "ultimo_ok": "2026-12-05T16:00:31.360868+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T15:50:22.780819+00:00"
+   "ultimo_ok": "2026-12-05T16:00:30.640812+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T15:50:22.293146+00:00"
+   "ultimo_ok": "2026-12-05T16:00:30.106159+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -5158,7 +5155,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-05T12:50:24-03:00",
+ "ultima_execucao": "2026-12-05T13:00:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -5293,7 +5290,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13436",
    "achadosdotb/13437",
    "achadosdotb/13438",
    "achadosdotb/13439",
@@ -5592,7 +5588,8 @@
    "achadosdotb/13733",
    "achadosdotb/13734",
    "achadosdotb/13735",
-   "achadosdotb/13736"
+   "achadosdotb/13736",
+   "achadosdotb/13737"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5707,7 +5704,6 @@
    "cupons_desconto/85072"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53360",
    "gurudaspromos/53361",
    "gurudaspromos/53362",
    "gurudaspromos/53363",
@@ -6006,7 +6002,8 @@
    "gurudaspromos/53656",
    "gurudaspromos/53657",
    "gurudaspromos/53658",
-   "gurudaspromos/53659"
+   "gurudaspromos/53659",
+   "gurudaspromos/53660"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -6121,7 +6118,8 @@
    "passageirodeprimeira/29979",
    "passageirodeprimeira/29980",
    "passageirodeprimeira/29981",
-   "passageirodeprimeira/29982"
+   "passageirodeprimeira/29982",
+   "passageirodeprimeira/29983"
   ],
   "pechinchou": [
    "pechinchou/243909",
