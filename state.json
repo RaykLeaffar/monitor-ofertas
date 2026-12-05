@@ -269,12 +269,12 @@
    "CUPOMMAGALU99": "2026-12-03T01:30:27.733988+00:00",
    "CUPOMMANTA": "2026-12-03T20:20:21.150028+00:00",
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
-   "LU200": "2026-12-05T01:20:21.166729+00:00",
+   "LU200": "2026-12-05T02:20:19.768459+00:00",
    "LU350": "2026-12-05T01:00:30.168413+00:00",
    "LU50": "2026-12-04T13:10:27.485588+00:00",
    "MAGALU": "2026-12-04T15:20:30.781381+00:00",
    "MAGALU200": "2026-12-04T14:40:20.912698+00:00",
-   "MAGALU300": "2026-12-04T12:00:34.570991+00:00",
+   "MAGALU300": "2026-12-05T02:20:19.768459+00:00",
    "MERCADO10": "2026-12-03T16:30:31.205693+00:00",
    "MOTOROLA200": "2026-12-03T17:30:31.146073+00:00",
    "MOTOROLA300": "2026-12-05T02:10:19.959727+00:00",
@@ -2680,6 +2680,12 @@
     4448.8
    ]
   ],
+  "eletronicos|256gb 5g galaxy ia potencia s26 samsung": [
+   [
+    "2026-12-05T02:20+00:00",
+    3698.0
+   ]
+  ],
   "eletronicos|256gb 70 completo edge fusion motorola resistente": [
    [
     "2026-12-03T17:30+00:00",
@@ -3594,6 +3600,17 @@
    },
    "quando": "2026-12-04T15:10:45.656362+00:00"
   },
+  "256gb 5g galaxy ia potencia s26 samsung": {
+   "dado": {
+    "atual": 3998.7,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
+    "min40": 3998.7,
+    "nome": "Celular Samsung Galaxy S26 5G 256GB 12 GB",
+    "normal": 4799.0
+   },
+   "quando": "2026-12-05T02:20:22.655394+00:00"
+  },
   "256gb 70 completo edge fusion motorola resistente": {
    "dado": {
     "atual": 1998.9,
@@ -4376,6 +4393,9 @@
    "achadosdotb": "2026-12-03T12:50:24.532759+00:00",
    "pelandobr": "2026-12-04T12:30:30.378253+00:00"
   },
+  "2 2026 4k 58 839 google philips smart|2840": {
+   "achadosdotb": "2026-12-05T02:20:21.592219+00:00"
+  },
   "2 acao classica espacial fox nintendo star switch|260": {
    "achadosdotb": "2026-12-04T02:50:30.977998+00:00"
   },
@@ -4453,6 +4473,9 @@
   },
   "256gb 5g estilo galaxy poder s25 samsung ultra|4440": {
    "achadosdotb": "2026-12-04T15:10:44.657007+00:00"
+  },
+  "256gb 5g galaxy ia potencia s26 samsung|3700": {
+   "achadosdotb": "2026-12-05T02:20:21.593531+00:00"
   },
   "256gb buds4 celular fone galaxy ouvido s25 samsung|3640": {
    "pelandobr": "2026-12-04T12:10:39.955657+00:00"
@@ -4849,31 +4872,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T02:10:20.905531+00:00"
+   "ultimo_ok": "2026-12-05T02:20:20.725373+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T02:10:20.504762+00:00"
+   "ultimo_ok": "2026-12-05T02:20:20.309593+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T02:10:21.321734+00:00"
+   "ultimo_ok": "2026-12-05T02:20:21.171770+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T02:10:21.500882+00:00"
+   "ultimo_ok": "2026-12-05T02:20:21.371016+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T02:10:21.690006+00:00"
+   "ultimo_ok": "2026-12-05T02:20:21.574690+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T02:10:21.115069+00:00"
+   "ultimo_ok": "2026-12-05T02:20:20.966881+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T02:10:20.695192+00:00"
+   "ultimo_ok": "2026-12-05T02:20:20.506210+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4884,7 +4907,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-04T23:10:38-03:00",
+ "ultima_execucao": "2026-12-04T23:20:22-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -5019,8 +5042,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13399",
-   "achadosdotb/13400",
    "achadosdotb/13401",
    "achadosdotb/13403",
    "achadosdotb/13404",
@@ -5318,7 +5339,9 @@
    "achadosdotb/13698",
    "achadosdotb/13699",
    "achadosdotb/13700",
-   "achadosdotb/13701"
+   "achadosdotb/13701",
+   "achadosdotb/13702",
+   "achadosdotb/13703"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
