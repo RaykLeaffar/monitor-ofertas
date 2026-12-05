@@ -147,6 +147,26 @@
    "tipo": "lista",
    "ultimo": "2026-12-04T19:40:49.386252+00:00"
   },
+  "b9fe07dea0": {
+   "ativo_ate": null,
+   "chave": "radar|adidas base court grand masculino tenis|180|netshoes",
+   "chave_produto": "radar|adidas base court grand masculino tenis|180|netshoes",
+   "destino": "radar",
+   "enviado": "2026-12-05T08:30:29.230690+00:00",
+   "ids": [
+    72
+   ],
+   "link": "https://promoby.me/b149zw3t52rw",
+   "loja": "netshoes",
+   "msg": "⚡ <b>RADAR · nota 70</b>\n<b>Tênis Masculino Adidas Grand Court Base</b>\n<b>R$ 170,91</b> final · normal R$ 621,26 (mediana de 40 dias do Buscapé) · economia R$ 450,35 (72%)\nNetshoes: R$ 170,91 · cupom PROMOBIT (já no preço do post)\nPor que a nota: 72% abaixo do normal (40 pts); economia de R$ 450,35 (13 pts)\n⚠️ conferir tamanho (camiseta G, calça 42/44, tênis 41)\nFonte: @cupons_desconto · <a href=\"https://t.me/cupons_desconto/85065\">post</a> · <a href=\"https://promoby.me/b149zw3t52rw\">oferta</a> · <a href=\"https://www.buscape.com.br/tenis/tenis-adidas-masculino-grand-court-casual\">histórico</a>",
+   "nome": "Tênis Masculino Adidas Grand Court Base",
+   "preco": 170.91,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Tênis Masculino Adidas Grand Court Base",
+   "tipo": "radar",
+   "ultimo": "2026-12-05T08:30:29.230707+00:00"
+  },
   "c573fc3457": {
    "ativo_ate": null,
    "chave": "radar|200ml 70 absorcao alta cuid fps hidrata hidratacao|40|amazon",
@@ -364,7 +384,7 @@
    "ACHADO": "2026-12-03T22:50:22.547132+00:00",
    "ENERGIA": "2026-12-04T01:20:21.172861+00:00",
    "PECHINCHOU": "2026-12-04T18:30:26.509390+00:00",
-   "PROMOBIT": "2026-12-05T08:10:21.229994+00:00",
+   "PROMOBIT": "2026-12-05T08:30:25.360291+00:00",
    "REDUZA": "2026-12-03T20:20:21.150028+00:00"
   },
   "outras": {
@@ -2224,6 +2244,10 @@
   "radar|200ml 70 absorcao alta cuid fps hidrata hidratacao|40|amazon": {
    "final": 49.99,
    "quando": "2026-12-03T22:00:40.174254+00:00"
+  },
+  "radar|adidas base court grand masculino tenis|180|netshoes": {
+   "final": 170.91,
+   "quando": "2026-12-05T08:30:29.230713+00:00"
   }
  },
  "radar_hist": {
@@ -3163,6 +3187,12 @@
     427.0
    ]
   ],
+  "roupas|adidas base court grand masculino tenis": [
+   [
+    "2026-12-05T08:30+00:00",
+    170.91
+   ]
+  ],
   "roupas|adidas boost run tenis": [
    [
     "2026-12-04T15:30+00:00",
@@ -3935,6 +3965,17 @@
    "dado": null,
    "quando": "2026-12-04T12:10:40.432012+00:00"
   },
+  "adidas base court grand masculino tenis": {
+   "dado": {
+    "atual": 618.4,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/tenis/tenis-adidas-masculino-grand-court-casual",
+    "min40": 618.4,
+    "nome": "Tênis Adidas Masculino Grand Court Casual",
+    "normal": 621.26
+   },
+   "quando": "2026-12-05T08:30:28.609417+00:00"
+  },
   "adidas boost run tenis": {
    "dado": null,
    "quando": "2026-12-04T15:30:32.923467+00:00"
@@ -4426,9 +4467,6 @@
   "2 bluetooth caixa encore essential jbl partybox som|1080": {
    "pechinchou": "2026-12-04T14:30:26.543606+00:00"
   },
-  "2 cabeceira casamia gavetas mdf mesa nature|220": {
-   "achadosdotb": "2026-12-04T08:20:23.828168+00:00"
-  },
   "200hz 27 ips lg monitor ultragear|840": {
    "achadosdotb": "2026-12-04T18:20:25.968691+00:00"
   },
@@ -4739,6 +4777,9 @@
   "acb08 adega electrolux opcoes todas vinho|580": {
    "pelandobr": "2026-12-04T14:00:42.323223+00:00"
   },
+  "adidas base court grand masculino tenis|180": {
+   "cupons_desconto": "2026-12-05T08:30:27.391889+00:00"
+  },
   "adidas boost run tenis|220": {
    "pechinchou": "2026-12-04T15:30:32.333248+00:00"
   },
@@ -4869,31 +4910,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T08:20:22.618714+00:00"
+   "ultimo_ok": "2026-12-05T08:30:26.432976+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T08:20:22.141797+00:00"
+   "ultimo_ok": "2026-12-05T08:30:25.951068+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T08:20:23.119541+00:00"
+   "ultimo_ok": "2026-12-05T08:30:26.905925+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T08:20:23.334719+00:00"
+   "ultimo_ok": "2026-12-05T08:30:27.138914+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T08:20:23.566863+00:00"
+   "ultimo_ok": "2026-12-05T08:30:27.379534+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T08:20:22.880028+00:00"
+   "ultimo_ok": "2026-12-05T08:30:26.682976+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T08:20:22.366392+00:00"
+   "ultimo_ok": "2026-12-05T08:30:26.175632+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4904,7 +4945,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-05T05:20:23-03:00",
+ "ultima_execucao": "2026-12-05T05:30:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -5442,7 +5483,9 @@
    "cupons_desconto/85061",
    "cupons_desconto/85062",
    "cupons_desconto/85063",
-   "cupons_desconto/85064"
+   "cupons_desconto/85064",
+   "cupons_desconto/85065",
+   "cupons_desconto/85066"
   ],
   "gurudaspromos": [
    "gurudaspromos/53307",
