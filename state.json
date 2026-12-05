@@ -269,7 +269,7 @@
    "CUPOMMAGALU99": "2026-12-03T01:30:27.733988+00:00",
    "CUPOMMANTA": "2026-12-03T20:20:21.150028+00:00",
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
-   "LU350": "2026-12-05T00:29:52.222339+00:00",
+   "LU350": "2026-12-05T01:00:30.168413+00:00",
    "LU50": "2026-12-04T13:10:27.485588+00:00",
    "MAGALU": "2026-12-04T15:20:30.781381+00:00",
    "MAGALU200": "2026-12-04T14:40:20.912698+00:00",
@@ -282,6 +282,7 @@
    "PERF30": "2026-12-02T14:17:13.493251+00:00",
    "PROMO10": "2026-12-04T20:20:26.000865+00:00",
    "RELOGIO200": "2026-12-03T17:20:24.165019+00:00",
+   "RELOGIOS200": "2026-12-05T01:00:30.168413+00:00",
    "S26OFF100": "2026-12-04T18:30:26.509390+00:00",
    "SEULAR100": "2026-12-04T22:50:24.034322+00:00",
    "SEULAR50": "2026-12-04T22:20:21.817620+00:00",
@@ -346,7 +347,7 @@
    "SOECONOMIA25": "2026-12-03T15:00:40.160871+00:00",
    "SUPER15NATAL": "2026-12-04T19:00:34.929878+00:00",
    "SUPERDESCONTO": "2026-12-05T00:10:20.796387+00:00",
-   "SUPERPROMO35": "2026-12-04T13:40:25.689275+00:00",
+   "SUPERPROMO35": "2026-12-05T01:00:30.168413+00:00",
    "TECHMELI": "2026-12-02T23:10:21.130571+00:00",
    "TVCASASBAHIA": "2026-12-02T21:20:23.696714+00:00",
    "TVMELI": "2026-12-03T17:50:39.496226+00:00",
@@ -2959,6 +2960,12 @@
     879.0
    ]
   ],
+  "informatica|4050 acer atinge luiza magazine menor nitro preco rtx v15": [
+   [
+    "2026-12-05T01:00+00:00",
+    5499.1
+   ]
+  ],
   "informatica|483 ark gabinete mesh the": [
    [
     "2026-12-03T19:50+00:00",
@@ -3663,6 +3670,10 @@
    "dado": null,
    "quando": "2026-12-03T18:10:39.449188+00:00"
   },
+  "4050 acer atinge luiza magazine menor nitro preco rtx v15": {
+   "dado": null,
+   "quando": "2026-12-05T01:00:33.162109+00:00"
+  },
   "41 controle livre mercado off shock xbox": {
    "dado": null,
    "quando": "2026-12-04T00:50:25.703725+00:00"
@@ -4324,9 +4335,6 @@
   "2 bluetooth caixa encore essential jbl partybox som|1080": {
    "pechinchou": "2026-12-04T14:30:26.543606+00:00"
   },
-  "2 bluetooth caixa harman kardon luna som|600": {
-   "pelandobr": "2026-12-04T00:50:24.942266+00:00"
-  },
   "2 cabeceira casamia gavetas mdf mesa nature|220": {
    "achadosdotb": "2026-12-04T08:20:23.828168+00:00"
   },
@@ -4415,9 +4423,6 @@
   "3 anc buds fe galaxy|540": {
    "achadosdotb": "2026-12-04T13:10:45.491770+00:00"
   },
-  "30h bateria clipe esportivo fone ows|160": {
-   "achadosdotb": "2026-12-04T00:50:25.704453+00:00"
-  },
   "32 32s5155 78g aoc dolby hd hdmi led|780": {
    "pechinchou": "2026-12-04T14:30:26.544044+00:00"
   },
@@ -4432,6 +4437,9 @@
   },
   "32 dar polegadas pra setup seu telao upgrade|880": {
    "gurudaspromos": "2026-12-04T11:30:32.172465+00:00"
+  },
+  "32gb 40mm bluetooth galaxy grafite samsung smartwatch watch8|880": {
+   "pechinchou": "2026-12-05T01:00:33.162961+00:00"
   },
   "33 amazon barato effect fica gamesir hall lite|160": {
    "achadosdotb": "2026-12-04T03:10:56.927596+00:00"
@@ -4469,8 +4477,8 @@
   "401 401bmfffs airflow black flex free frost geladeira|2620": {
    "pechinchou": "2026-12-04T11:20:27.420397+00:00"
   },
-  "41 controle livre mercado off shock xbox|320": {
-   "achadosdotb": "2026-12-04T00:50:24.943006+00:00"
+  "4050 acer atinge luiza magazine menor nitro preco|5500": {
+   "achadosdotb": "2026-12-05T01:00:32.307456+00:00"
   },
   "410b aplicativo biometria bluetooth digital fechadura sobrepor yale|260": {
    "pechinchou": "2026-12-04T19:30:33.964774+00:00"
@@ -4770,31 +4778,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:50:22.601860+00:00"
+   "ultimo_ok": "2026-12-05T01:00:31.321478+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:50:22.139454+00:00"
+   "ultimo_ok": "2026-12-05T01:00:30.812663+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:50:23.037476+00:00"
+   "ultimo_ok": "2026-12-05T01:00:31.813458+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:50:23.242311+00:00"
+   "ultimo_ok": "2026-12-05T01:00:32.037168+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:50:23.446607+00:00"
+   "ultimo_ok": "2026-12-05T01:00:32.273888+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:50:22.834636+00:00"
+   "ultimo_ok": "2026-12-05T01:00:31.577006+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:50:22.360615+00:00"
+   "ultimo_ok": "2026-12-05T01:00:31.042495+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4805,7 +4813,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-04T21:50:23-03:00",
+ "ultima_execucao": "2026-12-04T22:00:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -4940,7 +4948,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13386",
    "achadosdotb/13387",
    "achadosdotb/13388",
    "achadosdotb/13389",
@@ -5239,7 +5246,8 @@
    "achadosdotb/13685",
    "achadosdotb/13686",
    "achadosdotb/13687",
-   "achadosdotb/13688"
+   "achadosdotb/13688",
+   "achadosdotb/13689"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5345,7 +5353,6 @@
    "cupons_desconto/85063"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53301",
    "gurudaspromos/53302",
    "gurudaspromos/53303",
    "gurudaspromos/53304",
@@ -5644,7 +5651,8 @@
    "gurudaspromos/53597",
    "gurudaspromos/53598",
    "gurudaspromos/53599",
-   "gurudaspromos/53600"
+   "gurudaspromos/53600",
+   "gurudaspromos/53601"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5754,8 +5762,6 @@
    "passageirodeprimeira/29979"
   ],
   "pechinchou": [
-   "pechinchou/243857",
-   "pechinchou/243858",
    "pechinchou/243859",
    "pechinchou/243860",
    "pechinchou/243861",
@@ -6053,10 +6059,11 @@
    "pechinchou/244153",
    "pechinchou/244154",
    "pechinchou/244155",
-   "pechinchou/244156"
+   "pechinchou/244156",
+   "pechinchou/244157",
+   "pechinchou/244158"
   ],
   "pelandobr": [
-   "pelandobr/104079",
    "pelandobr/104080",
    "pelandobr/104081",
    "pelandobr/104082",
@@ -6355,7 +6362,8 @@
    "pelandobr/104375",
    "pelandobr/104376",
    "pelandobr/104377",
-   "pelandobr/104378"
+   "pelandobr/104378",
+   "pelandobr/104379"
   ]
  }
 }
