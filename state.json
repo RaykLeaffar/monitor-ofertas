@@ -269,6 +269,7 @@
    "CUPOMMAGALU99": "2026-12-03T01:30:27.733988+00:00",
    "CUPOMMANTA": "2026-12-03T20:20:21.150028+00:00",
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
+   "LU200": "2026-12-05T01:20:21.166729+00:00",
    "LU350": "2026-12-05T01:00:30.168413+00:00",
    "LU50": "2026-12-04T13:10:27.485588+00:00",
    "MAGALU": "2026-12-04T15:20:30.781381+00:00",
@@ -2804,6 +2805,12 @@
     3161.01
    ]
   ],
+  "eletronicos|book galaxy go notebook samsung snapdragon": [
+   [
+    "2026-12-05T01:20+00:00",
+    2138.07
+   ]
+  ],
   "eletronicos|book4 galaxy leve notebook potente samsung": [
    [
     "2026-12-03T19:20+00:00",
@@ -3964,6 +3971,10 @@
    "dado": null,
    "quando": "2026-12-03T13:10:25.634935+00:00"
   },
+  "book galaxy go notebook samsung snapdragon": {
+   "dado": null,
+   "quando": "2026-12-05T01:20:24.039125+00:00"
+  },
   "book4 galaxy leve notebook potente samsung": {
    "dado": {
     "atual": 3057.84,
@@ -4194,9 +4205,6 @@
   },
   "11 16 16gb 5 512gb 5625u amd fe16|2620": {
    "pelandobr": "2026-12-04T13:50:26.176179+00:00"
-  },
-  "11 book galaxy go notebook portabilidade samsung windows|2180": {
-   "achadosdotb": "2026-12-04T01:20:23.227063+00:00"
   },
   "11l 1400w agua aqp20 aspirador electrolux po sopro|220": {
    "pechinchou": "2026-12-04T16:50:24.079417+00:00"
@@ -4431,6 +4439,9 @@
    "gurudaspromos": "2026-12-04T01:30:30.577811+00:00",
    "pechinchou": "2026-12-04T11:40:36.614309+00:00"
   },
+  "3 32gb mario meses online super switch wonder|2080": {
+   "achadosdotb": "2026-12-05T01:20:24.039940+00:00"
+  },
   "3 4 austin casal correr espelho gavetas guarda|1800": {
    "pechinchou": "2026-12-04T22:50:27.658791+00:00"
   },
@@ -4581,6 +4592,9 @@
   "5 amazfit bateria bip duradoura grande smartwatch tela|380": {
    "achadosdotb": "2026-12-04T16:30:28.582989+00:00"
   },
+  "5 bocas electrolux fogao inox|1900": {
+   "gurudaspromos": "2026-12-05T01:20:24.040126+00:00"
+  },
   "50 bluetooth fi full hd qled smart toshiba|1580": {
    "achadosdotb": "2026-12-04T03:40:41.181621+00:00"
   },
@@ -4719,8 +4733,8 @@
   "black controle fio midnight ps5 sem|380": {
    "achadosdotb": "2026-12-04T16:20:25.374000+00:00"
   },
-  "bom estudar pra precinho samsung tablet|1120": {
-   "gurudaspromos": "2026-12-04T01:11:03.146935+00:00"
+  "book galaxy go notebook samsung snapdragon|2140": {
+   "achadosdotb": "2026-12-05T01:20:23.220692+00:00"
   },
   "brutal demons desafio fisica midia ps5 remasterizado souls|160": {
    "achadosdotb": "2026-12-04T02:30:28.085891+00:00"
@@ -4733,9 +4747,6 @@
   },
   "calor chega passar|2220": {
    "gurudaspromos": "2026-12-04T16:20:25.379238+00:00"
-  },
-  "cancelamento fone imersivo ldac p31i ruido soundcore|280": {
-   "achadosdotb": "2026-12-04T01:20:23.228146+00:00"
   },
   "cara esse sua|2400": {
    "gurudaspromos": "2026-12-04T20:40:49.433045+00:00"
@@ -4801,31 +4812,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T01:10:19.426574+00:00"
+   "ultimo_ok": "2026-12-05T01:20:22.257082+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T01:10:18.946580+00:00"
+   "ultimo_ok": "2026-12-05T01:20:21.782039+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T01:10:19.908126+00:00"
+   "ultimo_ok": "2026-12-05T01:20:22.764510+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T01:10:20.146848+00:00"
+   "ultimo_ok": "2026-12-05T01:20:22.982007+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T01:10:20.386734+00:00"
+   "ultimo_ok": "2026-12-05T01:20:23.207047+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T01:10:19.677698+00:00"
+   "ultimo_ok": "2026-12-05T01:20:22.505084+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T01:10:19.173815+00:00"
+   "ultimo_ok": "2026-12-05T01:20:22.004096+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4836,7 +4847,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-04T22:10:40-03:00",
+ "ultima_execucao": "2026-12-04T22:20:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -4971,8 +4982,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13389",
-   "achadosdotb/13390",
    "achadosdotb/13391",
    "achadosdotb/13392",
    "achadosdotb/13393",
@@ -5270,7 +5279,9 @@
    "achadosdotb/13688",
    "achadosdotb/13689",
    "achadosdotb/13690",
-   "achadosdotb/13691"
+   "achadosdotb/13691",
+   "achadosdotb/13692",
+   "achadosdotb/13693"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5376,7 +5387,6 @@
    "cupons_desconto/85063"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53303",
    "gurudaspromos/53304",
    "gurudaspromos/53305",
    "gurudaspromos/53306",
@@ -5675,7 +5685,8 @@
    "gurudaspromos/53599",
    "gurudaspromos/53600",
    "gurudaspromos/53601",
-   "gurudaspromos/53602"
+   "gurudaspromos/53602",
+   "gurudaspromos/53603"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
