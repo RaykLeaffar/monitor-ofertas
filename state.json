@@ -330,7 +330,7 @@
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
    "CASAMELI": "2026-12-03T17:20:24.165019+00:00",
-   "CLIENTEVIP": "2026-12-05T13:40:19.631927+00:00",
+   "CLIENTEVIP": "2026-12-05T14:50:19.636418+00:00",
    "CONECTAMELI": "2026-12-04T14:40:20.912698+00:00",
    "CUIDADOESSENCIAL": "2026-12-04T17:50:23.524957+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
@@ -346,7 +346,7 @@
    "HOMETECH": "2026-12-01T17:21:44.459110+00:00",
    "IKMELI": "2026-12-03T14:00:37.049926+00:00",
    "LARCOMESTILO": "2026-12-02T17:05:10.923266+00:00",
-   "LARCONECTADO": "2026-12-05T14:40:20.788918+00:00",
+   "LARCONECTADO": "2026-12-05T14:50:19.636418+00:00",
    "LEVEAGORA35": "2026-12-04T18:00:33.291294+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
    "M4MELI": "2026-12-04T19:30:29.253282+00:00",
@@ -2963,6 +2963,12 @@
     208.62
    ]
   ],
+  "ferramentas|ferramenta mao pra sempre ter": [
+   [
+    "2026-12-05T14:50+00:00",
+    158.0
+   ]
+  ],
   "games|179 97 elite fisica midia ps5 resistance sniper": [
    [
     "2026-12-03T15:20+00:00",
@@ -4373,6 +4379,10 @@
    "dado": null,
    "quando": "2026-12-03T13:00:39.561633+00:00"
   },
+  "ferramenta mao pra sempre ter": {
+   "dado": null,
+   "quando": "2026-12-05T14:50:22.427135+00:00"
+  },
   "full hd hy450 magcubic projetor": {
    "dado": null,
    "quando": "2026-12-05T01:10:40.598072+00:00"
@@ -4494,9 +4504,6 @@
   "120hz 1ms 27 acer gamer ips monitor nitro|580": {
    "achadosdotb": "2026-12-04T15:30:32.328548+00:00"
   },
-  "120hz 1ms aoc fhd monitor|320": {
-   "gurudaspromos": "2026-12-04T14:40:39.225411+00:00"
-  },
   "127v 394l duplex free frost geladeira inverter midea|2160": {
    "gurudaspromos": "2026-12-05T13:10:43.264727+00:00"
   },
@@ -4589,6 +4596,9 @@
   },
   "165hz 32 curvo g5 gamer monitor odyssey qhd|1060": {
    "achadosdotb": "2026-12-04T21:20:26.561692+00:00"
+  },
+  "16gb 3000mhz black c16 cmk16gx4m1d3000c16 corsair ddr4 lpx|880": {
+   "cupons_desconto": "2026-12-05T14:50:21.595100+00:00"
   },
   "16gb 3200mhz ddr4 gamer memoria pro ram|600": {
    "achadosdotb": "2026-12-05T14:40:36.876667+00:00"
@@ -4985,6 +4995,9 @@
   "excepcionais galaxy s12 samsung som tab tela ultra|8820": {
    "achadosdotb": "2026-12-04T15:20:33.342778+00:00"
   },
+  "ferramenta mao pra sempre ter|160": {
+   "gurudaspromos": "2026-12-05T14:50:21.601164+00:00"
+  },
   "full hd hy450 magcubic projetor|740": {
    "achadosdotb": "2026-12-05T01:10:40.267283+00:00"
   },
@@ -5013,31 +5026,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T14:40:21.803519+00:00"
+   "ultimo_ok": "2026-12-05T14:50:20.698326+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T14:40:21.323711+00:00"
+   "ultimo_ok": "2026-12-05T14:50:20.233205+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T14:40:22.288716+00:00"
+   "ultimo_ok": "2026-12-05T14:50:21.145892+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T14:40:22.484726+00:00"
+   "ultimo_ok": "2026-12-05T14:50:21.366607+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T14:40:22.705840+00:00"
+   "ultimo_ok": "2026-12-05T14:50:21.579939+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T14:40:22.040757+00:00"
+   "ultimo_ok": "2026-12-05T14:50:20.922742+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T14:40:21.552791+00:00"
+   "ultimo_ok": "2026-12-05T14:50:20.457486+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -5048,7 +5061,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-05T11:40:37-03:00",
+ "ultima_execucao": "2026-12-05T11:50:22-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -5183,7 +5196,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13425",
    "achadosdotb/13427",
    "achadosdotb/13428",
    "achadosdotb/13429",
@@ -5482,7 +5494,8 @@
    "achadosdotb/13723",
    "achadosdotb/13724",
    "achadosdotb/13725",
-   "achadosdotb/13726"
+   "achadosdotb/13726",
+   "achadosdotb/13727"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5591,13 +5604,12 @@
    "cupons_desconto/85066",
    "cupons_desconto/85067",
    "cupons_desconto/85068",
-   "cupons_desconto/85069"
+   "cupons_desconto/85069",
+   "cupons_desconto/85070",
+   "cupons_desconto/85071",
+   "cupons_desconto/85072"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53335",
-   "gurudaspromos/53336",
-   "gurudaspromos/53337",
-   "gurudaspromos/53338",
    "gurudaspromos/53339",
    "gurudaspromos/53340",
    "gurudaspromos/53341",
@@ -5893,7 +5905,11 @@
    "gurudaspromos/53631",
    "gurudaspromos/53632",
    "gurudaspromos/53633",
-   "gurudaspromos/53634"
+   "gurudaspromos/53634",
+   "gurudaspromos/53635",
+   "gurudaspromos/53636",
+   "gurudaspromos/53637",
+   "gurudaspromos/53638"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -6313,8 +6329,6 @@
    "pechinchou/244204"
   ],
   "pelandobr": [
-   "pelandobr/104117",
-   "pelandobr/104118",
    "pelandobr/104119",
    "pelandobr/104120",
    "pelandobr/104121",
@@ -6612,7 +6626,9 @@
    "pelandobr/104413",
    "pelandobr/104414",
    "pelandobr/104415",
-   "pelandobr/104416"
+   "pelandobr/104416",
+   "pelandobr/104417",
+   "pelandobr/104418"
   ]
  }
 }
