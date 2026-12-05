@@ -289,6 +289,7 @@
    "CUPOMLU20": "2026-12-03T03:20:20.346334+00:00",
    "CUPOMMAGALU99": "2026-12-03T01:30:27.733988+00:00",
    "CUPOMMANTA": "2026-12-03T20:20:21.150028+00:00",
+   "EPCOM5": "2026-12-05T12:30:25.479611+00:00",
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
    "INFLU300": "2026-12-05T02:40:18.562285+00:00",
    "LU200": "2026-12-05T02:20:19.768459+00:00",
@@ -328,6 +329,7 @@
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
    "CASAMELI": "2026-12-03T17:20:24.165019+00:00",
+   "CLIENTEVIP": "2026-12-05T12:30:25.479611+00:00",
    "CONECTAMELI": "2026-12-04T14:40:20.912698+00:00",
    "CUIDADOESSENCIAL": "2026-12-04T17:50:23.524957+00:00",
    "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
@@ -343,10 +345,12 @@
    "HOMETECH": "2026-12-01T17:21:44.459110+00:00",
    "IKMELI": "2026-12-03T14:00:37.049926+00:00",
    "LARCOMESTILO": "2026-12-02T17:05:10.923266+00:00",
+   "LARCONECTADO": "2026-12-05T12:30:25.479611+00:00",
    "LEVEAGORA35": "2026-12-04T18:00:33.291294+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
    "M4MELI": "2026-12-04T19:30:29.253282+00:00",
    "MELIACHA25": "2026-12-05T12:20:25.966851+00:00",
+   "MELIAP": "2026-12-05T12:30:25.479611+00:00",
    "MELIF6": "2026-12-04T19:00:34.929878+00:00",
    "MELILX": "2026-12-05T03:50:27.722788+00:00",
    "MELIMX": "2026-12-03T14:10:20.507985+00:00",
@@ -2283,6 +2287,12 @@
     604.0
    ]
   ],
+  "casa|ate bonitas cozinha dao estrear panelas que vontade": [
+   [
+    "2026-12-05T12:30+00:00",
+    195.93
+   ]
+  ],
   "casa|cantinho estudos ou seu trabalho": [
    [
     "2026-12-03T16:40+00:00",
@@ -3271,6 +3281,12 @@
     209.0
    ]
   ],
+  "roupas|asics japan tenis": [
+   [
+    "2026-12-05T12:30+00:00",
+    189.0
+   ]
+  ],
   "roupas|bahia camisa ii masculina puma torcedor": [
    [
     "2026-12-04T20:00+00:00",
@@ -4080,9 +4096,24 @@
    },
    "quando": "2026-12-05T11:40:45.247549+00:00"
   },
+  "asics japan tenis": {
+   "dado": {
+    "atual": 399.9,
+    "fonte": "mediana de 40 dias do Buscapé",
+    "link": "https://www.buscape.com.br/tenis/tenis-asics-japan-s-feminino-branco-e-salmao",
+    "min40": 399.9,
+    "nome": "Tênis Asics Japan S Feminino Branco e Salmão",
+    "normal": 429.9
+   },
+   "quando": "2026-12-05T12:30:29.739769+00:00"
+  },
   "astra cadeira conforto ergonomica versatilidade": {
    "dado": null,
    "quando": "2026-12-04T16:20:25.372894+00:00"
+  },
+  "ate bonitas cozinha dao estrear panelas que vontade": {
+   "dado": null,
+   "quando": "2026-12-05T12:30:30.411524+00:00"
   },
   "ate dessa karcher mais pressao sentir sujeira teimosa vai": {
    "dado": null,
@@ -4371,6 +4402,9 @@
   "11 16 16gb 5 512gb 5625u amd fe16|2620": {
    "pelandobr": "2026-12-04T13:50:26.176179+00:00"
   },
+  "110 220v 32 audio dolby fi hdr led|880": {
+   "pechinchou": "2026-12-05T12:30:29.749581+00:00"
+  },
   "110v 337l consul free frost geladeira|1640": {
    "pelandobr": "2026-12-05T10:10:39.469675+00:00"
   },
@@ -4425,9 +4459,6 @@
   "12gb 256gb 5g ai celular ram s26 samsung|4100": {
    "pelandobr": "2026-12-04T23:50:24.986068+00:00"
   },
-  "12gb 256gb 5g edge fusion motorola ram smartphone|1700": {
-   "pelandobr": "2026-12-04T12:20:29.462676+00:00"
-  },
   "12v bosch furadeira leve parafusadeira rapida|200": {
    "achadosdotb": "2026-12-04T17:54:28.869802+00:00"
   },
@@ -4442,6 +4473,9 @@
   },
   "1400w 1500psi alta atacama black lavadora motor potencia|280": {
    "pechinchou": "2026-12-04T23:40:39.690605+00:00"
+  },
+  "144 4k 85 85p8l bluetooth google hdr10 hz|5900": {
+   "pechinchou": "2026-12-05T12:30:29.749044+00:00"
   },
   "144hz 1ms 24 24u411b awzm ips lg monitor|500": {
    "pelandobr": "2026-12-04T16:20:24.590781+00:00"
@@ -4494,10 +4528,6 @@
   "180hz 1ms 27 400 asus fast gamer hdr|1160": {
    "pelandobr": "2026-12-04T14:20:23.819504+00:00"
   },
-  "1tb 2 2280 nvme plus sandisk ssd|860": {
-   "achadosdotb": "2026-12-03T12:50:24.532759+00:00",
-   "pelandobr": "2026-12-04T12:30:30.378253+00:00"
-  },
   "2 2026 4k 58 839 google philips smart|2840": {
    "achadosdotb": "2026-12-05T02:20:21.592219+00:00"
   },
@@ -4506,6 +4536,9 @@
   },
   "2 bluetooth caixa encore essential jbl partybox som|1080": {
    "pechinchou": "2026-12-04T14:30:26.543606+00:00"
+  },
+  "2 bluetooth caixa encore essential jbl partybox som|960": {
+   "pelandobr": "2026-12-05T12:30:29.743386+00:00"
   },
   "200hz 27 ips lg monitor ultragear|840": {
    "achadosdotb": "2026-12-04T18:20:25.968691+00:00"
@@ -4756,6 +4789,9 @@
   "512gb 8gb pad poco x1 xiaomi|2240": {
    "achadosdotb": "2026-12-04T12:50:29.917810+00:00"
   },
+  "5l 7 diamondtech fritadeira inox oster transparente visor|360": {
+   "pechinchou": "2026-12-05T12:30:29.748527+00:00"
+  },
   "5l 7 fritadeira inox oster transparente visor|380": {
    "pelandobr": "2026-12-04T12:50:29.139266+00:00"
   },
@@ -4813,6 +4849,9 @@
   "adidas masculino path plr tenis|220": {
    "cupons_desconto": "2026-12-04T22:50:26.436006+00:00"
   },
+  "agilidade espaco mais pc pro seu|880": {
+   "gurudaspromos": "2026-12-05T12:30:29.750108+00:00"
+  },
   "agua electrolux gelada pe15p pura purificador|460": {
    "achadosdotb": "2026-12-04T14:30:26.543002+00:00"
   },
@@ -4837,8 +4876,14 @@
   "asics japan masculino tenis|200": {
    "pelandobr": "2026-12-05T11:40:44.360430+00:00"
   },
+  "asics japan tenis|180": {
+   "pelandobr": "2026-12-05T12:30:27.895761+00:00"
+  },
   "astra cadeira conforto ergonomica versatilidade|600": {
    "achadosdotb": "2026-12-04T16:20:24.597608+00:00"
+  },
+  "ate bonitas cozinha dao estrear panelas que vontade|200": {
+   "gurudaspromos": "2026-12-05T12:30:29.750761+00:00"
   },
   "atrapalhando chamadas fio musica podcasts sem|180": {
    "gurudaspromos": "2026-12-04T17:54:28.870838+00:00"
@@ -4937,31 +4982,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T12:20:27.340341+00:00"
+   "ultimo_ok": "2026-12-05T12:30:26.730113+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T12:20:26.725221+00:00"
+   "ultimo_ok": "2026-12-05T12:30:26.170926+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T12:20:27.964360+00:00"
+   "ultimo_ok": "2026-12-05T12:30:27.369455+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T12:20:28.253619+00:00"
+   "ultimo_ok": "2026-12-05T12:30:27.628311+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T12:20:28.542710+00:00"
+   "ultimo_ok": "2026-12-05T12:30:27.880170+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T12:20:27.656934+00:00"
+   "ultimo_ok": "2026-12-05T12:30:27.090775+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T12:20:27.014947+00:00"
+   "ultimo_ok": "2026-12-05T12:30:26.432431+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4972,7 +5017,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-05T09:20:28-03:00",
+ "ultima_execucao": "2026-12-05T09:30:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -5516,9 +5561,6 @@
    "cupons_desconto/85067"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53315",
-   "gurudaspromos/53316",
-   "gurudaspromos/53317",
    "gurudaspromos/53318",
    "gurudaspromos/53319",
    "gurudaspromos/53320",
@@ -5815,7 +5857,10 @@
    "gurudaspromos/53611",
    "gurudaspromos/53612",
    "gurudaspromos/53613",
-   "gurudaspromos/53614"
+   "gurudaspromos/53614",
+   "gurudaspromos/53615",
+   "gurudaspromos/53616",
+   "gurudaspromos/53617"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5929,10 +5974,6 @@
    "passageirodeprimeira/29981"
   ],
   "pechinchou": [
-   "pechinchou/243871",
-   "pechinchou/243872",
-   "pechinchou/243873",
-   "pechinchou/243874",
    "pechinchou/243875",
    "pechinchou/243876",
    "pechinchou/243877",
@@ -6228,11 +6269,13 @@
    "pechinchou/244167",
    "pechinchou/244168",
    "pechinchou/244169",
-   "pechinchou/244170"
+   "pechinchou/244170",
+   "pechinchou/244171",
+   "pechinchou/244172",
+   "pechinchou/244173",
+   "pechinchou/244174"
   ],
   "pelandobr": [
-   "pelandobr/104103",
-   "pelandobr/104104",
    "pelandobr/104105",
    "pelandobr/104106",
    "pelandobr/104107",
@@ -6530,7 +6573,9 @@
    "pelandobr/104399",
    "pelandobr/104400",
    "pelandobr/104401",
-   "pelandobr/104402"
+   "pelandobr/104402",
+   "pelandobr/104403",
+   "pelandobr/104404"
   ]
  }
 }
