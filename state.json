@@ -8337,6 +8337,9 @@
   "2 4ghz bluetooth fuxi gamer h6 havit headset|180": {
    "achadosdotb": "2026-12-05T13:50:25.718372+00:00"
   },
+  "2 5 512gb interna kootion pc sata ssd|360": {
+   "pelandobr": "2026-12-05T20:20:23.230312+00:00"
+  },
   "2 5k atmos dolby idea lenovo som tab|1440": {
    "achadosdotb": "2026-12-05T18:30:26.805742+00:00"
   },
@@ -8728,31 +8731,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T20:10:25.863303+00:00"
+   "ultimo_ok": "2026-12-05T20:20:22.147739+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T20:10:25.250679+00:00"
+   "ultimo_ok": "2026-12-05T20:20:21.577501+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T20:10:26.466644+00:00"
+   "ultimo_ok": "2026-12-05T20:20:22.696516+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T20:10:26.732066+00:00"
+   "ultimo_ok": "2026-12-05T20:20:22.963316+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T20:10:27.032031+00:00"
+   "ultimo_ok": "2026-12-05T20:20:23.213420+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T20:10:26.167979+00:00"
+   "ultimo_ok": "2026-12-05T20:20:22.410885+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T20:10:25.548338+00:00"
+   "ultimo_ok": "2026-12-05T20:20:21.835819+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -8763,7 +8766,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-05T17:10:55-03:00",
+ "ultima_execucao": "2026-12-05T17:20:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -9318,7 +9321,6 @@
    "cupons_desconto/85078"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53404",
    "gurudaspromos/53405",
    "gurudaspromos/53406",
    "gurudaspromos/53407",
@@ -9617,7 +9619,8 @@
    "gurudaspromos/53700",
    "gurudaspromos/53701",
    "gurudaspromos/53702",
-   "gurudaspromos/53703"
+   "gurudaspromos/53703",
+   "gurudaspromos/53704"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -10042,8 +10045,6 @@
    "pechinchou/244253"
   ],
   "pelandobr": [
-   "pelandobr/104159",
-   "pelandobr/104160",
    "pelandobr/104161",
    "pelandobr/104162",
    "pelandobr/104163",
@@ -10341,7 +10342,9 @@
    "pelandobr/104455",
    "pelandobr/104456",
    "pelandobr/104457",
-   "pelandobr/104458"
+   "pelandobr/104458",
+   "pelandobr/104459",
+   "pelandobr/104460"
   ]
  }
 }
