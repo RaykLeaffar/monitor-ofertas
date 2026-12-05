@@ -240,7 +240,7 @@
    "U4GUST": "2026-12-02T18:20:20.527003+00:00"
   },
   "amazon": {
-   "15IMPERDIVEL": "2026-12-04T20:50:20.738240+00:00",
+   "15IMPERDIVEL": "2026-12-05T00:00:32.093670+00:00",
    "15OFF": "2026-12-04T11:30:29.468004+00:00",
    "25IMPERDIVEL": "2026-12-04T23:50:22.514662+00:00",
    "IMPERDIVEL30": "2026-12-04T19:50:25.220358+00:00",
@@ -2575,6 +2575,12 @@
     3889.0
    ]
   ],
+  "eletronicos|15 5 agil asus go leve notebook ryzen vivobook": [
+   [
+    "2026-12-05T00:00+00:00",
+    2549.15
+   ]
+  ],
   "eletronicos|15 512 5825u 7 8 amd asus gb m1502ya nj611 notebook ram ryzen ssd vivobook": [
    [
     "2026-12-04T16:30+00:00",
@@ -3353,6 +3359,10 @@
     "normal": 3834.68
    },
    "quando": "2026-12-04T23:50:26.916414+00:00"
+  },
+  "15 5 agil asus go leve notebook ryzen vivobook": {
+   "dado": null,
+   "quando": "2026-12-05T00:00:35.981073+00:00"
   },
   "15 512 5825u 7 8 amd asus gb m1502ya nj611 notebook ram ryzen ssd vivobook": {
    "dado": {
@@ -4159,6 +4169,9 @@
   "128gb 4gb 50mp 6 7 a07 cam galaxy|720": {
    "pechinchou": "2026-12-04T19:00:38.290758+00:00"
   },
+  "128gb 4gb 50mp 6 7 a17 galaxy ip54|700": {
+   "pechinchou": "2026-12-05T00:00:35.981806+00:00"
+  },
   "128gb 4gb 5g g47 moto motorola ram|980": {
    "gurudaspromos": "2026-12-04T15:00:35.931093+00:00"
   },
@@ -4207,9 +4220,6 @@
   "144hz 27 full gamer hd ips lg monitor|620": {
    "pelandobr": "2026-12-04T14:20:23.819894+00:00"
   },
-  "144hz 4k 85 google qled smart tcl tv|6200": {
-   "achadosdotb": "2026-12-04T00:00:35.210518+00:00"
-  },
   "1450w autolimpeza bico borrifa cleaner esfrega extrai extratora|420": {
    "pechinchou": "2026-12-04T13:50:26.185118+00:00"
   },
@@ -4225,11 +4235,11 @@
   "15 2 ate bluetooth caixa encore essential horas|1060": {
    "pechinchou": "2026-12-04T16:30:28.965596+00:00"
   },
+  "15 5 agil asus go leve notebook ryzen|2540": {
+   "achadosdotb": "2026-12-05T00:00:34.805930+00:00"
+  },
   "15 512 5825u 7 8 amd asus gb|2940": {
    "achadosdotb": "2026-12-04T16:30:27.153796+00:00"
-  },
-  "16 512gb amoled armazenamento oppo reno tela|4880": {
-   "achadosdotb": "2026-12-04T00:00:35.213065+00:00"
   },
   "16 512gb asus i7 keepos ssd vivobook|3360": {
    "achadosdotb": "2026-12-04T23:50:24.990374+00:00"
@@ -4726,31 +4736,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:50:23.825392+00:00"
+   "ultimo_ok": "2026-12-05T00:00:33.547689+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:50:23.233648+00:00"
+   "ultimo_ok": "2026-12-05T00:00:32.901981+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:50:24.423240+00:00"
+   "ultimo_ok": "2026-12-05T00:00:34.180887+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:50:24.684520+00:00"
+   "ultimo_ok": "2026-12-05T00:00:34.481362+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:50:24.959514+00:00"
+   "ultimo_ok": "2026-12-05T00:00:34.782023+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:50:24.129113+00:00"
+   "ultimo_ok": "2026-12-05T00:00:33.871062+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-04T23:50:23.509574+00:00"
+   "ultimo_ok": "2026-12-05T00:00:33.216697+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4761,7 +4771,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-04T20:50:26-03:00",
+ "ultima_execucao": "2026-12-04T21:00:35-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -4896,7 +4906,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13377",
    "achadosdotb/13378",
    "achadosdotb/13379",
    "achadosdotb/13380",
@@ -5195,7 +5204,8 @@
    "achadosdotb/13676",
    "achadosdotb/13677",
    "achadosdotb/13678",
-   "achadosdotb/13679"
+   "achadosdotb/13679",
+   "achadosdotb/13680"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5298,7 +5308,6 @@
    "cupons_desconto/85060"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53295",
    "gurudaspromos/53296",
    "gurudaspromos/53297",
    "gurudaspromos/53298",
@@ -5597,7 +5606,8 @@
    "gurudaspromos/53591",
    "gurudaspromos/53592",
    "gurudaspromos/53593",
-   "gurudaspromos/53594"
+   "gurudaspromos/53594",
+   "gurudaspromos/53595"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5707,7 +5717,6 @@
    "passageirodeprimeira/29979"
   ],
   "pechinchou": [
-   "pechinchou/243851",
    "pechinchou/243852",
    "pechinchou/243853",
    "pechinchou/243854",
@@ -6006,10 +6015,10 @@
    "pechinchou/244147",
    "pechinchou/244148",
    "pechinchou/244149",
-   "pechinchou/244150"
+   "pechinchou/244150",
+   "pechinchou/244151"
   ],
   "pelandobr": [
-   "pelandobr/104071",
    "pelandobr/104072",
    "pelandobr/104073",
    "pelandobr/104074",
@@ -6308,7 +6317,8 @@
    "pelandobr/104367",
    "pelandobr/104368",
    "pelandobr/104369",
-   "pelandobr/104370"
+   "pelandobr/104370",
+   "pelandobr/104371"
   ]
  }
 }
