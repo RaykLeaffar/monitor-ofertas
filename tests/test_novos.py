@@ -171,24 +171,67 @@ def test_pontos_da_nota():
     assert radar.pontos_raridade(RADAR, "menor preco historico hoje")[0] == 25
 
 
-def test_radar_alerta_fogao(monkeypatch):
-    """Exemplo do briefing: fogão que custa R$ 2.000 saindo a R$ 1.100."""
-    estado, n = {}, notif()
-    monkeypatch.setattr(radar, "preco_normal", lambda e, nome, s: {
-        "normal": 2000.0, "fonte": "mediana de 40 dias do Buscapé", "nome": nome, "link": "https://b",
-        "atual": 1999.0, "min40": 1950.0})
-    txt = "Fogão Brastemp 5 Bocas BFS5NCR Inox\n\nDe R$ 2.199 Por R$ 1.100 no Pix\n📍 Magazine Luiza\n" \
-          "⚡ RELÂMPAGO"
-    post = {"id": "c/1", "canal": "pelandobr", "texto": txt, "links": ["https://magalu.com/x"],
-            "url": "https://t.me/c/1", "quando": datetime.now(timezone.utc)}
+def _hist(*precos_datas):
+    return [{"id": f"c/{i}", "data": d, "preco": p, "qtd": None, "canal": "pelandobr", "url": f"https://t.me/c/{i}",
+             "nome": "x"} for i, (p, d) in enumerate(precos_datas)]
+
+
+def _post_radar(txt, pid="c/99"):
+    post = {"id": pid, "canal": "pelandobr", "texto": txt, "links": ["https://magalu.com/x"],
+            "url": f"https://t.me/{pid}", "quando": datetime.now(timezone.utc)}
     post["_oferta"] = principal.texto.extrair_oferta(txt, post["links"])
-    radar.rodar(estado, RADAR, {}, n, [post], None, None)
+    return post
+
+
+FOGAO = "Fogão Brastemp 5 Bocas BFS5NCR Inox\n\nDe R$ 2.199 Por R$ 1.100 no Pix\n📍 Magazine Luiza\n⚡ RELÂMPAGO"
+
+
+def test_radar_alerta_no_menor_preco_do_historico(monkeypatch):
+    """Exemplo do briefing: fogão que costuma sair a R$ 2.000 em promoção, agora a R$ 1.100."""
+    estado, n = {}, notif()
+    monkeypatch.setattr(radar, "historico_canais", lambda *a, **k: _hist(
+        (1890, "2025-12-01"), (2050, "2026-03-10"), (1150, "2026-06-20"), (1990, "2026-10-02")))
+    radar.rodar(estado, RADAR, {}, n, [_post_radar(FOGAO)], None, None)
     assert n.envios and n.envios[0]["destino"] == "radar"
     msg = n.enviadas[0]
-    assert msg.startswith("⚡ <b>RADAR · nota ") and "R$ 1.100</b> final · normal R$ 2.000" in msg
-    # mesma oferta em 24 h não repete
+    assert msg.startswith("⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>")
+    assert "📉 Menor em promoção: R$ 1.150 em 20/06/2026" in msg and "4 promoções em 10 meses" in msg
+    radar.rodar(estado, RADAR, {}, n, [_post_radar(FOGAO)], None, None)
+    assert len(n.enviadas) == 1  # mesma oferta em 24 h não repete
+
+
+def test_radar_caso_real_tenis_grand_court(monkeypatch):
+    """05/12/2026: R$ 170,91 parecia 72% abaixo do 'normal' (anúncio importado de R$ 618 no Buscapé).
+    Nos canais o Grand Court Base saiu a R$ 93-180 no último ano: não é alerta."""
+    estado, n = {}, notif()
+    monkeypatch.setattr(radar, "historico_canais", lambda *a, **k: _hist(
+        (139.99, "2025-11-28"), (123, "2026-03-22"), (145.59, "2026-03-24"), (93, "2026-08-01"),
+        (151, "2026-08-08"), (158, "2026-11-09")))
+    txt = "Tênis Masculino Adidas Grand Court Base\n\nPor R$ 170,91 na Netshoes\nUse o cupom: PROMOBIT"
+    post = _post_radar(txt)
+    post["_oferta"]["loja"] = "netshoes"
     radar.rodar(estado, RADAR, {}, n, [post], None, None)
-    assert len(n.enviadas) == 1
+    assert not n.enviadas
+
+
+def test_radar_sem_historico_nao_alerta(monkeypatch):
+    estado, n = {}, notif()
+    monkeypatch.setattr(radar, "historico_canais", lambda *a, **k: _hist((1200, "2026-11-20")))
+    radar.rodar(estado, RADAR, {}, n, [_post_radar(FOGAO)], None, None)
+    assert not n.enviadas
+    assert "sem histórico suficiente" in estado["radar_quase"][0]["motivo"]
+
+
+def test_radar_perto_do_menor_vai_para_o_resumo(monkeypatch):
+    estado, n = {}, notif()
+    monkeypatch.setattr(radar, "historico_canais", lambda *a, **k: _hist(
+        (1010, "2026-01-10"), (1300, "2026-05-01"), (1250, "2026-09-01")))
+    radar.rodar(estado, RADAR, {}, n, [_post_radar(FOGAO)], None, None)  # 1.100 = +9% do menor
+    assert not n.enviadas and estado["radar_quase"][0]["nota"] == 65
+
+
+def test_termo_de_busca_do_historico():
+    assert radar.termo_busca("Tênis Masculino Adidas Grand Court Base") == "adidas grand court base"
 
 
 def test_radar_ignora_post_da_lista():
@@ -402,3 +445,11 @@ def test_trecho_e_so_ida(monkeypatch):
                                          canal="passageirodeprimeira", pid="p/9")], None, lambda *a, **k: None)
     assert n.enviadas and "R$ 2.460 por pessoa" in n.enviadas[0] and "EXCEPCIONAL" not in n.enviadas[0]
     assert viagens.so_ida(viagens.texto.norm("voos ida e volta por trecho")) is False
+
+
+def test_similaridade_medidas_e_genero():
+    s = radar.similaridade
+    assert s("NIVEA SUN Protetor Solar Protect & Hidrata FPS 70 200ml",
+             "NIVEA SUN Protetor Solar Protect & Hidrata FPS 30 200ml") == 0
+    assert s("Tênis Masculino Adidas Grand Court Base", "Tênis Adidas Grand Court Base") >= 0.6
+    assert s("Tênis Masculino Adidas Grand Court Base", "Tênis Feminino Adidas Grand Court Base") == 0

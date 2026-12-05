@@ -2,7 +2,7 @@
 import html
 import json
 import re
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from statistics import median
 
 from bs4 import BeautifulSoup
@@ -32,8 +32,12 @@ def tokens(s: str) -> set:
 
 
 def codigos(toks: set) -> set:
-    """Códigos de modelo (letras e números juntos, ex.: 42ezvca12m5, s24, rtx4060)."""
-    return {t for t in toks if re.search(r"\d", t) and re.search(r"[a-z]", t) and len(t) >= 3}
+    """Códigos de modelo (letras e números juntos, ex.: 42ezvca12m5, s24, rtx4060).
+    Medidas (200ml, 900g, 256gb, 12000btus, 55pol, 1000w) não são código: o FPS 70 200ml e o FPS 30 200ml
+    não são o mesmo produto."""
+    unidade = re.compile(r"^\d+(?:ml|l|g|gr|kg|mg|gb|tb|mb|mah|w|v|hz|btus?|pol|cm|mm|m|un|x)$")
+    return {t for t in toks if re.search(r"\d", t) and re.search(r"[a-z]", t) and len(t) >= 3
+            and not unidade.match(t)}
 
 
 GENERICOS = {"casual", "original", "unissex", "hi", "wall", "split", "inverter", "frio", "quente", "bivolt",
@@ -51,7 +55,12 @@ def similaridade(a: str, b: str) -> float:
     ca, cb = codigos(ta), codigos(tb)
     if ca and cb:
         return 1.0 if ca & cb else 0.0  # código de modelo decide
-    so_a, so_b = ta - tb - GENERICOS, tb - ta - GENERICOS
+    generos = {"masculino", "feminino", "infantil", "kids", "juvenil"}
+    ga, gb = ta & generos, tb & generos
+    if ga and gb and not (ga & gb):
+        return 0.0  # masculino x feminino x infantil: produtos diferentes
+    # o gênero só de um lado não conta como diferença ("Grand Court Base" = "Grand Court Base Masculino")
+    so_a, so_b = ta - tb - GENERICOS - generos, tb - ta - GENERICOS - generos
     if so_a and so_b:
         return 0.0
     return len(ta & tb) / min(len(ta), len(tb))
@@ -258,7 +267,7 @@ def avaliar_post(estado, cfg, cupons_cfg, notif, post, oferta, sess, orcamento: 
     if loja in set(cfg.get("marketplaces", [])):
         avisos.append("conferir se o vendedor é a loja oficial/a própria loja")
 
-    # pré-filtro barato antes de gastar acessos ao Buscapé
+    # pré-filtro barato antes de gastar acessos à busca dos canais
     rar, termo_rar = pontos_raridade(cfg, n)
     de = texto.preco_antigo(post["texto"])
     pista = (de and de > 0 and 1 - oferta["preco"] / de >= 0.30) or rar > 0 or regras is not None
@@ -266,65 +275,45 @@ def avaliar_post(estado, cfg, cupons_cfg, notif, post, oferta, sess, orcamento: 
     conf = confirmacoes(estado, assin, post["canal"])
     if not pista and conf < 2:
         return
-    if orcamento[0] <= 0:
-        return
-    orcamento[0] -= 1
 
-    # preço normal
-    qtd = quantidade(nome) if regras else None
-    chave_hist = f"{cat}|{' '.join(sorted(tokens(nome)))[:100]}"
-    try:
-        ref = preco_normal(estado, nome, sess)
-    except Exception as erro:  # noqa: BLE001 - o radar não derruba a execução
-        print(f"[radar] Buscapé falhou para '{nome[:50]}': {type(erro).__name__}")
-        ref = None
-    normal, fonte_normal = None, None
-    if ref:
-        normal, fonte_normal = ref["normal"], ref["fonte"]
-        qtd_ref = quantidade(ref["nome"]) if qtd else None
-        if qtd and qtd_ref and qtd_ref[1] == qtd[1] and qtd_ref[0] > 0:
-            normal = normal * qtd[0] / qtd_ref[0]  # compara pelo preço por kg/ml/unidade
+    # Regra (decidida em 05/12/2026): oferta boa é a que está no MENOR preço do histórico de promoções
+    # do mesmo produto (posts antigos dos canais, ~1 a 1,5 ano) ou até `margem_minimo`% acima dele.
+    # Nada de mediana do Buscapé: um anúncio único/importado virava "preço normal" e gerava alerta falso.
+    qtd = quantidade(nome)
+    hist = historico_canais(estado, nome, cfg, sess, post["id"], orcamento)
+    if hist is None:
+        return  # sem orçamento de buscas nesta execução: o post fica para o histórico próprio
+    regs = []
+    for r in hist:
+        valor = r["preco"]
+        if qtd and r.get("qtd") and r["qtd"][1] == qtd[1] and r["qtd"][0] > 0:
+            valor = valor * qtd[0] / r["qtd"][0]  # mesma base de comparação (kg, ml, unidade)
+        regs.append({**r, "valor": round(valor, 2)})
     unit = final / qtd[0] if qtd and qtd[0] else None
-    registrar_hist(estado, chave_hist, unit if unit else final)
-    if normal is None:
-        proprio = normal_proprio(estado, chave_hist)
-        if proprio:
-            normal = proprio * qtd[0] if (unit and qtd) else proprio
-            fonte_normal = "mediana do histórico do monitor"
-    if normal is None:
-        return  # sem preço normal confiável não dá nota
-
-    d = 1 - final / normal
-    economia = normal - final
-    if economia <= 0:
+    item = {"nome": nome, "final": round(final, 2), "loja": loja, "link": next(iter(post["links"]), post["url"]),
+            "post": post["url"], "canal": post["canal"], "data": agora().isoformat()}
+    datas = sorted(r["data"] for r in regs)
+    meses = (date.fromisoformat(datas[-1]) - date.fromisoformat(datas[0])).days / 30 if datas else 0
+    if len(regs) < cfg.get("historico_minimo_registros", 3) or meses * 30 < cfg.get("historico_minimo_dias", 90):
+        print(f"[radar] sem histórico suficiente ({len(regs)} registros, {meses:.0f} meses): {nome[:60]}")
+        estado.setdefault("radar_quase", []).append(
+            {**item, "nota": 55, "normal": round(median(r["valor"] for r in regs), 2) if regs else item["final"],
+             "motivo": f"sem histórico suficiente ({len(regs)} promoções em {meses:.0f} meses)"})
         return
-    if ref and ref.get("atual") and ref["atual"] <= final * 1.03:
-        conf = max(conf, 2)
-    p_desc, p_econ = pontos_desconto(d), pontos_economia(economia)
-    p_conf = 15.0 if conf >= 2 else 0.0
-    nota = round(p_desc + p_econ + rar + p_conf)
-    motivos.append(f"{d * 100:.0f}% abaixo do normal ({p_desc:.0f} pts)")
-    motivos.append(f"economia de {preco.brl(economia)} ({p_econ:.0f} pts)")
+    menor = min(regs, key=lambda r: r["valor"])
+    tipico = median(r["valor"] for r in regs)
+    acima = final / menor["valor"] - 1
+    margem = cfg.get("margem_minimo", 5) / 100
+    nota = 70 if acima <= margem else 65 if acima <= 0.10 else 60 if acima <= 0.15 else 55 if acima <= 0.25 else 0
+    print(f"[radar] {nome[:60]} {preco.brl(final)}: menor do histórico {preco.brl(menor['valor'])} "
+          f"({acima * 100:+.0f}%), {len(regs)} promoções em {meses:.0f} meses")
     if rar:
-        motivos.append(f"\"{termo_rar}\" ({rar:.0f} pts)")
-    if p_conf:
-        motivos.append("confirmada em 2+ fontes (15 pts)")
-
-    # regras próprias decidem pelo desconto mínimo, não pela nota
-    if regras:
-        dispara = d * 100 >= regras.get("desconto_minimo", 40)
-        if cat == "roupas" and re.search(r"(60|70|80)\s*%\s*off.*(site todo|loja toda|outlet)|outlet.*(60|70|80)\s*%", n):
-            dispara = True
-            motivos.append("queima/outlet com 60%+ no site todo")
-        nota = max(nota, cfg.get("nota_alerta", 70)) if dispara else min(nota, cfg.get("nota_alerta", 70) - 1)
-
-    item = {"nome": nome, "nota": nota, "final": round(final, 2), "normal": round(normal, 2), "loja": loja,
-            "link": next(iter(post["links"]), post["url"]), "post": post["url"], "canal": post["canal"],
-            "data": agora().isoformat(), "motivo": "; ".join(motivos)}
-    print(f"[radar] nota {nota}: {nome[:60]} {preco.brl(final)} (normal {preco.brl(normal)})")
-    if nota < cfg.get("nota_resumo", 55):
+        motivos.append(f"o post diz \"{termo_rar}\"")
+    item.update(nota=nota, normal=round(tipico, 2), minimo=menor["valor"],
+                motivo=f"{acima * 100:+.0f}% do menor preço do histórico" + (f"; {motivos[0]}" if motivos else ""))
+    if not nota:
         return
-    if nota < cfg.get("nota_alerta", 70):
+    if nota < 70:
         estado.setdefault("radar_quase", []).append(item)
         return
     chave = f"radar|{assin}|{loja}"
@@ -334,7 +323,7 @@ def avaliar_post(estado, cfg, cupons_cfg, notif, post, oferta, sess, orcamento: 
     if anterior and anterior["quando"] >= (agora() - timedelta(hours=24)).isoformat() and \
             final >= anterior["final"] - 0.5:
         return  # mesma oferta em 24 h: só reenvia se o preço cair
-    msg = formatar(item, calc, oferta, fonte_normal, ref, unit, qtd, avisos, d, economia)
+    msg = formatar(item, calc, oferta, menor, tipico, regs, meses, unit, qtd, avisos, acima)
     dados = {"nome": nome, "preco": round(final, 2), "loja": loja, "link": item["link"], "termo": nome,
              "chave_produto": chave}
     if interacao.alertar(estado, notif, msg, chave=chave, tipo="radar", destino="radar", repetir=False,
@@ -342,12 +331,61 @@ def avaliar_post(estado, cfg, cupons_cfg, notif, post, oferta, sess, orcamento: 
         estado["radar_alertados"][chave] = {"quando": agora().isoformat(), "final": final}
 
 
-def formatar(item, calc, oferta, fonte_normal, ref, unit, qtd, avisos, d, economia) -> str:
+GENERICOS_BUSCA = {"tenis", "masculino", "feminino", "unissex", "infantil", "kit", "combo", "parcelado", "app",
+                   "regional", "lancamento", "oficial", "promocao", "oferta"}
+
+
+def termo_busca(nome: str) -> str:
+    """Palavras que identificam o produto, na ordem (ex.: 'adidas grand court base')."""
+    ts = [t for t in re.sub(r"[^a-z0-9 ]", " ", texto.norm(nome)).split()
+          if len(t) > 1 and t not in STOP and t not in GENERICOS_BUSCA and t not in GENERICOS]
+    return " ".join(ts[:4])
+
+
+def historico_canais(estado, nome, cfg, sess, post_id, orcamento, cache_dias=3):
+    """Promoções antigas do mesmo produto nos canais (busca pública t.me/s/<canal>?q=).
+    Cache de 3 dias por produto. Retorna None se não há orçamento de buscas nesta execução."""
+    chave = " ".join(sorted(tokens(nome)))[:120]
+    cache = estado.setdefault("radar_hist_canais", {})
+    c = cache.get(chave)
+    if not (c and c["quando"] >= (agora() - timedelta(days=cache_dias)).isoformat()):
+        if orcamento[0] <= 0:
+            return None
+        orcamento[0] -= 1
+        termo, regs = termo_busca(nome), []
+        for canal in cfg.get("canais_historico", []) if termo else []:
+            try:
+                r = sess.get(f"https://t.me/s/{canal}", params={"q": termo}, timeout=20)
+                posts = fontes.parse_canal(r.text, canal)
+            except Exception as erro:  # noqa: BLE001
+                print(f"[radar] busca no @{canal} falhou ({type(erro).__name__})")
+                continue
+            for p in posts:
+                nome_p = texto.nome_produto(p["texto"])
+                if not nome_p or not p["quando"] or similaridade(nome, nome_p) < 0.6:
+                    continue
+                v, _ = texto.extrair_preco(p["texto"])
+                if not v:
+                    continue
+                q = quantidade(nome_p)
+                regs.append({"id": p["id"], "data": p["quando"].date().isoformat(), "preco": v,
+                             "qtd": list(q) if q else None, "canal": canal, "url": p["url"], "nome": nome_p[:80]})
+        c = cache[chave] = {"quando": agora().isoformat(), "regs": regs}
+    return [r for r in c["regs"] if r["id"] != post_id]
+
+
+def formatar(item, calc, oferta, menor, tipico, regs, meses, unit, qtd, avisos, acima) -> str:
     e = html.escape
-    linhas = [f"⚡ <b>RADAR · nota {item['nota']}</b>",
+    titulo = "NOVO MENOR PREÇO do histórico" if acima < -0.005 else \
+        "no menor preço do histórico" if acima <= 0.005 else f"{acima * 100:.0f}% acima do menor do histórico"
+    q = menor["data"]
+    linhas = [f"⚡ <b>RADAR · {titulo}</b>",
               f"<b>{e(item['nome'])}</b>",
-              f"<b>{preco.brl(item['final'])}</b> final · normal {preco.brl(item['normal'])} "
-              f"({e(fonte_normal)}) · economia {preco.brl(economia)} ({d * 100:.0f}%)"]
+              f"<b>{preco.brl(item['final'])}</b> final",
+              f"📉 Menor em promoção: {preco.brl(menor['valor'])} em {q[8:10]}/{q[5:7]}/{q[:4]} "
+              f"(<a href=\"{e(menor['url'], quote=True)}\">@{e(menor['canal'])}</a>) · típico em promoção: "
+              f"{preco.brl(tipico)}",
+              f"Histórico: {len(regs)} promoções em {meses:.0f} meses nos canais"]
     if unit and qtd:
         u = {"kg": "kg", "ml": "ml", "un": "unidade"}[qtd[1]]
         fator = 100 if qtd[1] == "ml" else 1
@@ -358,16 +396,12 @@ def formatar(item, calc, oferta, fonte_normal, ref, unit, qtd, avisos, d, econom
         linhas.append("Condições: " + e("; ".join(calc["condicoes"])))
     for cb in calc["cashback"]:
         linhas.append(f"+ {e(cb['nome'])} {cb['percentual']:g}% (~{preco.brl(cb['valor'])})")
-    linhas.append("Por que a nota: " + e(item["motivo"]))
     if any(t in item["motivo"] for t in ("erro de preco", "bug", "preco bugado", "tarifa erro")):
         linhas.append("⚠️ Erro de preço: a loja pode cancelar o pedido. Vale comprar rápido, sem contar com a entrega.")
     for a in avisos:
         linhas.append("⚠️ " + e(a))
-    fim = f"Fonte: @{e(item['canal'])} · <a href=\"{e(item['post'], quote=True)}\">post</a> · " \
-          f"<a href=\"{e(item['link'], quote=True)}\">oferta</a>"
-    if ref and ref.get("link"):
-        fim += f" · <a href=\"{e(ref['link'], quote=True)}\">histórico</a>"
-    linhas.append(fim)
+    linhas.append(f"Fonte: @{e(item['canal'])} · <a href=\"{e(item['post'], quote=True)}\">post</a> · "
+                  f"<a href=\"{e(item['link'], quote=True)}\">oferta</a>")
     return "\n".join(linhas)
 
 

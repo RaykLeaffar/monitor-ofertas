@@ -1,16 +1,23 @@
 # ⚡ RADAR: ofertas imperdíveis de qualquer produto (fora da LISTA de produtos.yaml).
-# Lê os mesmos posts dos canais. Cada oferta ganha uma nota de 0 a 100:
-#   desconto real (até 40): preço final x preço normal (mediana de 40 dias do Buscapé ou o
-#                           histórico do próprio monitor). Nunca usa o "de" da loja.
-#                           20% abaixo = 0 pts, 40% = 30 pts, 55% ou mais = 40 pts.
-#   economia em R$ (até 20): R$ 300 = 10 pts, R$ 800 ou mais = 20 pts.
-#   raridade (até 25):      "menor preço histórico", "relâmpago", "bug", "erro de preço"...
-#   confirmação (até 15):   a mesma oferta em 2+ canais, ou o Buscapé mostra o mesmo preço.
+# Lê os mesmos posts dos canais.
+#
+# Regra (decidida em 05/12/2026): oferta boa é a que está no MENOR preço do histórico de promoções
+# do mesmo produto ou até `margem_minimo`% acima dele. O histórico vem dos posts antigos dos canais
+# (busca pública do Telegram, ~1 a 1,5 ano). Nunca usa o "de" da loja nem a mediana do Buscapé.
+#   até a margem       -> alerta
+#   até 10% acima      -> resumo diário e semanal (nota 65)
+#   até 15% acima      -> resumo diário e semanal (nota 60)
+#   até 25% acima      -> resumo diário (nota 55)
+#   sem histórico      -> resumo diário ("sem histórico suficiente"), nunca alerta
 # Maiúsculas e acentos são ignorados em todas as listas. Termo com * casa começo de palavra.
 
-nota_alerta: 70          # manda no grupo do RADAR (com som)
-nota_resumo: 55          # 55 a 69 vão para o resumo diário; 60 a 69 para o semanal
-consultas_por_execucao: 4  # quantas ofertas por execução podem ser conferidas no Buscapé (2 acessos cada)
+margem_minimo: 5                   # % acima do menor preço do histórico que ainda vale alerta
+historico_minimo_registros: 3      # promoções antigas do mesmo produto, no mínimo
+historico_minimo_dias: 90          # ...espalhadas por pelo menos 3 meses
+canais_historico: [cupons_desconto, pelandobr, pechinchou, gurudaspromos]
+consultas_por_execucao: 2          # produtos novos pesquisados por execução (4 buscas cada; cache de 3 dias)
+nota_alerta: 70
+nota_resumo: 55
 preco_minimo: 150
 
 lojas_confiaveis: [mercadolivre, magalu, amazon, kabum, casasbahia, pontofrio, extra, fastshop,

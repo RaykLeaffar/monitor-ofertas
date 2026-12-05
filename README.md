@@ -8,7 +8,7 @@ Vigia ofertas relâmpago e avisa no Telegram quando o **preço final** (cupom, d
 |---|---|
 | `produtos.yaml` | Itens, palavras-chave, alvos, canais e páginas de produto. É aqui que você acrescenta itens. |
 | `cupons.yaml` | Cupons, descontos de pagamento, extras (Prime, Programe e Poupe), saldo/moedas e cashback por loja. |
-| `radar.yaml` | ⚡ RADAR: categorias, marcas, lojas confiáveis e regras de nota das ofertas imperdíveis de qualquer produto. |
+| `radar.yaml` | ⚡ RADAR: categorias, marcas, lojas confiáveis e a regra do menor preço do histórico (margem, mínimo de registros, canais pesquisados). |
 | `viagens.yaml` | ✈️🚢🧳 Rotas, cruzeiros, pacotes, milhas e prazos, com os tetos "fora da curva". |
 | `state.json` | Estado salvo pelo próprio workflow: posts já vistos, alertas enviados, histórico de preço, saúde das fontes. Não edite. |
 | `monitor/` | Código: `fontes.py` (adaptadores), `texto.py` (preço/loja/cupom do post), `itens.py` (palavras-chave), `preco.py` (otimizador do preço final), `telegram.py` (envio, botões), `interacao.py` (cliques, repetição, `/comprei`, vigília de 7 dias), `radar.py`, `viagens.py`, `principal.py` (execução e resumos). |
@@ -54,7 +54,7 @@ Com `TELEGRAM_BOT_TOKEN` e `TELEGRAM_CHAT_ID` no ambiente e sem `--simular`, as 
 | Destino | O que chega | Segredo |
 |---|---|---|
 | 🎯 LISTA (conversa com o bot) | itens de `produtos.yaml`, viagens, milhas, resumos. Fixado, com botões ✅ Vi / ❌ Não quero / 🛒 Comprei (✈️ Já comprei nas viagens). Sem "Vi", repete a cada ~15–20 min, até 3 vezes, enquanto a oferta estiver ativa. | `TELEGRAM_CHAT_ID` |
-| ⚡ RADAR (grupo separado, com som) | ofertas imperdíveis de qualquer produto, nota ≥ 70. Enquanto o grupo não existir, vão para a LISTA. | `TELEGRAM_RADAR_CHAT_ID` |
+| ⚡ RADAR (grupo separado, com som) | ofertas de qualquer produto que estejam no **menor preço do histórico de promoções** do mesmo produto (posts antigos dos canais, 1 a 2 anos) ou até 5% acima. Sem histórico suficiente, não alerta. Enquanto o grupo não existir, vão para a LISTA. | `TELEGRAM_RADAR_CHAT_ID` |
 
 Os cliques são lidos a cada execução (até 10 min de atraso). Comandos na conversa com o bot: `/comprei <link ou nome> <preço>`, `/compras`, `/ajuda`.
 
