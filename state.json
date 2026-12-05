@@ -5718,9 +5718,6 @@
   "1 100 16 arzopa fhd monitor portatil srgb|460": {
    "achadosdotb": "2026-12-04T20:20:28.726408+00:00"
   },
-  "1 110v 15 2l arno bar bico cafeteira|600": {
-   "cupons_desconto": "2026-12-04T16:50:24.067242+00:00"
-  },
   "1 128gb 259 5g a37 amazon galaxy|1260": {
    "achadosdotb": "2026-12-04T20:50:22.792173+00:00"
   },
@@ -5766,11 +5763,11 @@
   "110v 337l consul free frost geladeira|1640": {
    "pelandobr": "2026-12-05T10:10:39.469675+00:00"
   },
-  "11l 1400w agua aqp20 aspirador electrolux po sopro|220": {
-   "pechinchou": "2026-12-04T16:50:24.079417+00:00"
-  },
   "12 128gb 50 5g 6 7 8 8gb|2600": {
    "pechinchou": "2026-12-05T14:20:37.413923+00:00"
+  },
+  "12 500w batedeira bbpe01 britania planetaria velocidades|220": {
+   "cupons_desconto": "2026-12-05T16:50:24.307798+00:00"
   },
   "12000 220v ar btus condicionado frio hisense split|1560": {
    "pelandobr": "2026-12-04T21:50:25.019889+00:00"
@@ -6227,9 +6224,6 @@
   "cara esse sua|2400": {
    "gurudaspromos": "2026-12-04T20:40:49.433045+00:00"
   },
-  "colocar espaco guarda leve ordem pra quarto roupa|620": {
-   "gurudaspromos": "2026-12-04T16:50:24.080314+00:00"
-  },
   "confortavel g335 gamer headset leve logitech|320": {
    "achadosdotb": "2026-12-05T02:00:33.694914+00:00"
   },
@@ -6270,31 +6264,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T16:40:25.990708+00:00"
+   "ultimo_ok": "2026-12-05T16:50:23.202989+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T16:40:25.378055+00:00"
+   "ultimo_ok": "2026-12-05T16:50:22.635191+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T16:40:26.650370+00:00"
+   "ultimo_ok": "2026-12-05T16:50:23.758259+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T16:40:26.940255+00:00"
+   "ultimo_ok": "2026-12-05T16:50:24.012535+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T16:40:27.267858+00:00"
+   "ultimo_ok": "2026-12-05T16:50:24.282114+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T16:40:26.327571+00:00"
+   "ultimo_ok": "2026-12-05T16:50:23.485105+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T16:40:25.666131+00:00"
+   "ultimo_ok": "2026-12-05T16:50:22.902675+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -6305,7 +6299,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-05T13:40:55-03:00",
+ "ultima_execucao": "2026-12-05T13:50:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -6851,10 +6845,12 @@
    "cupons_desconto/85069",
    "cupons_desconto/85070",
    "cupons_desconto/85071",
-   "cupons_desconto/85072"
+   "cupons_desconto/85072",
+   "cupons_desconto/85073",
+   "cupons_desconto/85074",
+   "cupons_desconto/85075"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53366",
    "gurudaspromos/53367",
    "gurudaspromos/53368",
    "gurudaspromos/53369",
@@ -7153,7 +7149,8 @@
    "gurudaspromos/53662",
    "gurudaspromos/53663",
    "gurudaspromos/53664",
-   "gurudaspromos/53665"
+   "gurudaspromos/53665",
+   "gurudaspromos/53666"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -7269,7 +7266,8 @@
    "passageirodeprimeira/29980",
    "passageirodeprimeira/29981",
    "passageirodeprimeira/29982",
-   "passageirodeprimeira/29983"
+   "passageirodeprimeira/29983",
+   "passageirodeprimeira/29984"
   ],
   "pechinchou": [
    "pechinchou/243909",
@@ -7574,7 +7572,6 @@
    "pechinchou/244208"
   ],
   "pelandobr": [
-   "pelandobr/104133",
    "pelandobr/104134",
    "pelandobr/104135",
    "pelandobr/104136",
@@ -7873,7 +7870,8 @@
    "pelandobr/104429",
    "pelandobr/104430",
    "pelandobr/104431",
-   "pelandobr/104432"
+   "pelandobr/104432",
+   "pelandobr/104433"
   ]
  }
 }
