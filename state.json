@@ -2899,6 +2899,12 @@
     3484.15
    ]
   ],
+  "informatica|15 asus eficiente go leve vivobook": [
+   [
+    "2026-12-05T00:20+00:00",
+    1954.15
+   ]
+  ],
   "informatica|165hz 32 curvo g5 gamer monitor odyssey qhd samsung": [
    [
     "2026-12-04T21:20+00:00",
@@ -3374,6 +3380,10 @@
     "normal": 3399.15
    },
    "quando": "2026-12-04T16:30:28.582033+00:00"
+  },
+  "15 asus eficiente go leve vivobook": {
+   "dado": null,
+   "quando": "2026-12-05T00:20:27.515272+00:00"
   },
   "16 256 8gb a18 apple gb iphone ram": {
    "dado": null,
@@ -4238,6 +4248,9 @@
   "15 512 5825u 7 8 amd asus gb|2940": {
    "achadosdotb": "2026-12-04T16:30:27.153796+00:00"
   },
+  "15 asus eficiente go leve vivobook|1960": {
+   "achadosdotb": "2026-12-05T00:20:26.297550+00:00"
+  },
   "16 512gb asus i7 keepos ssd vivobook|3360": {
    "achadosdotb": "2026-12-04T23:50:24.990374+00:00"
   },
@@ -4507,9 +4520,6 @@
   "5 amazfit bateria bip duradoura grande smartwatch tela|380": {
    "achadosdotb": "2026-12-04T16:30:28.582989+00:00"
   },
-  "5 amoled esporte garmin saude vivoactive|2060": {
-   "achadosdotb": "2026-12-04T00:20:23.317488+00:00"
-  },
   "50 bluetooth fi full hd qled smart toshiba|1580": {
    "achadosdotb": "2026-12-04T03:40:41.181621+00:00"
   },
@@ -4557,9 +4567,6 @@
   },
   "60h anc anker bluetooth fone ipx5 ouvido p40i|280": {
    "pelandobr": "2026-12-04T11:50:24.927716+00:00"
-  },
-  "64 alloy core desconto hyperx relampago rgb teclado|180": {
-   "achadosdotb": "2026-12-04T00:20:23.319246+00:00"
   },
   "7 compacto duinb hd hdmi lcd monitor tela|160": {
    "achadosdotb": "2026-12-04T13:40:48.823279+00:00"
@@ -4736,31 +4743,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:10:21.863667+00:00"
+   "ultimo_ok": "2026-12-05T00:20:25.059696+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:10:21.402396+00:00"
+   "ultimo_ok": "2026-12-05T00:20:24.439399+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:10:22.333575+00:00"
+   "ultimo_ok": "2026-12-05T00:20:25.690704+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:10:22.549573+00:00"
+   "ultimo_ok": "2026-12-05T00:20:25.969689+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:10:22.798207+00:00"
+   "ultimo_ok": "2026-12-05T00:20:26.260007+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:10:22.107697+00:00"
+   "ultimo_ok": "2026-12-05T00:20:25.379410+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:10:21.619436+00:00"
+   "ultimo_ok": "2026-12-05T00:20:24.734256+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4771,7 +4778,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-04T21:10:38-03:00",
+ "ultima_execucao": "2026-12-04T21:20:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -4906,8 +4913,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13379",
-   "achadosdotb/13380",
    "achadosdotb/13381",
    "achadosdotb/13382",
    "achadosdotb/13383",
@@ -5205,7 +5210,9 @@
    "achadosdotb/13678",
    "achadosdotb/13679",
    "achadosdotb/13680",
-   "achadosdotb/13681"
+   "achadosdotb/13681",
+   "achadosdotb/13682",
+   "achadosdotb/13683"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5308,7 +5315,6 @@
    "cupons_desconto/85060"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53297",
    "gurudaspromos/53298",
    "gurudaspromos/53299",
    "gurudaspromos/53300",
@@ -5607,7 +5613,8 @@
    "gurudaspromos/53593",
    "gurudaspromos/53594",
    "gurudaspromos/53595",
-   "gurudaspromos/53596"
+   "gurudaspromos/53596",
+   "gurudaspromos/53597"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -6019,8 +6026,6 @@
    "pechinchou/244155"
   ],
   "pelandobr": [
-   "pelandobr/104072",
-   "pelandobr/104073",
    "pelandobr/104074",
    "pelandobr/104075",
    "pelandobr/104076",
@@ -6318,7 +6323,9 @@
    "pelandobr/104368",
    "pelandobr/104369",
    "pelandobr/104370",
-   "pelandobr/104371"
+   "pelandobr/104371",
+   "pelandobr/104372",
+   "pelandobr/104373"
   ]
  }
 }
