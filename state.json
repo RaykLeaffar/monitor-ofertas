@@ -370,7 +370,7 @@
    "MEUDESCONTO": "2026-12-04T01:00:55.010219+00:00",
    "MODADIVA": "2026-12-02T17:40:20.732558+00:00",
    "MODODIVA": "2026-12-04T12:10:22.200512+00:00",
-   "MUNDOINFANTIL": "2026-12-05T20:10:24.548171+00:00",
+   "MUNDOINFANTIL": "2026-12-05T22:00:27.941236+00:00",
    "NOVO": "2026-12-03T12:30:27.899129+00:00",
    "OBRAPRO": "2026-12-04T12:00:34.570991+00:00",
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
@@ -8689,9 +8689,6 @@
   "12 experience flex masculino nike run tenis|240": {
    "pelandobr": "2026-12-05T20:50:23.967356+00:00"
   },
-  "12000 220v ar btus condicionado frio hisense split|1560": {
-   "pelandobr": "2026-12-04T21:50:25.019889+00:00"
-  },
   "120hz 1ms 21 22b30hm23 5 aoc b30 full|280": {
    "pechinchou": "2026-12-05T15:40:40.647268+00:00"
   },
@@ -8851,6 +8848,9 @@
   },
   "220 220v 720w bosch gbh maleta martelo perfurador|280": {
    "cupons_desconto": "2026-12-05T18:40:53.732098+00:00"
+  },
+  "2200 alta electrolux lavadora pressao psi|660": {
+   "gurudaspromos": "2026-12-05T22:00:29.926549+00:00"
   },
   "220v 34000 500 aircore ar btus condicionado convencional|5540": {
    "pechinchou": "2026-12-04T22:00:37.998591+00:00"
@@ -9173,31 +9173,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T21:50:20.907556+00:00"
+   "ultimo_ok": "2026-12-05T22:00:28.960483+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T21:50:20.404480+00:00"
+   "ultimo_ok": "2026-12-05T22:00:28.494468+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T21:50:21.431698+00:00"
+   "ultimo_ok": "2026-12-05T22:00:29.458376+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T21:50:21.667957+00:00"
+   "ultimo_ok": "2026-12-05T22:00:29.671203+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T21:50:21.917067+00:00"
+   "ultimo_ok": "2026-12-05T22:00:29.897612+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T21:50:21.175259+00:00"
+   "ultimo_ok": "2026-12-05T22:00:29.223467+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T21:50:20.642178+00:00"
+   "ultimo_ok": "2026-12-05T22:00:28.715107+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -9208,7 +9208,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-05T18:50:21-03:00",
+ "ultima_execucao": "2026-12-05T19:00:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -9343,8 +9343,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13460",
-   "achadosdotb/13461",
    "achadosdotb/13462",
    "achadosdotb/13463",
    "achadosdotb/13464",
@@ -9642,7 +9640,9 @@
    "achadosdotb/13757",
    "achadosdotb/13758",
    "achadosdotb/13759",
-   "achadosdotb/13760"
+   "achadosdotb/13760",
+   "achadosdotb/13761",
+   "achadosdotb/13762"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -9766,7 +9766,6 @@
    "cupons_desconto/85081"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53415",
    "gurudaspromos/53416",
    "gurudaspromos/53417",
    "gurudaspromos/53418",
@@ -10065,7 +10064,8 @@
    "gurudaspromos/53711",
    "gurudaspromos/53712",
    "gurudaspromos/53713",
-   "gurudaspromos/53714"
+   "gurudaspromos/53714",
+   "gurudaspromos/53715"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -10491,7 +10491,6 @@
    "pechinchou/244259"
   ],
   "pelandobr": [
-   "pelandobr/104176",
    "pelandobr/104177",
    "pelandobr/104178",
    "pelandobr/104179",
@@ -10790,7 +10789,8 @@
    "pelandobr/104472",
    "pelandobr/104473",
    "pelandobr/104474",
-   "pelandobr/104475"
+   "pelandobr/104475",
+   "pelandobr/104476"
   ]
  }
 }
