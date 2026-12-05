@@ -2732,6 +2732,12 @@
     4265.0
    ]
   ],
+  "eletronicos|26h bateria bluetooth fone fuxi gamenote h6 havit": [
+   [
+    "2026-12-05T11:50+00:00",
+    171.0
+   ]
+  ],
   "eletronicos|3 anc buds fe galaxy": [
    [
     "2026-12-04T13:10+00:00",
@@ -3709,6 +3715,10 @@
    "dado": null,
    "quando": "2026-12-03T20:30:48.862814+00:00"
   },
+  "26h bateria bluetooth fone fuxi gamenote h6 havit": {
+   "dado": null,
+   "quando": "2026-12-05T11:50:29.989606+00:00"
+  },
   "29 32 despenca hd livre mercado off preco samsung smart tv": {
    "dado": null,
    "quando": "2026-12-04T12:50:29.917027+00:00"
@@ -4577,6 +4587,9 @@
   "256gb camera galaxy potencia s25 samsung top ultra|4260": {
    "achadosdotb": "2026-12-04T15:50:23.915011+00:00"
   },
+  "26h bateria bluetooth fone fuxi gamenote h6 havit|180": {
+   "achadosdotb": "2026-12-05T11:50:29.386496+00:00"
+  },
   "29 32 despenca hd livre mercado off preco|960": {
    "achadosdotb": "2026-12-04T12:50:29.140006+00:00"
   },
@@ -4712,9 +4725,6 @@
   "4k 75 led philips pug7231 smart tv uhd|3900": {
    "achadosdotb": "2026-12-05T01:41:02.427440+00:00"
   },
-  "4k 85 casa cinema p7l qled smart tcl|5720": {
-   "achadosdotb": "2026-12-04T11:50:24.936136+00:00"
-  },
   "5 8 aspirador c20 cm eufy potente robo|2720": {
    "pelandobr": "2026-12-04T20:30:34.729586+00:00"
   },
@@ -4754,17 +4764,11 @@
   "512gb 8gb pad poco x1 xiaomi|2240": {
    "achadosdotb": "2026-12-04T12:50:29.917810+00:00"
   },
-  "52 amazon bluetooth chamadas desconto iowodo smartwatch tem|200": {
-   "achadosdotb": "2026-12-04T11:50:24.937516+00:00"
-  },
   "5l 7 fritadeira inox oster transparente visor|380": {
    "pelandobr": "2026-12-04T12:50:29.139266+00:00"
   },
   "6 amendoa casal easy espelho guarda off pes|600": {
    "pechinchou": "2026-12-04T15:50:24.760922+00:00"
-  },
-  "60h anc anker bluetooth fone ipx5 ouvido p40i|280": {
-   "pelandobr": "2026-12-04T11:50:24.927716+00:00"
   },
   "7 compacto duinb hd hdmi lcd monitor tela|160": {
    "achadosdotb": "2026-12-04T13:40:48.823279+00:00"
@@ -4777,6 +4781,9 @@
   },
   "8 acb08 adega climatizada electrolux garrafas vinho|580": {
    "pechinchou": "2026-12-04T13:50:26.186646+00:00"
+  },
+  "8 couro cowboy future gabinete gamer genuino geometric|520": {
+   "pelandobr": "2026-12-05T11:50:29.385414+00:00"
   },
   "800w black bluetooth caixa friday philco rms som|800": {
    "achadosdotb": "2026-12-04T22:40:50.699416+00:00"
@@ -4828,6 +4835,9 @@
   },
   "ainda alem cozinha deixa funcional mais micro moderno|700": {
    "gurudaspromos": "2026-12-04T22:40:51.349815+00:00"
+  },
+  "akko fun60 magnetico pro teclado|180": {
+   "pelandobr": "2026-12-05T11:50:29.385804+00:00"
   },
   "amazon complete edition ghost of ps5 yotei|280": {
    "achadosdotb": "2026-12-04T12:00:36.686245+00:00"
@@ -4941,31 +4951,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T11:40:23.997434+00:00"
+   "ultimo_ok": "2026-12-05T11:50:28.564456+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T11:40:23.521919+00:00"
+   "ultimo_ok": "2026-12-05T11:50:28.171376+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T11:40:24.481945+00:00"
+   "ultimo_ok": "2026-12-05T11:50:28.958830+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T11:40:24.710970+00:00"
+   "ultimo_ok": "2026-12-05T11:50:29.145844+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T11:40:24.940658+00:00"
+   "ultimo_ok": "2026-12-05T11:50:29.368209+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T11:40:24.246847+00:00"
+   "ultimo_ok": "2026-12-05T11:50:28.768786+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T11:40:23.749276+00:00"
+   "ultimo_ok": "2026-12-05T11:50:28.358336+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4976,7 +4986,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-05T08:40:45-03:00",
+ "ultima_execucao": "2026-12-05T08:50:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -5111,7 +5121,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13413",
    "achadosdotb/13414",
    "achadosdotb/13415",
    "achadosdotb/13416",
@@ -5410,7 +5419,8 @@
    "achadosdotb/13711",
    "achadosdotb/13712",
    "achadosdotb/13713",
-   "achadosdotb/13714"
+   "achadosdotb/13714",
+   "achadosdotb/13715"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5520,7 +5530,6 @@
    "cupons_desconto/85067"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53310",
    "gurudaspromos/53311",
    "gurudaspromos/53312",
    "gurudaspromos/53313",
@@ -5819,7 +5828,8 @@
    "gurudaspromos/53606",
    "gurudaspromos/53607",
    "gurudaspromos/53608",
-   "gurudaspromos/53609"
+   "gurudaspromos/53609",
+   "gurudaspromos/53610"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -5871,7 +5881,8 @@
    "melhoresdestinos/20571",
    "melhoresdestinos/20572",
    "melhoresdestinos/20573",
-   "melhoresdestinos/20574"
+   "melhoresdestinos/20574",
+   "melhoresdestinos/20575"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -6231,8 +6242,6 @@
    "pechinchou/244166"
   ],
   "pelandobr": [
-   "pelandobr/104097",
-   "pelandobr/104098",
    "pelandobr/104099",
    "pelandobr/104100",
    "pelandobr/104101",
@@ -6530,7 +6539,9 @@
    "pelandobr/104393",
    "pelandobr/104394",
    "pelandobr/104395",
-   "pelandobr/104396"
+   "pelandobr/104396",
+   "pelandobr/104397",
+   "pelandobr/104398"
   ]
  }
 }
