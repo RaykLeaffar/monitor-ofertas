@@ -346,7 +346,7 @@
    "HOMETECH": "2026-12-01T17:21:44.459110+00:00",
    "IKMELI": "2026-12-03T14:00:37.049926+00:00",
    "LARCOMESTILO": "2026-12-02T17:05:10.923266+00:00",
-   "LARCONECTADO": "2026-12-05T18:30:24.673704+00:00",
+   "LARCONECTADO": "2026-12-05T18:50:19.647420+00:00",
    "LEVEAGORA35": "2026-12-04T18:00:33.291294+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
    "M4MELI": "2026-12-04T19:30:29.253282+00:00",
@@ -381,7 +381,7 @@
    "SOECONOMIA25": "2026-12-03T15:00:40.160871+00:00",
    "SUPER15NATAL": "2026-12-04T19:00:34.929878+00:00",
    "SUPERDESCONTO": "2026-12-05T00:10:20.796387+00:00",
-   "SUPERPROMO35": "2026-12-05T12:20:25.966851+00:00",
+   "SUPERPROMO35": "2026-12-05T18:50:19.647420+00:00",
    "TECHMELI": "2026-12-02T23:10:21.130571+00:00",
    "TVCASASBAHIA": "2026-12-02T21:20:23.696714+00:00",
    "TVMELI": "2026-12-03T17:50:39.496226+00:00",
@@ -5001,6 +5001,20 @@
     }
    ]
   },
+  "cozinha inducao moderna tecnologia": {
+   "quando": "2026-12-05T18:50:22.661526+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-05",
+     "id": "gurudaspromos/53689",
+     "nome": "COZINHA MODERNA COM TECNOLOGIA DE INDUÇÃO",
+     "preco": 1010.65,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/53689"
+    }
+   ]
+  },
   "espaco grande pequeno praticidade": {
    "quando": "2026-12-05T17:00:33.321970+00:00",
    "regs": [
@@ -6776,6 +6790,18 @@
    "normal": 188.0,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/53686"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-05T18:50:22.661551+00:00",
+   "final": 1010.65,
+   "link": "https://meli.la/33KVjrX",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "COZINHA MODERNA COM TECNOLOGIA DE INDUÇÃO",
+   "normal": 1010.65,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/53689"
   }
  ],
  "radar_vistos": {
@@ -6941,11 +6967,11 @@
   "1700w 5l 8 air dako digital fryer funcoes|200": {
    "pelandobr": "2026-12-05T18:30:26.801644+00:00"
   },
+  "17kg care cesto clean electrolux essential filter inox|1840": {
+   "pechinchou": "2026-12-05T18:50:21.928483+00:00"
+  },
   "1800w 220v 5l 9 air fryer glass paf95a|280": {
    "pechinchou": "2026-12-04T19:50:27.755622+00:00"
-  },
-  "1800w 220v 5l 9 air fryer glass philco|280": {
-   "pelandobr": "2026-12-04T18:40:54.751343+00:00"
   },
   "1800w 220v 8l air elgin fritadeira fryer|200": {
    "pelandobr": "2026-12-05T16:30:29.970742+00:00"
@@ -7144,6 +7170,9 @@
   "4g 693 a17 boa camera eficiente galaxy samsung|700": {
    "achadosdotb": "2026-12-04T21:00:42.461230+00:00"
   },
+  "4k 50 atmos dolby hdr10 philips smart tv|1920": {
+   "achadosdotb": "2026-12-05T18:50:21.927429+00:00"
+  },
   "4k 50 cores hisense imersivos qled som tv|2000": {
    "achadosdotb": "2026-12-05T15:00:35.612398+00:00"
   },
@@ -7197,6 +7226,9 @@
   },
   "7 amazon caixa flip jbl relampago som|580": {
    "achadosdotb": "2026-12-05T17:18:55.801417+00:00"
+  },
+  "7 claras duinb hd hdmi imagens lcd monitor|160": {
+   "pechinchou": "2026-12-05T18:50:21.929006+00:00"
   },
   "76h 780nc bateria jbl potente som tune|380": {
    "achadosdotb": "2026-12-04T19:10:51.904714+00:00"
@@ -7309,6 +7341,9 @@
   "confortavel g335 gamer headset leve logitech|320": {
    "achadosdotb": "2026-12-05T02:00:33.694914+00:00"
   },
+  "cozinha inducao moderna tecnologia|1020": {
+   "gurudaspromos": "2026-12-05T18:50:21.929288+00:00"
+  },
   "diversao dupla jogatina qualquer que transforma|4100": {
    "gurudaspromos": "2026-12-04T22:10:45.207366+00:00"
   },
@@ -7352,31 +7387,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T18:40:27.572941+00:00"
+   "ultimo_ok": "2026-12-05T18:50:20.813689+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T18:40:26.891547+00:00"
+   "ultimo_ok": "2026-12-05T18:50:20.270310+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T18:40:28.217708+00:00"
+   "ultimo_ok": "2026-12-05T18:50:21.395655+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T18:40:28.510792+00:00"
+   "ultimo_ok": "2026-12-05T18:50:21.642158+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T18:40:28.821170+00:00"
+   "ultimo_ok": "2026-12-05T18:50:21.909377+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T18:40:27.897358+00:00"
+   "ultimo_ok": "2026-12-05T18:50:21.082482+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T18:40:27.232734+00:00"
+   "ultimo_ok": "2026-12-05T18:50:20.526658+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -7387,7 +7422,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-05T15:40:53-03:00",
+ "ultima_execucao": "2026-12-05T15:50:22-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -7522,8 +7557,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13449",
-   "achadosdotb/13450",
    "achadosdotb/13451",
    "achadosdotb/13452",
    "achadosdotb/13453",
@@ -7821,7 +7854,9 @@
    "achadosdotb/13746",
    "achadosdotb/13747",
    "achadosdotb/13748",
-   "achadosdotb/13749"
+   "achadosdotb/13749",
+   "achadosdotb/13750",
+   "achadosdotb/13751"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -7942,8 +7977,6 @@
    "cupons_desconto/85078"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53389",
-   "gurudaspromos/53390",
    "gurudaspromos/53391",
    "gurudaspromos/53392",
    "gurudaspromos/53393",
@@ -8241,7 +8274,9 @@
    "gurudaspromos/53685",
    "gurudaspromos/53686",
    "gurudaspromos/53687",
-   "gurudaspromos/53688"
+   "gurudaspromos/53688",
+   "gurudaspromos/53689",
+   "gurudaspromos/53690"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -8363,8 +8398,6 @@
    "passageirodeprimeira/29986"
   ],
   "pechinchou": [
-   "pechinchou/243932",
-   "pechinchou/243933",
    "pechinchou/243934",
    "pechinchou/243935",
    "pechinchou/243936",
@@ -8662,11 +8695,11 @@
    "pechinchou/244228",
    "pechinchou/244229",
    "pechinchou/244230",
-   "pechinchou/244231"
+   "pechinchou/244231",
+   "pechinchou/244232",
+   "pechinchou/244233"
   ],
   "pelandobr": [
-   "pelandobr/104149",
-   "pelandobr/104150",
    "pelandobr/104151",
    "pelandobr/104152",
    "pelandobr/104153",
@@ -8964,7 +8997,9 @@
    "pelandobr/104445",
    "pelandobr/104446",
    "pelandobr/104447",
-   "pelandobr/104448"
+   "pelandobr/104448",
+   "pelandobr/104449",
+   "pelandobr/104450"
   ]
  }
 }
