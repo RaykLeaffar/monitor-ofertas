@@ -55,6 +55,26 @@
    "tipo": "viagem",
    "ultimo": "2026-12-04T16:00:41.508227+00:00"
   },
+  "34ea5ac677": {
+   "ativo_ate": null,
+   "chave": "radar|2 600g creatina monohidratada nutrition soldiers|80|amazon",
+   "chave_produto": "radar|2 600g creatina monohidratada nutrition soldiers|80|amazon",
+   "destino": "radar",
+   "enviado": "2026-12-05T23:30:32.410132+00:00",
+   "ids": [
+    73
+   ],
+   "link": "https://www.amazon.com.br/Creatina-Monohidratada-Soldiers-Nutrition-1200g/dp/B0GTRNTYDH?linkCode=sl1&tag=gurudaspro0b8-20",
+   "loja": "amazon",
+   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>Kit 2 Creatina Monohidratada Soldiers Nutrition 600g</b>\n<b>R$ 73</b> final\n📉 Menor em promoção: R$ 126,34 em 30/11/2024 (<a href=\"https://t.me/cupons_desconto/54563\">@cupons_desconto</a>) · típico em promoção: R$ 126,38\nHistórico: 3 promoções em 3 meses nos canais\nPreço por kg: R$ 60,83\nAmazon: R$ 73\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @gurudaspromos · <a href=\"https://t.me/gurudaspromos/53726\">post</a> · <a href=\"https://www.amazon.com.br/Creatina-Monohidratada-Soldiers-Nutrition-1200g/dp/B0GTRNTYDH?linkCode=sl1&amp;tag=gurudaspro0b8-20\">oferta</a>",
+   "nome": "Kit 2 Creatina Monohidratada Soldiers Nutrition 600g",
+   "preco": 73.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Kit 2 Creatina Monohidratada Soldiers Nutrition 600g",
+   "tipo": "radar",
+   "ultimo": "2026-12-05T23:30:32.410148+00:00"
+  },
   "4d75062b85": {
    "ativo_ate": "2026-12-03T17:20:27.890762+00:00",
    "chave": "product5666026|lava-loucas-10|1999",
@@ -2257,6 +2277,10 @@
   }
  ],
  "radar_alertados": {
+  "radar|2 600g creatina monohidratada nutrition soldiers|80|amazon": {
+   "final": 73.0,
+   "quando": "2026-12-05T23:30:32.410157+00:00"
+  },
   "radar|200ml 70 absorcao alta cuid fps hidrata hidratacao|40|amazon": {
    "final": 49.99,
    "quando": "2026-12-03T22:00:40.174254+00:00"
@@ -4053,6 +4077,59 @@
       "un"
      ],
      "url": "https://t.me/gurudaspromos/49492"
+    }
+   ]
+  },
+  "2 600g creatina monohidratada nutrition soldiers": {
+   "quando": "2026-12-05T23:30:31.874342+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-10-07",
+     "id": "cupons_desconto/50395",
+     "nome": "Creatina Monohidratada 600g - Soldiers Nutrition",
+     "preco": 77.96,
+     "qtd": [
+      0.6,
+      "kg"
+     ],
+     "url": "https://t.me/cupons_desconto/50395"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-11-30",
+     "id": "cupons_desconto/54563",
+     "nome": "Creatina Monohidratada 600g - Soldiers Nutrition",
+     "preco": 63.17,
+     "qtd": [
+      0.6,
+      "kg"
+     ],
+     "url": "https://t.me/cupons_desconto/54563"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-01-10",
+     "id": "cupons_desconto/56734",
+     "nome": "Creatina Monohidratada 600g - Soldiers Nutrition",
+     "preco": 63.19,
+     "qtd": [
+      0.6,
+      "kg"
+     ],
+     "url": "https://t.me/cupons_desconto/56734"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-05",
+     "id": "gurudaspromos/53726",
+     "nome": "Kit 2 Creatina Monohidratada Soldiers Nutrition 600g",
+     "preco": 73.0,
+     "qtd": [
+      1.2,
+      "kg"
+     ],
+     "url": "https://t.me/gurudaspromos/53726"
     }
    ]
   },
@@ -8907,9 +8984,6 @@
   "16 512gb asus i7 keepos ssd vivobook|3360": {
    "achadosdotb": "2026-12-04T23:50:24.990374+00:00"
   },
-  "163 45 530bt amazon barato despenca fica jbl|160": {
-   "achadosdotb": "2026-12-04T23:30:29.573475+00:00"
-  },
   "16gb 3000mhz black c16 cmk16gx4m1d3000c16 corsair ddr4 lpx|880": {
    "cupons_desconto": "2026-12-05T14:50:21.595100+00:00"
   },
@@ -8945,6 +9019,9 @@
   },
   "2 5k atmos dolby idea lenovo som tab|1440": {
    "achadosdotb": "2026-12-05T18:30:26.805742+00:00"
+  },
+  "2 600g creatina monohidratada nutrition soldiers|80": {
+   "gurudaspromos": "2026-12-05T23:30:30.363562+00:00"
   },
   "2 85 ate edn eifell gavetas moveis rack|1120": {
    "gurudaspromos": "2026-12-05T13:40:40.963069+00:00"
@@ -9283,31 +9360,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T23:20:26.536595+00:00"
+   "ultimo_ok": "2026-12-05T23:30:29.231386+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T23:20:26.007326+00:00"
+   "ultimo_ok": "2026-12-05T23:30:28.674417+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T23:20:27.065383+00:00"
+   "ultimo_ok": "2026-12-05T23:30:29.800847+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T23:20:27.312067+00:00"
+   "ultimo_ok": "2026-12-05T23:30:30.063796+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T23:20:27.548007+00:00"
+   "ultimo_ok": "2026-12-05T23:30:30.348088+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T23:20:26.801526+00:00"
+   "ultimo_ok": "2026-12-05T23:30:29.518373+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T23:20:26.268880+00:00"
+   "ultimo_ok": "2026-12-05T23:30:28.947764+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -9318,7 +9395,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-05T20:20:27-03:00",
+ "ultima_execucao": "2026-12-05T20:30:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -9879,7 +9956,6 @@
    "cupons_desconto/85084"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53426",
    "gurudaspromos/53427",
    "gurudaspromos/53428",
    "gurudaspromos/53429",
@@ -10178,7 +10254,8 @@
    "gurudaspromos/53722",
    "gurudaspromos/53723",
    "gurudaspromos/53724",
-   "gurudaspromos/53725"
+   "gurudaspromos/53725",
+   "gurudaspromos/53726"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
