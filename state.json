@@ -269,7 +269,7 @@
    "CUPOMMAGALU99": "2026-12-03T01:30:27.733988+00:00",
    "CUPOMMANTA": "2026-12-03T20:20:21.150028+00:00",
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
-   "LU350": "2026-12-04T23:50:22.514662+00:00",
+   "LU350": "2026-12-05T00:29:52.222339+00:00",
    "LU50": "2026-12-04T13:10:27.485588+00:00",
    "MAGALU": "2026-12-04T15:20:30.781381+00:00",
    "MAGALU200": "2026-12-04T14:40:20.912698+00:00",
@@ -2611,6 +2611,12 @@
     5111.96
    ]
   ],
+  "eletronicos|200mp 256gb camera galaxy potencia s26 samsung ultra": [
+   [
+    "2026-12-05T00:29+00:00",
+    5949.1
+   ]
+  ],
   "eletronicos|200w 909 caixa dr sabala som": [
    [
     "2026-12-04T17:40+00:00",
@@ -2849,6 +2855,12 @@
    [
     "2026-12-04T22:10+00:00",
     4093.08
+   ]
+  ],
+  "higiene|10 acido ferulico serum vitamina": [
+   [
+    "2026-12-05T00:29+00:00",
+    53.89
    ]
   ],
   "higiene|200ml 70 absorcao alta cuid fps hidrata hidratacao muito nivea pantenol prolongada protecao protect ": [
@@ -3261,6 +3273,10 @@
    },
    "quando": "2026-12-03T15:20:30.351803+00:00"
   },
+  "10 acido ferulico serum vitamina": {
+   "dado": null,
+   "quando": "2026-12-05T00:29:55.567120+00:00"
+  },
   "10kg capacidade conta dar pra roupa semana suja": {
    "dado": null,
    "quando": "2026-12-03T13:10:25.956902+00:00"
@@ -3458,6 +3474,10 @@
     "normal": 94.05
    },
    "quando": "2026-12-03T22:00:39.594178+00:00"
+  },
+  "200mp 256gb camera galaxy potencia s26 samsung ultra": {
+   "dado": null,
+   "quando": "2026-12-05T00:29:55.221699+00:00"
   },
   "200w 909 caixa dr sabala som": {
    "dado": null,
@@ -4113,6 +4133,9 @@
   "10 12gb 2 200 256gb 50 5000mah 50mp|4440": {
    "pechinchou": "2026-12-04T23:50:26.917548+00:00"
   },
+  "10 acido ferulico serum vitamina|60": {
+   "gurudaspromos": "2026-12-05T00:29:55.223425+00:00"
+  },
   "100hz 1ms 27 amd dp frameless freesync full|580": {
    "pechinchou": "2026-12-04T22:40:51.344400+00:00"
   },
@@ -4305,6 +4328,9 @@
   },
   "200hz 27 ips lg monitor ultragear|840": {
    "achadosdotb": "2026-12-04T18:20:25.968691+00:00"
+  },
+  "200mp 256gb camera galaxy potencia s26 samsung ultra|5940": {
+   "achadosdotb": "2026-12-05T00:29:54.272546+00:00"
   },
   "200mp camera galaxy ia s26 samsung ultra|5800": {
    "achadosdotb": "2026-12-04T19:20:25.168896+00:00"
@@ -4743,31 +4769,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:20:25.059696+00:00"
+   "ultimo_ok": "2026-12-05T00:29:53.328466+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:20:24.439399+00:00"
+   "ultimo_ok": "2026-12-05T00:29:52.857784+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:20:25.690704+00:00"
+   "ultimo_ok": "2026-12-05T00:29:53.796828+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:20:25.969689+00:00"
+   "ultimo_ok": "2026-12-05T00:29:54.016837+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:20:26.260007+00:00"
+   "ultimo_ok": "2026-12-05T00:29:54.250711+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:20:25.379410+00:00"
+   "ultimo_ok": "2026-12-05T00:29:53.563731+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T00:20:24.734256+00:00"
+   "ultimo_ok": "2026-12-05T00:29:53.075918+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -4778,7 +4804,7 @@
  "telegram": {
   "offset": 617969537
  },
- "ultima_execucao": "2026-12-04T21:20:27-03:00",
+ "ultima_execucao": "2026-12-04T21:29:55-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -4913,7 +4939,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13381",
    "achadosdotb/13382",
    "achadosdotb/13383",
    "achadosdotb/13384",
@@ -5212,7 +5237,8 @@
    "achadosdotb/13680",
    "achadosdotb/13681",
    "achadosdotb/13682",
-   "achadosdotb/13683"
+   "achadosdotb/13683",
+   "achadosdotb/13684"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -5315,7 +5341,6 @@
    "cupons_desconto/85060"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53298",
    "gurudaspromos/53299",
    "gurudaspromos/53300",
    "gurudaspromos/53301",
@@ -5614,7 +5639,8 @@
    "gurudaspromos/53594",
    "gurudaspromos/53595",
    "gurudaspromos/53596",
-   "gurudaspromos/53597"
+   "gurudaspromos/53597",
+   "gurudaspromos/53598"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -6026,7 +6052,6 @@
    "pechinchou/244155"
   ],
   "pelandobr": [
-   "pelandobr/104074",
    "pelandobr/104075",
    "pelandobr/104076",
    "pelandobr/104077",
@@ -6325,7 +6350,8 @@
    "pelandobr/104370",
    "pelandobr/104371",
    "pelandobr/104372",
-   "pelandobr/104373"
+   "pelandobr/104373",
+   "pelandobr/104374"
   ]
  }
 }
