@@ -344,7 +344,7 @@
   "amazon": {
    "15IMPERDIVEL": "2026-12-05T00:50:21.481971+00:00",
    "15OFF": "2026-12-04T11:30:29.468004+00:00",
-   "25IMPERDIVEL": "2026-12-06T20:40:26.531846+00:00",
+   "25IMPERDIVEL": "2026-12-06T23:50:22.011478+00:00",
    "BOOKS10OFF": "2026-12-05T08:50:22.525064+00:00",
    "GAMES15OFF": "2026-12-06T22:10:21.754809+00:00",
    "IMPERDIVEL25": "2026-12-06T10:20:34.290195+00:00",
@@ -16057,6 +16057,9 @@
   "16 512 8 asus cool core fhd gb|3480": {
    "pechinchou": "2026-12-06T20:40:41.242311+00:00"
   },
+  "16 512gb asus i7 keepos ssd vivobook|3480": {
+   "achadosdotb": "2026-12-06T23:50:24.031945+00:00"
+  },
   "16 carga gillette mach3|80": {
    "gurudaspromos": "2026-12-06T21:00:29.706144+00:00"
   },
@@ -16134,9 +16137,6 @@
   },
   "28 719 amazon cai desconto dot echo max|720": {
    "achadosdotb": "2026-12-06T03:11:34.191388+00:00"
-  },
-  "28 litros microondas philco pmo30ep|640": {
-   "gurudaspromos": "2026-12-05T23:40:55.892757+00:00"
   },
   "2tb confiavel plus rapido sandisk sata3 ssd|1160": {
    "achadosdotb": "2026-12-06T03:11:33.634821+00:00"
@@ -16376,31 +16376,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T23:40:22.325212+00:00"
+   "ultimo_ok": "2026-12-06T23:50:23.123431+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T23:40:21.734537+00:00"
+   "ultimo_ok": "2026-12-06T23:50:22.651036+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T23:40:22.919846+00:00"
+   "ultimo_ok": "2026-12-06T23:50:23.571133+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T23:40:23.227084+00:00"
+   "ultimo_ok": "2026-12-06T23:50:23.779318+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T23:40:23.500632+00:00"
+   "ultimo_ok": "2026-12-06T23:50:23.994476+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T23:40:22.628531+00:00"
+   "ultimo_ok": "2026-12-06T23:50:23.351192+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T23:40:22.010388+00:00"
+   "ultimo_ok": "2026-12-06T23:50:22.867224+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -16411,7 +16411,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-06T20:40:47-03:00",
+ "ultima_execucao": "2026-12-06T20:50:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -16547,8 +16547,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13555",
-   "achadosdotb/13556",
    "achadosdotb/13557",
    "achadosdotb/13558",
    "achadosdotb/13559",
@@ -16846,7 +16844,9 @@
    "achadosdotb/13852",
    "achadosdotb/13853",
    "achadosdotb/13854",
-   "achadosdotb/13855"
+   "achadosdotb/13855",
+   "achadosdotb/13856",
+   "achadosdotb/13857"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -16999,7 +16999,6 @@
    "cupons_desconto/85110"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53529",
    "gurudaspromos/53530",
    "gurudaspromos/53531",
    "gurudaspromos/53532",
@@ -17298,7 +17297,8 @@
    "gurudaspromos/53825",
    "gurudaspromos/53826",
    "gurudaspromos/53827",
-   "gurudaspromos/53828"
+   "gurudaspromos/53828",
+   "gurudaspromos/53829"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -17733,8 +17733,6 @@
    "pechinchou/244336"
   ],
   "pelandobr": [
-   "pelandobr/104217",
-   "pelandobr/104218",
    "pelandobr/104219",
    "pelandobr/104220",
    "pelandobr/104221",
@@ -18032,7 +18030,9 @@
    "pelandobr/104513",
    "pelandobr/104514",
    "pelandobr/104515",
-   "pelandobr/104516"
+   "pelandobr/104516",
+   "pelandobr/104517",
+   "pelandobr/104518"
   ]
  }
 }
