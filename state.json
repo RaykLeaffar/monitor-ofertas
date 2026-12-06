@@ -9537,6 +9537,20 @@
     }
    ]
   },
+  "80mm cupom fiscal impressora nao termica": {
+   "quando": "2026-12-06T23:00:33.537372+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-06",
+     "id": "gurudaspromos/53825",
+     "nome": "Impressora Cupom Não Fiscal Térmica 80mm",
+     "preco": 289.23,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/53825"
+    }
+   ]
+  },
   "acqua amadeirada aquatica armani beauty di eau fragrancia gio giorgio lavanda masculino notas parfum perfume profondo": {
    "quando": "2026-12-06T21:00:29.705460+00:00",
    "regs": [
@@ -15461,6 +15475,18 @@
    "normal": 609.99,
    "nota": 55,
    "post": "https://t.me/achadosdotb/13849"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-06T23:00:33.537400+00:00",
+   "final": 289.23,
+   "link": "https://www.magazineluiza.com.br/impressora-cupom-nao-fiscal-termica-80mm-ethernet-guilhotina-goldensky/p/bgafca0ecg/in/ipst?promoterid=5078059&utmsource=divulgador&utmmedium=magalu&utmcampaign=5078059",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Impressora Cupom Não Fiscal Térmica 80mm",
+   "normal": 289.23,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/53825"
   }
  ],
  "radar_vistos": {
@@ -15734,6 +15760,9 @@
   "8 antiaderente ceramica inducao jogo panelas pecas|200": {
    "pechinchou": "2026-12-06T16:50:27.075534+00:00"
   },
+  "80mm cupom fiscal impressora nao termica|280": {
+   "gurudaspromos": "2026-12-06T23:00:32.988669+00:00"
+  },
   "80w bugani caixa ipx7 resistente som|400": {
    "achadosdotb": "2026-12-06T01:50:23.082928+00:00"
   },
@@ -15852,31 +15881,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T22:50:32.697636+00:00"
+   "ultimo_ok": "2026-12-06T23:00:32.036385+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T22:50:32.078240+00:00"
+   "ultimo_ok": "2026-12-06T23:00:31.555049+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T22:50:33.292982+00:00"
+   "ultimo_ok": "2026-12-06T23:00:32.521174+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T22:50:33.573228+00:00"
+   "ultimo_ok": "2026-12-06T23:00:32.743276+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T22:50:33.860531+00:00"
+   "ultimo_ok": "2026-12-06T23:00:32.963943+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T22:50:32.995562+00:00"
+   "ultimo_ok": "2026-12-06T23:00:32.272188+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T22:50:32.378879+00:00"
+   "ultimo_ok": "2026-12-06T23:00:31.784431+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -15887,8 +15916,9 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-06T19:50:33-03:00",
+ "ultima_execucao": "2026-12-06T20:00:34-03:00",
  "ultimo_resumo": "2026-12-04",
+ "ultimo_semanal": "2026-12-06",
  "viagens": {
   "america-sul-campanha": {
    "hist": [
@@ -16474,7 +16504,6 @@
    "cupons_desconto/85110"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53525",
    "gurudaspromos/53526",
    "gurudaspromos/53527",
    "gurudaspromos/53528",
@@ -16773,7 +16802,8 @@
    "gurudaspromos/53821",
    "gurudaspromos/53822",
    "gurudaspromos/53823",
-   "gurudaspromos/53824"
+   "gurudaspromos/53824",
+   "gurudaspromos/53825"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -17208,7 +17238,6 @@
    "pechinchou/244336"
   ],
   "pelandobr": [
-   "pelandobr/104209",
    "pelandobr/104210",
    "pelandobr/104211",
    "pelandobr/104212",
@@ -17507,7 +17536,8 @@
    "pelandobr/104505",
    "pelandobr/104506",
    "pelandobr/104507",
-   "pelandobr/104508"
+   "pelandobr/104508",
+   "pelandobr/104509"
   ]
  }
 }
