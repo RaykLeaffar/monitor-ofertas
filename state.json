@@ -468,7 +468,7 @@
    "PAGUEMENOS": "2026-12-04T18:50:24.641363+00:00",
    "PAGUEMENOSJA": "2026-12-04T16:10:35.275330+00:00",
    "POUPAMAIS": "2026-12-05T12:40:21.939176+00:00",
-   "PROMOTECH": "2026-12-06T19:00:31.473600+00:00",
+   "PROMOTECH": "2026-12-06T19:30:23.928104+00:00",
    "PROMOTECHCASA": "2026-12-04T16:20:22.399538+00:00",
    "QUEROOFF": "2026-12-05T19:10:22.763446+00:00",
    "QUEROPROMOS25": "2026-12-06T13:30:30.176672+00:00",
@@ -13533,6 +13533,9 @@
   "5 bluetooth caixa go jbl som|320": {
    "gurudaspromos": "2026-12-06T14:50:25.307705+00:00"
   },
+  "50l electrolux eletrico embutir experience forno oe5ea|1380": {
+   "pechinchou": "2026-12-06T19:30:25.839358+00:00"
+  },
   "5g camera galaxy ia s26 samsung tripla|3800": {
    "achadosdotb": "2026-12-06T00:50:23.049790+00:00"
   },
@@ -13657,31 +13660,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T19:20:23.931751+00:00"
+   "ultimo_ok": "2026-12-06T19:30:24.904362+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T19:20:23.355726+00:00"
+   "ultimo_ok": "2026-12-06T19:30:24.465222+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T19:20:24.572736+00:00"
+   "ultimo_ok": "2026-12-06T19:30:25.401042+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T19:20:24.831458+00:00"
+   "ultimo_ok": "2026-12-06T19:30:25.601188+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T19:20:25.100786+00:00"
+   "ultimo_ok": "2026-12-06T19:30:25.816474+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T19:20:24.294828+00:00"
+   "ultimo_ok": "2026-12-06T19:30:25.148660+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T19:20:23.631532+00:00"
+   "ultimo_ok": "2026-12-06T19:30:24.667439+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -13692,7 +13695,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-06T16:20:25-03:00",
+ "ultima_execucao": "2026-12-06T16:30:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -13827,7 +13830,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13534",
    "achadosdotb/13535",
    "achadosdotb/13536",
    "achadosdotb/13537",
@@ -14126,7 +14128,8 @@
    "achadosdotb/13831",
    "achadosdotb/13832",
    "achadosdotb/13833",
-   "achadosdotb/13834"
+   "achadosdotb/13834",
+   "achadosdotb/13835"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -14702,8 +14705,6 @@
    "passageirodeprimeira/29992"
   ],
   "pechinchou": [
-   "pechinchou/244012",
-   "pechinchou/244013",
    "pechinchou/244014",
    "pechinchou/244015",
    "pechinchou/244016",
@@ -15001,11 +15002,11 @@
    "pechinchou/244308",
    "pechinchou/244309",
    "pechinchou/244310",
-   "pechinchou/244311"
+   "pechinchou/244311",
+   "pechinchou/244312",
+   "pechinchou/244313"
   ],
   "pelandobr": [
-   "pelandobr/104190",
-   "pelandobr/104191",
    "pelandobr/104192",
    "pelandobr/104193",
    "pelandobr/104194",
@@ -15303,7 +15304,9 @@
    "pelandobr/104486",
    "pelandobr/104487",
    "pelandobr/104488",
-   "pelandobr/104489"
+   "pelandobr/104489",
+   "pelandobr/104490",
+   "pelandobr/104491"
   ]
  }
 }
