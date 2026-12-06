@@ -10135,10 +10135,6 @@
   "220v 8400w cooktop inducao philco vitroceramico|1120": {
    "pelandobr": "2026-12-05T14:00:30.816902+00:00"
   },
-  "23l assistido descongelamento efficient electrolux me23b micro ondas|360": {
-   "pechinchou": "2026-12-05T12:40:40.049692+00:00",
-   "pelandobr": "2026-12-05T13:00:29.248703+00:00"
-  },
   "23l efficient electrolux micro ondas|380": {
    "pelandobr": "2026-12-05T14:00:30.817274+00:00"
   },
@@ -10393,31 +10389,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T12:50:20.585136+00:00"
+   "ultimo_ok": "2026-12-06T13:00:31.900572+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T12:50:20.073381+00:00"
+   "ultimo_ok": "2026-12-06T13:00:31.422239+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T12:50:21.070348+00:00"
+   "ultimo_ok": "2026-12-06T13:00:32.407099+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T12:50:21.294446+00:00"
+   "ultimo_ok": "2026-12-06T13:00:32.637842+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T12:50:21.522014+00:00"
+   "ultimo_ok": "2026-12-06T13:00:32.872263+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T12:50:20.828134+00:00"
+   "ultimo_ok": "2026-12-06T13:00:32.170976+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T12:50:20.333806+00:00"
+   "ultimo_ok": "2026-12-06T13:00:31.644965+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -10428,7 +10424,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-06T09:50:22-03:00",
+ "ultima_execucao": "2026-12-06T10:00:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -10998,7 +10994,6 @@
    "cupons_desconto/85093"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53456",
    "gurudaspromos/53457",
    "gurudaspromos/53458",
    "gurudaspromos/53459",
@@ -11297,7 +11292,8 @@
    "gurudaspromos/53752",
    "gurudaspromos/53753",
    "gurudaspromos/53754",
-   "gurudaspromos/53755"
+   "gurudaspromos/53755",
+   "gurudaspromos/53756"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
