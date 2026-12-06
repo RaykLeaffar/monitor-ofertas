@@ -5551,6 +5551,92 @@
    "quando": "2026-12-06T03:11:34.191018+00:00",
    "regs": []
   },
+  "30ml 60 facial fps fusion isdin protetor sem solar water": {
+   "quando": "2026-12-06T11:50:23.225781+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2023-11-23",
+     "id": "cupons_desconto/31126",
+     "nome": "Marketplace Protetor Solar Facial Isdin Fusion Water Oil Control FPS 60 com 30ml",
+     "preco": 51.99,
+     "qtd": [
+      30.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/31126"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-10-12",
+     "id": "cupons_desconto/71846",
+     "nome": "Amazon Prime ISDIN Protetor Solar Facial Fusion Water 5 Stars FPS 60-30ml",
+     "preco": 45.39,
+     "qtd": [
+      30.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/71846"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2024-01-27",
+     "id": "pelandobr/54503",
+     "nome": "R$ 42,66 REC ISDIN Protetor Solar Facial Fusion Water 5 Stars Fps 60 Sem Cor - 3",
+     "preco": 42.66,
+     "qtd": [
+      30.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/54503"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-10-12",
+     "id": "pechinchou/153741",
+     "nome": "ISDIN Protetor Solar Facial Fusion Water 5 Stars FPS 60 - 30ml",
+     "preco": 45.39,
+     "qtd": [
+      30.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/153741"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-01-15",
+     "id": "pechinchou/172236",
+     "nome": "ISDIN Protetor Solar Facial Fusion Water 5 Stars FPS 60-30ml",
+     "preco": 49.59,
+     "qtd": [
+      30.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/172236"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-09-12",
+     "id": "gurudaspromos/40431",
+     "nome": "ISDIN Protetor Solar Facial Fusion Water",
+     "preco": 55.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/40431"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-06",
+     "id": "gurudaspromos/53747",
+     "nome": "Protetor Solar Facial Isdin Fusion Water Sem Cor Fps 60 30ml",
+     "preco": 56.99,
+     "qtd": [
+      30.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/53747"
+    }
+   ]
+  },
   "4k 60 black friday philco roku smart tv": {
    "quando": "2026-12-05T17:50:25.970185+00:00",
    "regs": []
@@ -10045,6 +10131,9 @@
   "30 amazon ef epson full hd projetor|2060": {
    "achadosdotb": "2026-12-06T02:30:30.199760+00:00"
   },
+  "30ml 60 facial fps fusion isdin protetor sem|60": {
+   "gurudaspromos": "2026-12-06T11:50:22.228032+00:00"
+  },
   "32 75hz freesync full hd monitor samsung|880": {
    "achadosdotb": "2026-12-05T20:30:24.469838+00:00"
   },
@@ -10251,31 +10340,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T11:40:24.400918+00:00"
+   "ultimo_ok": "2026-12-06T11:50:21.253818+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T11:40:23.807302+00:00"
+   "ultimo_ok": "2026-12-06T11:50:20.770264+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T11:40:24.990660+00:00"
+   "ultimo_ok": "2026-12-06T11:50:21.752793+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T11:40:25.258405+00:00"
+   "ultimo_ok": "2026-12-06T11:50:21.976121+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T11:40:25.552433+00:00"
+   "ultimo_ok": "2026-12-06T11:50:22.212457+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T11:40:24.707841+00:00"
+   "ultimo_ok": "2026-12-06T11:50:21.500642+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T11:40:24.102217+00:00"
+   "ultimo_ok": "2026-12-06T11:50:21.003155+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -10286,7 +10375,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-06T08:40:52-03:00",
+ "ultima_execucao": "2026-12-06T08:50:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -10851,7 +10940,6 @@
    "cupons_desconto/85088"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53447",
    "gurudaspromos/53448",
    "gurudaspromos/53449",
    "gurudaspromos/53450",
@@ -11150,7 +11238,8 @@
    "gurudaspromos/53743",
    "gurudaspromos/53744",
    "gurudaspromos/53745",
-   "gurudaspromos/53746"
+   "gurudaspromos/53746",
+   "gurudaspromos/53747"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
