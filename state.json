@@ -11129,31 +11129,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T15:20:35.410522+00:00"
+   "ultimo_ok": "2026-12-06T15:30:28.424588+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T15:20:34.789834+00:00"
+   "ultimo_ok": "2026-12-06T15:30:27.891889+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T15:20:36.057245+00:00"
+   "ultimo_ok": "2026-12-06T15:30:28.993550+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T15:20:36.344829+00:00"
+   "ultimo_ok": "2026-12-06T15:30:29.230305+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T15:20:36.641597+00:00"
+   "ultimo_ok": "2026-12-06T15:30:29.458916+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T15:20:35.750172+00:00"
+   "ultimo_ok": "2026-12-06T15:30:28.688541+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T15:20:35.079751+00:00"
+   "ultimo_ok": "2026-12-06T15:30:28.160768+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -11164,7 +11164,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-06T12:20:36-03:00",
+ "ultima_execucao": "2026-12-06T12:30:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -11738,7 +11738,6 @@
    "cupons_desconto/85097"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53476",
    "gurudaspromos/53477",
    "gurudaspromos/53478",
    "gurudaspromos/53479",
@@ -12037,7 +12036,8 @@
    "gurudaspromos/53772",
    "gurudaspromos/53773",
    "gurudaspromos/53774",
-   "gurudaspromos/53775"
+   "gurudaspromos/53775",
+   "gurudaspromos/53776"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -12095,7 +12095,8 @@
    "melhoresdestinos/20577",
    "melhoresdestinos/20578",
    "melhoresdestinos/20579",
-   "melhoresdestinos/20580"
+   "melhoresdestinos/20580",
+   "melhoresdestinos/20581"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
