@@ -366,6 +366,7 @@
    "15PCMDEC": "2026-12-05T18:40:26.118813+00:00",
    "3GREINFO2": "2026-12-04T22:40:22.578152+00:00",
    "BLACKAE7": "2026-12-02T17:05:10.923266+00:00",
+   "BUDS30": "2026-12-06T21:30:25.767313+00:00",
    "CUPOMAPPNATALINO": "2026-12-04T15:50:21.946286+00:00",
    "CUPOMCEBOLA": "2026-12-05T18:20:27.491767+00:00",
    "CUPOMDIACARRINHO": "2026-12-04T13:20:26.643987+00:00",
@@ -15337,6 +15338,9 @@
   "audio elite headset imersivo latencia ps5 pulse zero|660": {
    "achadosdotb": "2026-12-06T19:40:43.312981+00:00"
   },
+  "auricular bluetooth buds cancelamento core esportivo fone intra|180": {
+   "pechinchou": "2026-12-06T21:30:28.253680+00:00"
+  },
   "black controle fio midnight ps5 sem|380": {
    "achadosdotb": "2026-12-06T17:30:30.503175+00:00"
   },
@@ -15401,31 +15405,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T21:22:01.234416+00:00"
+   "ultimo_ok": "2026-12-06T21:30:27.077046+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T21:22:00.847649+00:00"
+   "ultimo_ok": "2026-12-06T21:30:26.486155+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T21:22:01.647170+00:00"
+   "ultimo_ok": "2026-12-06T21:30:27.681753+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T21:22:01.843528+00:00"
+   "ultimo_ok": "2026-12-06T21:30:27.954274+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T21:22:02.052146+00:00"
+   "ultimo_ok": "2026-12-06T21:30:28.235330+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T21:22:01.436329+00:00"
+   "ultimo_ok": "2026-12-06T21:30:27.391510+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T21:22:01.030003+00:00"
+   "ultimo_ok": "2026-12-06T21:30:26.774240+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -15436,7 +15440,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-06T18:22:02-03:00",
+ "ultima_execucao": "2026-12-06T18:30:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -16450,7 +16454,6 @@
    "passageirodeprimeira/29993"
   ],
   "pechinchou": [
-   "pechinchou/244029",
    "pechinchou/244030",
    "pechinchou/244031",
    "pechinchou/244032",
@@ -16749,7 +16752,8 @@
    "pechinchou/244325",
    "pechinchou/244326",
    "pechinchou/244327",
-   "pechinchou/244328"
+   "pechinchou/244328",
+   "pechinchou/244329"
   ],
   "pelandobr": [
    "pelandobr/104197",
