@@ -404,7 +404,7 @@
    "UD20": "2026-12-04T18:20:23.587438+00:00"
   },
   "mercadolivre": {
-   "0PMELI": "2026-12-06T17:50:19.501896+00:00",
+   "0PMELI": "2026-12-06T18:20:22.689875+00:00",
    "1XMELI": "2026-12-03T16:50:26.107883+00:00",
    "6OMELI": "2026-12-04T14:30:24.493677+00:00",
    "ACHEINOMELI": "2026-12-04T11:30:29.468004+00:00",
@@ -11596,6 +11596,9 @@
   "05 30w aiwa bluetooth caixa ipx5 lb som|300": {
    "achadosdotb": "2026-12-06T17:40:40.985089+00:00"
   },
+  "1 12gb 144hz 256gb 50mp 5g 5k 70|1900": {
+   "pechinchou": "2026-12-06T18:20:25.125062+00:00"
+  },
   "1 6 display fit3 galaxy prata samsung smartwatch|180": {
    "pechinchou": "2026-12-06T16:50:27.073822+00:00"
   },
@@ -11946,9 +11949,6 @@
   "faceis mais massas preparar receitas|200": {
    "gurudaspromos": "2026-12-06T13:40:52.675481+00:00"
   },
-  "facial fresh neutrogena protetor solar sun|40": {
-   "gurudaspromos": "2026-12-05T18:10:56.167184+00:00"
-  },
   "fe galaxy s10 samsung tab tablet|2800": {
    "gurudaspromos": "2026-12-05T19:00:31.657854+00:00"
   },
@@ -11965,31 +11965,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T18:10:20.927176+00:00"
+   "ultimo_ok": "2026-12-06T18:20:23.992474+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T18:10:20.390915+00:00"
+   "ultimo_ok": "2026-12-06T18:20:23.405180+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T18:10:21.472165+00:00"
+   "ultimo_ok": "2026-12-06T18:20:24.549496+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T18:10:21.715246+00:00"
+   "ultimo_ok": "2026-12-06T18:20:24.817607+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T18:10:21.956026+00:00"
+   "ultimo_ok": "2026-12-06T18:20:25.105825+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T18:10:21.223092+00:00"
+   "ultimo_ok": "2026-12-06T18:20:24.272101+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T18:10:20.664035+00:00"
+   "ultimo_ok": "2026-12-06T18:20:23.693967+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -12000,7 +12000,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-06T15:10:40-03:00",
+ "ultima_execucao": "2026-12-06T15:20:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -12577,7 +12577,6 @@
    "cupons_desconto/85100"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53496",
    "gurudaspromos/53497",
    "gurudaspromos/53498",
    "gurudaspromos/53499",
@@ -12876,7 +12875,8 @@
    "gurudaspromos/53792",
    "gurudaspromos/53793",
    "gurudaspromos/53794",
-   "gurudaspromos/53795"
+   "gurudaspromos/53795",
+   "gurudaspromos/53796"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -13006,9 +13006,6 @@
    "passageirodeprimeira/29991"
   ],
   "pechinchou": [
-   "pechinchou/243999",
-   "pechinchou/244000",
-   "pechinchou/244001",
    "pechinchou/244002",
    "pechinchou/244003",
    "pechinchou/244004",
@@ -13305,7 +13302,10 @@
    "pechinchou/244295",
    "pechinchou/244296",
    "pechinchou/244297",
-   "pechinchou/244298"
+   "pechinchou/244298",
+   "pechinchou/244299",
+   "pechinchou/244300",
+   "pechinchou/244301"
   ],
   "pelandobr": [
    "pelandobr/104186",
