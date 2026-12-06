@@ -346,6 +346,7 @@
    "15OFF": "2026-12-04T11:30:29.468004+00:00",
    "25IMPERDIVEL": "2026-12-05T02:00:30.157581+00:00",
    "BOOKS10OFF": "2026-12-05T08:50:22.525064+00:00",
+   "GAMES15OFF": "2026-12-06T18:00:30.230023+00:00",
    "IMPERDIVEL25": "2026-12-06T10:20:34.290195+00:00",
    "IMPERDIVEL30": "2026-12-06T12:00:33.531387+00:00",
    "PORTO15OFF": "2026-12-05T00:10:20.796387+00:00",
@@ -481,6 +482,7 @@
    "TVMELI": "2026-12-03T17:50:39.496226+00:00",
    "UPGRADEHOME": "2026-12-03T03:10:32.821671+00:00",
    "VALEAPENANOML": "2026-12-04T11:40:20.941622+00:00",
+   "VEMHOJE": "2026-12-06T18:00:30.230023+00:00",
    "VFMELI": "2026-12-04T16:00:37.016579+00:00",
    "VOLTAAQUI25": "2026-12-05T19:20:22.035658+00:00",
    "WJMELI": "2026-12-04T12:40:24.827473+00:00"
@@ -3600,6 +3602,10 @@
   ]
  },
  "radar_hist_canais": {
+  "0 350w 4 cinema dolby dts soundbar sua transforme tv": {
+   "quando": "2026-12-06T18:00:32.889917+00:00",
+   "regs": []
+  },
   "100ml 200ml fps50 hidrata nivea protect protetor solar sun": {
    "quando": "2026-12-06T11:40:52.464428+00:00",
    "regs": [
@@ -11562,9 +11568,24 @@
    "normal": 2244.71,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/53792"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-06T18:00:32.889950+00:00",
+   "final": 313.48,
+   "link": "https://tecno.click/v8l",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Soundbar 350W 4.0 Dolby DTS - Transforme sua TV em Cinema",
+   "normal": 313.48,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/13824"
   }
  ],
  "radar_vistos": {
+  "0 350w 4 cinema dolby dts soundbar sua|320": {
+   "achadosdotb": "2026-12-06T18:00:32.324743+00:00"
+  },
   "000 12 ar btus condicionado electrolux frio inverter|1780": {
    "pechinchou": "2026-12-05T18:30:27.952995+00:00"
   },
@@ -11812,9 +11833,6 @@
   "4k 58 philco roku smart tv|2400": {
    "achadosdotb": "2026-12-06T13:40:50.861716+00:00"
   },
-  "4k 60 black friday philco roku smart tv|2640": {
-   "achadosdotb": "2026-12-05T17:50:24.712421+00:00"
-  },
   "4k 75 ai cast google lg nanocell smart|4600": {
    "achadosdotb": "2026-12-06T14:50:24.272155+00:00"
   },
@@ -11830,14 +11848,14 @@
   "500 bar imersao jbl mk2 potencia soundbar|2800": {
    "achadosdotb": "2026-12-05T18:40:53.735912+00:00"
   },
-  "50ml 60 face facial fps nivea protetor solar|40": {
-   "pechinchou": "2026-12-05T18:00:29.832757+00:00"
-  },
   "5g camera galaxy ia s26 samsung tripla|3800": {
    "achadosdotb": "2026-12-06T00:50:23.049790+00:00"
   },
   "5l 7 diamondtech fritadeira inox oster|380": {
    "gurudaspromos": "2026-12-06T13:50:22.662052+00:00"
+  },
+  "7 astro bot disk gran pacote playstation5 slim|4340": {
+   "pechinchou": "2026-12-06T18:00:32.897009+00:00"
   },
   "7 claras duinb hd hdmi imagens lcd monitor|160": {
    "gurudaspromos": "2026-12-05T19:20:24.293792+00:00",
@@ -11863,6 +11881,9 @@
   },
   "agua bivolt due equilibrium grafite ibbl purificador|360": {
    "pechinchou": "2026-12-06T17:00:31.722197+00:00"
+  },
+  "airtech bau bege colchao nuvia ortobom queen superpocket|2060": {
+   "pechinchou": "2026-12-06T18:00:32.898081+00:00"
   },
   "alloy core hyperx origins|340": {
    "achadosdotb": "2026-12-05T22:10:45.324228+00:00"
@@ -11940,31 +11961,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T17:50:20.589125+00:00"
+   "ultimo_ok": "2026-12-06T18:00:31.326603+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T17:50:20.079553+00:00"
+   "ultimo_ok": "2026-12-06T18:00:30.844404+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T17:50:21.073624+00:00"
+   "ultimo_ok": "2026-12-06T18:00:31.857338+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T17:50:21.315641+00:00"
+   "ultimo_ok": "2026-12-06T18:00:32.067778+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T17:50:21.548348+00:00"
+   "ultimo_ok": "2026-12-06T18:00:32.298608+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T17:50:20.830763+00:00"
+   "ultimo_ok": "2026-12-06T18:00:31.618497+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T17:50:20.315693+00:00"
+   "ultimo_ok": "2026-12-06T18:00:31.071651+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -11975,7 +11996,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-06T14:50:21-03:00",
+ "ultima_execucao": "2026-12-06T15:00:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -12110,8 +12131,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13522",
-   "achadosdotb/13523",
    "achadosdotb/13524",
    "achadosdotb/13525",
    "achadosdotb/13526",
@@ -12409,7 +12428,9 @@
    "achadosdotb/13819",
    "achadosdotb/13820",
    "achadosdotb/13821",
-   "achadosdotb/13822"
+   "achadosdotb/13822",
+   "achadosdotb/13823",
+   "achadosdotb/13824"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -12552,7 +12573,6 @@
    "cupons_desconto/85100"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53494",
    "gurudaspromos/53495",
    "gurudaspromos/53496",
    "gurudaspromos/53497",
@@ -12851,7 +12871,8 @@
    "gurudaspromos/53790",
    "gurudaspromos/53791",
    "gurudaspromos/53792",
-   "gurudaspromos/53793"
+   "gurudaspromos/53793",
+   "gurudaspromos/53794"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -12981,9 +13002,6 @@
    "passageirodeprimeira/29991"
   ],
   "pechinchou": [
-   "pechinchou/243996",
-   "pechinchou/243997",
-   "pechinchou/243998",
    "pechinchou/243999",
    "pechinchou/244000",
    "pechinchou/244001",
@@ -13280,7 +13298,10 @@
    "pechinchou/244292",
    "pechinchou/244293",
    "pechinchou/244294",
-   "pechinchou/244295"
+   "pechinchou/244295",
+   "pechinchou/244296",
+   "pechinchou/244297",
+   "pechinchou/244298"
   ],
   "pelandobr": [
    "pelandobr/104186",
