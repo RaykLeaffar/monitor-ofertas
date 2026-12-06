@@ -109,7 +109,7 @@ itens:
     todas: [["boombox 3"]]
     # Para ignorar a Boombox 3 Wi-Fi, acrescente "wi-fi" e "wifi" abaixo.
     excluir: [capa, case, bag, bolsa, "alca*"]
-    referencia: {preco: 1386, quando: "26/11/2026", fonte: "Amazon, post do Pelando na Black Friday, caso isolado"}
+    referencia: {preco: 1209, quando: "26/11/2026", fonte: "Buscapé, histórico de preços (Black Friday), caso isolado de 1 dia"}
     buscas: ["jbl boombox 3"]
     urls: []
 

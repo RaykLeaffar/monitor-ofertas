@@ -2,8 +2,8 @@
 # A rotina reescreve este arquivo; o monitor manda no Telegram cada achado novo uma única vez.
 # Campos: id (único), tipo (item | viagem | radar | aviso), titulo, preco, loja, link,
 #         item_id (de produtos.yaml, quando for item da lista), rota (de viagens.yaml), detalhe, fonte, data.
-ultima_varredura: "2026-12-05 11:30"   # AAAA-MM-DD HH:MM (a rotina atualiza todo dia)
-resumo: "31 buscas/aberturas. Menor preço visto (alvo): PS5 R$ 4.370 (3.500); X20 Pro R$ 3.856 em 220 V (3.300); S40 R$ 1.244, voltagem não confirmada (850); lava-louças 10 R$ 2.439 em 220 V (2.300; BLF10BB R$ 1.999 é 110 V); lava-louças 14 R$ 2.690 (2.400); Boombox 4 R$ 2.105 (1.750); Boombox 3 R$ 1.799 (1.500); Midea Ecomaster R$ 2.393 (1.700); Gree G-Side R$ 2.350 (1.800). Nada no alvo. Sem mudança em cupons (nenhum com validade confirmada) nem em referências (X20 Pro segue sem referência confiável; S40 mantida, posts antigos dos canais só mostram valores maiores). Viagens: só tarifas de tabela acima do teto (TAP Recife–Bruxelas abr/2027 R$ 5.090, Veneza R$ 4.817; Costa 3 noites ~R$ 1.100/noite); sem pacote Europa de Recife. Sem acesso útil: Zoom, sites de cias aéreas e cruzeiros (WebSearch só trouxe páginas de agregadores), cupons sem validade."
+ultima_varredura: "2026-12-06 07:30"   # AAAA-MM-DD HH:MM (a rotina atualiza todo dia)
+resumo: "38 buscas/aberturas (Buscapé, Zoom, páginas de produto, canais, WebSearch). Menor preço visto (alvo): PS5 R$ 4.364 (3.500); X20 Pro R$ 3.856 em 220 V (3.300); S40 R$ 1.605 (850); lava-louças 10 R$ 2.819 na LB10E (2.300; BLF10BB R$ 1.999 é 110 V); lava-louças 14 R$ 2.690 (2.400); Boombox 4 R$ 1.900 no Pechinchou, Buscapé R$ 2.149 (1.750); Boombox 3 R$ 1.799 (1.500); Midea Ecomaster R$ 2.230 (1.700); Gree G-Side R$ 2.350 (1.800). Nada no alvo. Cupons: nenhum com validade confirmada em fonte oficial, nada adicionado. Referência Boombox 3 baixou para R$ 1.209 (26/11, histórico do Buscapé, caso isolado); X20 Pro segue sem referência confiável (sem histórico nem posts nos canais). Viagens: só tarifas de tabela acima do teto (TAP Recife–Bruxelas abr/2027 R$ 5.090, Veneza R$ 4.817; MSC Virtuosa Santos abr/2027 ~R$ 8.503 por 4 noites); nada em abril/agosto abaixo dos tetos. Sem acesso: sites das cias aéreas e cruzeiros (só agregadores via WebSearch); Zoom devolve o mesmo que o Buscapé."
 achados:
   - id: 2026-12-03-aviso-varredura
     tipo: aviso
@@ -11,3 +11,9 @@ achados:
     detalhe: "Referência JBL Boombox 3: R$ 1.386 em 26/11/2026 (Amazon, post do Pelando, caso isolado de Black Friday), antes R$ 1.649."
     fonte: "Pelando (t.me/pelandobr/103063)"
     data: 2026-12-03
+  - id: 2026-12-06-aviso-varredura
+    tipo: aviso
+    titulo: "Referência Boombox 3 atualizada"
+    detalhe: "Referência JBL Boombox 3: R$ 1.209 em 26/11/2026 (Buscapé, histórico de preços na Black Friday, caso isolado), antes R$ 1.386. Cupons: sem mudança."
+    fonte: "Buscapé (histórico de 40 dias)"
+    data: 2026-12-06
