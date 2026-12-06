@@ -8964,9 +8964,6 @@
   "10 12 12gb 256gb 50 5g 6 7|4100": {
    "pechinchou": "2026-12-05T13:40:40.957340+00:00"
   },
-  "10 12gb 2 200 256gb 50 5000mah 50mp|4440": {
-   "pechinchou": "2026-12-04T23:50:26.917548+00:00"
-  },
   "10 12gb 200 256gb 50 5g 6 9|4300": {
    "cupons_desconto": "2026-12-05T22:40:43.539361+00:00"
   },
@@ -9040,9 +9037,6 @@
   "128gb 2 5g buds g67 moto motorola smartphone|1320": {
    "pechinchou": "2026-12-05T19:20:24.289932+00:00"
   },
-  "128gb 4gb 50mp 6 7 a17 galaxy ip54|700": {
-   "pechinchou": "2026-12-05T00:00:35.981806+00:00"
-  },
   "128gb 4gb 6000mah 7 80s 94 agua bateria|760": {
    "pechinchou": "2026-12-05T12:40:40.533666+00:00"
   },
@@ -9054,9 +9048,6 @@
   },
   "128gb g06 marinho moto motorola smartphone|660": {
    "pechinchou": "2026-12-05T20:30:26.483292+00:00"
-  },
-  "12gb 256gb 5g ai celular ram s26 samsung|4100": {
-   "pelandobr": "2026-12-04T23:50:24.986068+00:00"
   },
   "12k 220v ar condicionado eco frio hisense ii|1740": {
    "pechinchou": "2026-12-05T12:40:40.530969+00:00"
@@ -9076,26 +9067,17 @@
   "15 16gb 320 5 512gb 6 asus core|3480": {
    "pelandobr": "2026-12-05T15:40:39.850606+00:00"
   },
-  "15 16gb 5 512gb asus core ram ssd|3480": {
-   "achadosdotb": "2026-12-04T23:50:24.991815+00:00"
-  },
   "15 16gb 512gb 5825u 6 7 asus fhd|3660": {
    "pelandobr": "2026-12-05T15:20:28.051824+00:00"
   },
   "15 16gb 512gb 7 asus ryzen ssd vivobook|3660": {
    "achadosdotb": "2026-12-05T15:40:39.852800+00:00"
   },
-  "15 5 agil asus go leve notebook ryzen|2540": {
-   "achadosdotb": "2026-12-05T00:00:34.805930+00:00"
-  },
   "15 acer aspire go notebook|4060": {
    "gurudaspromos": "2026-12-05T18:40:53.738676+00:00"
   },
   "15 asus eficiente go leve vivobook|1960": {
    "achadosdotb": "2026-12-05T00:20:26.297550+00:00"
-  },
-  "16 512gb asus i7 keepos ssd vivobook|3360": {
-   "achadosdotb": "2026-12-04T23:50:24.990374+00:00"
   },
   "16gb 3000mhz black c16 cmk16gx4m1d3000c16 corsair ddr4 lpx|880": {
    "cupons_desconto": "2026-12-05T14:50:21.595100+00:00"
@@ -9470,31 +9452,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T23:50:22.349862+00:00"
+   "ultimo_ok": "2026-12-06T00:00:41.281014+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T23:50:21.791113+00:00"
+   "ultimo_ok": "2026-12-06T00:00:40.674323+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T23:50:22.914205+00:00"
+   "ultimo_ok": "2026-12-06T00:00:41.873496+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T23:50:23.186238+00:00"
+   "ultimo_ok": "2026-12-06T00:00:42.165236+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T23:50:23.458865+00:00"
+   "ultimo_ok": "2026-12-06T00:00:42.455492+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T23:50:22.640891+00:00"
+   "ultimo_ok": "2026-12-06T00:00:41.584764+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-05T23:50:22.067894+00:00"
+   "ultimo_ok": "2026-12-06T00:00:40.960041+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -9505,7 +9487,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-05T20:50:29-03:00",
+ "ultima_execucao": "2026-12-05T21:00:42-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -10066,7 +10048,6 @@
    "cupons_desconto/85084"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53430",
    "gurudaspromos/53431",
    "gurudaspromos/53432",
    "gurudaspromos/53433",
@@ -10365,7 +10346,8 @@
    "gurudaspromos/53726",
    "gurudaspromos/53727",
    "gurudaspromos/53728",
-   "gurudaspromos/53729"
+   "gurudaspromos/53729",
+   "gurudaspromos/53730"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
