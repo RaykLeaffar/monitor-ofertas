@@ -15817,9 +15817,6 @@
   "5 airpods apple|1100": {
    "pelandobr": "2026-12-06T22:00:31.738501+00:00"
   },
-  "5 base carregamento dualsense playstation|180": {
-   "pechinchou": "2026-12-05T23:18:59.583066+00:00"
-  },
   "5 bluetooth caixa go jbl som|320": {
    "gurudaspromos": "2026-12-06T14:50:25.307705+00:00"
   },
@@ -15968,31 +15965,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T23:10:32.790282+00:00"
+   "ultimo_ok": "2026-12-06T23:20:20.974562+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T23:10:32.167050+00:00"
+   "ultimo_ok": "2026-12-06T23:20:20.490834+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T23:10:33.394295+00:00"
+   "ultimo_ok": "2026-12-06T23:20:21.449334+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T23:10:33.675157+00:00"
+   "ultimo_ok": "2026-12-06T23:20:21.665322+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T23:10:33.977328+00:00"
+   "ultimo_ok": "2026-12-06T23:20:21.903910+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T23:10:33.091295+00:00"
+   "ultimo_ok": "2026-12-06T23:20:21.207376+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T23:10:32.461347+00:00"
+   "ultimo_ok": "2026-12-06T23:20:20.720138+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -16003,7 +16000,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-06T20:10:57-03:00",
+ "ultima_execucao": "2026-12-06T20:20:22-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -16139,7 +16136,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13552",
    "achadosdotb/13553",
    "achadosdotb/13554",
    "achadosdotb/13555",
@@ -16438,7 +16434,8 @@
    "achadosdotb/13849",
    "achadosdotb/13850",
    "achadosdotb/13851",
-   "achadosdotb/13852"
+   "achadosdotb/13852",
+   "achadosdotb/13853"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -17325,8 +17322,6 @@
    "pechinchou/244336"
   ],
   "pelandobr": [
-   "pelandobr/104212",
-   "pelandobr/104213",
    "pelandobr/104214",
    "pelandobr/104215",
    "pelandobr/104216",
@@ -17624,7 +17619,9 @@
    "pelandobr/104508",
    "pelandobr/104509",
    "pelandobr/104510",
-   "pelandobr/104511"
+   "pelandobr/104511",
+   "pelandobr/104512",
+   "pelandobr/104513"
   ]
  }
 }
