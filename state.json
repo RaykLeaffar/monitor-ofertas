@@ -403,7 +403,7 @@
    "UD20": "2026-12-04T18:20:23.587438+00:00"
   },
   "mercadolivre": {
-   "0PMELI": "2026-12-06T17:10:32.132238+00:00",
+   "0PMELI": "2026-12-06T17:50:19.501896+00:00",
    "1XMELI": "2026-12-03T16:50:26.107883+00:00",
    "6OMELI": "2026-12-04T14:30:24.493677+00:00",
    "ACHEINOMELI": "2026-12-04T11:30:29.468004+00:00",
@@ -424,7 +424,7 @@
    "ECONOMIATOTAL": "2026-12-02T21:40:23.971283+00:00",
    "ECONOMIZEI22": "2026-12-04T13:50:23.681361+00:00",
    "EEMELI": "2026-12-03T15:40:24.320466+00:00",
-   "ESPORTES": "2026-12-06T17:40:21.087251+00:00",
+   "ESPORTES": "2026-12-06T17:50:19.501896+00:00",
    "EXCLUSIVONOMELI": "2026-12-04T16:30:25.309101+00:00",
    "FORTUNADEZEMBRO": "2026-12-04T13:20:26.643987+00:00",
    "GLOWUP": "2026-12-02T19:00:33.478330+00:00",
@@ -465,7 +465,7 @@
    "PAGUEMENOS": "2026-12-04T18:50:24.641363+00:00",
    "PAGUEMENOSJA": "2026-12-04T16:10:35.275330+00:00",
    "POUPAMAIS": "2026-12-05T12:40:21.939176+00:00",
-   "PROMOTECH": "2026-12-06T17:40:21.087251+00:00",
+   "PROMOTECH": "2026-12-06T17:50:19.501896+00:00",
    "PROMOTECHCASA": "2026-12-04T16:20:22.399538+00:00",
    "QUEROOFF": "2026-12-05T19:10:22.763446+00:00",
    "QUEROPROMOS25": "2026-12-06T13:30:30.176672+00:00",
@@ -11568,6 +11568,9 @@
   "000 12 ar btus condicionado electrolux frio inverter|1780": {
    "pechinchou": "2026-12-05T18:30:27.952995+00:00"
   },
+  "01 200w 30h aiwa bbs bg bluetooth boombox|1100": {
+   "pechinchou": "2026-12-06T17:50:21.563087+00:00"
+  },
   "05 30w aiwa bluetooth caixa ipx5 lb som|300": {
    "achadosdotb": "2026-12-06T17:40:40.985089+00:00"
   },
@@ -11631,6 +11634,9 @@
   },
   "12gb 256gb 5g 6 9 camera galaxy grande|5840": {
    "pechinchou": "2026-12-06T17:10:57.795268+00:00"
+  },
+  "12k 220v ar condicionado eco frio hisense ii|1740": {
+   "pechinchou": "2026-12-06T17:50:21.563396+00:00"
   },
   "130 200w caixa festa garantida jbl partybox som|1840": {
    "achadosdotb": "2026-12-06T17:30:31.863346+00:00"
@@ -11713,9 +11719,6 @@
   "240ml banho delicada dove hidratacao intensa limpeza oleo|20": {
    "gurudaspromos": "2026-12-05T22:40:44.196081+00:00"
   },
-  "25 300hz gamer led mini monitor qd tcl|860": {
-   "achadosdotb": "2026-12-05T17:40:49.093121+00:00"
-  },
   "256gb 4g 50mp 5200mah bateria camera g17 moto|780": {
    "achadosdotb": "2026-12-06T12:40:39.728501+00:00"
   },
@@ -11739,6 +11742,9 @@
   },
   "3 4k axnen baterias drone gt3 mini|220": {
    "achadosdotb": "2026-12-06T02:41:23.638170+00:00"
+  },
+  "3 4k dji drone mini rc tela|3600": {
+   "achadosdotb": "2026-12-06T17:50:21.562068+00:00"
   },
   "30 amazon ef epson full hd projetor|2060": {
    "achadosdotb": "2026-12-06T02:30:30.199760+00:00"
@@ -11858,9 +11864,6 @@
   "agua bivolt due equilibrium grafite ibbl purificador|360": {
    "pechinchou": "2026-12-06T17:00:31.722197+00:00"
   },
-  "agua geladinha natural toque|420": {
-   "gurudaspromos": "2026-12-05T17:40:49.099712+00:00"
-  },
   "alloy core hyperx origins|340": {
    "achadosdotb": "2026-12-05T22:10:45.324228+00:00"
   },
@@ -11893,9 +11896,6 @@
   },
   "cafe estiver onde voce|180": {
    "gurudaspromos": "2026-12-05T18:40:53.738115+00:00"
-  },
-  "calor nao ter vai vez|1740": {
-   "gurudaspromos": "2026-12-05T17:40:49.852458+00:00"
   },
   "cama espaco extra guardar pra tudo|1360": {
    "gurudaspromos": "2026-12-05T23:10:49.055243+00:00"
@@ -11940,31 +11940,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T17:40:22.108775+00:00"
+   "ultimo_ok": "2026-12-06T17:50:20.589125+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T17:40:21.625575+00:00"
+   "ultimo_ok": "2026-12-06T17:50:20.079553+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T17:40:22.564758+00:00"
+   "ultimo_ok": "2026-12-06T17:50:21.073624+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T17:40:22.799928+00:00"
+   "ultimo_ok": "2026-12-06T17:50:21.315641+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T17:40:23.021961+00:00"
+   "ultimo_ok": "2026-12-06T17:50:21.548348+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T17:40:22.343483+00:00"
+   "ultimo_ok": "2026-12-06T17:50:20.830763+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T17:40:21.856227+00:00"
+   "ultimo_ok": "2026-12-06T17:50:20.315693+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -11975,7 +11975,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-06T14:40:42-03:00",
+ "ultima_execucao": "2026-12-06T14:50:21-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -12110,7 +12110,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13521",
    "achadosdotb/13522",
    "achadosdotb/13523",
    "achadosdotb/13524",
@@ -12409,7 +12408,8 @@
    "achadosdotb/13818",
    "achadosdotb/13819",
    "achadosdotb/13820",
-   "achadosdotb/13821"
+   "achadosdotb/13821",
+   "achadosdotb/13822"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -12552,7 +12552,6 @@
    "cupons_desconto/85100"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53493",
    "gurudaspromos/53494",
    "gurudaspromos/53495",
    "gurudaspromos/53496",
@@ -12851,7 +12850,8 @@
    "gurudaspromos/53789",
    "gurudaspromos/53790",
    "gurudaspromos/53791",
-   "gurudaspromos/53792"
+   "gurudaspromos/53792",
+   "gurudaspromos/53793"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -12981,8 +12981,6 @@
    "passageirodeprimeira/29991"
   ],
   "pechinchou": [
-   "pechinchou/243994",
-   "pechinchou/243995",
    "pechinchou/243996",
    "pechinchou/243997",
    "pechinchou/243998",
@@ -13280,7 +13278,9 @@
    "pechinchou/244290",
    "pechinchou/244291",
    "pechinchou/244292",
-   "pechinchou/244293"
+   "pechinchou/244293",
+   "pechinchou/244294",
+   "pechinchou/244295"
   ],
   "pelandobr": [
    "pelandobr/104186",
