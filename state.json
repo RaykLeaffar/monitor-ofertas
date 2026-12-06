@@ -10763,9 +10763,6 @@
   "10 12gb 200 256gb 50 5g 6 9|4300": {
    "cupons_desconto": "2026-12-05T22:40:43.539361+00:00"
   },
-  "100hz 21 4 acer full hd ips monitor|420": {
-   "achadosdotb": "2026-12-05T15:10:52.468807+00:00"
-  },
   "100ml 200ml fps50 hidrata nivea protect protetor solar|40": {
    "gurudaspromos": "2026-12-06T11:40:50.891536+00:00"
   },
@@ -10821,14 +10818,14 @@
   "15 16gb 320 5 512gb 6 asus core|3480": {
    "pelandobr": "2026-12-05T15:40:39.850606+00:00"
   },
-  "15 16gb 512gb 5825u 6 7 asus fhd|3660": {
-   "pelandobr": "2026-12-05T15:20:28.051824+00:00"
-  },
   "15 16gb 512gb 7 asus linux notebook ryzen|3520": {
    "achadosdotb": "2026-12-06T14:10:47.122857+00:00"
   },
   "15 16gb 512gb 7 asus ryzen ssd vivobook|3660": {
    "achadosdotb": "2026-12-05T15:40:39.852800+00:00"
+  },
+  "15 256gb 5 8gb asus go ryzen ssd|2480": {
+   "achadosdotb": "2026-12-06T15:20:36.661287+00:00"
   },
   "15 acer aspire go notebook|4060": {
    "gurudaspromos": "2026-12-05T18:40:53.738676+00:00"
@@ -10859,6 +10856,9 @@
   },
   "2 5 512gb interna kootion pc sata ssd|360": {
    "pelandobr": "2026-12-05T20:20:23.230312+00:00"
+  },
+  "2 59 barato encore essential fica jbl livre|1200": {
+   "achadosdotb": "2026-12-06T15:20:36.660293+00:00"
   },
   "2 5k atmos dolby idea lenovo som tab|1440": {
    "achadosdotb": "2026-12-05T18:30:26.805742+00:00"
@@ -10965,9 +10965,6 @@
   "43 aiwa android full hd polegadas smart tv|1260": {
    "achadosdotb": "2026-12-05T19:41:03.764294+00:00"
   },
-  "46h 500w bateria bluetooth caixa ipx6 som|2180": {
-   "achadosdotb": "2026-12-05T15:10:51.738085+00:00"
-  },
   "4k 50 atmos dolby hdr10 philips smart tv|1920": {
    "achadosdotb": "2026-12-05T18:50:21.927429+00:00"
   },
@@ -11016,9 +11013,6 @@
   "7 claras duinb hd hdmi imagens lcd monitor|160": {
    "gurudaspromos": "2026-12-05T19:20:24.293792+00:00",
    "pechinchou": "2026-12-05T18:50:21.929006+00:00"
-  },
-  "8 generosas litros porcoes pra preparar|200": {
-   "gurudaspromos": "2026-12-05T15:20:28.058602+00:00"
   },
   "80w bugani caixa ipx7 resistente som|400": {
    "achadosdotb": "2026-12-06T01:50:23.082928+00:00"
@@ -11135,31 +11129,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T15:10:19.582904+00:00"
+   "ultimo_ok": "2026-12-06T15:20:35.410522+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T15:10:19.078498+00:00"
+   "ultimo_ok": "2026-12-06T15:20:34.789834+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T15:10:20.082542+00:00"
+   "ultimo_ok": "2026-12-06T15:20:36.057245+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T15:10:20.311031+00:00"
+   "ultimo_ok": "2026-12-06T15:20:36.344829+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T15:10:20.538169+00:00"
+   "ultimo_ok": "2026-12-06T15:20:36.641597+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T15:10:19.843466+00:00"
+   "ultimo_ok": "2026-12-06T15:20:35.750172+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T15:10:19.309816+00:00"
+   "ultimo_ok": "2026-12-06T15:20:35.079751+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -11170,7 +11164,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-06T12:10:38-03:00",
+ "ultima_execucao": "2026-12-06T12:20:36-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -11305,8 +11299,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13500",
-   "achadosdotb/13501",
    "achadosdotb/13502",
    "achadosdotb/13503",
    "achadosdotb/13504",
@@ -11604,7 +11596,9 @@
    "achadosdotb/13797",
    "achadosdotb/13798",
    "achadosdotb/13799",
-   "achadosdotb/13800"
+   "achadosdotb/13800",
+   "achadosdotb/13801",
+   "achadosdotb/13802"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -11744,8 +11738,6 @@
    "cupons_desconto/85097"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53474",
-   "gurudaspromos/53475",
    "gurudaspromos/53476",
    "gurudaspromos/53477",
    "gurudaspromos/53478",
@@ -12043,7 +12035,9 @@
    "gurudaspromos/53770",
    "gurudaspromos/53771",
    "gurudaspromos/53772",
-   "gurudaspromos/53773"
+   "gurudaspromos/53773",
+   "gurudaspromos/53774",
+   "gurudaspromos/53775"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
