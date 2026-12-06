@@ -163,6 +163,26 @@
    "tipo": "viagem",
    "ultimo": "2026-12-04T12:50:31.411673+00:00"
   },
+  "93c4cd28cd": {
+   "ativo_ate": null,
+   "chave": "radar|lifestyle masculino og park puma tenis verde|220|netshoes",
+   "chave_produto": "radar|lifestyle masculino og park puma tenis verde|220|netshoes",
+   "destino": "radar",
+   "enviado": "2026-12-06T01:00:30.412253+00:00",
+   "ids": [
+    75
+   ],
+   "link": "https://pechin.co/130573",
+   "loja": "netshoes",
+   "msg": "⚡ <b>RADAR · no menor preço do histórico</b>\n<b>Tênis Puma Park Lifestyle Og Masculino - Branco+Verde</b>\n<b>R$ 224</b> final\n📉 Menor em promoção: R$ 224 em 06/12/2026 (<a href=\"https://t.me/pelandobr/104484\">@pelandobr</a>) · típico em promoção: R$ 263\nHistórico: 4 promoções em 7 meses nos canais\nNetshoes: R$ 224 · cupom PECHINCHOU (já no preço do post) · pix (já no preço do post)\n⚠️ conferir tamanho (camiseta G, calça 42/44, tênis 41)\nFonte: @pechinchou · <a href=\"https://t.me/pechinchou/244268\">post</a> · <a href=\"https://pechin.co/130573\">oferta</a>",
+   "nome": "Tênis Puma Park Lifestyle Og Masculino - Branco+Verde",
+   "preco": 224.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Tênis Puma Park Lifestyle Og Masculino - Branco+Verde",
+   "tipo": "radar",
+   "ultimo": "2026-12-06T01:00:30.412266+00:00"
+  },
   "94ffd0156f": {
    "ativo_ate": "2026-12-04T21:40:16+00:00",
    "chave": "cupons_desconto/85053|lava-loucas-10|1999",
@@ -387,7 +407,7 @@
    "HOMETECH": "2026-12-01T17:21:44.459110+00:00",
    "IKMELI": "2026-12-03T14:00:37.049926+00:00",
    "LARCOMESTILO": "2026-12-02T17:05:10.923266+00:00",
-   "LARCONECTADO": "2026-12-05T19:10:22.763446+00:00",
+   "LARCONECTADO": "2026-12-06T01:00:27.160049+00:00",
    "LEVEAGORA35": "2026-12-04T18:00:33.291294+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
    "M4MELI": "2026-12-04T19:30:29.253282+00:00",
@@ -439,7 +459,7 @@
   "netshoes": {
    "ACHADO": "2026-12-03T22:50:22.547132+00:00",
    "ENERGIA": "2026-12-04T01:20:21.172861+00:00",
-   "PECHINCHOU": "2026-12-04T18:30:26.509390+00:00",
+   "PECHINCHOU": "2026-12-06T01:00:27.160049+00:00",
    "PROMOBIT": "2026-12-05T08:50:22.525064+00:00",
    "REDUZA": "2026-12-03T20:20:21.150028+00:00"
   },
@@ -452,7 +472,7 @@
    "NOT300": "2026-12-04T16:30:25.309101+00:00",
    "OFERTANETS": "2026-12-02T20:20:35.949863+00:00",
    "PECHINCHOU": "2026-12-02T21:40:23.971283+00:00",
-   "PRESENTES20": "2026-12-02T17:05:10.923266+00:00",
+   "PRESENTES20": "2026-12-06T01:00:27.160049+00:00",
    "TENISOFERTAS": "2026-12-03T11:30:25.957011+00:00"
   },
   "shopee": {
@@ -2310,6 +2330,10 @@
   "radar|adidas base court grand masculino tenis|180|netshoes": {
    "final": 170.91,
    "quando": "2026-12-05T08:30:29.230713+00:00"
+  },
+  "radar|lifestyle masculino og park puma tenis verde|220|netshoes": {
+   "final": 224.0,
+   "quando": "2026-12-06T01:00:30.412273+00:00"
   },
   "radar|lifestyle masculino og park puma tenis|220|netshoes": {
    "final": 224.0,
@@ -7746,6 +7770,56 @@
      "url": "https://t.me/pechinchou/241916"
     }
    ]
+  },
+  "lifestyle masculino og park puma tenis verde": {
+   "quando": "2026-12-06T01:00:29.950359+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-06",
+     "id": "pelandobr/104484",
+     "nome": "Tênis Puma Park Lifestyle OG Masculino",
+     "preco": 224.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/104484"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-04-29",
+     "id": "pechinchou/192399",
+     "nome": "Tênis Masculino Park Lifestyle Og Puma",
+     "preco": 270.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/192399"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-05-12",
+     "id": "pechinchou/195045",
+     "nome": "Tênis Masculino Park Lifestyle Og Puma",
+     "preco": 270.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/195045"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-27",
+     "id": "pechinchou/241916",
+     "nome": "Tênis Masculino Park Lifestyle Og Puma",
+     "preco": 256.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/241916"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-06",
+     "id": "pechinchou/244268",
+     "nome": "Tênis Puma Park Lifestyle Og Masculino - Branco+Verde",
+     "preco": 224.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/244268"
+    }
+   ]
   }
  },
  "radar_normal": {
@@ -9253,6 +9327,9 @@
   "2026 4k 65 google qled smart tcl tv|3420": {
    "achadosdotb": "2026-12-05T14:40:36.526274+00:00"
   },
+  "2027 26 4k 85 led m75h mini samsung|6900": {
+   "pechinchou": "2026-12-06T01:00:30.412927+00:00"
+  },
   "214 anc buds core galaxy samsung|220": {
    "achadosdotb": "2026-12-05T12:00:34.162083+00:00"
   },
@@ -9558,6 +9635,9 @@
   "lifestyle marrom masculino park puma tenis|200": {
    "pelandobr": "2026-12-05T10:30:26.986210+00:00"
   },
+  "lifestyle masculino og park puma tenis verde|220": {
+   "pechinchou": "2026-12-06T01:00:29.287643+00:00"
+  },
   "lifestyle masculino og park puma tenis|220": {
    "pelandobr": "2026-12-06T00:40:50.898211+00:00"
   }
@@ -9565,31 +9645,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T00:50:22.119634+00:00"
+   "ultimo_ok": "2026-12-06T01:00:28.294751+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T00:50:21.629730+00:00"
+   "ultimo_ok": "2026-12-06T01:00:27.791214+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T00:50:22.596534+00:00"
+   "ultimo_ok": "2026-12-06T01:00:28.790655+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T00:50:22.802630+00:00"
+   "ultimo_ok": "2026-12-06T01:00:29.027126+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T00:50:23.020468+00:00"
+   "ultimo_ok": "2026-12-06T01:00:29.268128+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T00:50:22.364659+00:00"
+   "ultimo_ok": "2026-12-06T01:00:28.544742+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T00:50:21.866895+00:00"
+   "ultimo_ok": "2026-12-06T01:00:28.034432+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -9600,7 +9680,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-05T21:50:23-03:00",
+ "ultima_execucao": "2026-12-05T22:00:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -9735,7 +9815,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13472",
    "achadosdotb/13473",
    "achadosdotb/13474",
    "achadosdotb/13475",
@@ -10034,7 +10113,8 @@
    "achadosdotb/13769",
    "achadosdotb/13770",
    "achadosdotb/13771",
-   "achadosdotb/13772"
+   "achadosdotb/13772",
+   "achadosdotb/13773"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -10164,7 +10244,6 @@
    "cupons_desconto/85087"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53437",
    "gurudaspromos/53438",
    "gurudaspromos/53439",
    "gurudaspromos/53440",
@@ -10463,7 +10542,8 @@
    "gurudaspromos/53733",
    "gurudaspromos/53734",
    "gurudaspromos/53735",
-   "gurudaspromos/53736"
+   "gurudaspromos/53736",
+   "gurudaspromos/53737"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -10587,10 +10667,6 @@
    "passageirodeprimeira/29988"
   ],
   "pechinchou": [
-   "pechinchou/243968",
-   "pechinchou/243969",
-   "pechinchou/243970",
-   "pechinchou/243971",
    "pechinchou/243972",
    "pechinchou/243973",
    "pechinchou/243974",
@@ -10886,10 +10962,13 @@
    "pechinchou/244264",
    "pechinchou/244265",
    "pechinchou/244266",
-   "pechinchou/244267"
+   "pechinchou/244267",
+   "pechinchou/244268",
+   "pechinchou/244269",
+   "pechinchou/244270",
+   "pechinchou/244271"
   ],
   "pelandobr": [
-   "pelandobr/104185",
    "pelandobr/104186",
    "pelandobr/104187",
    "pelandobr/104188",
@@ -11188,7 +11267,8 @@
    "pelandobr/104481",
    "pelandobr/104482",
    "pelandobr/104483",
-   "pelandobr/104484"
+   "pelandobr/104484",
+   "pelandobr/104485"
   ]
  }
 }
