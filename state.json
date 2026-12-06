@@ -468,6 +468,7 @@
    "QUEROPROMOS25": "2026-12-06T13:30:30.176672+00:00",
    "RELAMPAGO": "2026-12-04T13:20:26.643987+00:00",
    "RENO16OPPO": "2026-12-04T00:00:33.075129+00:00",
+   "RESGATE": "2026-12-06T16:30:24.632784+00:00",
    "SOECONOMIA25": "2026-12-03T15:00:40.160871+00:00",
    "SUPER15NATAL": "2026-12-04T19:00:34.929878+00:00",
    "SUPERDESCONTO": "2026-12-05T00:10:20.796387+00:00",
@@ -10839,6 +10840,9 @@
   "128gb 2 5g buds g67 moto motorola smartphone|1320": {
    "pechinchou": "2026-12-05T19:20:24.289932+00:00"
   },
+  "128gb 709 g06 marinho moto motorola|660": {
+   "achadosdotb": "2026-12-06T16:30:26.775398+00:00"
+  },
   "128gb g06 marinho moto motorola smartphone|660": {
    "pechinchou": "2026-12-05T20:30:26.483292+00:00"
   },
@@ -11132,31 +11136,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T16:20:24.005392+00:00"
+   "ultimo_ok": "2026-12-06T16:30:25.787028+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T16:20:23.499771+00:00"
+   "ultimo_ok": "2026-12-06T16:30:25.269185+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T16:20:24.537461+00:00"
+   "ultimo_ok": "2026-12-06T16:30:26.293236+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T16:20:24.767194+00:00"
+   "ultimo_ok": "2026-12-06T16:30:26.515990+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T16:20:25.000651+00:00"
+   "ultimo_ok": "2026-12-06T16:30:26.751662+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T16:20:24.269521+00:00"
+   "ultimo_ok": "2026-12-06T16:30:26.049030+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-06T16:20:23.738933+00:00"
+   "ultimo_ok": "2026-12-06T16:30:25.498203+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -11167,7 +11171,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-06T13:20:25-03:00",
+ "ultima_execucao": "2026-12-06T13:30:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "viagens": {
   "america-sul-campanha": {
@@ -11302,8 +11306,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13509",
-   "achadosdotb/13510",
    "achadosdotb/13511",
    "achadosdotb/13512",
    "achadosdotb/13513",
@@ -11601,7 +11603,9 @@
    "achadosdotb/13806",
    "achadosdotb/13807",
    "achadosdotb/13808",
-   "achadosdotb/13809"
+   "achadosdotb/13809",
+   "achadosdotb/13810",
+   "achadosdotb/13811"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -11741,7 +11745,6 @@
    "cupons_desconto/85097"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53483",
    "gurudaspromos/53484",
    "gurudaspromos/53485",
    "gurudaspromos/53486",
@@ -12040,7 +12043,8 @@
    "gurudaspromos/53779",
    "gurudaspromos/53780",
    "gurudaspromos/53781",
-   "gurudaspromos/53782"
+   "gurudaspromos/53782",
+   "gurudaspromos/53783"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -12169,7 +12173,6 @@
    "passageirodeprimeira/29990"
   ],
   "pechinchou": [
-   "pechinchou/243978",
    "pechinchou/243979",
    "pechinchou/243980",
    "pechinchou/243981",
@@ -12468,7 +12471,8 @@
    "pechinchou/244274",
    "pechinchou/244275",
    "pechinchou/244276",
-   "pechinchou/244277"
+   "pechinchou/244277",
+   "pechinchou/244278"
   ],
   "pelandobr": [
    "pelandobr/104186",
