@@ -411,7 +411,7 @@
    "SAMSUNG200": "2026-12-03T22:20:35.062864+00:00",
    "SAMSUNG5": "2026-12-03T23:10:19.950357+00:00",
    "SAMSUNGSMART": "2026-12-04T11:40:20.941622+00:00",
-   "SEUNATAL": "2026-12-07T17:20:27.125606+00:00",
+   "SEUNATAL": "2026-12-07T18:20:23.224841+00:00",
    "SMICE20OFF": "2026-12-07T13:10:28.757972+00:00",
    "SSG250": "2026-12-03T23:20:19.200816+00:00",
    "TAVALENDO20": "2026-12-04T11:40:20.941622+00:00",
@@ -508,6 +508,7 @@
    "GMMELI": "2026-12-05T19:20:22.035658+00:00",
    "HOMETECH": "2026-12-01T17:21:44.459110+00:00",
    "IKMELI": "2026-12-03T14:00:37.049926+00:00",
+   "KFMELI": "2026-12-07T18:20:23.224841+00:00",
    "LARCOMESTILO": "2026-12-02T17:05:10.923266+00:00",
    "LARCONECTADO": "2026-12-06T01:00:27.160049+00:00",
    "LEVEAGORA25": "2026-12-07T14:50:32.530358+00:00",
@@ -573,6 +574,7 @@
    "VALEAPENANOML": "2026-12-04T11:40:20.941622+00:00",
    "VEMHOJE": "2026-12-06T18:00:30.230023+00:00",
    "VFMELI": "2026-12-04T16:00:37.016579+00:00",
+   "VIDASAUDAVEL": "2026-12-07T18:20:23.224841+00:00",
    "VOLTAAQUI25": "2026-12-05T19:20:22.035658+00:00",
    "WJMELI": "2026-12-04T12:40:24.827473+00:00",
    "ZTMELI": "2026-12-06T20:40:26.531846+00:00"
@@ -3925,6 +3927,23 @@
     }
    ]
   },
+  "100 900g avela concentrado dr max peanut pote sabor titanium whey": {
+   "quando": "2026-12-07T18:20:27.311259+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-07",
+     "id": "pechinchou/244545",
+     "nome": "Whey Concentrado Max Titanium 100% Whey Dr Peanut Pote 900g Sabor Avelã",
+     "preco": 133.0,
+     "qtd": [
+      0.9,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/244545"
+    }
+   ]
+  },
   "100 app eau emblem ml montblanc toilette": {
    "quando": "2026-12-07T12:50:25.212486+00:00",
    "regs": [
@@ -5292,6 +5311,65 @@
      "preco": 167.0,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/53709"
+    }
+   ]
+  },
+  "128 16 8 a18 apple gb iphone plus ram": {
+   "quando": "2026-12-07T18:20:26.393390+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2025-11-12",
+     "id": "pechinchou/159407",
+     "nome": "Apple iPhone 16 Plus 128 GB Branco",
+     "preco": 5219.1,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/159407"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-05-09",
+     "id": "pechinchou/194443",
+     "nome": "Apple iPhone 16 Plus 128 GB Branco",
+     "preco": 5649.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/194443"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-05-14",
+     "id": "pechinchou/195331",
+     "nome": "Apple iPhone 16 Plus 128 GB Branco",
+     "preco": 5649.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/195331"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-05-31",
+     "id": "pechinchou/198478",
+     "nome": "Apple iPhone 16 Plus 128 GB Preto",
+     "preco": 5649.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/198478"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-06-06",
+     "id": "pechinchou/199579",
+     "nome": "Apple iPhone 16 Plus 128 GB Preto",
+     "preco": 5649.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/199579"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-06-16",
+     "id": "pechinchou/201562",
+     "nome": "Apple iPhone 16 Plus 128 GB Preto",
+     "preco": 5899.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/201562"
     }
    ]
   },
@@ -24444,6 +24522,31 @@
    "normal": 176.0,
    "nota": 55,
    "post": "https://t.me/pelandobr/104601"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-07T18:20:26.393446+00:00",
+   "final": 5659.0,
+   "link": "https://tecno.click/zeu",
+   "loja": "amazon",
+   "minimo": 5219.1,
+   "motivo": "+8% do menor preço do histórico",
+   "nome": "iPhone 16 Plus Apple A18 128 GB 8 GB RAM",
+   "normal": 5649.0,
+   "nota": 65,
+   "post": "https://t.me/achadosdotb/13988"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-07T18:20:27.311324+00:00",
+   "final": 133.0,
+   "link": "https://pechin.co/161965",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Whey Concentrado Max Titanium 100% Whey Dr Peanut Pote 900g Sabor Avelã",
+   "normal": 133.0,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/244545"
   }
  ],
  "radar_vistos": {
@@ -24495,11 +24598,11 @@
   "1 108mp 120hz 16gb 256gb 5g 5k 8gb|1140": {
    "pechinchou": "2026-12-07T12:30:29.324543+00:00"
   },
+  "1 11 15 20 256gb 4 4ghz 6|2760": {
+   "pechinchou": "2026-12-07T18:20:27.312287+00:00"
+  },
   "1 127v 2 4 850 850w angular app|200": {
    "pechinchou": "2026-12-07T12:30:29.323927+00:00"
-  },
-  "1 12gb 144hz 256gb 50mp 5g 5k 70|1900": {
-   "pechinchou": "2026-12-06T18:20:25.125062+00:00"
   },
   "1 12gb 4k 50mp 512gb 5k 8gb ai|1600": {
    "pechinchou": "2026-12-07T12:40:49.320421+00:00"
@@ -24522,8 +24625,14 @@
   "1 5l chaleira fundo inox tramontina triplo|220": {
    "gurudaspromos": "2026-12-06T22:30:40.736228+00:00"
   },
+  "10 allegra inox jogo panelas pecas tramontina|700": {
+   "pelandobr": "2026-12-07T18:20:25.336432+00:00"
+  },
   "10 brinox jogo panelas pecas revestimento smart style|240": {
    "pechinchou": "2026-12-06T19:10:50.755996+00:00"
+  },
+  "100 900g avela concentrado dr max peanut pote|140": {
+   "pechinchou": "2026-12-07T18:20:26.394194+00:00"
   },
   "100 app eau emblem ml montblanc toilette|200": {
    "cupons_desconto": "2026-12-07T12:50:24.607413+00:00"
@@ -24603,6 +24712,9 @@
   },
   "127v 417l bottom free freezer frost geladeira hisense|2700": {
    "pechinchou": "2026-12-07T12:00:43.422256+00:00"
+  },
+  "128 16 8 a18 apple gb iphone plus|5660": {
+   "achadosdotb": "2026-12-07T18:20:25.340860+00:00"
   },
   "128 16e apple gb iphone|3040": {
    "pechinchou": "2026-12-07T11:40:46.421650+00:00"
@@ -25145,9 +25257,6 @@
   "celular nivel outro pra quem quer|5300": {
    "gurudaspromos": "2026-12-07T12:50:26.055796+00:00"
   },
-  "chance garantir olha samsung seu|3900": {
-   "gurudaspromos": "2026-12-06T18:10:40.723441+00:00"
-  },
   "colecao dark hearts kingdom ps5 seeker|300": {
    "achadosdotb": "2026-12-07T16:10:50.530055+00:00"
   },
@@ -25197,31 +25306,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T18:10:23.216345+00:00"
+   "ultimo_ok": "2026-12-07T18:20:24.408216+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T18:10:22.724740+00:00"
+   "ultimo_ok": "2026-12-07T18:20:23.918507+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T18:10:23.714155+00:00"
+   "ultimo_ok": "2026-12-07T18:20:24.876372+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T18:10:23.956197+00:00"
+   "ultimo_ok": "2026-12-07T18:20:25.081035+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T18:10:24.220739+00:00"
+   "ultimo_ok": "2026-12-07T18:20:25.311009+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T18:10:23.469560+00:00"
+   "ultimo_ok": "2026-12-07T18:20:24.646286+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T18:10:22.947792+00:00"
+   "ultimo_ok": "2026-12-07T18:20:24.159710+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -25232,7 +25341,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-07T15:10:38-03:00",
+ "ultima_execucao": "2026-12-07T15:20:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -25396,7 +25505,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13687",
    "achadosdotb/13688",
    "achadosdotb/13689",
    "achadosdotb/13690",
@@ -25695,7 +25803,8 @@
    "achadosdotb/13984",
    "achadosdotb/13985",
    "achadosdotb/13986",
-   "achadosdotb/13987"
+   "achadosdotb/13987",
+   "achadosdotb/13988"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -25861,7 +25970,6 @@
    "cupons_desconto/85123"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53637",
    "gurudaspromos/53638",
    "gurudaspromos/53639",
    "gurudaspromos/53640",
@@ -26160,7 +26268,8 @@
    "gurudaspromos/53933",
    "gurudaspromos/53934",
    "gurudaspromos/53935",
-   "gurudaspromos/53936"
+   "gurudaspromos/53936",
+   "gurudaspromos/53937"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -26234,7 +26343,8 @@
    "melhoresdestinos/20593",
    "melhoresdestinos/20594",
    "melhoresdestinos/20595",
-   "melhoresdestinos/20596"
+   "melhoresdestinos/20596",
+   "melhoresdestinos/20597"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -26317,8 +26427,6 @@
    "passageirodeprimeira/30004"
   ],
   "pechinchou": [
-   "pechinchou/244245",
-   "pechinchou/244246",
    "pechinchou/244247",
    "pechinchou/244248",
    "pechinchou/244249",
@@ -26616,11 +26724,11 @@
    "pechinchou/244541",
    "pechinchou/244542",
    "pechinchou/244543",
-   "pechinchou/244544"
+   "pechinchou/244544",
+   "pechinchou/244545",
+   "pechinchou/244546"
   ],
   "pelandobr": [
-   "pelandobr/104302",
-   "pelandobr/104303",
    "pelandobr/104304",
    "pelandobr/104305",
    "pelandobr/104306",
@@ -26918,7 +27026,9 @@
    "pelandobr/104598",
    "pelandobr/104599",
    "pelandobr/104600",
-   "pelandobr/104601"
+   "pelandobr/104601",
+   "pelandobr/104602",
+   "pelandobr/104603"
   ]
  }
 }
