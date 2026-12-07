@@ -513,7 +513,7 @@
    "LEVEAGORA25": "2026-12-07T14:50:32.530358+00:00",
    "LEVEAGORA35": "2026-12-04T18:00:33.291294+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
-   "LOOKDODIA": "2026-12-07T17:50:23.831561+00:00",
+   "LOOKDODIA": "2026-12-07T18:00:35.670403+00:00",
    "M4MELI": "2026-12-04T19:30:29.253282+00:00",
    "MAISCUPONS30": "2026-12-05T23:18:57.488638+00:00",
    "MELI0R": "2026-12-07T16:50:19.549237+00:00",
@@ -551,7 +551,7 @@
    "PAGUEMENOSJA": "2026-12-04T16:10:35.275330+00:00",
    "PELEILUMINADA": "2026-12-07T15:30:27.213853+00:00",
    "POUPAMAIS": "2026-12-05T12:40:21.939176+00:00",
-   "PROMOMELI": "2026-12-07T17:40:24.746018+00:00",
+   "PROMOMELI": "2026-12-07T18:00:35.670403+00:00",
    "PROMOTECH": "2026-12-07T00:00:29.961785+00:00",
    "PROMOTECHCASA": "2026-12-04T16:20:22.399538+00:00",
    "QUEROOFF": "2026-12-05T19:10:22.763446+00:00",
@@ -3896,6 +3896,20 @@
   "1 2 amplificador audio fone fosi pre sk01": {
    "quando": "2026-12-07T05:30:33.558986+00:00",
    "regs": []
+  },
+  "1 3 eletrica escova oral pro refis vitality": {
+   "quando": "2026-12-07T18:00:39.216070+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-07",
+     "id": "pelandobr/104600",
+     "nome": "Escova Elétrica Oral-B PRO 1+ Vitality com 3 Refis",
+     "preco": 151.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/104600"
+    }
+   ]
   },
   "100 app eau emblem ml montblanc toilette": {
    "quando": "2026-12-07T12:50:25.212486+00:00",
@@ -11458,6 +11472,10 @@
   },
   "35w a30 amplificador bluetooth loxjie": {
    "quando": "2026-12-07T16:20:25.423958+00:00",
+   "regs": []
+  },
+  "3d 45h anc basike bateria fone som": {
+   "quando": "2026-12-07T18:00:39.804472+00:00",
    "regs": []
   },
   "3d compacta facil impressora k9": {
@@ -24376,6 +24394,30 @@
    "normal": 89.91,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/53929"
+  },
+  {
+   "canal": "pelandobr",
+   "data": "2026-12-07T18:00:39.216107+00:00",
+   "final": 151.0,
+   "link": "https://pelando.promo/QYNBe",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Escova Elétrica Oral-B PRO 1+ Vitality com 3 Refis",
+   "normal": 151.0,
+   "nota": 55,
+   "post": "https://t.me/pelandobr/104600"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-07T18:00:39.804500+00:00",
+   "final": 157.0,
+   "link": "https://tecno.click/tpv",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Fone Basike ANC 45H Bateria 45h e Som 3D",
+   "normal": 157.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/13984"
   }
  ],
  "radar_vistos": {
@@ -24390,9 +24432,6 @@
   },
   "0 25h 6 anc basike bluetooth ear headset|160": {
    "achadosdotb": "2026-12-07T01:40:51.891341+00:00"
-  },
-  "0 350w 4 cinema dolby dts soundbar sua|320": {
-   "achadosdotb": "2026-12-06T18:00:32.324743+00:00"
   },
   "0 45h 6 bateria bluetooth esportivo fone|160": {
    "achadosdotb": "2026-12-07T00:40:43.267473+00:00"
@@ -24441,6 +24480,9 @@
   },
   "1 2 amplificador audio fone fosi pre sk01|300": {
    "achadosdotb": "2026-12-07T05:30:32.809560+00:00"
+  },
+  "1 3 eletrica escova oral pro refis vitality|160": {
+   "pelandobr": "2026-12-07T18:00:37.949534+00:00"
   },
   "1 4 600 philips plus powerchop walita|180": {
    "achadosdotb": "2026-12-07T13:30:29.333964+00:00"
@@ -24602,6 +24644,9 @@
   "163 2 essential go ip67 jbl som|160": {
    "achadosdotb": "2026-12-07T13:40:38.407997+00:00"
   },
+  "16gb 3050 5 asus core f16 notebook rtx|4920": {
+   "achadosdotb": "2026-12-07T18:00:39.805639+00:00"
+  },
   "17 256gb imperdivel iphone|5680": {
    "achadosdotb": "2026-12-07T02:40:56.571069+00:00"
   },
@@ -24628,6 +24673,9 @@
   },
   "1tb 32gb 6900hx 9 bosgame mini p6 pc|6180": {
    "achadosdotb": "2026-12-07T17:00:39.248953+00:00"
+  },
+  "1tb arquivos espaco fotos guardar pra projetos|860": {
+   "gurudaspromos": "2026-12-07T18:00:39.818119+00:00"
   },
   "2 319 8k 99 baterias drone mini|320": {
    "achadosdotb": "2026-12-07T17:10:41.884402+00:00"
@@ -24785,6 +24833,9 @@
   "394 duplex free frost geladeira inverter litros midea|2000": {
    "pechinchou": "2026-12-07T11:20:25.325404+00:00"
   },
+  "3d 45h anc basike bateria fone som|160": {
+   "achadosdotb": "2026-12-07T18:00:39.222022+00:00"
+  },
   "4 lugares reclinavel retratil sofa|2280": {
    "gurudaspromos": "2026-12-07T01:30:25.226351+00:00"
   },
@@ -24939,9 +24990,6 @@
   "agua geladinha hora qualquer|480": {
    "gurudaspromos": "2026-12-07T13:10:45.450313+00:00"
   },
-  "airtech bau bege colchao nuvia ortobom queen superpocket|2060": {
-   "pechinchou": "2026-12-06T18:00:32.898081+00:00"
-  },
   "airtech bau box cama casal colchao ensacadas molas|1240": {
    "pechinchou": "2026-12-07T10:40:40.714116+00:00"
   },
@@ -24956,6 +25004,9 @@
   },
   "aliexpress economico inteligente oculos|300": {
    "achadosdotb": "2026-12-06T20:10:37.964093+00:00"
+  },
+  "alimentacao alta cadeira dobravel graco infantil reclinavel refeicao|300": {
+   "pechinchou": "2026-12-07T18:00:39.811010+00:00"
   },
   "amadeirada app armani beauty cast eau fougere fragrancia|200": {
    "pechinchou": "2026-12-07T12:00:43.424721+00:00"
@@ -24989,6 +25040,9 @@
   },
   "auricular bluetooth buds cancelamento core esportivo fone intra|180": {
    "pechinchou": "2026-12-06T21:30:28.253680+00:00"
+  },
+  "baixo cano casual elegante masculino reserva roma tenis|160": {
+   "pechinchou": "2026-12-07T18:00:39.806469+00:00"
   },
   "barbeador eletrico oneblade philips|120": {
    "achadosdotb": "2026-12-07T11:50:31.118432+00:00"
@@ -25105,31 +25159,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T17:50:25.121956+00:00"
+   "ultimo_ok": "2026-12-07T18:00:36.919415+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T17:50:24.531899+00:00"
+   "ultimo_ok": "2026-12-07T18:00:36.292615+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T17:50:25.726420+00:00"
+   "ultimo_ok": "2026-12-07T18:00:37.434519+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T17:50:26.010618+00:00"
+   "ultimo_ok": "2026-12-07T18:00:37.674785+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T17:50:26.306769+00:00"
+   "ultimo_ok": "2026-12-07T18:00:37.921082+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T17:50:25.418603+00:00"
+   "ultimo_ok": "2026-12-07T18:00:37.175670+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T17:50:24.814688+00:00"
+   "ultimo_ok": "2026-12-07T18:00:36.645441+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -25140,7 +25194,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-07T14:50:27-03:00",
+ "ultima_execucao": "2026-12-07T15:00:39-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -25304,8 +25358,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13683",
-   "achadosdotb/13684",
    "achadosdotb/13685",
    "achadosdotb/13686",
    "achadosdotb/13687",
@@ -25603,7 +25655,9 @@
    "achadosdotb/13980",
    "achadosdotb/13981",
    "achadosdotb/13982",
-   "achadosdotb/13983"
+   "achadosdotb/13983",
+   "achadosdotb/13984",
+   "achadosdotb/13985"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -25769,11 +25823,6 @@
    "cupons_desconto/85123"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53630",
-   "gurudaspromos/53631",
-   "gurudaspromos/53632",
-   "gurudaspromos/53633",
-   "gurudaspromos/53634",
    "gurudaspromos/53635",
    "gurudaspromos/53636",
    "gurudaspromos/53637",
@@ -26068,7 +26117,12 @@
    "gurudaspromos/53926",
    "gurudaspromos/53927",
    "gurudaspromos/53928",
-   "gurudaspromos/53929"
+   "gurudaspromos/53929",
+   "gurudaspromos/53930",
+   "gurudaspromos/53931",
+   "gurudaspromos/53932",
+   "gurudaspromos/53933",
+   "gurudaspromos/53934"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -26141,7 +26195,8 @@
    "melhoresdestinos/20592",
    "melhoresdestinos/20593",
    "melhoresdestinos/20594",
-   "melhoresdestinos/20595"
+   "melhoresdestinos/20595",
+   "melhoresdestinos/20596"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -26224,10 +26279,6 @@
    "passageirodeprimeira/30004"
   ],
   "pechinchou": [
-   "pechinchou/244239",
-   "pechinchou/244240",
-   "pechinchou/244241",
-   "pechinchou/244242",
    "pechinchou/244243",
    "pechinchou/244244",
    "pechinchou/244245",
@@ -26523,11 +26574,13 @@
    "pechinchou/244535",
    "pechinchou/244536",
    "pechinchou/244537",
-   "pechinchou/244538"
+   "pechinchou/244538",
+   "pechinchou/244539",
+   "pechinchou/244540",
+   "pechinchou/244541",
+   "pechinchou/244542"
   ],
   "pelandobr": [
-   "pelandobr/104299",
-   "pelandobr/104300",
    "pelandobr/104301",
    "pelandobr/104302",
    "pelandobr/104303",
@@ -26825,7 +26878,9 @@
    "pelandobr/104595",
    "pelandobr/104596",
    "pelandobr/104597",
-   "pelandobr/104598"
+   "pelandobr/104598",
+   "pelandobr/104599",
+   "pelandobr/104600"
   ]
  }
 }
