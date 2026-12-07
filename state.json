@@ -384,6 +384,7 @@
    "SAMSUNG200": "2026-12-03T22:20:35.062864+00:00",
    "SAMSUNG5": "2026-12-03T23:10:19.950357+00:00",
    "SAMSUNGSMART": "2026-12-04T11:40:20.941622+00:00",
+   "SEUNATAL": "2026-12-07T12:20:24.790610+00:00",
    "SSG250": "2026-12-03T23:20:19.200816+00:00",
    "TAVALENDO20": "2026-12-04T11:40:20.941622+00:00",
    "TERMICOS15": "2026-12-03T11:00:39.009623+00:00",
@@ -438,6 +439,7 @@
   },
   "mercadolivre": {
    "0PMELI": "2026-12-06T18:20:22.689875+00:00",
+   "0UMELI": "2026-12-07T12:20:24.790610+00:00",
    "1XMELI": "2026-12-03T16:50:26.107883+00:00",
    "4UMELI": "2026-12-07T02:20:20.522352+00:00",
    "6OMELI": "2026-12-04T14:30:24.493677+00:00",
@@ -500,6 +502,7 @@
    "NOVO": "2026-12-03T12:30:27.899129+00:00",
    "OBRAPRO": "2026-12-04T12:00:34.570991+00:00",
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
+   "OFERTATECHCASA": "2026-12-07T12:20:24.790610+00:00",
    "OFFPRAVC30": "2026-12-04T12:30:28.383680+00:00",
    "PAGUEMENOS": "2026-12-04T18:50:24.641363+00:00",
    "PAGUEMENOSJA": "2026-12-04T16:10:35.275330+00:00",
@@ -3647,6 +3650,56 @@
   ]
  },
  "radar_hist_canais": {
+  "0 144hz 24 5ms gamer ips monitor phillips": {
+   "quando": "2026-12-07T12:20:27.742983+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-06-27",
+     "id": "pechinchou/203668",
+     "nome": "Monitor Gamer Phillips 24 Evnia Ips 144hz 0.5ms Wide Fullhd Preto 127/220v",
+     "preco": 552.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/203668"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-19",
+     "id": "pechinchou/222665",
+     "nome": "Monitor Gamer Phillips 24 Evnia Ips 144hz 0.5ms Wide Fullhd Preto 127/220v",
+     "preco": 489.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/222665"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-14",
+     "id": "pechinchou/237135",
+     "nome": "Monitor Gamer Phillips 24 Evnia Ips 144hz 0.5ms Wide Fullhd Preto 127/220v",
+     "preco": 451.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/237135"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-08-28",
+     "id": "gurudaspromos/38298",
+     "nome": "Monitor Gamer Phillips 24 Wide Evnia Ips 144hz 0.5ms",
+     "preco": 573.76,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/38298"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-10-19",
+     "id": "gurudaspromos/46480",
+     "nome": "Monitor Gamer Phillips 24 Wide Evnia IPS 144hz 0.5ms",
+     "preco": 505.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/46480"
+    }
+   ]
+  },
   "0 2 2280 4 netac nvme pc pcie ps5 ssd": {
    "quando": "2026-12-07T05:40:44.230175+00:00",
    "regs": [
@@ -16804,6 +16857,20 @@
     }
    ]
   },
+  "daqueles electrolux esse facilitam que rotina": {
+   "quando": "2026-12-07T12:20:28.355897+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-07",
+     "id": "gurudaspromos/53852",
+     "nome": "ESSE ELECTROLUX É DAQUELES QUE FACILITAM A ROTINA",
+     "preco": 365.79,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/53852"
+    }
+   ]
+  },
   "dessa olha tamanhao tela": {
    "quando": "2026-12-05T20:10:55.001325+00:00",
    "regs": [
@@ -19896,9 +19963,37 @@
    "normal": 652.0,
    "nota": 65,
    "post": "https://t.me/pechinchou/244382"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-07T12:20:27.743015+00:00",
+   "final": 477.0,
+   "link": "https://tecno.click/ltt",
+   "loja": "mercadolivre",
+   "minimo": 451.0,
+   "motivo": "+6% do menor preço do histórico",
+   "nome": "Monitor Gamer Phillips 24 144Hz IPS 0.5ms",
+   "normal": 505.0,
+   "nota": 65,
+   "post": "https://t.me/achadosdotb/13913"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-07T12:20:28.355922+00:00",
+   "final": 365.79,
+   "link": "https://meli.la/2QFbczR",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "ESSE ELECTROLUX É DAQUELES QUE FACILITAM A ROTINA",
+   "normal": 365.79,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/53852"
   }
  ],
  "radar_vistos": {
+  "0 144hz 24 5ms gamer ips monitor phillips|480": {
+   "achadosdotb": "2026-12-07T12:20:27.013920+00:00"
+  },
   "0 2 2280 4 netac nvme pc pcie|1420": {
    "achadosdotb": "2026-12-07T05:40:43.382629+00:00"
   },
@@ -19967,6 +20062,9 @@
   },
   "120hz 5ms essential fhd gamer monitor s3 samsung|660": {
    "gurudaspromos": "2026-12-06T20:50:23.393762+00:00"
+  },
+  "127v 1400w 33l app facil limpa micro ondas|320": {
+   "pechinchou": "2026-12-07T12:20:27.750534+00:00"
   },
   "127v 17kg care cesto clean electrolux essential inox|1800": {
    "gurudaspromos": "2026-12-07T00:00:33.379615+00:00"
@@ -20229,6 +20327,9 @@
   "52l dako eletrico embutir forno grill supreme|760": {
    "pelandobr": "2026-12-06T23:10:56.228655+00:00"
   },
+  "5g 9 a57 barato fica galaxy livre mais|2220": {
+   "achadosdotb": "2026-12-07T12:20:27.012384+00:00"
+  },
   "5l 7 diamondtech fritadeira inox oster|380": {
    "gurudaspromos": "2026-12-06T13:50:22.662052+00:00"
   },
@@ -20332,6 +20433,9 @@
   "black explore fio fones midnight ouvido playstation pulse|640": {
    "pelandobr": "2026-12-06T19:00:34.019425+00:00"
   },
+  "bluetooth caixa encore essential jbl partybox som|840": {
+   "pelandobr": "2026-12-07T12:20:27.011744+00:00"
+  },
   "bluetooth caixa jyx karaoke led som t25 woofer|600": {
    "achadosdotb": "2026-12-06T22:00:31.741594+00:00"
   },
@@ -20365,6 +20469,9 @@
   "controle dualsense fio playstation sem|320": {
    "pechinchou": "2026-12-06T19:10:50.756561+00:00"
   },
+  "daqueles electrolux esse facilitam que rotina|360": {
+   "gurudaspromos": "2026-12-07T12:20:27.751076+00:00"
+  },
   "faceis mais massas preparar receitas|200": {
    "gurudaspromos": "2026-12-06T13:40:52.675481+00:00"
   },
@@ -20384,31 +20491,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T12:11:54.953856+00:00"
+   "ultimo_ok": "2026-12-07T12:20:25.929321+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T12:11:54.543055+00:00"
+   "ultimo_ok": "2026-12-07T12:20:25.403254+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T12:11:55.364264+00:00"
+   "ultimo_ok": "2026-12-07T12:20:26.501208+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T12:11:55.545441+00:00"
+   "ultimo_ok": "2026-12-07T12:20:26.735292+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T12:11:55.732877+00:00"
+   "ultimo_ok": "2026-12-07T12:20:26.981682+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T12:11:55.167519+00:00"
+   "ultimo_ok": "2026-12-07T12:20:26.224794+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T12:11:54.729139+00:00"
+   "ultimo_ok": "2026-12-07T12:20:25.642441+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -20419,7 +20526,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-07T09:11:56-03:00",
+ "ultima_execucao": "2026-12-07T09:20:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -20559,8 +20666,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13611",
-   "achadosdotb/13612",
    "achadosdotb/13613",
    "achadosdotb/13614",
    "achadosdotb/13615",
@@ -20858,7 +20963,9 @@
    "achadosdotb/13908",
    "achadosdotb/13909",
    "achadosdotb/13910",
-   "achadosdotb/13911"
+   "achadosdotb/13911",
+   "achadosdotb/13912",
+   "achadosdotb/13913"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -21014,7 +21121,6 @@
    "cupons_desconto/85113"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53552",
    "gurudaspromos/53553",
    "gurudaspromos/53554",
    "gurudaspromos/53555",
@@ -21313,7 +21419,8 @@
    "gurudaspromos/53848",
    "gurudaspromos/53849",
    "gurudaspromos/53850",
-   "gurudaspromos/53851"
+   "gurudaspromos/53851",
+   "gurudaspromos/53852"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -21450,9 +21557,6 @@
    "passageirodeprimeira/29995"
   ],
   "pechinchou": [
-   "pechinchou/244084",
-   "pechinchou/244085",
-   "pechinchou/244086",
    "pechinchou/244087",
    "pechinchou/244088",
    "pechinchou/244089",
@@ -21749,10 +21853,12 @@
    "pechinchou/244380",
    "pechinchou/244381",
    "pechinchou/244382",
-   "pechinchou/244383"
+   "pechinchou/244383",
+   "pechinchou/244384",
+   "pechinchou/244385",
+   "pechinchou/244386"
   ],
   "pelandobr": [
-   "pelandobr/104245",
    "pelandobr/104246",
    "pelandobr/104247",
    "pelandobr/104248",
@@ -22051,7 +22157,8 @@
    "pelandobr/104541",
    "pelandobr/104542",
    "pelandobr/104543",
-   "pelandobr/104544"
+   "pelandobr/104544",
+   "pelandobr/104545"
   ]
  }
 }
