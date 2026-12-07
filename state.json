@@ -360,7 +360,7 @@
    "KR0864": "2026-12-03T01:10:20.768021+00:00",
    "L32AH328VM0M": "2026-12-06T15:40:21.078690+00:00",
    "P6MAZ6BCHZW2": "2026-12-03T14:20:23.573998+00:00",
-   "TDP1": "2026-12-07T04:50:21.499857+00:00",
+   "TDP1": "2026-12-07T05:00:29.895265+00:00",
    "TDP2": "2026-12-07T04:10:32.574733+00:00",
    "U4GUST": "2026-12-02T18:20:20.527003+00:00"
   },
@@ -18299,31 +18299,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T04:50:22.749156+00:00"
+   "ultimo_ok": "2026-12-07T05:00:30.961055+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T04:50:22.185533+00:00"
+   "ultimo_ok": "2026-12-07T05:00:30.469495+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T04:50:23.316140+00:00"
+   "ultimo_ok": "2026-12-07T05:00:31.424508+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T04:50:23.583679+00:00"
+   "ultimo_ok": "2026-12-07T05:00:31.645321+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T04:50:23.868248+00:00"
+   "ultimo_ok": "2026-12-07T05:00:31.879383+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T04:50:23.045778+00:00"
+   "ultimo_ok": "2026-12-07T05:00:31.206710+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T04:50:22.454271+00:00"
+   "ultimo_ok": "2026-12-07T05:00:30.695787+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -18334,7 +18334,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-07T01:50:23-03:00",
+ "ultima_execucao": "2026-12-07T02:00:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -18470,7 +18470,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13593",
    "achadosdotb/13594",
    "achadosdotb/13595",
    "achadosdotb/13596",
@@ -18769,7 +18768,8 @@
    "achadosdotb/13890",
    "achadosdotb/13891",
    "achadosdotb/13892",
-   "achadosdotb/13893"
+   "achadosdotb/13893",
+   "achadosdotb/13894"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
