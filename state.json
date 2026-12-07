@@ -374,6 +374,7 @@
    "GAMES15OFF": "2026-12-06T22:10:21.754809+00:00",
    "IMPERDIVEL25": "2026-12-06T10:20:34.290195+00:00",
    "IMPERDIVEL30": "2026-12-06T12:00:33.531387+00:00",
+   "OFFPLAR50": "2026-12-07T11:00:35.751760+00:00",
    "PORTO15OFF": "2026-12-05T00:10:20.796387+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
    "SAMSUNG": "2026-12-05T13:50:23.113774+00:00",
@@ -402,6 +403,7 @@
    "CUPOMMANTA": "2026-12-03T20:20:21.150028+00:00",
    "EPCOM5": "2026-12-05T12:30:25.479611+00:00",
    "FULLGIFT": "2026-12-02T21:20:23.696714+00:00",
+   "GROO7OFF": "2026-12-07T11:00:35.751760+00:00",
    "INFLU300": "2026-12-05T02:40:18.562285+00:00",
    "LU200": "2026-12-06T23:30:24.180475+00:00",
    "LU350": "2026-12-05T01:00:30.168413+00:00",
@@ -18555,6 +18557,9 @@
   "4k 75 ai cast google lg nanocell smart|4600": {
    "achadosdotb": "2026-12-06T14:50:24.272155+00:00"
   },
+  "4k aquario box plus smart stv3000 tv|220": {
+   "achadosdotb": "2026-12-07T11:00:38.191892+00:00"
+  },
   "4k hd portatil projetor|160": {
    "gurudaspromos": "2026-12-06T23:30:27.338239+00:00"
   },
@@ -18722,31 +18727,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T10:50:24.767977+00:00"
+   "ultimo_ok": "2026-12-07T11:00:37.030657+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T10:50:24.139101+00:00"
+   "ultimo_ok": "2026-12-07T11:00:36.456108+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T10:50:25.370584+00:00"
+   "ultimo_ok": "2026-12-07T11:00:37.626368+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T10:50:25.652520+00:00"
+   "ultimo_ok": "2026-12-07T11:00:37.898027+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T10:50:25.932273+00:00"
+   "ultimo_ok": "2026-12-07T11:00:38.168521+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T10:50:25.074577+00:00"
+   "ultimo_ok": "2026-12-07T11:00:37.308645+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T10:50:24.426765+00:00"
+   "ultimo_ok": "2026-12-07T11:00:36.718897+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -18757,7 +18762,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-07T07:50:26-03:00",
+ "ultima_execucao": "2026-12-07T08:00:38-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -18893,7 +18898,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13599",
    "achadosdotb/13600",
    "achadosdotb/13601",
    "achadosdotb/13602",
@@ -19192,7 +19196,8 @@
    "achadosdotb/13896",
    "achadosdotb/13897",
    "achadosdotb/13898",
-   "achadosdotb/13899"
+   "achadosdotb/13899",
+   "achadosdotb/13900"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -19348,7 +19353,6 @@
    "cupons_desconto/85113"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53542",
    "gurudaspromos/53543",
    "gurudaspromos/53544",
    "gurudaspromos/53545",
@@ -19647,7 +19651,8 @@
    "gurudaspromos/53838",
    "gurudaspromos/53839",
    "gurudaspromos/53840",
-   "gurudaspromos/53841"
+   "gurudaspromos/53841",
+   "gurudaspromos/53842"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -19780,8 +19785,6 @@
    "passageirodeprimeira/29993"
   ],
   "pechinchou": [
-   "pechinchou/244051",
-   "pechinchou/244052",
    "pechinchou/244053",
    "pechinchou/244054",
    "pechinchou/244055",
@@ -20079,11 +20082,11 @@
    "pechinchou/244347",
    "pechinchou/244348",
    "pechinchou/244349",
-   "pechinchou/244350"
+   "pechinchou/244350",
+   "pechinchou/244351",
+   "pechinchou/244352"
   ],
   "pelandobr": [
-   "pelandobr/104233",
-   "pelandobr/104234",
    "pelandobr/104235",
    "pelandobr/104236",
    "pelandobr/104237",
@@ -20381,7 +20384,9 @@
    "pelandobr/104529",
    "pelandobr/104530",
    "pelandobr/104531",
-   "pelandobr/104532"
+   "pelandobr/104532",
+   "pelandobr/104533",
+   "pelandobr/104534"
   ]
  }
 }
