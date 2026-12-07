@@ -248,6 +248,26 @@
    "tipo": "radar",
    "ultimo": "2026-12-07T00:20:32.522087+00:00"
   },
+  "a65a4e088b": {
+   "ativo_ate": null,
+   "chave": "radar|100ml azzaro masculino perfume wanted|280|amazon",
+   "chave_produto": "radar|100ml azzaro masculino perfume wanted|280|amazon",
+   "destino": "radar",
+   "enviado": "2026-12-07T13:30:29.331873+00:00",
+   "ids": [
+    80
+   ],
+   "link": "https://pelando.promo/xG3k2",
+   "loja": "amazon",
+   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>Perfume Masculino Azzaro Wanted, 100ml</b>\n<b>R$ 283,99</b> final\n📉 Menor em promoção: R$ 309,91 em 26/04/2025 (<a href=\"https://t.me/cupons_desconto/64480\">@cupons_desconto</a>) · típico em promoção: R$ 431,99\nHistórico: 53 promoções em 19 meses nos canais\nPreço por 100 ml: R$ 283,99\nAmazon: R$ 283,99\n⚠️ perfume: só comprar se for vendido e entregue pela Amazon (falsificação)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @pelandobr · <a href=\"https://t.me/pelandobr/104557\">post</a> · <a href=\"https://pelando.promo/xG3k2\">oferta</a>",
+   "nome": "Perfume Masculino Azzaro Wanted, 100ml",
+   "preco": 283.99,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Perfume Masculino Azzaro Wanted, 100ml",
+   "tipo": "radar",
+   "ultimo": "2026-12-07T13:30:29.331892+00:00"
+  },
   "b9fe07dea0": {
    "ativo_ate": null,
    "chave": "radar|adidas base court grand masculino tenis|180|netshoes",
@@ -373,7 +393,7 @@
    "BOOKS10OFF": "2026-12-05T08:50:22.525064+00:00",
    "CASANATAL40": "2026-12-07T13:00:33.386523+00:00",
    "CURTENATAL": "2026-12-07T13:20:18.743410+00:00",
-   "ELETRONATAL": "2026-12-07T12:50:22.583774+00:00",
+   "ELETRONATAL": "2026-12-07T13:30:25.616084+00:00",
    "GAMES150FF": "2026-12-07T00:30:24.997456+00:00",
    "GAMES15OFF": "2026-12-06T22:10:21.754809+00:00",
    "IMPERDIVEL25": "2026-12-06T10:20:34.290195+00:00",
@@ -387,7 +407,7 @@
    "SAMSUNG200": "2026-12-03T22:20:35.062864+00:00",
    "SAMSUNG5": "2026-12-03T23:10:19.950357+00:00",
    "SAMSUNGSMART": "2026-12-04T11:40:20.941622+00:00",
-   "SEUNATAL": "2026-12-07T13:20:18.743410+00:00",
+   "SEUNATAL": "2026-12-07T13:30:25.616084+00:00",
    "SMICE20OFF": "2026-12-07T13:10:28.757972+00:00",
    "SSG250": "2026-12-03T23:20:19.200816+00:00",
    "TAVALENDO20": "2026-12-04T11:40:20.941622+00:00",
@@ -522,6 +542,7 @@
    "RELAMPAGO": "2026-12-04T13:20:26.643987+00:00",
    "RENO16OPPO": "2026-12-04T00:00:33.075129+00:00",
    "RESGATE": "2026-12-06T16:30:24.632784+00:00",
+   "SEMPRECOMSP": "2026-12-07T13:30:25.616084+00:00",
    "SOECONOMIA25": "2026-12-03T15:00:40.160871+00:00",
    "SONOMELI": "2026-12-06T21:10:20.230552+00:00",
    "SUPER15NATAL": "2026-12-04T19:00:34.929878+00:00",
@@ -2413,6 +2434,10 @@
   }
  ],
  "radar_alertados": {
+  "radar|100ml azzaro masculino perfume wanted|280|amazon": {
+   "final": 283.99,
+   "quando": "2026-12-07T13:30:29.331901+00:00"
+  },
   "radar|2 600g creatina monohidratada nutrition soldiers|80|amazon": {
    "final": 73.0,
    "quando": "2026-12-05T23:30:32.410157+00:00"
@@ -4009,6 +4034,659 @@
       "ml"
      ],
      "url": "https://t.me/gurudaspromos/53746"
+    }
+   ]
+  },
+  "100ml azzaro masculino perfume wanted": {
+   "quando": "2026-12-07T13:30:28.836047+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-04-26",
+     "id": "cupons_desconto/64480",
+     "nome": "Perfume Masculino Azzaro Wanted EDT 100ml",
+     "preco": 309.91,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/64480"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-07-15",
+     "id": "cupons_desconto/68025",
+     "nome": "Perfume Azzaro The Most Wanted Intense EDP 100ml Masculino",
+     "preco": 514.18,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/68025"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-10-27",
+     "id": "cupons_desconto/72412",
+     "nome": "Perfume Masculino Azzaro The Most Wanted Intense EDP - 100ml",
+     "preco": 464.15,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/72412"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-10-30",
+     "id": "cupons_desconto/72566",
+     "nome": "Perfume Masculino Azzaro The Most Wanted Intense EDP - 100ml",
+     "preco": 436.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/72566"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-10-31",
+     "id": "cupons_desconto/72617",
+     "nome": "Perfume Masculino Azzaro The Most Wanted Intense EDP - 100ml",
+     "preco": 425.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/72617"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-06-15",
+     "id": "cupons_desconto/80475",
+     "nome": "Perfume Masculino Wanted Azzaro Eau de Toilette 100ml",
+     "preco": 721.05,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/80475"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-06-23",
+     "id": "cupons_desconto/80748",
+     "nome": "Parcelado Perfume Masculino Azzaro Wanted Edt 100ml",
+     "preco": 445.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/80748"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-08-27",
+     "id": "cupons_desconto/82594",
+     "nome": "Perfume Masculino Azzaro Wanted Edt 100ml",
+     "preco": 367.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/82594"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-11-12",
+     "id": "cupons_desconto/84494",
+     "nome": "Perfume Azzaro Wanted EDT 100ml",
+     "preco": 417.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/84494"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-11-19",
+     "id": "cupons_desconto/84637",
+     "nome": "Perfume Masculino Azzaro Wanted Edt 100ml",
+     "preco": 387.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/84637"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-09-29",
+     "id": "pelandobr/79538",
+     "nome": "265 - Perfume Azzaro The Most Wanted Intense Masculino Eau de Parfum 100ml",
+     "preco": 431.99,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/79538"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-09-29",
+     "id": "pelandobr/79539",
+     "nome": "265 - Perfume Azzaro The Most Wanted Intense Masculino Eau de Parfum 100ml",
+     "preco": 431.99,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/79539"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-09-29",
+     "id": "pelandobr/79540",
+     "nome": "265 - Perfume Azzaro The Most Wanted Intense Masculino Eau de Parfum 100ml",
+     "preco": 431.99,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/79540"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-09-29",
+     "id": "pelandobr/79541",
+     "nome": "285 - Perfume Azzaro The Most Wanted Intense Masculino Eau de Parfum 100ml",
+     "preco": 431.99,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/79541"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-09-29",
+     "id": "pelandobr/79543",
+     "nome": "280 - Perfume Azzaro The Most Wanted Intense Masculino Eau de Parfum 100ml",
+     "preco": 431.99,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/79543"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-09-29",
+     "id": "pelandobr/79544",
+     "nome": "295 - Perfume Azzaro The Most Wanted Intense Masculino Eau de Parfum 100ml",
+     "preco": 431.99,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/79544"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-10-16",
+     "id": "pelandobr/80232",
+     "nome": "217 - Perfume Azzaro The Most Wanted Intense Masculino Eau de Parfum 100ml",
+     "preco": 466.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/80232"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-11-03",
+     "id": "pelandobr/81002",
+     "nome": "263 - Perfume - Azzaro The Most Wanted 100ml",
+     "preco": 398.71,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/81002"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-12-01",
+     "id": "pelandobr/82150",
+     "nome": "299 - Perfume Azzaro Wanted Eau de Toilette Masculino 100ml",
+     "preco": 319.6,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/82150"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-12-31",
+     "id": "pelandobr/83385",
+     "nome": "295 - Perfume Masculino Azzaro Wanted Eau de Toilette 100ml",
+     "preco": 331.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/83385"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-08-28",
+     "id": "pelandobr/93045",
+     "nome": "Perfume Masculino Azzaro The Most Wanted Parfum 100ml",
+     "preco": 483.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/93045"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-08-28",
+     "id": "pelandobr/93126",
+     "nome": "Perfume Masculino Azzaro Wanted Edt 100ml",
+     "preco": 395.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/93126"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-09-01",
+     "id": "pelandobr/93520",
+     "nome": "Saldo MP R$ 387,23 Perfume Masculino Azzaro The Most Wanted Parfum 100ml",
+     "preco": 387.23,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/93520"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-09-02",
+     "id": "pelandobr/93630",
+     "nome": "Perfume Masculino Azzaro The Most Wanted Parfum 100ml",
+     "preco": 461.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/93630"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-09-08",
+     "id": "pelandobr/94332",
+     "nome": "Perfume Masculino Azzaro The Most Wanted 100ml",
+     "preco": 455.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/94332"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-09-10",
+     "id": "pelandobr/94537",
+     "nome": "Perfume Masculino Azzaro The Most Wanted 100ml",
+     "preco": 441.91,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/94537"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-10-06",
+     "id": "pelandobr/96630",
+     "nome": "Perfume Masculino Azzaro The Most Wanted 100ml",
+     "preco": 530.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/96630"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-23",
+     "id": "pelandobr/102712",
+     "nome": "Perfume Masculino Eau de Parfum Azzaro The Most Wanted Intense 100ml",
+     "preco": 455.05,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/102712"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-24",
+     "id": "pelandobr/102834",
+     "nome": "Perfume Masculino Azzaro The Most Wanted 100ml",
+     "preco": 455.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/102834"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-07",
+     "id": "pelandobr/104557",
+     "nome": "Perfume Masculino Azzaro Wanted, 100ml",
+     "preco": 283.99,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/104557"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-04-24",
+     "id": "pechinchou/132447",
+     "nome": "Perfume Masculino Azzaro Wanted EDT 100ml",
+     "preco": 337.91,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/132447"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-12-06",
+     "id": "pechinchou/165475",
+     "nome": "Perfume Masculino Azzaro Wanted EDT 100ml",
+     "preco": 311.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/165475"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-12-17",
+     "id": "pechinchou/167673",
+     "nome": "Perfume Masculino Azzaro Wanted EDT 100ml",
+     "preco": 321.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/167673"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-07-03",
+     "id": "pechinchou/205353",
+     "nome": "Perfume Masculino Azzaro Wanted Edt 100ml",
+     "preco": 364.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/205353"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-07-07",
+     "id": "pechinchou/206343",
+     "nome": "Perfume Masculino Azzaro Wanted Edt 100ml",
+     "preco": 330.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/206343"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-07-31",
+     "id": "pechinchou/211362",
+     "nome": "Perfume Masculino Azzaro Wanted Edt 100ml",
+     "preco": 365.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/211362"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2025-12-12",
+     "id": "gurudaspromos/14005",
+     "nome": "Perfume Azzaro The Most Wanted EDP Intense 100ml",
+     "preco": 403.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/14005"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2025-12-17",
+     "id": "gurudaspromos/14432",
+     "nome": "Perfume Azzaro Wanted EDT 100ml",
+     "preco": 321.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/14432"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2025-12-27",
+     "id": "gurudaspromos/14769",
+     "nome": "Perfume Azzaro Wanted EDT 100ml",
+     "preco": 351.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/14769"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2025-12-27",
+     "id": "gurudaspromos/14771",
+     "nome": "Perfume Azzaro The Most Wanted Parfum 100ml",
+     "preco": 548.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/14771"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2025-12-31",
+     "id": "gurudaspromos/14880",
+     "nome": "Perfume Azzaro Wanted EDT 100ml",
+     "preco": 331.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/14880"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-01-13",
+     "id": "gurudaspromos/15625",
+     "nome": "Perfume Azzaro The Most Wanted Parfum 100ml",
+     "preco": 501.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/15625"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-03-04",
+     "id": "gurudaspromos/19891",
+     "nome": "Perfume Azzaro The Most Wanted EDP Intense 100ml",
+     "preco": 510.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/19891"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-03-14",
+     "id": "gurudaspromos/21043",
+     "nome": "Perfume The Most Wanted Azzaro EDP Intense 100mL",
+     "preco": 459.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/21043"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-04-08",
+     "id": "gurudaspromos/23303",
+     "nome": "Perfume EDT Azzaro Wanted 100ml",
+     "preco": 449.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/23303"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-04-18",
+     "id": "gurudaspromos/24297",
+     "nome": "Perfume The Most Wanted Azzaro EDP Intense 100mL",
+     "preco": 474.31,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/24297"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-04-23",
+     "id": "gurudaspromos/24817",
+     "nome": "KITZÃO AZZARO Kit Azzaro Wanted- Perfume EDT 100ml - Gel de Banho 75ml - Frasque",
+     "preco": 462.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/24817"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-06-26",
+     "id": "gurudaspromos/30924",
+     "nome": "Perfume Azzaro Wanted EDT 100ml",
+     "preco": 405.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/30924"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-07-02",
+     "id": "gurudaspromos/31567",
+     "nome": "Perfume Azzaro Wanted EDT 100ml",
+     "preco": 364.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/31567"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-07-03",
+     "id": "gurudaspromos/31667",
+     "nome": "Perfume Azzaro Wanted EDT 100ml",
+     "preco": 364.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/31667"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-07-30",
+     "id": "gurudaspromos/34693",
+     "nome": "Perfume Azzaro Wanted EDT 100ml",
+     "preco": 365.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/34693"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-09-01",
+     "id": "gurudaspromos/38885",
+     "nome": "Perfume Azzaro The Most Wanted EDP Intense 100ml",
+     "preco": 455.57,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/38885"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-09-12",
+     "id": "gurudaspromos/40469",
+     "nome": "Perfume Azzaro The Most Wanted Intense EDP 100ml",
+     "preco": 458.25,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/40469"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-26",
+     "id": "gurudaspromos/52274",
+     "nome": "Perfume Azzaro Forever Wanted Elixir 100ml",
+     "preco": 521.47,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/52274"
     }
    ]
   },
@@ -17928,6 +18606,23 @@
     }
    ]
   },
+  "fallen gamer mouse pantera pro wireless": {
+   "quando": "2026-12-07T13:30:29.954394+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-04-08",
+     "id": "cupons_desconto/38845",
+     "nome": "Mouse Sem Fio Gamer Fallen Pantera PRO Wireless 26000 DPI RGB 68,70g Preto - MO-",
+     "preco": 299.99,
+     "qtd": [
+      0.0687,
+      "kg"
+     ],
+     "url": "https://t.me/cupons_desconto/38845"
+    }
+   ]
+  },
   "fe galaxy s10 samsung tab tablet": {
    "quando": "2026-12-05T19:00:33.069238+00:00",
    "regs": [
@@ -20522,6 +21217,18 @@
    "normal": 6546.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/13926"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-07T13:30:29.954431+00:00",
+   "final": 222.0,
+   "link": "https://tecno.click/k9l",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Mouse Gamer Fallen Pantera Pro Wireless Branco",
+   "normal": 299.99,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/13930"
   }
  ],
  "radar_vistos": {
@@ -20576,6 +21283,9 @@
   "1 2 amplificador audio fone fosi pre sk01|300": {
    "achadosdotb": "2026-12-07T05:30:32.809560+00:00"
   },
+  "1 4 600 philips plus powerchop walita|180": {
+   "achadosdotb": "2026-12-07T13:30:29.333964+00:00"
+  },
   "1 5l chaleira fundo inox tramontina triplo|220": {
    "gurudaspromos": "2026-12-06T22:30:40.736228+00:00"
   },
@@ -20596,6 +21306,12 @@
   },
   "10000pa aspira aspirador avancado mapeamento pano passa po|1020": {
    "pechinchou": "2026-12-07T13:20:22.412178+00:00"
+  },
+  "100ml azzaro masculino perfume wanted|280": {
+   "pelandobr": "2026-12-07T13:30:27.666094+00:00"
+  },
+  "108mp 256gb 5g g77 moto motorola ram smartphone|1140": {
+   "pelandobr": "2026-12-07T13:30:27.665640+00:00"
   },
   "11 15 3 5 512gb 6 7535hs 8gb|2940": {
    "pelandobr": "2026-12-07T11:50:29.462287+00:00"
@@ -20818,6 +21534,9 @@
   },
   "24 despenca hd livre mercado philco preco roku|860": {
    "achadosdotb": "2026-12-06T14:00:30.815860+00:00"
+  },
+  "249 freezer inverter litros praticidade tecnologia vertical|2700": {
+   "gurudaspromos": "2026-12-07T13:30:29.961227+00:00"
   },
   "256gb 30 amazon despenca galaxy off preco s26|5180": {
    "achadosdotb": "2026-12-07T12:30:28.007163+00:00"
@@ -21132,6 +21851,9 @@
   "faceis mais massas preparar receitas|200": {
    "gurudaspromos": "2026-12-06T13:40:52.675481+00:00"
   },
+  "fallen gamer mouse pantera pro wireless|220": {
+   "achadosdotb": "2026-12-07T13:30:29.335556+00:00"
+  },
   "ficar imprima preocupando recargas se sem vontade|720": {
    "gurudaspromos": "2026-12-06T17:10:57.795782+00:00"
   },
@@ -21143,36 +21865,39 @@
   },
   "pc peso pra seu turbinar upgrade|920": {
    "gurudaspromos": "2026-12-06T18:40:45.298243+00:00"
+  },
+  "ultra|5300": {
+   "gurudaspromos": "2026-12-07T13:30:29.960646+00:00"
   }
  },
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T13:20:19.683779+00:00"
+   "ultimo_ok": "2026-12-07T13:30:26.681703+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T13:20:19.238365+00:00"
+   "ultimo_ok": "2026-12-07T13:30:26.195269+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T13:20:20.123825+00:00"
+   "ultimo_ok": "2026-12-07T13:30:27.193254+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T13:20:20.317009+00:00"
+   "ultimo_ok": "2026-12-07T13:30:27.415411+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T13:20:20.523449+00:00"
+   "ultimo_ok": "2026-12-07T13:30:27.648174+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T13:20:19.897945+00:00"
+   "ultimo_ok": "2026-12-07T13:30:26.934294+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T13:20:19.442090+00:00"
+   "ultimo_ok": "2026-12-07T13:30:26.422011+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -21183,7 +21908,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-07T10:20:22-03:00",
+ "ultima_execucao": "2026-12-07T10:30:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -21307,6 +22032,11 @@
    "datas": "?",
    "quando": "2026-12-04T14:30:27.471825+00:00"
   },
+  "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-de-pontos-do-inter-loop-3/": {
+   "datas": "?",
+   "quando": "2026-12-07T13:30:30.893137+00:00",
+   "texto": ""
+  },
   "https://passageirodeprimeira.com/azul-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-c6-bank-2/": {
    "datas": "?",
    "quando": "2026-12-04T12:50:30.585597+00:00",
@@ -21328,9 +22058,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13627",
-   "achadosdotb/13628",
-   "achadosdotb/13629",
    "achadosdotb/13630",
    "achadosdotb/13631",
    "achadosdotb/13632",
@@ -21627,7 +22354,10 @@
    "achadosdotb/13924",
    "achadosdotb/13925",
    "achadosdotb/13926",
-   "achadosdotb/13927"
+   "achadosdotb/13927",
+   "achadosdotb/13928",
+   "achadosdotb/13929",
+   "achadosdotb/13930"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -21786,8 +22516,6 @@
    "cupons_desconto/85116"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53572",
-   "gurudaspromos/53573",
    "gurudaspromos/53574",
    "gurudaspromos/53575",
    "gurudaspromos/53576",
@@ -22085,7 +22813,9 @@
    "gurudaspromos/53868",
    "gurudaspromos/53869",
    "gurudaspromos/53870",
-   "gurudaspromos/53871"
+   "gurudaspromos/53871",
+   "gurudaspromos/53872",
+   "gurudaspromos/53873"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -22223,12 +22953,10 @@
    "passageirodeprimeira/29994",
    "passageirodeprimeira/29995",
    "passageirodeprimeira/29996",
-   "passageirodeprimeira/29997"
+   "passageirodeprimeira/29997",
+   "passageirodeprimeira/29998"
   ],
   "pechinchou": [
-   "pechinchou/244134",
-   "pechinchou/244135",
-   "pechinchou/244136",
    "pechinchou/244137",
    "pechinchou/244138",
    "pechinchou/244139",
@@ -22525,11 +23253,12 @@
    "pechinchou/244430",
    "pechinchou/244431",
    "pechinchou/244432",
-   "pechinchou/244433"
+   "pechinchou/244433",
+   "pechinchou/244434",
+   "pechinchou/244435",
+   "pechinchou/244436"
   ],
   "pelandobr": [
-   "pelandobr/104256",
-   "pelandobr/104257",
    "pelandobr/104258",
    "pelandobr/104259",
    "pelandobr/104260",
@@ -22827,7 +23556,9 @@
    "pelandobr/104552",
    "pelandobr/104553",
    "pelandobr/104554",
-   "pelandobr/104555"
+   "pelandobr/104555",
+   "pelandobr/104556",
+   "pelandobr/104557"
   ]
  }
 }
