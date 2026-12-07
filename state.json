@@ -452,7 +452,7 @@
    "SEUNATAL": "2026-12-07T18:20:23.224841+00:00",
    "SMICE20OFF": "2026-12-07T13:10:28.757972+00:00",
    "SSG250": "2026-12-03T23:20:19.200816+00:00",
-   "TAVALENDO20": "2026-12-04T11:40:20.941622+00:00",
+   "TAVALENDO20": "2026-12-07T21:30:25.386947+00:00",
    "TERMICOS15": "2026-12-07T17:00:37.305401+00:00",
    "VENTILAR10": "2026-12-03T18:20:34.635112+00:00",
    "VIVANATAL": "2026-12-07T13:10:28.757972+00:00",
@@ -558,7 +558,7 @@
    "LEVEAGORA25": "2026-12-07T14:50:32.530358+00:00",
    "LEVEAGORA35": "2026-12-04T18:00:33.291294+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
-   "LOOKDODIA": "2026-12-07T21:20:27.221156+00:00",
+   "LOOKDODIA": "2026-12-07T21:30:25.386947+00:00",
    "M4MELI": "2026-12-04T19:30:29.253282+00:00",
    "MAISCUPONS30": "2026-12-05T23:18:57.488638+00:00",
    "MELI0R": "2026-12-07T16:50:19.549237+00:00",
@@ -22372,6 +22372,10 @@
     }
    ]
   },
+  "drone imperdivel l600 mini pro tela": {
+   "quando": "2026-12-07T21:30:27.805692+00:00",
+   "regs": []
+  },
   "eletrica escova io2 oral pressao sensor": {
    "quando": "2026-12-07T20:20:27.605970+00:00",
    "regs": [
@@ -27544,6 +27548,18 @@
    "normal": 2179.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14022"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-07T21:30:27.805723+00:00",
+   "final": 1128.0,
+   "link": "https://tecno.click/y7a",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Mini Drone L600 Pro com Tela, Oferta Imperdível",
+   "normal": 1128.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14028"
   }
  ],
  "radar_vistos": {
@@ -28384,6 +28400,9 @@
   "dessa merece sala sua tv|880": {
    "gurudaspromos": "2026-12-07T18:40:45.760167+00:00"
   },
+  "drone imperdivel l600 mini pro tela|1120": {
+   "achadosdotb": "2026-12-07T21:30:27.269569+00:00"
+  },
   "eletrica escova io2 oral pressao sensor|180": {
    "pelandobr": "2026-12-07T20:20:26.739659+00:00"
   },
@@ -28415,31 +28434,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T21:20:28.245247+00:00"
+   "ultimo_ok": "2026-12-07T21:30:26.399346+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T21:20:27.766699+00:00"
+   "ultimo_ok": "2026-12-07T21:30:25.955887+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T21:20:28.714791+00:00"
+   "ultimo_ok": "2026-12-07T21:30:26.858730+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T21:20:28.928937+00:00"
+   "ultimo_ok": "2026-12-07T21:30:27.048002+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T21:20:29.136991+00:00"
+   "ultimo_ok": "2026-12-07T21:30:27.250154+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T21:20:28.485833+00:00"
+   "ultimo_ok": "2026-12-07T21:30:26.625782+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T21:20:27.994596+00:00"
+   "ultimo_ok": "2026-12-07T21:30:26.168256+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -28450,7 +28469,7 @@
  "telegram": {
   "offset": 617969540
  },
- "ultima_execucao": "2026-12-07T18:20:29-03:00",
+ "ultima_execucao": "2026-12-07T18:30:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -28639,8 +28658,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13726",
-   "achadosdotb/13727",
    "achadosdotb/13728",
    "achadosdotb/13729",
    "achadosdotb/13730",
@@ -28938,7 +28955,9 @@
    "achadosdotb/14023",
    "achadosdotb/14024",
    "achadosdotb/14025",
-   "achadosdotb/14026"
+   "achadosdotb/14026",
+   "achadosdotb/14027",
+   "achadosdotb/14028"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -29110,7 +29129,6 @@
    "cupons_desconto/85129"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53659",
    "gurudaspromos/53660",
    "gurudaspromos/53661",
    "gurudaspromos/53662",
@@ -29409,7 +29427,8 @@
    "gurudaspromos/53955",
    "gurudaspromos/53956",
    "gurudaspromos/53957",
-   "gurudaspromos/53958"
+   "gurudaspromos/53958",
+   "gurudaspromos/53959"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -29486,7 +29505,8 @@
    "melhoresdestinos/20596",
    "melhoresdestinos/20597",
    "melhoresdestinos/20598",
-   "melhoresdestinos/20599"
+   "melhoresdestinos/20599",
+   "melhoresdestinos/20600"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -29574,9 +29594,6 @@
    "passageirodeprimeira/30009"
   ],
   "pechinchou": [
-   "pechinchou/244329",
-   "pechinchou/244330",
-   "pechinchou/244331",
    "pechinchou/244332",
    "pechinchou/244333",
    "pechinchou/244334",
@@ -29873,11 +29890,12 @@
    "pechinchou/244625",
    "pechinchou/244626",
    "pechinchou/244627",
-   "pechinchou/244628"
+   "pechinchou/244628",
+   "pechinchou/244629",
+   "pechinchou/244630",
+   "pechinchou/244631"
   ],
   "pelandobr": [
-   "pelandobr/104333",
-   "pelandobr/104334",
    "pelandobr/104335",
    "pelandobr/104336",
    "pelandobr/104337",
@@ -30175,7 +30193,9 @@
    "pelandobr/104629",
    "pelandobr/104630",
    "pelandobr/104631",
-   "pelandobr/104632"
+   "pelandobr/104632",
+   "pelandobr/104633",
+   "pelandobr/104634"
   ]
  }
 }
