@@ -366,6 +366,7 @@
    "15OFF": "2026-12-04T11:30:29.468004+00:00",
    "25IMPERDIVEL": "2026-12-06T23:50:22.011478+00:00",
    "BOOKS10OFF": "2026-12-05T08:50:22.525064+00:00",
+   "GAMES150FF": "2026-12-07T00:30:24.997456+00:00",
    "GAMES15OFF": "2026-12-06T22:10:21.754809+00:00",
    "IMPERDIVEL25": "2026-12-06T10:20:34.290195+00:00",
    "IMPERDIVEL30": "2026-12-06T12:00:33.531387+00:00",
@@ -16579,6 +16580,9 @@
   "c15m minitela notebook positivo vision|1780": {
    "achadosdotb": "2026-12-06T23:30:26.522989+00:00"
   },
+  "cadeira hidraulica poltrona reclinavel|1420": {
+   "gurudaspromos": "2026-12-07T00:30:26.995653+00:00"
+  },
   "camuflagem controle dualsense fio playstation sem|340": {
    "pelandobr": "2026-12-06T21:10:38.999923+00:00"
   },
@@ -16619,31 +16623,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T00:20:29.921022+00:00"
+   "ultimo_ok": "2026-12-07T00:30:26.036913+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T00:20:29.366820+00:00"
+   "ultimo_ok": "2026-12-07T00:30:25.536667+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T00:20:30.506866+00:00"
+   "ultimo_ok": "2026-12-07T00:30:26.528489+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T00:20:30.781300+00:00"
+   "ultimo_ok": "2026-12-07T00:30:26.754041+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T00:20:31.050982+00:00"
+   "ultimo_ok": "2026-12-07T00:30:26.979076+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T00:20:30.221882+00:00"
+   "ultimo_ok": "2026-12-07T00:30:26.277541+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T00:20:29.630247+00:00"
+   "ultimo_ok": "2026-12-07T00:30:25.765342+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -16654,7 +16658,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-06T21:20:33-03:00",
+ "ultima_execucao": "2026-12-06T21:30:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -16790,7 +16794,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13560",
    "achadosdotb/13561",
    "achadosdotb/13562",
    "achadosdotb/13563",
@@ -17089,7 +17092,8 @@
    "achadosdotb/13857",
    "achadosdotb/13858",
    "achadosdotb/13859",
-   "achadosdotb/13860"
+   "achadosdotb/13860",
+   "achadosdotb/13861"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -17242,7 +17246,6 @@
    "cupons_desconto/85110"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53533",
    "gurudaspromos/53534",
    "gurudaspromos/53535",
    "gurudaspromos/53536",
@@ -17541,7 +17544,8 @@
    "gurudaspromos/53829",
    "gurudaspromos/53830",
    "gurudaspromos/53831",
-   "gurudaspromos/53832"
+   "gurudaspromos/53832",
+   "gurudaspromos/53833"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
