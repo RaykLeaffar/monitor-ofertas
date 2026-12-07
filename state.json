@@ -368,6 +368,26 @@
    "status": "pendente",
    "tipo": "viagem",
    "ultimo": "2026-12-03T21:50:30.907284+00:00"
+  },
+  "fa0bd64318": {
+   "ativo_ate": null,
+   "chave": "radar|0 03ms 240hz 27 lg monitor oled qhd|3400|mercadolivre",
+   "chave_produto": "radar|0 03ms 240hz 27 lg monitor oled qhd|3400|mercadolivre",
+   "destino": "radar",
+   "enviado": "2026-12-07T20:50:28.231053+00:00",
+   "ids": [
+    83
+   ],
+   "link": "https://tecno.click/v38",
+   "loja": "mercadolivre",
+   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>Monitor LG OLED UltraGear 27 240Hz QHD 0.03ms</b>\n<b>R$ 3.399</b> final\n📉 Menor em promoção: R$ 3.999,99 em 25/02/2025 (<a href=\"https://t.me/cupons_desconto/59094\">@cupons_desconto</a>) · típico em promoção: R$ 7.376,84\nHistórico: 11 promoções em 16 meses nos canais\nMercado Livre: R$ 3.399 · cupom KFMELI (já no preço do post)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @achadosdotb · <a href=\"https://t.me/achadosdotb/14019\">post</a> · <a href=\"https://tecno.click/v38\">oferta</a>",
+   "nome": "Monitor LG OLED UltraGear 27 240Hz QHD 0.03ms",
+   "preco": 3399.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Monitor LG OLED UltraGear 27 240Hz QHD 0.03ms",
+   "tipo": "radar",
+   "ultimo": "2026-12-07T20:50:28.231068+00:00"
   }
  },
  "compras": {},
@@ -531,7 +551,7 @@
    "GMMELI": "2026-12-05T19:20:22.035658+00:00",
    "HOMETECH": "2026-12-01T17:21:44.459110+00:00",
    "IKMELI": "2026-12-03T14:00:37.049926+00:00",
-   "KFMELI": "2026-12-07T20:00:30.517523+00:00",
+   "KFMELI": "2026-12-07T20:50:24.735543+00:00",
    "LARCOMESTILO": "2026-12-02T17:05:10.923266+00:00",
    "LARCONECTADO": "2026-12-06T01:00:27.160049+00:00",
    "LEVEAGORA25": "2026-12-07T14:50:32.530358+00:00",
@@ -601,6 +621,7 @@
    "VIDASAUDAVEL": "2026-12-07T18:20:23.224841+00:00",
    "VOLTAAQUI25": "2026-12-05T19:20:22.035658+00:00",
    "WJMELI": "2026-12-04T12:40:24.827473+00:00",
+   "Y5MELI": "2026-12-07T20:50:24.735543+00:00",
    "ZTMELI": "2026-12-06T20:40:26.531846+00:00"
   },
   "netshoes": {
@@ -2486,6 +2507,10 @@
   }
  ],
  "radar_alertados": {
+  "radar|0 03ms 240hz 27 lg monitor oled qhd|3400|mercadolivre": {
+   "final": 3399.0,
+   "quando": "2026-12-07T20:50:28.231076+00:00"
+  },
   "radar|100ml azzaro masculino perfume wanted|280|amazon": {
    "final": 283.99,
    "quando": "2026-12-07T13:30:29.331901+00:00"
@@ -3736,6 +3761,110 @@
   ]
  },
  "radar_hist_canais": {
+  "0 03ms 240hz 27 lg monitor oled qhd ultragear": {
+   "quando": "2026-12-07T20:50:27.818944+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-05-21",
+     "id": "cupons_desconto/41406",
+     "nome": "Monitor Gamer LG Ultragear OLED 45 WQHD 240Hz 0,03ms HDMI DP IPS HDR10 Freesync ",
+     "preco": 9999.98,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/41406"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-06-11",
+     "id": "cupons_desconto/42515",
+     "nome": "Monitor Gamer LG Ultragear OLED 45 WQHD 240Hz 0,03ms HDMI DP IPS HDR10 Freesync ",
+     "preco": 9349.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/42515"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-06-27",
+     "id": "cupons_desconto/43331",
+     "nome": "Monitor Gamer LG Ultragear OLED 45 WQHD 240Hz 0,03ms HDMI DP IPS HDR10 Freesync ",
+     "preco": 8999.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/43331"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-10-20",
+     "id": "cupons_desconto/51178",
+     "nome": "Monitor Gamer LG Ultragear OLED 45 WQHD 240Hz 0,03ms HDMI DP IPS HDR10 Freesync ",
+     "preco": 8929.9,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/51178"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-02-25",
+     "id": "cupons_desconto/59094",
+     "nome": "Monitor Gamer LG UltraGear OLED 27 240Hz QHD 0.03ms DisplayPort e HDMI AMD FreeS",
+     "preco": 3999.99,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/59094"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-05-27",
+     "id": "cupons_desconto/65822",
+     "nome": "Monitor Gamer LG UltraGear 39 QHD OLED Curvo 240Hz 0,03ms NVIDIA G-SYNC AMD Free",
+     "preco": 7376.84,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/65822"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-05-28",
+     "id": "cupons_desconto/65883",
+     "nome": "Monitor Gamer LG UltraGear 27 OLED QHD 240Hz 0.03ms DisplayPort HDMI e USB NVIDI",
+     "preco": 4462.31,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/65883"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2024-09-12",
+     "id": "pelandobr/60859",
+     "nome": "R$ 4899,00 Monitor Gamer LG UltraGear OLED Tela OLED 27, QHD, HDR400 True black,",
+     "preco": 4899.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/60859"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2024-12-14",
+     "id": "pelandobr/65551",
+     "nome": "R$ 7825,22 Monitor LG UltraGear 45 OLED 800R DisplayHDR True Black 400 240Hz 0.0",
+     "preco": 7825.22,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/65551"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-02-21",
+     "id": "pelandobr/69019",
+     "nome": "R$ 4049,00 Monitor Gamer LG UltraGear OLED 27, 240Hz, QHD, 0.03ms, HDMI e DP, AM",
+     "preco": 4049.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/69019"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-09-04",
+     "id": "pelandobr/78571",
+     "nome": "284 - Monitor Gamer LG UltraGear 39GS95QE - OLED Curvo 39, QHD, 240Hz, 0,03ms Gt",
+     "preco": 7157.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/78571"
+    }
+   ]
+  },
   "0 144hz 24 5ms gamer ips monitor phillips": {
    "quando": "2026-12-07T12:20:27.742983+00:00",
    "regs": [
@@ -27363,6 +27492,9 @@
   }
  ],
  "radar_vistos": {
+  "0 03ms 240hz 27 lg monitor oled qhd|3400": {
+   "achadosdotb": "2026-12-07T20:50:26.980041+00:00"
+  },
   "0 11 4k 5g android bluetooth hd portatil|160": {
    "pechinchou": "2026-12-07T18:10:38.048016+00:00"
   },
@@ -27529,9 +27661,6 @@
   "120hz 27 fhd gamer ips monitor samsung|640": {
    "achadosdotb": "2026-12-07T13:20:20.541534+00:00"
   },
-  "120hz 5ms essential fhd gamer monitor s3 samsung|660": {
-   "gurudaspromos": "2026-12-06T20:50:23.393762+00:00"
-  },
   "120hz fluida imagem rapida resposta setup seu tanto|320": {
    "gurudaspromos": "2026-12-07T12:30:29.326985+00:00"
   },
@@ -27546,6 +27675,9 @@
   },
   "127v 417l bottom free freezer frost geladeira hisense|2700": {
    "pechinchou": "2026-12-07T12:00:43.422256+00:00"
+  },
+  "127v 600va apc bivolt essencial nobreak protecao|320": {
+   "achadosdotb": "2026-12-07T20:50:28.233683+00:00"
   },
   "128 15 apple autorizado distribuidor gb iphone|3500": {
    "pechinchou": "2026-12-07T19:50:30.032708+00:00"
@@ -27565,6 +27697,9 @@
   "128gb 32mp 50mp 5g camera g47 moto selfie|1000": {
    "achadosdotb": "2026-12-07T01:10:53.819903+00:00"
   },
+  "128gb 4g 4gb 50mp 5200 600 60hz 8gb|800": {
+   "pechinchou": "2026-12-07T20:50:28.238859+00:00"
+  },
   "128gb 4gb 50mp 5g 6 7 8gb ai|820": {
    "pechinchou": "2026-12-07T13:20:22.412696+00:00"
   },
@@ -27573,6 +27708,9 @@
   },
   "128gb 4gb 6000mah a08 galaxy ram samsung verde|740": {
    "achadosdotb": "2026-12-07T19:33:22.003348+00:00"
+  },
+  "128gb 50mp 5g 6 7 8gb a57 amoled|1460": {
+   "cupons_desconto": "2026-12-07T20:50:26.978041+00:00"
   },
   "128gb cartao micro nintendo sandisk sd switch|180": {
    "pelandobr": "2026-12-07T17:50:26.329822+00:00"
@@ -27678,6 +27816,9 @@
   },
   "2 395 b392px geladeira gn inox lg litros|2380": {
    "pechinchou": "2026-12-07T11:30:30.306524+00:00"
+  },
+  "2 arisen darki dogma dragons ps5|220": {
+   "achadosdotb": "2026-12-07T20:50:28.232457+00:00"
   },
   "2 axnen baterias camera dobravel drone dupla mini|220": {
    "achadosdotb": "2026-12-07T12:40:48.837912+00:00"
@@ -28210,31 +28351,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T20:40:26.199509+00:00"
+   "ultimo_ok": "2026-12-07T20:50:25.868479+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T20:40:25.581488+00:00"
+   "ultimo_ok": "2026-12-07T20:50:25.390656+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T20:40:26.817547+00:00"
+   "ultimo_ok": "2026-12-07T20:50:26.534070+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T20:40:27.092122+00:00"
+   "ultimo_ok": "2026-12-07T20:50:26.738061+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T20:40:27.361737+00:00"
+   "ultimo_ok": "2026-12-07T20:50:26.942866+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T20:40:26.484390+00:00"
+   "ultimo_ok": "2026-12-07T20:50:26.285719+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T20:40:25.877204+00:00"
+   "ultimo_ok": "2026-12-07T20:50:25.616285+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -28243,9 +28384,9 @@
   }
  },
  "telegram": {
-  "offset": 617969538
+  "offset": 617969540
  },
- "ultima_execucao": "2026-12-07T17:40:50-03:00",
+ "ultima_execucao": "2026-12-07T17:50:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -28434,9 +28575,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13718",
-   "achadosdotb/13719",
-   "achadosdotb/13720",
    "achadosdotb/13721",
    "achadosdotb/13722",
    "achadosdotb/13723",
@@ -28733,7 +28871,10 @@
    "achadosdotb/14015",
    "achadosdotb/14016",
    "achadosdotb/14017",
-   "achadosdotb/14018"
+   "achadosdotb/14018",
+   "achadosdotb/14019",
+   "achadosdotb/14020",
+   "achadosdotb/14021"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -28899,10 +29040,12 @@
    "cupons_desconto/85123",
    "cupons_desconto/85124",
    "cupons_desconto/85125",
-   "cupons_desconto/85126"
+   "cupons_desconto/85126",
+   "cupons_desconto/85127",
+   "cupons_desconto/85128",
+   "cupons_desconto/85129"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53655",
    "gurudaspromos/53656",
    "gurudaspromos/53657",
    "gurudaspromos/53658",
@@ -29201,7 +29344,8 @@
    "gurudaspromos/53951",
    "gurudaspromos/53952",
    "gurudaspromos/53953",
-   "gurudaspromos/53954"
+   "gurudaspromos/53954",
+   "gurudaspromos/53955"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -29365,10 +29509,6 @@
    "passageirodeprimeira/30008"
   ],
   "pechinchou": [
-   "pechinchou/244313",
-   "pechinchou/244314",
-   "pechinchou/244315",
-   "pechinchou/244316",
    "pechinchou/244317",
    "pechinchou/244318",
    "pechinchou/244319",
@@ -29664,11 +29804,13 @@
    "pechinchou/244609",
    "pechinchou/244610",
    "pechinchou/244611",
-   "pechinchou/244612"
+   "pechinchou/244612",
+   "pechinchou/244613",
+   "pechinchou/244614",
+   "pechinchou/244615",
+   "pechinchou/244616"
   ],
   "pelandobr": [
-   "pelandobr/104326",
-   "pelandobr/104327",
    "pelandobr/104328",
    "pelandobr/104329",
    "pelandobr/104330",
@@ -29966,7 +30108,9 @@
    "pelandobr/104622",
    "pelandobr/104623",
    "pelandobr/104624",
-   "pelandobr/104625"
+   "pelandobr/104625",
+   "pelandobr/104626",
+   "pelandobr/104627"
   ]
  }
 }
