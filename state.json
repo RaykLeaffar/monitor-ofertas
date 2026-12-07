@@ -27972,6 +27972,9 @@
   "10 allegra inox jogo panelas pecas tramontina|700": {
    "pelandobr": "2026-12-07T18:20:25.336432+00:00"
   },
+  "10 antiaderente cuscuzeira jogo panelas pecas|160": {
+   "pelandobr": "2026-12-07T23:00:31.317753+00:00"
+  },
   "100 900g avela concentrado dr max peanut pote|140": {
    "pechinchou": "2026-12-07T18:20:26.394194+00:00"
   },
@@ -28793,31 +28796,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T22:50:35.752807+00:00"
+   "ultimo_ok": "2026-12-07T23:00:30.431077+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T22:50:35.132132+00:00"
+   "ultimo_ok": "2026-12-07T23:00:29.973134+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T22:50:36.380306+00:00"
+   "ultimo_ok": "2026-12-07T23:00:30.882617+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T22:50:36.660289+00:00"
+   "ultimo_ok": "2026-12-07T23:00:31.089974+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T22:50:36.962123+00:00"
+   "ultimo_ok": "2026-12-07T23:00:31.297259+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T22:50:36.080441+00:00"
+   "ultimo_ok": "2026-12-07T23:00:30.669901+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T22:50:35.424513+00:00"
+   "ultimo_ok": "2026-12-07T23:00:30.182285+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -28828,7 +28831,7 @@
  "telegram": {
   "offset": 617969540
  },
- "ultima_execucao": "2026-12-07T19:50:39-03:00",
+ "ultima_execucao": "2026-12-07T20:00:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -29491,7 +29494,6 @@
    "cupons_desconto/85132"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53671",
    "gurudaspromos/53672",
    "gurudaspromos/53673",
    "gurudaspromos/53674",
@@ -29790,7 +29792,8 @@
    "gurudaspromos/53967",
    "gurudaspromos/53968",
    "gurudaspromos/53969",
-   "gurudaspromos/53970"
+   "gurudaspromos/53970",
+   "gurudaspromos/53971"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -30259,7 +30262,6 @@
    "pechinchou/244663"
   ],
   "pelandobr": [
-   "pelandobr/104348",
    "pelandobr/104349",
    "pelandobr/104350",
    "pelandobr/104351",
@@ -30558,7 +30560,8 @@
    "pelandobr/104644",
    "pelandobr/104645",
    "pelandobr/104646",
-   "pelandobr/104647"
+   "pelandobr/104647",
+   "pelandobr/104648"
   ]
  }
 }
