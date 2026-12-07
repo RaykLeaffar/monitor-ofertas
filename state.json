@@ -369,8 +369,10 @@
    "15IMPERDIVEL": "2026-12-05T00:50:21.481971+00:00",
    "15OFF": "2026-12-04T11:30:29.468004+00:00",
    "25IMPERDIVEL": "2026-12-06T23:50:22.011478+00:00",
+   "APROVEITA50": "2026-12-07T12:30:25.807838+00:00",
    "BOOKS10OFF": "2026-12-05T08:50:22.525064+00:00",
-   "CURTENATAL": "2026-12-07T12:00:38.460272+00:00",
+   "CASANATAL40": "2026-12-07T12:30:25.807838+00:00",
+   "CURTENATAL": "2026-12-07T12:30:25.807838+00:00",
    "ELETRONATAL": "2026-12-07T12:00:38.460272+00:00",
    "GAMES150FF": "2026-12-07T00:30:24.997456+00:00",
    "GAMES15OFF": "2026-12-06T22:10:21.754809+00:00",
@@ -384,7 +386,7 @@
    "SAMSUNG200": "2026-12-03T22:20:35.062864+00:00",
    "SAMSUNG5": "2026-12-03T23:10:19.950357+00:00",
    "SAMSUNGSMART": "2026-12-04T11:40:20.941622+00:00",
-   "SEUNATAL": "2026-12-07T12:20:24.790610+00:00",
+   "SEUNATAL": "2026-12-07T12:30:25.807838+00:00",
    "SSG250": "2026-12-03T23:20:19.200816+00:00",
    "TAVALENDO20": "2026-12-04T11:40:20.941622+00:00",
    "TERMICOS15": "2026-12-03T11:00:39.009623+00:00",
@@ -502,7 +504,7 @@
    "NOVO": "2026-12-03T12:30:27.899129+00:00",
    "OBRAPRO": "2026-12-04T12:00:34.570991+00:00",
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
-   "OFERTATECHCASA": "2026-12-07T12:20:24.790610+00:00",
+   "OFERTATECHCASA": "2026-12-07T12:30:25.807838+00:00",
    "OFFPRAVC30": "2026-12-04T12:30:28.383680+00:00",
    "PAGUEMENOS": "2026-12-04T18:50:24.641363+00:00",
    "PAGUEMENOSJA": "2026-12-04T16:10:35.275330+00:00",
@@ -522,6 +524,7 @@
    "TECHMELI": "2026-12-02T23:10:21.130571+00:00",
    "TVCASASBAHIA": "2026-12-02T21:20:23.696714+00:00",
    "TVMELI": "2026-12-03T17:50:39.496226+00:00",
+   "UDMELI": "2026-12-07T12:30:25.807838+00:00",
    "UPGRADEHOME": "2026-12-03T03:10:32.821671+00:00",
    "VALEAPENANOML": "2026-12-04T11:40:20.941622+00:00",
    "VEMHOJE": "2026-12-06T18:00:30.230023+00:00",
@@ -3793,6 +3796,35 @@
   "1 2 amplificador audio fone fosi pre sk01": {
    "quando": "2026-12-07T05:30:33.558986+00:00",
    "regs": []
+  },
+  "100 eau emblem ml montblanc toilette": {
+   "quando": "2026-12-07T12:30:29.322866+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-07",
+     "id": "pechinchou/244394",
+     "nome": "Montblanc Emblem Eau de Toilette 100 ML",
+     "preco": 207.0,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/244394"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-03-08",
+     "id": "gurudaspromos/20381",
+     "nome": "Perfume Montblanc Emblem Eau de Toilette 100 ML",
+     "preco": 357.37,
+     "qtd": [
+      100.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/20381"
+    }
+   ]
   },
   "100ml 200ml fps50 hidrata nivea protect protetor solar sun": {
    "quando": "2026-12-06T11:40:52.464428+00:00",
@@ -7089,6 +7121,20 @@
      "preco": 2549.0,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/48109"
+    }
+   ]
+  },
+  "220v 6 800w app brocas martelete perfurador plus ponteiro rompedor sds shr263ka stanley": {
+   "quando": "2026-12-07T12:30:28.640397+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-07",
+     "id": "pechinchou/244392",
+     "nome": "APP STANLEY Martelete Perfurador e Rompedor SHR263KA 800W com Ponteiro e 6 Broca",
+     "preco": 288.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/244392"
     }
    ]
   },
@@ -19988,6 +20034,30 @@
    "normal": 365.79,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/53852"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-07T12:30:28.640429+00:00",
+   "final": 288.0,
+   "link": "https://pechin.co/161902",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "APP STANLEY Martelete Perfurador e Rompedor SHR263KA 800W com Ponteiro e 6 Brocas SDS Plus 220V",
+   "normal": 288.0,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/244392"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-07T12:30:29.322899+00:00",
+   "final": 207.0,
+   "link": "https://pechin.co/140764",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Montblanc Emblem Eau de Toilette 100 ML",
+   "normal": 357.37,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/244394"
   }
  ],
  "radar_vistos": {
@@ -20018,6 +20088,12 @@
   "05 30w aiwa bluetooth caixa ipx5 lb som|300": {
    "achadosdotb": "2026-12-06T17:40:40.985089+00:00"
   },
+  "1 108mp 120hz 16gb 256gb 5g 5k 8gb|1140": {
+   "pechinchou": "2026-12-07T12:30:29.324543+00:00"
+  },
+  "1 127v 2 4 850 850w angular app|200": {
+   "pechinchou": "2026-12-07T12:30:29.323927+00:00"
+  },
   "1 12gb 144hz 256gb 50mp 5g 5k 70|1900": {
    "pechinchou": "2026-12-06T18:20:25.125062+00:00"
   },
@@ -20038,6 +20114,9 @@
   },
   "10 brinox jogo panelas pecas revestimento smart style|240": {
    "pechinchou": "2026-12-06T19:10:50.755996+00:00"
+  },
+  "100 eau emblem ml montblanc toilette|200": {
+   "pechinchou": "2026-12-07T12:30:28.641532+00:00"
   },
   "11 15 3 5 512gb 6 7535hs 8gb|2940": {
    "pelandobr": "2026-12-07T11:50:29.462287+00:00"
@@ -20062,6 +20141,9 @@
   },
   "120hz 5ms essential fhd gamer monitor s3 samsung|660": {
    "gurudaspromos": "2026-12-06T20:50:23.393762+00:00"
+  },
+  "120hz fluida imagem rapida resposta setup seu tanto|320": {
+   "gurudaspromos": "2026-12-07T12:30:29.326985+00:00"
   },
   "127v 1400w 33l app facil limpa micro ondas|320": {
    "pechinchou": "2026-12-07T12:20:27.750534+00:00"
@@ -20147,6 +20229,9 @@
   "189 24w 99 caixa m166 oraolo rgb som|180": {
    "achadosdotb": "2026-12-06T18:30:27.862059+00:00"
   },
+  "18v 2300rpm 350 350nm app bateria bosch chave|400": {
+   "pechinchou": "2026-12-07T12:30:28.008615+00:00"
+  },
   "1kg creatina nutrition soldiers|60": {
    "gurudaspromos": "2026-12-06T18:40:45.299326+00:00"
   },
@@ -20195,8 +20280,17 @@
   "20l 220v espelhado micro ondas philco pmo24e|380": {
    "pelandobr": "2026-12-07T11:30:29.276389+00:00"
   },
+  "220v 6 800w app brocas martelete perfurador plus|280": {
+   "pechinchou": "2026-12-07T12:30:28.010045+00:00"
+  },
+  "23l assistido descongelamento efficient electrolux me23b micro ondas|360": {
+   "pechinchou": "2026-12-07T12:30:28.007514+00:00"
+  },
   "24 despenca hd livre mercado philco preco roku|860": {
    "achadosdotb": "2026-12-06T14:00:30.815860+00:00"
+  },
+  "256gb 30 amazon despenca galaxy off preco s26|5180": {
+   "achadosdotb": "2026-12-07T12:30:28.007163+00:00"
   },
   "256gb 4g 50mp 5200mah bateria camera g17 moto|780": {
    "achadosdotb": "2026-12-06T12:40:39.728501+00:00"
@@ -20358,6 +20452,9 @@
   "80mm cupom fiscal impressora nao termica|280": {
    "gurudaspromos": "2026-12-06T23:00:32.988669+00:00"
   },
+  "90 ar condicionado electrolux full inverter maxcomfort split|1520": {
+   "pechinchou": "2026-12-07T12:30:28.007812+00:00"
+  },
   "a30 anc deteccao ronco sleep soundcore|1040": {
    "achadosdotb": "2026-12-07T03:40:41.609060+00:00"
   },
@@ -20460,6 +20557,9 @@
   "camuflagem controle dualsense fio playstation sem|340": {
    "pelandobr": "2026-12-06T21:10:38.999923+00:00"
   },
+  "celular combo mesmo smartwatch|2220": {
+   "gurudaspromos": "2026-12-07T12:30:29.327349+00:00"
+  },
   "chance garantir olha samsung seu|3900": {
    "gurudaspromos": "2026-12-06T18:10:40.723441+00:00"
   },
@@ -20491,31 +20591,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T12:20:25.929321+00:00"
+   "ultimo_ok": "2026-12-07T12:30:26.994858+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T12:20:25.403254+00:00"
+   "ultimo_ok": "2026-12-07T12:30:26.485667+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T12:20:26.501208+00:00"
+   "ultimo_ok": "2026-12-07T12:30:27.494827+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T12:20:26.735292+00:00"
+   "ultimo_ok": "2026-12-07T12:30:27.724450+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T12:20:26.981682+00:00"
+   "ultimo_ok": "2026-12-07T12:30:27.986705+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T12:20:26.224794+00:00"
+   "ultimo_ok": "2026-12-07T12:30:27.247051+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T12:20:25.642441+00:00"
+   "ultimo_ok": "2026-12-07T12:30:26.730380+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -20526,7 +20626,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-07T09:20:28-03:00",
+ "ultima_execucao": "2026-12-07T09:30:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -20666,8 +20766,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13613",
-   "achadosdotb/13614",
    "achadosdotb/13615",
    "achadosdotb/13616",
    "achadosdotb/13617",
@@ -20965,7 +21063,9 @@
    "achadosdotb/13910",
    "achadosdotb/13911",
    "achadosdotb/13912",
-   "achadosdotb/13913"
+   "achadosdotb/13913",
+   "achadosdotb/13914",
+   "achadosdotb/13915"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -21121,9 +21221,6 @@
    "cupons_desconto/85113"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53553",
-   "gurudaspromos/53554",
-   "gurudaspromos/53555",
    "gurudaspromos/53556",
    "gurudaspromos/53557",
    "gurudaspromos/53558",
@@ -21420,7 +21517,10 @@
    "gurudaspromos/53849",
    "gurudaspromos/53850",
    "gurudaspromos/53851",
-   "gurudaspromos/53852"
+   "gurudaspromos/53852",
+   "gurudaspromos/53853",
+   "gurudaspromos/53854",
+   "gurudaspromos/53855"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -21554,21 +21654,10 @@
    "passageirodeprimeira/29992",
    "passageirodeprimeira/29993",
    "passageirodeprimeira/29994",
-   "passageirodeprimeira/29995"
+   "passageirodeprimeira/29995",
+   "passageirodeprimeira/29996"
   ],
   "pechinchou": [
-   "pechinchou/244087",
-   "pechinchou/244088",
-   "pechinchou/244089",
-   "pechinchou/244090",
-   "pechinchou/244091",
-   "pechinchou/244092",
-   "pechinchou/244093",
-   "pechinchou/244094",
-   "pechinchou/244095",
-   "pechinchou/244096",
-   "pechinchou/244097",
-   "pechinchou/244098",
    "pechinchou/244099",
    "pechinchou/244100",
    "pechinchou/244101",
@@ -21856,10 +21945,21 @@
    "pechinchou/244383",
    "pechinchou/244384",
    "pechinchou/244385",
-   "pechinchou/244386"
+   "pechinchou/244386",
+   "pechinchou/244387",
+   "pechinchou/244388",
+   "pechinchou/244389",
+   "pechinchou/244390",
+   "pechinchou/244391",
+   "pechinchou/244392",
+   "pechinchou/244393",
+   "pechinchou/244394",
+   "pechinchou/244395",
+   "pechinchou/244396",
+   "pechinchou/244397",
+   "pechinchou/244398"
   ],
   "pelandobr": [
-   "pelandobr/104246",
    "pelandobr/104247",
    "pelandobr/104248",
    "pelandobr/104249",
@@ -22158,7 +22258,8 @@
    "pelandobr/104542",
    "pelandobr/104543",
    "pelandobr/104544",
-   "pelandobr/104545"
+   "pelandobr/104545",
+   "pelandobr/104546"
   ]
  }
 }
