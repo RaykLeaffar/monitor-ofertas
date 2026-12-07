@@ -359,6 +359,7 @@
    "KR0864": "2026-12-03T01:10:20.768021+00:00",
    "L32AH328VM0M": "2026-12-06T15:40:21.078690+00:00",
    "P6MAZ6BCHZW2": "2026-12-03T14:20:23.573998+00:00",
+   "TDP1": "2026-12-07T04:00:31.994941+00:00",
    "U4GUST": "2026-12-02T18:20:20.527003+00:00"
   },
   "amazon": {
@@ -18125,31 +18126,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T03:50:32.785434+00:00"
+   "ultimo_ok": "2026-12-07T04:00:33.373016+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T03:50:32.167865+00:00"
+   "ultimo_ok": "2026-12-07T04:00:32.754981+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T03:50:33.403190+00:00"
+   "ultimo_ok": "2026-12-07T04:00:34.053437+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T03:50:33.699117+00:00"
+   "ultimo_ok": "2026-12-07T04:00:34.343046+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T03:50:34.000091+00:00"
+   "ultimo_ok": "2026-12-07T04:00:34.635598+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T03:50:33.102343+00:00"
+   "ultimo_ok": "2026-12-07T04:00:33.724871+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T03:50:32.455074+00:00"
+   "ultimo_ok": "2026-12-07T04:00:33.048667+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -18160,7 +18161,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-07T00:50:34-03:00",
+ "ultima_execucao": "2026-12-07T01:00:34-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -18296,8 +18297,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13582",
-   "achadosdotb/13583",
    "achadosdotb/13584",
    "achadosdotb/13585",
    "achadosdotb/13586",
@@ -18595,7 +18594,9 @@
    "achadosdotb/13879",
    "achadosdotb/13880",
    "achadosdotb/13881",
-   "achadosdotb/13882"
+   "achadosdotb/13882",
+   "achadosdotb/13883",
+   "achadosdotb/13884"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
