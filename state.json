@@ -23533,31 +23533,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T15:10:24.092070+00:00"
+   "ultimo_ok": "2026-12-07T15:20:25.317921+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T15:10:23.610554+00:00"
+   "ultimo_ok": "2026-12-07T15:20:24.733495+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T15:10:24.559052+00:00"
+   "ultimo_ok": "2026-12-07T15:20:25.888315+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T15:10:24.771203+00:00"
+   "ultimo_ok": "2026-12-07T15:20:26.144697+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T15:10:25.038802+00:00"
+   "ultimo_ok": "2026-12-07T15:20:26.427269+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T15:10:24.326081+00:00"
+   "ultimo_ok": "2026-12-07T15:20:25.600120+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T15:10:23.825616+00:00"
+   "ultimo_ok": "2026-12-07T15:20:25.004506+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -23568,7 +23568,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-07T12:10:42-03:00",
+ "ultima_execucao": "2026-12-07T12:20:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -23723,7 +23723,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13652",
    "achadosdotb/13653",
    "achadosdotb/13654",
    "achadosdotb/13655",
@@ -24022,7 +24021,8 @@
    "achadosdotb/13949",
    "achadosdotb/13950",
    "achadosdotb/13951",
-   "achadosdotb/13952"
+   "achadosdotb/13952",
+   "achadosdotb/13953"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -24185,7 +24185,6 @@
    "cupons_desconto/85120"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53589",
    "gurudaspromos/53590",
    "gurudaspromos/53591",
    "gurudaspromos/53592",
@@ -24484,7 +24483,8 @@
    "gurudaspromos/53885",
    "gurudaspromos/53886",
    "gurudaspromos/53887",
-   "gurudaspromos/53888"
+   "gurudaspromos/53888",
+   "gurudaspromos/53889"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -24552,7 +24552,8 @@
    "melhoresdestinos/20587",
    "melhoresdestinos/20588",
    "melhoresdestinos/20589",
-   "melhoresdestinos/20590"
+   "melhoresdestinos/20590",
+   "melhoresdestinos/20591"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -24934,8 +24935,6 @@
    "pechinchou/244490"
   ],
   "pelandobr": [
-   "pelandobr/104274",
-   "pelandobr/104275",
    "pelandobr/104276",
    "pelandobr/104277",
    "pelandobr/104278",
@@ -25233,7 +25232,9 @@
    "pelandobr/104570",
    "pelandobr/104571",
    "pelandobr/104572",
-   "pelandobr/104573"
+   "pelandobr/104573",
+   "pelandobr/104574",
+   "pelandobr/104575"
   ]
  }
 }
