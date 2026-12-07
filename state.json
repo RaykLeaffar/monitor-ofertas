@@ -414,6 +414,7 @@
    "MOTOROLA200": "2026-12-03T17:30:31.146073+00:00",
    "MOTOROLA300": "2026-12-05T02:10:19.959727+00:00",
    "NOT300": "2026-12-03T15:50:23.131221+00:00",
+   "PAYDAYCASA100": "2026-12-07T10:50:23.402456+00:00",
    "PAYDAYELETRO150": "2026-12-05T14:40:20.788918+00:00",
    "PAYDAYELETRO300": "2026-12-04T22:30:29.134759+00:00",
    "PERF30": "2026-12-02T14:17:13.493251+00:00",
@@ -3727,6 +3728,10 @@
      "url": "https://t.me/pechinchou/218186"
     }
    ]
+  },
+  "1 15km 4k dji drone iniciante lito": {
+   "quando": "2026-12-07T10:50:26.707577+00:00",
+   "regs": []
   },
   "1 2 amplificador audio fone fosi pre sk01": {
    "quando": "2026-12-07T05:30:33.558986+00:00",
@@ -18271,6 +18276,18 @@
    "normal": 142.5,
    "nota": 55,
    "post": "https://t.me/pelandobr/104524"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-07T10:50:26.707606+00:00",
+   "final": 2681.0,
+   "link": "https://tecno.click/dqx",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Drone DJI Lito 1 Iniciante com 4K e 15km",
+   "normal": 2681.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/13898"
   }
  ],
  "radar_vistos": {
@@ -18297,6 +18314,9 @@
   },
   "1 12gb 144hz 256gb 50mp 5g 5k 70|1900": {
    "pechinchou": "2026-12-06T18:20:25.125062+00:00"
+  },
+  "1 15km 4k dji drone iniciante lito|2680": {
+   "achadosdotb": "2026-12-07T10:50:25.967902+00:00"
   },
   "1 2 amplificador audio fone fosi pre sk01|300": {
    "achadosdotb": "2026-12-07T05:30:32.809560+00:00"
@@ -18369,6 +18389,9 @@
   },
   "15 16gb 512gb 7 asus linux notebook ryzen|3520": {
    "achadosdotb": "2026-12-06T14:10:47.122857+00:00"
+  },
+  "15 256gb 3 6 8gb antirreflexo core fi|2880": {
+   "pechinchou": "2026-12-07T10:50:26.711171+00:00"
   },
   "15 256gb 5 8gb asus go ryzen ssd|2480": {
    "achadosdotb": "2026-12-06T15:20:36.661287+00:00"
@@ -18699,31 +18722,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T10:40:23.675680+00:00"
+   "ultimo_ok": "2026-12-07T10:50:24.767977+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T10:40:23.184162+00:00"
+   "ultimo_ok": "2026-12-07T10:50:24.139101+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T10:40:24.169366+00:00"
+   "ultimo_ok": "2026-12-07T10:50:25.370584+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T10:40:24.384955+00:00"
+   "ultimo_ok": "2026-12-07T10:50:25.652520+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T10:40:24.617090+00:00"
+   "ultimo_ok": "2026-12-07T10:50:25.932273+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T10:40:23.920352+00:00"
+   "ultimo_ok": "2026-12-07T10:50:25.074577+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T10:40:23.414263+00:00"
+   "ultimo_ok": "2026-12-07T10:50:24.426765+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -18734,7 +18757,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-07T07:40:40-03:00",
+ "ultima_execucao": "2026-12-07T07:50:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -18870,8 +18893,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13597",
-   "achadosdotb/13598",
    "achadosdotb/13599",
    "achadosdotb/13600",
    "achadosdotb/13601",
@@ -19169,7 +19190,9 @@
    "achadosdotb/13894",
    "achadosdotb/13895",
    "achadosdotb/13896",
-   "achadosdotb/13897"
+   "achadosdotb/13897",
+   "achadosdotb/13898",
+   "achadosdotb/13899"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -19757,7 +19780,6 @@
    "passageirodeprimeira/29993"
   ],
   "pechinchou": [
-   "pechinchou/244050",
    "pechinchou/244051",
    "pechinchou/244052",
    "pechinchou/244053",
@@ -20056,11 +20078,10 @@
    "pechinchou/244346",
    "pechinchou/244347",
    "pechinchou/244348",
-   "pechinchou/244349"
+   "pechinchou/244349",
+   "pechinchou/244350"
   ],
   "pelandobr": [
-   "pelandobr/104231",
-   "pelandobr/104232",
    "pelandobr/104233",
    "pelandobr/104234",
    "pelandobr/104235",
@@ -20358,7 +20379,9 @@
    "pelandobr/104527",
    "pelandobr/104528",
    "pelandobr/104529",
-   "pelandobr/104530"
+   "pelandobr/104530",
+   "pelandobr/104531",
+   "pelandobr/104532"
   ]
  }
 }
