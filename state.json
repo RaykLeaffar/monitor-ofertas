@@ -228,6 +228,26 @@
    "tipo": "lista",
    "ultimo": "2026-12-04T19:40:49.386252+00:00"
   },
+  "9966f0e9a3": {
+   "ativo_ate": null,
+   "chave": "radar|200w 909 caixa dr sabala som|1120|mercadolivre",
+   "chave_produto": "radar|200w 909 caixa dr sabala som|1120|mercadolivre",
+   "destino": "radar",
+   "enviado": "2026-12-07T00:20:32.522072+00:00",
+   "ids": [
+    79
+   ],
+   "link": "https://tecno.click/q7p",
+   "loja": "mercadolivre",
+   "msg": "⚡ <b>RADAR · 2% acima do menor do histórico</b>\n<b>Caixa de Som Sabala DR-909 200W</b>\n<b>R$ 1.119</b> final\n📉 Menor em promoção: R$ 1.096 em 03/03/2026 (<a href=\"https://t.me/pechinchou/180990\">@pechinchou</a>) · típico em promoção: R$ 1.185,50\nHistórico: 8 promoções em 8 meses nos canais\nMercado Livre: R$ 1.119\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @achadosdotb · <a href=\"https://t.me/achadosdotb/13860\">post</a> · <a href=\"https://tecno.click/q7p\">oferta</a>",
+   "nome": "Caixa de Som Sabala DR-909 200W",
+   "preco": 1119.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Caixa de Som Sabala DR-909 200W",
+   "tipo": "radar",
+   "ultimo": "2026-12-07T00:20:32.522087+00:00"
+  },
   "b9fe07dea0": {
    "ativo_ate": null,
    "chave": "radar|adidas base court grand masculino tenis|180|netshoes",
@@ -2375,6 +2395,10 @@
   "radar|200ml 70 absorcao alta cuid fps hidrata hidratacao|40|amazon": {
    "final": 49.99,
    "quando": "2026-12-03T22:00:40.174254+00:00"
+  },
+  "radar|200w 909 caixa dr sabala som|1120|mercadolivre": {
+   "final": 1119.0,
+   "quando": "2026-12-07T00:20:32.522095+00:00"
   },
   "radar|adidas base court grand masculino tenis|180|netshoes": {
    "final": 170.91,
@@ -5925,6 +5949,83 @@
   "200w 300 black caixa dr friday sabala som": {
    "quando": "2026-12-06T17:40:41.742438+00:00",
    "regs": []
+  },
+  "200w 909 caixa dr sabala som": {
+   "quando": "2026-12-07T00:20:31.964050+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2025-12-29",
+     "id": "pechinchou/169218",
+     "nome": "Caixa de Som Bluetooth SABALA DR-909 Boombox,39000mAh 200W Bluetooth 5.3, 36H IP",
+     "preco": 1276.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/169218"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-01-12",
+     "id": "pechinchou/171548",
+     "nome": "Caixa de Som Bluetooth SABALA DR-909 Boombox,39000mAh 200W Bluetooth 5.3, 36H IP",
+     "preco": 1156.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/171548"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-02-05",
+     "id": "pechinchou/175845",
+     "nome": "Caixa de Som Bluetooth SABALA DR-909 Boombox,39000mAh 200W Bluetooth 5.3, 36H IP",
+     "preco": 1226.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/175845"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-02-10",
+     "id": "pechinchou/176590",
+     "nome": "Caixa de Som Bluetooth SABALA DR-909 Boombox,39000mAh 200W Bluetooth 5.3, 36H IP",
+     "preco": 1196.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/176590"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-03-03",
+     "id": "pechinchou/180990",
+     "nome": "Caixa de Som Bluetooth SABALA DR-909 Boombox,39000mAh 200W Bluetooth 5.3, 36H IP",
+     "preco": 1096.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/180990"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-03-13",
+     "id": "pechinchou/183691",
+     "nome": "Caixa de Som Bluetooth SABALA DR-909 Boombox,39000mAh 200W Bluetooth 5.3, 36H IP",
+     "preco": 1195.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/183691"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-08-11",
+     "id": "pechinchou/213994",
+     "nome": "Caixa De Som Sabala Dr-909 200w Bluetooth 36h Tws Ipx6 Cor Preto",
+     "preco": 1148.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/213994"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-04",
+     "id": "pechinchou/219604",
+     "nome": "Caixa De Som Sabala Dr-909 200w Bluetooth 36h Tws Ipx6 Cor Preto",
+     "preco": 1176.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/219604"
+    }
+   ]
   },
   "200w basike black bluetooth caixa friday som": {
    "quando": "2026-12-06T17:00:31.713692+00:00",
@@ -11734,6 +11835,101 @@
     }
    ]
   },
+  "asus notebook s14 s3407ca vivobook": {
+   "quando": "2026-12-07T00:20:33.411498+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-09-18",
+     "id": "cupons_desconto/70676",
+     "nome": "Notebook ASUS Vivobook S14 S3407VA Intel Core i5 13420H 16GB Ram 512GB SSD Windo",
+     "preco": 3603.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/70676"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-11-02",
+     "id": "cupons_desconto/72660",
+     "nome": "Notebook Asus Vivobook S14 OLED Ultra 7-258V 32GB SSD 1TB Intel Arc Graphics Tel",
+     "preco": 6140.26,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/72660"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-03-25",
+     "id": "cupons_desconto/78202",
+     "nome": "Parcelado Notebook ASUS Vivobook S14 Core Ultra 7 16GB RAM 512GB SSD 14 IPS 60Hz",
+     "preco": 5099.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/78202"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-11-02",
+     "id": "pelandobr/80947",
+     "nome": "219 - Notebook ASUS Vivobook S14 OLED, Core Ultra 7, 32GB, 1TB SSD, Windows 11",
+     "preco": 6140.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/80947"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-09-09",
+     "id": "pelandobr/94436",
+     "nome": "Notebook ASUS Vivobook S14 OLED 16Gb 512Gb",
+     "preco": 5364.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/94436"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-09-19",
+     "id": "pelandobr/95394",
+     "nome": "Notebook ASUS Vivobook S14 OLED Intel Core 7 16Gb 512Gb",
+     "preco": 5382.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/95394"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-23",
+     "id": "pelandobr/102669",
+     "nome": "Notebook Gamer ASUS V16 I5 210H, RTX 5050, V3607VH-RP213 + Notebook ASUS Vivoboo",
+     "preco": 6839.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/102669"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-10-15",
+     "id": "pechinchou/154164",
+     "nome": "Notebook ASUS Vivobook S14 S3407VA Intel Core i5 13420H 8GB Ram 512GB SSD Linux ",
+     "preco": 2874.15,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/154164"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-03-11",
+     "id": "pechinchou/183225",
+     "nome": "Notebook ASUS Vivobook IA PC S14 S3407CA Intel Core Ultra 5 225H 16GB Ram 1TB SS",
+     "preco": 3203.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/183225"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-07",
+     "id": "gurudaspromos/53832",
+     "nome": "Notebook ASUS Vivobook S14 S3407CA",
+     "preco": 4929.15,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/53832"
+    }
+   ]
+  },
   "bdp flyer mesh puma runner tenis": {
    "quando": "2026-12-05T20:00:39.971925+00:00",
    "regs": [
@@ -16137,6 +16333,9 @@
   "200w 300 black caixa dr friday sabala som|1240": {
    "achadosdotb": "2026-12-06T17:40:40.985920+00:00"
   },
+  "200w 909 caixa dr sabala som|1120": {
+   "achadosdotb": "2026-12-07T00:20:31.069564+00:00"
+  },
   "200w basike black bluetooth caixa friday som|580": {
    "achadosdotb": "2026-12-06T17:00:30.925465+00:00"
   },
@@ -16341,6 +16540,9 @@
   "assim ate bonitas cozinhar fica gostoso mais panelas|280": {
    "gurudaspromos": "2026-12-06T12:00:35.580136+00:00"
   },
+  "asus notebook s14 s3407ca vivobook|4920": {
+   "gurudaspromos": "2026-12-07T00:20:32.527929+00:00"
+  },
   "audio cloud conectividade dts hyperx iii multiplataforma wireless|740": {
    "achadosdotb": "2026-12-06T01:30:29.016942+00:00"
   },
@@ -16417,31 +16619,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T00:10:28.960737+00:00"
+   "ultimo_ok": "2026-12-07T00:20:29.921022+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T00:10:28.380501+00:00"
+   "ultimo_ok": "2026-12-07T00:20:29.366820+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T00:10:29.530614+00:00"
+   "ultimo_ok": "2026-12-07T00:20:30.506866+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T00:10:29.832716+00:00"
+   "ultimo_ok": "2026-12-07T00:20:30.781300+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T00:10:30.125802+00:00"
+   "ultimo_ok": "2026-12-07T00:20:31.050982+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T00:10:29.253986+00:00"
+   "ultimo_ok": "2026-12-07T00:20:30.221882+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T00:10:28.661791+00:00"
+   "ultimo_ok": "2026-12-07T00:20:29.630247+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -16452,7 +16654,7 @@
  "telegram": {
   "offset": 617969538
  },
- "ultima_execucao": "2026-12-06T21:10:58-03:00",
+ "ultima_execucao": "2026-12-06T21:20:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -16588,7 +16790,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13559",
    "achadosdotb/13560",
    "achadosdotb/13561",
    "achadosdotb/13562",
@@ -16887,7 +17088,8 @@
    "achadosdotb/13856",
    "achadosdotb/13857",
    "achadosdotb/13858",
-   "achadosdotb/13859"
+   "achadosdotb/13859",
+   "achadosdotb/13860"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -17040,7 +17242,6 @@
    "cupons_desconto/85110"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53532",
    "gurudaspromos/53533",
    "gurudaspromos/53534",
    "gurudaspromos/53535",
@@ -17339,7 +17540,8 @@
    "gurudaspromos/53828",
    "gurudaspromos/53829",
    "gurudaspromos/53830",
-   "gurudaspromos/53831"
+   "gurudaspromos/53831",
+   "gurudaspromos/53832"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -17472,10 +17674,6 @@
    "passageirodeprimeira/29993"
   ],
   "pechinchou": [
-   "pechinchou/244039",
-   "pechinchou/244040",
-   "pechinchou/244041",
-   "pechinchou/244042",
    "pechinchou/244043",
    "pechinchou/244044",
    "pechinchou/244045",
@@ -17771,7 +17969,11 @@
    "pechinchou/244335",
    "pechinchou/244336",
    "pechinchou/244337",
-   "pechinchou/244338"
+   "pechinchou/244338",
+   "pechinchou/244339",
+   "pechinchou/244340",
+   "pechinchou/244341",
+   "pechinchou/244342"
   ],
   "pelandobr": [
    "pelandobr/104221",
