@@ -452,7 +452,7 @@
    "SEUNATAL": "2026-12-07T18:20:23.224841+00:00",
    "SMICE20OFF": "2026-12-07T13:10:28.757972+00:00",
    "SSG250": "2026-12-03T23:20:19.200816+00:00",
-   "TAVALENDO20": "2026-12-07T21:30:25.386947+00:00",
+   "TAVALENDO20": "2026-12-08T00:00:31.872616+00:00",
    "TERMICOS15": "2026-12-07T17:00:37.305401+00:00",
    "VENTILAR10": "2026-12-07T22:40:21.579637+00:00",
    "VIVANATAL": "2026-12-07T13:10:28.757972+00:00",
@@ -561,7 +561,7 @@
    "LEVEAGORA25": "2026-12-07T14:50:32.530358+00:00",
    "LEVEAGORA35": "2026-12-04T18:00:33.291294+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
-   "LOOKDODIA": "2026-12-07T21:30:25.386947+00:00",
+   "LOOKDODIA": "2026-12-08T00:00:31.872616+00:00",
    "M4MELI": "2026-12-04T19:30:29.253282+00:00",
    "MAISCUPONS30": "2026-12-05T23:18:57.488638+00:00",
    "MELI0R": "2026-12-07T16:50:19.549237+00:00",
@@ -28058,9 +28058,6 @@
   "127v 1400w 33l micro ondas philco|320": {
    "pelandobr": "2026-12-07T12:50:25.223583+00:00"
   },
-  "127v 17kg care cesto clean electrolux essential inox|1800": {
-   "gurudaspromos": "2026-12-07T00:00:33.379615+00:00"
-  },
   "127v 417l bottom free freezer frost geladeira hisense|2700": {
    "pechinchou": "2026-12-07T12:00:43.422256+00:00"
   },
@@ -28485,6 +28482,9 @@
   "4k 50 google neo smart tv vizzion|1800": {
    "achadosdotb": "2026-12-07T15:40:42.361281+00:00"
   },
+  "4k 55 55m450ss ai antirreflexo aprimorado painel polegadas|2160": {
+   "pechinchou": "2026-12-08T00:00:33.755871+00:00"
+  },
   "4k 55 55un85c ai hd lg pro smart|2460": {
    "pechinchou": "2026-12-07T19:00:51.168009+00:00"
   },
@@ -28508,9 +28508,6 @@
   },
   "4k 65 audio dolby fi hq qled smart|3000": {
    "achadosdotb": "2026-12-07T14:30:27.471430+00:00"
-  },
-  "4k 65 imperdivel roku semp smart tv|3400": {
-   "achadosdotb": "2026-12-07T00:00:32.009115+00:00"
   },
   "4k 65 led mini pro q7d smart tcl|6100": {
    "achadosdotb": "2026-12-07T17:20:29.705932+00:00"
@@ -28538,9 +28535,6 @@
   },
   "50 cores fhd qled smart toshiba tv vibrantes|1880": {
    "achadosdotb": "2026-12-07T14:50:35.140984+00:00"
-  },
-  "500g alta creatina dieta growth musculacao performance pouch|60": {
-   "pechinchou": "2026-12-07T00:00:33.377746+00:00"
   },
   "500l bivolt brastemp bre66ab free frost geladeira inteligente|3500": {
    "pechinchou": "2026-12-07T22:00:31.997093+00:00"
@@ -28775,9 +28769,6 @@
   "filme hora pra serie transformar tudo|1360": {
    "gurudaspromos": "2026-12-07T22:40:38.829856+00:00"
   },
-  "fio g321 gamer headset logitech sem|280": {
-   "achadosdotb": "2026-12-07T00:00:32.859063+00:00"
-  },
   "g321 gamer headset lightspeed logitech mobile pc ps4|280": {
    "pelandobr": "2026-12-07T15:30:29.230220+00:00"
   },
@@ -28797,31 +28788,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T23:50:23.014925+00:00"
+   "ultimo_ok": "2026-12-08T00:00:32.875687+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T23:50:22.365759+00:00"
+   "ultimo_ok": "2026-12-08T00:00:32.430028+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T23:50:23.649058+00:00"
+   "ultimo_ok": "2026-12-08T00:00:33.310747+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T23:50:23.949180+00:00"
+   "ultimo_ok": "2026-12-08T00:00:33.515003+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T23:50:24.259652+00:00"
+   "ultimo_ok": "2026-12-08T00:00:33.727026+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T23:50:23.337257+00:00"
+   "ultimo_ok": "2026-12-08T00:00:33.096087+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-07T23:50:22.676448+00:00"
+   "ultimo_ok": "2026-12-08T00:00:32.639130+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -28832,7 +28823,7 @@
  "telegram": {
   "offset": 617969540
  },
- "ultima_execucao": "2026-12-07T20:50:24-03:00",
+ "ultima_execucao": "2026-12-07T21:00:34-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -29495,7 +29486,6 @@
    "cupons_desconto/85132"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53678",
    "gurudaspromos/53679",
    "gurudaspromos/53680",
    "gurudaspromos/53681",
@@ -29794,7 +29784,8 @@
    "gurudaspromos/53974",
    "gurudaspromos/53975",
    "gurudaspromos/53976",
-   "gurudaspromos/53977"
+   "gurudaspromos/53977",
+   "gurudaspromos/53978"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -29962,9 +29953,6 @@
    "passageirodeprimeira/30010"
   ],
   "pechinchou": [
-   "pechinchou/244369",
-   "pechinchou/244370",
-   "pechinchou/244371",
    "pechinchou/244372",
    "pechinchou/244373",
    "pechinchou/244374",
@@ -30261,11 +30249,12 @@
    "pechinchou/244665",
    "pechinchou/244666",
    "pechinchou/244667",
-   "pechinchou/244668"
+   "pechinchou/244668",
+   "pechinchou/244669",
+   "pechinchou/244670",
+   "pechinchou/244671"
   ],
   "pelandobr": [
-   "pelandobr/104358",
-   "pelandobr/104359",
    "pelandobr/104360",
    "pelandobr/104361",
    "pelandobr/104362",
@@ -30563,7 +30552,9 @@
    "pelandobr/104654",
    "pelandobr/104655",
    "pelandobr/104656",
-   "pelandobr/104657"
+   "pelandobr/104657",
+   "pelandobr/104658",
+   "pelandobr/104659"
   ]
  }
 }
