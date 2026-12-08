@@ -465,6 +465,7 @@
    "NATALFELIZ": "2026-12-07T15:30:27.213853+00:00",
    "OFFPLAR50": "2026-12-07T11:00:35.751760+00:00",
    "PORTO15OFF": "2026-12-08T12:10:22.369892+00:00",
+   "PRIMENATAL25": "2026-12-08T15:20:25.328473+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
    "SAMSUNG": "2026-12-05T13:50:23.113774+00:00",
    "SAMSUNG100": "2026-12-04T21:00:40.806341+00:00",
@@ -590,7 +591,7 @@
    "LEVEAGORA25": "2026-12-07T14:50:32.530358+00:00",
    "LEVEAGORA35": "2026-12-04T18:00:33.291294+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
-   "LOOKDODIA": "2026-12-08T15:10:32.078881+00:00",
+   "LOOKDODIA": "2026-12-08T15:20:25.328473+00:00",
    "M4MELI": "2026-12-04T19:30:29.253282+00:00",
    "MAISCUPONS30": "2026-12-05T23:18:57.488638+00:00",
    "MELI0R": "2026-12-07T16:50:19.549237+00:00",
@@ -21113,6 +21114,20 @@
     }
    ]
   },
+  "aquela calca camiseta combina coringa que": {
+   "quando": "2026-12-08T15:20:28.772986+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-08",
+     "id": "gurudaspromos/54023",
+     "nome": "AQUELA CALÇA CORINGA QUE COMBINA COM CAMISETA",
+     "preco": 179.99,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54023"
+    }
+   ]
+  },
   "aquela classica deixa elegante mais polo producao qualquer que": {
    "quando": "2026-12-07T16:00:32.544465+00:00",
    "regs": [
@@ -30610,6 +30625,18 @@
    "normal": 1295.1,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14074"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-08T15:20:28.773014+00:00",
+   "final": 179.99,
+   "link": "https://meli.la/2ER4cN3",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "AQUELA CALÇA CORINGA QUE COMBINA COM CAMISETA",
+   "normal": 179.99,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54023"
   }
  ],
  "radar_vistos": {
@@ -31211,6 +31238,9 @@
   "6 antiaderente brinox carbono ceramic easy escuro jogo|220": {
    "pechinchou": "2026-12-07T20:20:28.353903+00:00"
   },
+  "6 ax fi force intelbras roteador twibi wi|340": {
+   "achadosdotb": "2026-12-08T15:20:27.972848+00:00"
+  },
   "6 bluetooth gps redmi relogio smartwatch watch|300": {
    "pelandobr": "2026-12-07T20:10:42.311696+00:00"
   },
@@ -31273,6 +31303,9 @@
   },
   "antena internet mini roteador satelite starlink via|340": {
    "gurudaspromos": "2026-12-08T13:09:28.025310+00:00"
+  },
+  "aquela calca camiseta combina coringa que|180": {
+   "gurudaspromos": "2026-12-08T15:20:27.976576+00:00"
   },
   "aquela classica deixa elegante mais polo producao qualquer|180": {
    "gurudaspromos": "2026-12-07T16:00:32.017860+00:00"
@@ -31374,31 +31407,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T15:10:33.413331+00:00"
+   "ultimo_ok": "2026-12-08T15:20:26.695267+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T15:10:32.768332+00:00"
+   "ultimo_ok": "2026-12-08T15:20:26.074220+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T15:10:34.060707+00:00"
+   "ultimo_ok": "2026-12-08T15:20:27.365038+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T15:10:34.345145+00:00"
+   "ultimo_ok": "2026-12-08T15:20:27.646230+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T15:10:34.673241+00:00"
+   "ultimo_ok": "2026-12-08T15:20:27.932643+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T15:10:33.737713+00:00"
+   "ultimo_ok": "2026-12-08T15:20:27.024624+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T15:10:33.068870+00:00"
+   "ultimo_ok": "2026-12-08T15:20:26.357906+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -31409,7 +31442,7 @@
  "telegram": {
   "offset": 617969540
  },
- "ultima_execucao": "2026-12-08T12:11:00-03:00",
+ "ultima_execucao": "2026-12-08T12:20:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -31581,6 +31614,11 @@
    "quando": "2026-12-04T12:50:30.585597+00:00",
    "texto": ""
   },
+  "https://passageirodeprimeira.com/azul-oferece-ate-120-bonus-transferencias-premmia-cpm-a-partir-r-1532/": {
+   "datas": "?",
+   "quando": "2026-12-08T15:20:29.815729+00:00",
+   "texto": ""
+  },
   "https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/": {
    "datas": "?",
    "quando": "2026-12-03T20:50:27.117252+00:00"
@@ -31602,8 +31640,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13783",
-   "achadosdotb/13784",
    "achadosdotb/13785",
    "achadosdotb/13786",
    "achadosdotb/13787",
@@ -31901,7 +31937,9 @@
    "achadosdotb/14082",
    "achadosdotb/14083",
    "achadosdotb/14084",
-   "achadosdotb/14085"
+   "achadosdotb/14085",
+   "achadosdotb/14086",
+   "achadosdotb/14087"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -32088,9 +32126,6 @@
    "cupons_desconto/85144"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53721",
-   "gurudaspromos/53722",
-   "gurudaspromos/53723",
    "gurudaspromos/53724",
    "gurudaspromos/53725",
    "gurudaspromos/53726",
@@ -32387,7 +32422,10 @@
    "gurudaspromos/54017",
    "gurudaspromos/54018",
    "gurudaspromos/54019",
-   "gurudaspromos/54020"
+   "gurudaspromos/54020",
+   "gurudaspromos/54021",
+   "gurudaspromos/54022",
+   "gurudaspromos/54023"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -32569,7 +32607,8 @@
    "passageirodeprimeira/30015",
    "passageirodeprimeira/30016",
    "passageirodeprimeira/30017",
-   "passageirodeprimeira/30018"
+   "passageirodeprimeira/30018",
+   "passageirodeprimeira/30019"
   ],
   "pechinchou": [
    "pechinchou/244484",
@@ -32874,8 +32913,6 @@
    "pechinchou/244783"
   ],
   "pelandobr": [
-   "pelandobr/104419",
-   "pelandobr/104420",
    "pelandobr/104421",
    "pelandobr/104422",
    "pelandobr/104423",
@@ -33173,7 +33210,9 @@
    "pelandobr/104715",
    "pelandobr/104716",
    "pelandobr/104717",
-   "pelandobr/104718"
+   "pelandobr/104718",
+   "pelandobr/104719",
+   "pelandobr/104720"
   ]
  }
 }
