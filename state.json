@@ -442,6 +442,7 @@
    "TDP3": "2026-12-07T05:30:30.218493+00:00",
    "TDP5": "2026-12-08T06:20:20.000753+00:00",
    "TDP6": "2026-12-07T14:30:24.093184+00:00",
+   "TDP7": "2026-12-08T10:50:23.689691+00:00",
    "U4GUST": "2026-12-02T18:20:20.527003+00:00"
   },
   "amazon": {
@@ -5927,6 +5928,23 @@
      "preco": 5899.0,
      "qtd": null,
      "url": "https://t.me/pechinchou/201562"
+    }
+   ]
+  },
+  "128gb 16 48mp 5g acinzentado aliexpress iphone verde": {
+   "quando": "2026-12-08T10:50:26.234712+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-03-05",
+     "id": "cupons_desconto/59386",
+     "nome": "Apple iPhone 16 128GB Verde-acinzentado 61 48MP iOS 5G",
+     "preco": 5075.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/cupons_desconto/59386"
     }
    ]
   },
@@ -28462,6 +28480,18 @@
    "normal": 539.15,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14036"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-08T10:50:26.234752+00:00",
+   "final": 5095.86,
+   "link": "https://tecno.click/mjm",
+   "loja": "aliexpress",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "iPhone 16 128GB Verde-acinzentado 48MP 5G - AliExpress",
+   "normal": 5075.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14039"
   }
  ],
  "radar_vistos": {
@@ -28545,9 +28575,6 @@
   },
   "1 12gb 4k 50mp 512gb 5k 8gb ai|1600": {
    "pechinchou": "2026-12-07T12:40:49.320421+00:00"
-  },
-  "1 15km 4k dji drone iniciante lito|2680": {
-   "achadosdotb": "2026-12-07T10:50:25.967902+00:00"
   },
   "1 17 apple cosmico iphone laranja max pro|10560": {
    "pechinchou": "2026-12-07T13:10:44.237347+00:00"
@@ -28684,6 +28711,9 @@
   },
   "128gb 14 4gb gold multi notebook pentium pol|1800": {
    "achadosdotb": "2026-12-07T13:10:44.235744+00:00"
+  },
+  "128gb 16 48mp 5g acinzentado aliexpress iphone verde|5100": {
+   "achadosdotb": "2026-12-08T10:50:25.660614+00:00"
   },
   "128gb 16e 5g face id iphone|3000": {
    "achadosdotb": "2026-12-07T18:50:25.801856+00:00"
@@ -29212,9 +29242,6 @@
   "airtech bau box cama casal colchao ensacadas molas|1200": {
    "pechinchou": "2026-12-07T19:33:22.008946+00:00"
   },
-  "airtech bau box cama casal colchao ensacadas molas|1240": {
-   "pechinchou": "2026-12-07T10:40:40.714116+00:00"
-  },
   "algodao camiseta curta hilfiger manga masculina tommy|120": {
    "pechinchou": "2026-12-07T19:33:22.007874+00:00"
   },
@@ -29357,31 +29384,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T10:40:20.839539+00:00"
+   "ultimo_ok": "2026-12-08T10:50:24.721260+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T10:40:20.396339+00:00"
+   "ultimo_ok": "2026-12-08T10:50:24.261155+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T10:40:21.265184+00:00"
+   "ultimo_ok": "2026-12-08T10:50:25.193282+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T10:40:21.486676+00:00"
+   "ultimo_ok": "2026-12-08T10:50:25.396887+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T10:40:21.686113+00:00"
+   "ultimo_ok": "2026-12-08T10:50:25.624217+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T10:40:21.051893+00:00"
+   "ultimo_ok": "2026-12-08T10:50:24.973772+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T10:40:20.596549+00:00"
+   "ultimo_ok": "2026-12-08T10:50:24.479901+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -29392,7 +29419,7 @@
  "telegram": {
   "offset": 617969540
  },
- "ultima_execucao": "2026-12-08T07:40:36-03:00",
+ "ultima_execucao": "2026-12-08T07:50:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -29581,7 +29608,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13738",
    "achadosdotb/13739",
    "achadosdotb/13740",
    "achadosdotb/13741",
@@ -29880,7 +29906,8 @@
    "achadosdotb/14035",
    "achadosdotb/14036",
    "achadosdotb/14037",
-   "achadosdotb/14038"
+   "achadosdotb/14038",
+   "achadosdotb/14039"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -30527,8 +30554,6 @@
    "passageirodeprimeira/30010"
   ],
   "pechinchou": [
-   "pechinchou/244403",
-   "pechinchou/244404",
    "pechinchou/244405",
    "pechinchou/244406",
    "pechinchou/244407",
@@ -30826,11 +30851,11 @@
    "pechinchou/244699",
    "pechinchou/244700",
    "pechinchou/244701",
-   "pechinchou/244702"
+   "pechinchou/244702",
+   "pechinchou/244703",
+   "pechinchou/244704"
   ],
   "pelandobr": [
-   "pelandobr/104375",
-   "pelandobr/104376",
    "pelandobr/104377",
    "pelandobr/104378",
    "pelandobr/104379",
@@ -31128,7 +31153,9 @@
    "pelandobr/104671",
    "pelandobr/104672",
    "pelandobr/104673",
-   "pelandobr/104674"
+   "pelandobr/104674",
+   "pelandobr/104675",
+   "pelandobr/104676"
   ]
  }
 }
