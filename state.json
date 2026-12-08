@@ -616,7 +616,7 @@
    "CONECTAMELI": "2026-12-04T14:40:20.912698+00:00",
    "CUIDADOESSENCIAL": "2026-12-04T17:50:23.524957+00:00",
    "CUPOMRELAMPAGO": "2026-12-07T17:40:24.746018+00:00",
-   "DESCONTABF300": "2026-12-03T12:00:34.536508+00:00",
+   "DESCONTABF300": "2026-12-08T18:30:25.538666+00:00",
    "DESCONTOJUSTO": "2026-12-04T12:40:24.827473+00:00",
    "DESCONTOMELIDEZ": "2026-12-03T21:40:20.201650+00:00",
    "DISPON": "2026-12-03T21:50:25.644591+00:00",
@@ -10582,6 +10582,20 @@
      "preco": 137.65,
      "qtd": null,
      "url": "https://t.me/cupons_desconto/85146"
+    }
+   ]
+  },
+  "256 49 air desconto gb iphone livre mercado tem": {
+   "quando": "2026-12-08T18:30:28.297411+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-02-25",
+     "id": "gurudaspromos/19114",
+     "nome": "iPhone Air 256 GB",
+     "preco": 6569.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/19114"
     }
    ]
   },
@@ -32936,6 +32950,18 @@
    "normal": 179.9,
    "nota": 55,
    "post": "https://t.me/pelandobr/104738"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-08T18:30:28.297465+00:00",
+   "final": 5414.05,
+   "link": "https://tecno.click/759",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "iPhone Air 256 GB tem desconto de 49% no Mercado Livre",
+   "normal": 6569.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14124"
   }
  ],
  "radar_vistos": {
@@ -32997,9 +33023,6 @@
   "1 11 15 16gb 512gb 55 6 book4|3780": {
    "pechinchou": "2026-12-07T22:40:38.828588+00:00"
   },
-  "1 11 15 20 256gb 4 4ghz 6|2760": {
-   "pechinchou": "2026-12-07T18:20:27.312287+00:00"
-  },
   "1 110 240l classe electrolux porta refrigerador regional|1260": {
    "pechinchou": "2026-12-07T19:33:22.009528+00:00"
   },
@@ -33024,9 +33047,6 @@
   "10 4k 65 65qd68sg ai antirreflexo atmos dolby|3300": {
    "pechinchou": "2026-12-08T17:20:28.876121+00:00"
   },
-  "10 allegra inox jogo panelas pecas tramontina|700": {
-   "pelandobr": "2026-12-07T18:20:25.336432+00:00"
-  },
   "10 antiaderente cuscuzeira jogo panelas pecas|160": {
    "pelandobr": "2026-12-07T23:00:31.317753+00:00"
   },
@@ -33038,9 +33058,6 @@
   },
   "100 5 anti aplicativo aspirador automatico carregamento kabum|400": {
    "cupons_desconto": "2026-12-08T13:30:28.054955+00:00"
-  },
-  "100 900g avela concentrado dr max peanut pote|140": {
-   "pechinchou": "2026-12-07T18:20:26.394194+00:00"
   },
   "10000pa aspira aspirador avancado mapeamento pano passa po|900": {
    "pechinchou": "2026-12-08T16:00:40.898937+00:00"
@@ -33116,9 +33133,6 @@
   },
   "128 15 apple gb iphone|3500": {
    "pechinchou": "2026-12-08T02:20:20.763427+00:00"
-  },
-  "128 16 8 a18 apple gb iphone plus|5660": {
-   "achadosdotb": "2026-12-07T18:20:25.340860+00:00"
   },
   "128gb 16 48mp 5g acinzentado aliexpress iphone verde|5100": {
    "achadosdotb": "2026-12-08T10:50:25.660614+00:00"
@@ -33311,6 +33325,9 @@
   },
   "2526 balance camisa longa manga new paulo sao|140": {
    "cupons_desconto": "2026-12-08T15:40:41.103851+00:00"
+  },
+  "256 49 air desconto gb iphone livre mercado|5420": {
+   "achadosdotb": "2026-12-08T18:30:27.496510+00:00"
   },
   "256gb 3 647 buds4 galaxy s25|3640": {
    "achadosdotb": "2026-12-08T06:50:33.156254+00:00"
@@ -33549,6 +33566,9 @@
   "5700x 7 criacao jogos potencia ryzen|1160": {
    "achadosdotb": "2026-12-08T17:00:32.023254+00:00"
   },
+  "5g bateria desempenho duradoura g37 moto|980": {
+   "achadosdotb": "2026-12-08T18:30:28.298176+00:00"
+  },
   "5l eletrica midea nutripro panela pressao|360": {
    "gurudaspromos": "2026-12-07T11:50:32.498852+00:00",
    "pelandobr": "2026-12-07T18:40:42.799618+00:00"
@@ -33723,31 +33743,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:20:24.120736+00:00"
+   "ultimo_ok": "2026-12-08T18:30:26.516904+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:20:23.548085+00:00"
+   "ultimo_ok": "2026-12-08T18:30:26.075580+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:20:24.721783+00:00"
+   "ultimo_ok": "2026-12-08T18:30:26.953291+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:20:24.988286+00:00"
+   "ultimo_ok": "2026-12-08T18:30:27.260090+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:20:25.263283+00:00"
+   "ultimo_ok": "2026-12-08T18:30:27.469868+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:20:24.428325+00:00"
+   "ultimo_ok": "2026-12-08T18:30:26.738717+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:20:23.818704+00:00"
+   "ultimo_ok": "2026-12-08T18:30:26.285722+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -33756,9 +33776,9 @@
   }
  },
  "telegram": {
-  "offset": 617969547
+  "offset": 617969548
  },
- "ultima_execucao": "2026-12-08T15:20:26-03:00",
+ "ultima_execucao": "2026-12-08T15:30:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -33964,8 +33984,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13821",
-   "achadosdotb/13822",
    "achadosdotb/13823",
    "achadosdotb/13824",
    "achadosdotb/13825",
@@ -34263,7 +34281,9 @@
    "achadosdotb/14120",
    "achadosdotb/14121",
    "achadosdotb/14122",
-   "achadosdotb/14123"
+   "achadosdotb/14123",
+   "achadosdotb/14124",
+   "achadosdotb/14125"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -34455,7 +34475,6 @@
    "cupons_desconto/85149"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53767",
    "gurudaspromos/53768",
    "gurudaspromos/53769",
    "gurudaspromos/53770",
@@ -34754,7 +34773,8 @@
    "gurudaspromos/54063",
    "gurudaspromos/54064",
    "gurudaspromos/54065",
-   "gurudaspromos/54066"
+   "gurudaspromos/54066",
+   "gurudaspromos/54067"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -34943,12 +34963,10 @@
    "passageirodeprimeira/30021",
    "passageirodeprimeira/30022",
    "passageirodeprimeira/30023",
-   "passageirodeprimeira/30024"
+   "passageirodeprimeira/30024",
+   "passageirodeprimeira/30025"
   ],
   "pechinchou": [
-   "pechinchou/244531",
-   "pechinchou/244532",
-   "pechinchou/244533",
    "pechinchou/244534",
    "pechinchou/244535",
    "pechinchou/244536",
@@ -35245,11 +35263,12 @@
    "pechinchou/244827",
    "pechinchou/244828",
    "pechinchou/244829",
-   "pechinchou/244830"
+   "pechinchou/244830",
+   "pechinchou/244831",
+   "pechinchou/244832",
+   "pechinchou/244833"
   ],
   "pelandobr": [
-   "pelandobr/104446",
-   "pelandobr/104447",
    "pelandobr/104448",
    "pelandobr/104449",
    "pelandobr/104450",
@@ -35547,7 +35566,9 @@
    "pelandobr/104742",
    "pelandobr/104743",
    "pelandobr/104744",
-   "pelandobr/104745"
+   "pelandobr/104745",
+   "pelandobr/104746",
+   "pelandobr/104747"
   ]
  }
 }
