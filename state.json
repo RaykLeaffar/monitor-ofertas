@@ -766,6 +766,7 @@
    "70D3D3SC0NT0": "2026-12-02T18:50:35.852910+00:00",
    "APLIC": "2026-12-08T13:40:24.788007+00:00",
    "APROVEIT4AF": "2026-12-05T14:10:19.233891+00:00",
+   "CLASSICO50": "2026-12-08T21:00:31.444580+00:00",
    "DEZEMBROSH0AF": "2026-12-08T13:00:38.003415+00:00",
    "RESGATE": "2026-12-03T01:30:27.733988+00:00",
    "SHOPEE": "2026-12-08T13:00:38.003415+00:00",
@@ -34510,9 +34511,6 @@
   }
  ],
  "radar_vistos": {
-  "0 03ms 240hz 27 lg monitor oled qhd|3400": {
-   "achadosdotb": "2026-12-07T20:50:26.980041+00:00"
-  },
   "0 180hz 32 5ms aoc curvo gamer monitor|1140": {
    "achadosdotb": "2026-12-08T16:20:24.229257+00:00"
   },
@@ -34542,6 +34540,9 @@
   },
   "01b 200w aiwa aws bbs bluetooth boombox caixa|1100": {
    "pechinchou": "2026-12-08T17:10:46.458444+00:00"
+  },
+  "02 150w 220v 35l climatizador clin35pro ventisol|600": {
+   "pechinchou": "2026-12-08T21:00:33.349598+00:00"
   },
   "02 43 aiwa android audio aws bl borda|1160": {
    "pechinchou": "2026-12-07T21:10:33.712833+00:00"
@@ -34676,11 +34677,11 @@
   "127v 6 digital litros painel panela pressao touch|580": {
    "gurudaspromos": "2026-12-07T23:20:21.088887+00:00"
   },
-  "127v 600va apc bivolt essencial nobreak protecao|320": {
-   "achadosdotb": "2026-12-07T20:50:28.233683+00:00"
-  },
   "128 15 apple gb iphone|3500": {
    "pechinchou": "2026-12-08T02:20:20.763427+00:00"
+  },
+  "128gb 15 3 6 8gb fhd ideapad lenovo|2880": {
+   "achadosdotb": "2026-12-08T21:00:33.346535+00:00"
   },
   "128gb 16 48mp 5g acinzentado aliexpress iphone verde|5100": {
    "achadosdotb": "2026-12-08T10:50:25.660614+00:00"
@@ -34694,14 +34695,8 @@
   "128gb 4g 4gb 50mp 5200 600 60hz 8gb|720": {
    "pechinchou": "2026-12-08T12:40:41.902879+00:00"
   },
-  "128gb 4g 4gb 50mp 5200 600 60hz 8gb|800": {
-   "pechinchou": "2026-12-07T20:50:28.238859+00:00"
-  },
   "128gb 4g 4gb 8gb boost g17 moto motorola|800": {
    "pechinchou": "2026-12-07T22:50:39.646570+00:00"
-  },
-  "128gb 50mp 5g 6 7 8gb a57 amoled|1460": {
-   "cupons_desconto": "2026-12-07T20:50:26.978041+00:00"
   },
   "12gb 256gb 5g ai galaxy ram s25 samsung|4020": {
    "achadosdotb": "2026-12-08T20:40:56.207293+00:00"
@@ -34726,6 +34721,9 @@
   },
   "144hz 16gb asus f16 gamer i5 notebook rtx3050|4920": {
    "achadosdotb": "2026-12-08T13:30:28.058789+00:00"
+  },
+  "144hz 1ms 24pol 480 gamer ips lg monitor|480": {
+   "achadosdotb": "2026-12-08T21:00:33.345442+00:00"
   },
   "144hz 24 freesync hdr10 ips lg monitor polegadas|480": {
    "achadosdotb": "2026-12-08T12:50:23.924861+00:00"
@@ -34795,9 +34793,6 @@
   },
   "2 5k atmos dolby idea lenovo som tab|1440": {
    "achadosdotb": "2026-12-08T12:20:24.912552+00:00"
-  },
-  "2 arisen darki dogma dragons ps5|220": {
-   "achadosdotb": "2026-12-07T20:50:28.232457+00:00"
   },
   "2 endless fantasy granblue ragnarok relink switch|260": {
    "achadosdotb": "2026-12-08T18:10:38.903923+00:00"
@@ -35212,31 +35207,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T20:50:23.153772+00:00"
+   "ultimo_ok": "2026-12-08T21:00:32.432516+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T20:50:22.658980+00:00"
+   "ultimo_ok": "2026-12-08T21:00:31.975252+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T20:50:23.620211+00:00"
+   "ultimo_ok": "2026-12-08T21:00:32.878685+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T20:50:23.849939+00:00"
+   "ultimo_ok": "2026-12-08T21:00:33.085127+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T20:50:24.068541+00:00"
+   "ultimo_ok": "2026-12-08T21:00:33.309586+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T20:50:23.389773+00:00"
+   "ultimo_ok": "2026-12-08T21:00:32.657209+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T20:50:22.900799+00:00"
+   "ultimo_ok": "2026-12-08T21:00:32.190081+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -35247,7 +35242,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-08T17:50:26-03:00",
+ "ultima_execucao": "2026-12-08T18:00:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -35453,8 +35448,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13849",
-   "achadosdotb/13850",
    "achadosdotb/13851",
    "achadosdotb/13852",
    "achadosdotb/13853",
@@ -35752,7 +35745,9 @@
    "achadosdotb/14148",
    "achadosdotb/14149",
    "achadosdotb/14150",
-   "achadosdotb/14151"
+   "achadosdotb/14151",
+   "achadosdotb/14152",
+   "achadosdotb/14153"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -35950,7 +35945,6 @@
    "cupons_desconto/85155"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53782",
    "gurudaspromos/53783",
    "gurudaspromos/53784",
    "gurudaspromos/53785",
@@ -36249,7 +36243,8 @@
    "gurudaspromos/54078",
    "gurudaspromos/54079",
    "gurudaspromos/54080",
-   "gurudaspromos/54081"
+   "gurudaspromos/54081",
+   "gurudaspromos/54082"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -36447,10 +36442,6 @@
    "passageirodeprimeira/30028"
   ],
   "pechinchou": [
-   "pechinchou/244573",
-   "pechinchou/244574",
-   "pechinchou/244575",
-   "pechinchou/244576",
    "pechinchou/244577",
    "pechinchou/244578",
    "pechinchou/244579",
@@ -36746,10 +36737,13 @@
    "pechinchou/244869",
    "pechinchou/244870",
    "pechinchou/244871",
-   "pechinchou/244872"
+   "pechinchou/244872",
+   "pechinchou/244873",
+   "pechinchou/244874",
+   "pechinchou/244875",
+   "pechinchou/244876"
   ],
   "pelandobr": [
-   "pelandobr/104469",
    "pelandobr/104470",
    "pelandobr/104471",
    "pelandobr/104472",
@@ -37048,7 +37042,8 @@
    "pelandobr/104765",
    "pelandobr/104766",
    "pelandobr/104767",
-   "pelandobr/104768"
+   "pelandobr/104768",
+   "pelandobr/104769"
   ]
  }
 }
