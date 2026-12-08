@@ -583,7 +583,7 @@
    "6OMELI": "2026-12-04T14:30:24.493677+00:00",
    "ACABA": "2026-12-07T16:10:25.198960+00:00",
    "ACHEINOMELI": "2026-12-04T11:30:29.468004+00:00",
-   "ACHEIOFF": "2026-12-07T12:10:23.633740+00:00",
+   "ACHEIOFF": "2026-12-08T16:50:20.342102+00:00",
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
    "APROVEITA22": "2026-12-04T13:50:23.681361+00:00",
    "BASEFORTE": "2026-12-07T21:40:22.869829+00:00",
@@ -657,7 +657,7 @@
    "OFERTAS": "2026-12-08T15:40:21.124698+00:00",
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
    "OFERTATECHCASA": "2026-12-07T21:50:24.380178+00:00",
-   "OFFPRATECHCASA": "2026-12-08T14:50:33.190649+00:00",
+   "OFFPRATECHCASA": "2026-12-08T16:50:20.342102+00:00",
    "OFFPRAVC30": "2026-12-04T12:30:28.383680+00:00",
    "PAGUEMENOS": "2026-12-04T18:50:24.641363+00:00",
    "PAGUEMENOSJA": "2026-12-04T16:10:35.275330+00:00",
@@ -24789,6 +24789,20 @@
     }
    ]
   },
+  "bonito cantinho deixar mesa organizado pra trabalho": {
+   "quando": "2026-12-08T16:50:23.316296+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-08",
+     "id": "gurudaspromos/54057",
+     "nome": "MESA NOVA PRA DEIXAR O CANTINHO DE TRABALHO ORGANIZADO E BONITO",
+     "preco": 303.97,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54057"
+    }
+   ]
+  },
   "boost facial hidratante hydro neutrogena": {
    "quando": "2026-12-08T15:40:43.022771+00:00",
    "regs": [
@@ -32242,6 +32256,18 @@
    "normal": 1619.1,
    "nota": 65,
    "post": "https://t.me/pechinchou/244801"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-08T16:50:23.316324+00:00",
+   "final": 303.97,
+   "link": "https://meli.la/1vjL8JQ",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "MESA NOVA PRA DEIXAR O CANTINHO DE TRABALHO ORGANIZADO E BONITO",
+   "normal": 303.97,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54057"
   }
  ],
  "radar_vistos": {
@@ -32350,10 +32376,6 @@
   },
   "100 900g avela concentrado dr max peanut pote|140": {
    "pechinchou": "2026-12-07T18:20:26.394194+00:00"
-  },
-  "100 eau emblem ml montblanc toilette|200": {
-   "cupons_desconto": "2026-12-07T16:50:21.623239+00:00",
-   "pechinchou": "2026-12-07T12:30:28.641532+00:00"
   },
   "10000pa aspira aspirador avancado mapeamento pano passa po|900": {
    "pechinchou": "2026-12-08T16:00:40.898937+00:00"
@@ -32571,9 +32593,6 @@
   "2 jogo legend nintendo ocarina of switch the|320": {
    "cupons_desconto": "2026-12-08T00:50:19.901514+00:00"
   },
-  "2 oral pro refil sensitive series|20": {
-   "pelandobr": "2026-12-07T16:50:22.266176+00:00"
-  },
   "200w 4 5 909 bluetooth caixa dr sabala|1000": {
    "achadosdotb": "2026-12-08T13:40:44.524839+00:00"
   },
@@ -32634,9 +32653,6 @@
   "256gb 3 8gb fe16 notebook ram ryzen ssd|2460": {
    "pelandobr": "2026-12-08T12:50:23.921880+00:00"
   },
-  "256gb 4 417 80 galaxy s26 samsung|4420": {
-   "achadosdotb": "2026-12-07T16:50:23.022535+00:00"
-  },
   "26 27 adidas camisa flamengo iii masculina torcedor|160": {
    "pechinchou": "2026-12-07T20:00:33.650387+00:00"
   },
@@ -32676,6 +32692,9 @@
   },
   "385l brastemp duplex free frost geladeira refrigerador|2940": {
    "gurudaspromos": "2026-12-07T20:10:43.613361+00:00"
+  },
+  "3a 5 alexa amazon geracao show smart speaker|580": {
+   "achadosdotb": "2026-12-08T16:50:22.665775+00:00"
   },
   "3d 45h anc basike bateria fone som|160": {
    "achadosdotb": "2026-12-07T18:00:39.222022+00:00"
@@ -32748,6 +32767,9 @@
   "4k 50 50p7l 60 aipq bluetooth google hdr10|1900": {
    "pechinchou": "2026-12-07T22:10:57.129765+00:00"
   },
+  "4k 50 50pqg7811 78 atmos bordas comando dolby|2000": {
+   "pechinchou": "2026-12-08T16:50:22.668941+00:00"
+  },
   "4k 50 50pug7300 atmos bluetooth dolby fi hdmi|1720": {
    "pechinchou": "2026-12-08T12:50:23.932412+00:00"
   },
@@ -32819,6 +32841,9 @@
   },
   "5 bocas fogao glass itatiaia plus|860": {
    "pelandobr": "2026-12-08T12:20:24.907205+00:00"
+  },
+  "5 cfi controle dualsense fio playstation sem sony|260": {
+   "cupons_desconto": "2026-12-08T16:50:22.663948+00:00"
   },
   "5 cfi controle dualsense fio playstation sem sony|280": {
    "cupons_desconto": "2026-12-08T14:50:35.746396+00:00"
@@ -32963,6 +32988,9 @@
   "bluetooth fone gamer h510 led pro redragon|260": {
    "achadosdotb": "2026-12-08T13:50:26.575755+00:00"
   },
+  "bonito cantinho deixar mesa organizado pra trabalho|300": {
+   "gurudaspromos": "2026-12-08T16:50:22.670275+00:00"
+  },
   "book4 galaxy leve notebook potente samsung|3940": {
    "achadosdotb": "2026-12-07T20:00:33.647540+00:00"
   },
@@ -32992,9 +33020,6 @@
   },
   "compras espaco organizar pra sobra|3300": {
    "gurudaspromos": "2026-12-08T15:11:00.335914+00:00"
-  },
-  "confortavel macio masculino mercedes puma tenis|100": {
-   "cupons_desconto": "2026-12-07T16:50:21.623963+00:00"
   },
   "controle dualsense ghost mobile of pc ps5 sony|380": {
    "pelandobr": "2026-12-07T20:30:30.618649+00:00"
@@ -33045,31 +33070,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T16:40:26.781126+00:00"
+   "ultimo_ok": "2026-12-08T16:50:21.650062+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T16:40:26.144434+00:00"
+   "ultimo_ok": "2026-12-08T16:50:21.157525+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T16:40:27.397294+00:00"
+   "ultimo_ok": "2026-12-08T16:50:22.176909+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T16:40:27.692663+00:00"
+   "ultimo_ok": "2026-12-08T16:50:22.402230+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T16:40:28.000464+00:00"
+   "ultimo_ok": "2026-12-08T16:50:22.640995+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T16:40:27.075579+00:00"
+   "ultimo_ok": "2026-12-08T16:50:21.909511+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T16:40:26.439396+00:00"
+   "ultimo_ok": "2026-12-08T16:50:21.399472+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -33078,9 +33103,9 @@
   }
  },
  "telegram": {
-  "offset": 617969540
+  "offset": 617969541
  },
- "ultima_execucao": "2026-12-08T13:41:01-03:00",
+ "ultima_execucao": "2026-12-08T13:50:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -33278,9 +33303,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13802",
-   "achadosdotb/13803",
-   "achadosdotb/13804",
    "achadosdotb/13805",
    "achadosdotb/13806",
    "achadosdotb/13807",
@@ -33577,7 +33599,10 @@
    "achadosdotb/14101",
    "achadosdotb/14102",
    "achadosdotb/14103",
-   "achadosdotb/14104"
+   "achadosdotb/14104",
+   "achadosdotb/14105",
+   "achadosdotb/14106",
+   "achadosdotb/14107"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -33763,11 +33788,12 @@
    "cupons_desconto/85143",
    "cupons_desconto/85144",
    "cupons_desconto/85145",
-   "cupons_desconto/85146"
+   "cupons_desconto/85146",
+   "cupons_desconto/85147",
+   "cupons_desconto/85148",
+   "cupons_desconto/85149"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53757",
-   "gurudaspromos/53758",
    "gurudaspromos/53759",
    "gurudaspromos/53760",
    "gurudaspromos/53761",
@@ -34065,7 +34091,9 @@
    "gurudaspromos/54053",
    "gurudaspromos/54054",
    "gurudaspromos/54055",
-   "gurudaspromos/54056"
+   "gurudaspromos/54056",
+   "gurudaspromos/54057",
+   "gurudaspromos/54058"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -34254,10 +34282,6 @@
    "passageirodeprimeira/30021"
   ],
   "pechinchou": [
-   "pechinchou/244504",
-   "pechinchou/244505",
-   "pechinchou/244506",
-   "pechinchou/244507",
    "pechinchou/244508",
    "pechinchou/244509",
    "pechinchou/244510",
@@ -34553,11 +34577,13 @@
    "pechinchou/244800",
    "pechinchou/244801",
    "pechinchou/244802",
-   "pechinchou/244803"
+   "pechinchou/244803",
+   "pechinchou/244804",
+   "pechinchou/244805",
+   "pechinchou/244806",
+   "pechinchou/244807"
   ],
   "pelandobr": [
-   "pelandobr/104432",
-   "pelandobr/104433",
    "pelandobr/104434",
    "pelandobr/104435",
    "pelandobr/104436",
@@ -34855,7 +34881,9 @@
    "pelandobr/104728",
    "pelandobr/104729",
    "pelandobr/104730",
-   "pelandobr/104731"
+   "pelandobr/104731",
+   "pelandobr/104732",
+   "pelandobr/104733"
   ]
  }
 }
