@@ -660,6 +660,7 @@
    "MELIOFF35": "2026-12-04T01:50:18.481251+00:00",
    "MELIQJ": "2026-12-04T14:10:23.227168+00:00",
    "MELISUPERCLUB": "2026-12-08T16:10:21.002938+00:00",
+   "MELIUM": "2026-12-08T18:50:21.812425+00:00",
    "MELIVIP15": "2026-12-06T20:20:22.739677+00:00",
    "MELIVIP18": "2026-12-04T13:50:23.681361+00:00",
    "MELIVIP35": "2026-12-03T01:10:20.768021+00:00",
@@ -33066,6 +33067,9 @@
   "11 128gb 8gb caneta idea lenovo ram tab|1520": {
    "achadosdotb": "2026-12-07T20:30:30.620099+00:00"
   },
+  "110v 13 16 220v 5kg cesto inox lavadora|1600": {
+   "pelandobr": "2026-12-08T18:50:23.752636+00:00"
+  },
   "110v 220v 43 full hd led ls43f6000fgxzd samsung|1380": {
    "pechinchou": "2026-12-08T17:30:33.703060+00:00"
   },
@@ -33477,6 +33481,9 @@
   "4k 55 audio bivolt dolby hdr10 led roku|2000": {
    "pechinchou": "2026-12-08T11:10:39.196326+00:00"
   },
+  "4k 58 philco roku smart tv|2400": {
+   "achadosdotb": "2026-12-08T18:50:23.755604+00:00"
+  },
   "4k 60 audio dolby fi hdr10 led p60vik|2460": {
    "pechinchou": "2026-12-07T18:50:26.968854+00:00"
   },
@@ -33716,31 +33723,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:40:26.623109+00:00"
+   "ultimo_ok": "2026-12-08T18:50:22.822318+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:40:25.969953+00:00"
+   "ultimo_ok": "2026-12-08T18:50:22.367919+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:40:27.294795+00:00"
+   "ultimo_ok": "2026-12-08T18:50:23.316284+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:40:27.582832+00:00"
+   "ultimo_ok": "2026-12-08T18:50:23.519447+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:40:27.896463+00:00"
+   "ultimo_ok": "2026-12-08T18:50:23.727295+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:40:26.980789+00:00"
+   "ultimo_ok": "2026-12-08T18:50:23.060318+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:40:26.292740+00:00"
+   "ultimo_ok": "2026-12-08T18:50:22.576325+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -33751,7 +33758,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-08T15:40:55-03:00",
+ "ultima_execucao": "2026-12-08T15:50:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -33957,8 +33964,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13824",
-   "achadosdotb/13825",
    "achadosdotb/13826",
    "achadosdotb/13827",
    "achadosdotb/13828",
@@ -34256,7 +34261,9 @@
    "achadosdotb/14123",
    "achadosdotb/14124",
    "achadosdotb/14125",
-   "achadosdotb/14126"
+   "achadosdotb/14126",
+   "achadosdotb/14127",
+   "achadosdotb/14128"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -34451,7 +34458,6 @@
    "cupons_desconto/85152"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53769",
    "gurudaspromos/53770",
    "gurudaspromos/53771",
    "gurudaspromos/53772",
@@ -34750,7 +34756,8 @@
    "gurudaspromos/54065",
    "gurudaspromos/54066",
    "gurudaspromos/54067",
-   "gurudaspromos/54068"
+   "gurudaspromos/54068",
+   "gurudaspromos/54069"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -34943,8 +34950,6 @@
    "passageirodeprimeira/30025"
   ],
   "pechinchou": [
-   "pechinchou/244539",
-   "pechinchou/244540",
    "pechinchou/244541",
    "pechinchou/244542",
    "pechinchou/244543",
@@ -35242,11 +35247,11 @@
    "pechinchou/244835",
    "pechinchou/244836",
    "pechinchou/244837",
-   "pechinchou/244838"
+   "pechinchou/244838",
+   "pechinchou/244839",
+   "pechinchou/244840"
   ],
   "pelandobr": [
-   "pelandobr/104449",
-   "pelandobr/104450",
    "pelandobr/104451",
    "pelandobr/104452",
    "pelandobr/104453",
@@ -35544,7 +35549,9 @@
    "pelandobr/104745",
    "pelandobr/104746",
    "pelandobr/104747",
-   "pelandobr/104748"
+   "pelandobr/104748",
+   "pelandobr/104749",
+   "pelandobr/104750"
   ]
  }
 }
