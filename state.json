@@ -437,7 +437,7 @@
    "KR0864": "2026-12-03T01:10:20.768021+00:00",
    "L32AH328VM0M": "2026-12-06T15:40:21.078690+00:00",
    "P6MAZ6BCHZW2": "2026-12-03T14:20:23.573998+00:00",
-   "TDP1": "2026-12-07T05:00:29.895265+00:00",
+   "TDP1": "2026-12-08T15:30:28.341883+00:00",
    "TDP2": "2026-12-08T13:20:20.632005+00:00",
    "TDP3": "2026-12-07T05:30:30.218493+00:00",
    "TDP4": "2026-12-08T11:00:37.929112+00:00",
@@ -462,7 +462,7 @@
    "GAMES15OFF": "2026-12-06T22:10:21.754809+00:00",
    "IMPERDIVEL25": "2026-12-06T10:20:34.290195+00:00",
    "IMPERDIVEL30": "2026-12-06T12:00:33.531387+00:00",
-   "NATALFELIZ": "2026-12-07T15:30:27.213853+00:00",
+   "NATALFELIZ": "2026-12-08T15:30:28.341883+00:00",
    "OFFPLAR50": "2026-12-07T11:00:35.751760+00:00",
    "PORTO15OFF": "2026-12-08T12:10:22.369892+00:00",
    "PRIMENATAL25": "2026-12-08T15:20:25.328473+00:00",
@@ -591,9 +591,10 @@
    "LEVEAGORA25": "2026-12-07T14:50:32.530358+00:00",
    "LEVEAGORA35": "2026-12-04T18:00:33.291294+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
-   "LOOKDODIA": "2026-12-08T15:20:25.328473+00:00",
+   "LOOKDODIA": "2026-12-08T15:30:28.341883+00:00",
    "M4MELI": "2026-12-04T19:30:29.253282+00:00",
    "MAISCUPONS30": "2026-12-05T23:18:57.488638+00:00",
+   "MAISDESCONTO": "2026-12-08T15:30:28.341883+00:00",
    "MELI0R": "2026-12-07T16:50:19.549237+00:00",
    "MELI2A": "2026-12-06T17:00:28.828029+00:00",
    "MELI2E": "2026-12-05T14:30:23.533543+00:00",
@@ -1349,12 +1350,6 @@
    "ultimos": [
     {
      "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582700932",
-     "preco": 2659.05,
-     "quando": "2026-12-08T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1582376024",
      "preco": 2564.05,
      "quando": "2026-12-08T11:10-03:00"
@@ -1526,6 +1521,12 @@
      "link": "https://www.buscape.com.br/lead?oid=1582387708",
      "preco": 2287.12,
      "quando": "2026-12-08T12:10-03:00"
+    },
+    {
+     "fonte": "@achadosdotb",
+     "link": "https://t.me/achadosdotb/14089",
+     "preco": 1944.0,
+     "quando": "2026-12-08T12:30-03:00"
     }
    ]
   },
@@ -30885,6 +30886,9 @@
   "15iwc11 256gb 3 8gb ideapad lenovo notebook slim|2520": {
    "pelandobr": "2026-12-07T19:10:58.291182+00:00"
   },
+  "169 89 amazon fantasy final ps5 xvi|160": {
+   "achadosdotb": "2026-12-08T15:30:30.687382+00:00"
+  },
   "16gb 3050 5 asus core f16 notebook rtx|4920": {
    "achadosdotb": "2026-12-07T18:00:39.805639+00:00"
   },
@@ -31388,9 +31392,6 @@
   "filme hora pra serie transformar tudo|1360": {
    "gurudaspromos": "2026-12-07T22:40:38.829856+00:00"
   },
-  "g321 gamer headset lightspeed logitech mobile pc ps4|280": {
-   "pelandobr": "2026-12-07T15:30:29.230220+00:00"
-  },
   "internet mini portatil satelite starlink via|340": {
    "achadosdotb": "2026-12-08T12:30:29.217278+00:00"
   },
@@ -31407,31 +31408,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T15:20:26.695267+00:00"
+   "ultimo_ok": "2026-12-08T15:30:29.551532+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T15:20:26.074220+00:00"
+   "ultimo_ok": "2026-12-08T15:30:28.990546+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T15:20:27.365038+00:00"
+   "ultimo_ok": "2026-12-08T15:30:30.117103+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T15:20:27.646230+00:00"
+   "ultimo_ok": "2026-12-08T15:30:30.387072+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T15:20:27.932643+00:00"
+   "ultimo_ok": "2026-12-08T15:30:30.667418+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T15:20:27.024624+00:00"
+   "ultimo_ok": "2026-12-08T15:30:29.837127+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T15:20:26.357906+00:00"
+   "ultimo_ok": "2026-12-08T15:30:29.257173+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -31442,7 +31443,7 @@
  "telegram": {
   "offset": 617969540
  },
- "ultima_execucao": "2026-12-08T12:20:29-03:00",
+ "ultima_execucao": "2026-12-08T12:30:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -31640,8 +31641,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13785",
-   "achadosdotb/13786",
    "achadosdotb/13787",
    "achadosdotb/13788",
    "achadosdotb/13789",
@@ -31939,7 +31938,9 @@
    "achadosdotb/14084",
    "achadosdotb/14085",
    "achadosdotb/14086",
-   "achadosdotb/14087"
+   "achadosdotb/14087",
+   "achadosdotb/14088",
+   "achadosdotb/14089"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -32123,13 +32124,10 @@
    "cupons_desconto/85141",
    "cupons_desconto/85142",
    "cupons_desconto/85143",
-   "cupons_desconto/85144"
+   "cupons_desconto/85144",
+   "cupons_desconto/85145"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53724",
-   "gurudaspromos/53725",
-   "gurudaspromos/53726",
-   "gurudaspromos/53727",
    "gurudaspromos/53728",
    "gurudaspromos/53729",
    "gurudaspromos/53730",
@@ -32425,7 +32423,11 @@
    "gurudaspromos/54020",
    "gurudaspromos/54021",
    "gurudaspromos/54022",
-   "gurudaspromos/54023"
+   "gurudaspromos/54023",
+   "gurudaspromos/54024",
+   "gurudaspromos/54025",
+   "gurudaspromos/54026",
+   "gurudaspromos/54027"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -32611,8 +32613,6 @@
    "passageirodeprimeira/30019"
   ],
   "pechinchou": [
-   "pechinchou/244484",
-   "pechinchou/244485",
    "pechinchou/244486",
    "pechinchou/244487",
    "pechinchou/244488",
@@ -32910,10 +32910,11 @@
    "pechinchou/244780",
    "pechinchou/244781",
    "pechinchou/244782",
-   "pechinchou/244783"
+   "pechinchou/244783",
+   "pechinchou/244784",
+   "pechinchou/244785"
   ],
   "pelandobr": [
-   "pelandobr/104421",
    "pelandobr/104422",
    "pelandobr/104423",
    "pelandobr/104424",
@@ -33212,7 +33213,8 @@
    "pelandobr/104717",
    "pelandobr/104718",
    "pelandobr/104719",
-   "pelandobr/104720"
+   "pelandobr/104720",
+   "pelandobr/104721"
   ]
  }
 }
