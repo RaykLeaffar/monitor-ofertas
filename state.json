@@ -514,7 +514,7 @@
   "amazon": {
    "15IMPERDIVEL": "2026-12-05T00:50:21.481971+00:00",
    "15OFF": "2026-12-07T15:10:22.991702+00:00",
-   "15OFF12DO12": "2026-12-07T16:20:22.727090+00:00",
+   "15OFF12DO12": "2026-12-08T19:30:30.826803+00:00",
    "15OFFELETRO": "2026-12-08T16:30:25.442194+00:00",
    "25IMPERDIVEL": "2026-12-06T23:50:22.011478+00:00",
    "ACELERA45": "2026-12-07T15:50:25.753871+00:00",
@@ -646,7 +646,7 @@
    "ECONOMIZEI22": "2026-12-04T13:50:23.681361+00:00",
    "EEMELI": "2026-12-03T15:40:24.320466+00:00",
    "ESPORTES": "2026-12-08T17:40:33.638463+00:00",
-   "ETMELI": "2026-12-08T19:00:34.058002+00:00",
+   "ETMELI": "2026-12-08T19:30:30.826803+00:00",
    "EXCLUSIVONOMELI": "2026-12-04T16:30:25.309101+00:00",
    "FORTUNADEZEMBRO": "2026-12-04T13:20:26.643987+00:00",
    "GARAGEMPRO": "2026-12-08T12:30:27.187772+00:00",
@@ -4137,6 +4137,38 @@
      "preco": 69.23,
      "qtd": null,
      "url": "https://t.me/pechinchou/218186"
+    }
+   ]
+  },
+  "007 amazon edicao especial first light ps5": {
+   "quando": "2026-12-08T19:30:34.256682+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-02-16",
+     "id": "pelandobr/85370",
+     "nome": "253 - 007 First Light Edição Especial - PS5",
+     "preco": 208.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/85370"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-04-07",
+     "id": "pelandobr/87293",
+     "nome": "271 - EDIÇÃO ESPECIAL 007 First Light para PS5 e Xbox Series X",
+     "preco": 1859.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/87293"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-04-18",
+     "id": "pelandobr/87620",
+     "nome": "007 First Light - Edição Especial - PS5",
+     "preco": 229.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/87620"
     }
    ]
   },
@@ -33174,6 +33206,18 @@
    "normal": 6569.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14124"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-08T19:30:34.256721+00:00",
+   "final": 199.9,
+   "link": "https://www.amazon.com.br/dp/B0FZDSXJMY?tag=tb-telegram-20",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (3 promoções em 2 meses)",
+   "nome": "007 First Light - Edição Especial Amazon PS5",
+   "normal": 229.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14135"
   }
  ],
  "radar_vistos": {
@@ -33203,6 +33247,9 @@
   },
   "000mah 128gb 4gb 6 7 a08 galaxy ram|740": {
    "pechinchou": "2026-12-07T19:33:22.009971+00:00"
+  },
+  "007 amazon edicao especial first light ps5|200": {
+   "achadosdotb": "2026-12-08T19:30:33.445209+00:00"
   },
   "01 110v 1200w 21 micro mo mondial ondas|380": {
    "pechinchou": "2026-12-08T00:50:19.902125+00:00"
@@ -33776,6 +33823,9 @@
   "78 alca auxiliar bluetooth caixa entradas guitarra led|700": {
    "pechinchou": "2026-12-08T15:00:38.263960+00:00"
   },
+  "8 antiaderentes bege ceramica jogo oikos panelas terrara|240": {
+   "pechinchou": "2026-12-08T19:30:34.261894+00:00"
+  },
   "8 blf08bb brastemp lava loucas servicos|1400": {
    "pechinchou": "2026-12-08T17:10:46.458891+00:00"
   },
@@ -33829,6 +33879,9 @@
   },
   "aquela calca camiseta combina coringa que|180": {
    "gurudaspromos": "2026-12-08T15:20:27.976576+00:00"
+  },
+  "aspirador k1100 kabum pano passa robo|1680": {
+   "pelandobr": "2026-12-08T19:30:33.439310+00:00"
   },
   "ate bocas cinco conta daquelas dar elaboradas mais|380": {
    "gurudaspromos": "2026-12-07T23:10:40.316450+00:00"
@@ -33912,31 +33965,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T19:20:25.002894+00:00"
+   "ultimo_ok": "2026-12-08T19:30:32.185527+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T19:20:24.565543+00:00"
+   "ultimo_ok": "2026-12-08T19:30:31.557413+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T19:20:25.456314+00:00"
+   "ultimo_ok": "2026-12-08T19:30:32.818268+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T19:20:25.667867+00:00"
+   "ultimo_ok": "2026-12-08T19:30:33.121124+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T19:20:25.877935+00:00"
+   "ultimo_ok": "2026-12-08T19:30:33.413979+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T19:20:25.252297+00:00"
+   "ultimo_ok": "2026-12-08T19:30:32.519587+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T19:20:24.770247+00:00"
+   "ultimo_ok": "2026-12-08T19:30:31.854725+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -33947,7 +34000,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-08T16:20:25-03:00",
+ "ultima_execucao": "2026-12-08T16:30:34-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -34153,8 +34206,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13832",
-   "achadosdotb/13833",
    "achadosdotb/13834",
    "achadosdotb/13835",
    "achadosdotb/13836",
@@ -34452,7 +34503,9 @@
    "achadosdotb/14131",
    "achadosdotb/14132",
    "achadosdotb/14133",
-   "achadosdotb/14134"
+   "achadosdotb/14134",
+   "achadosdotb/14135",
+   "achadosdotb/14136"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -34647,7 +34700,6 @@
    "cupons_desconto/85152"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53773",
    "gurudaspromos/53774",
    "gurudaspromos/53775",
    "gurudaspromos/53776",
@@ -34946,7 +34998,8 @@
    "gurudaspromos/54069",
    "gurudaspromos/54070",
    "gurudaspromos/54071",
-   "gurudaspromos/54072"
+   "gurudaspromos/54072",
+   "gurudaspromos/54073"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -35140,9 +35193,6 @@
    "passageirodeprimeira/30026"
   ],
   "pechinchou": [
-   "pechinchou/244553",
-   "pechinchou/244554",
-   "pechinchou/244555",
    "pechinchou/244556",
    "pechinchou/244557",
    "pechinchou/244558",
@@ -35439,11 +35489,12 @@
    "pechinchou/244849",
    "pechinchou/244850",
    "pechinchou/244851",
-   "pechinchou/244852"
+   "pechinchou/244852",
+   "pechinchou/244853",
+   "pechinchou/244854",
+   "pechinchou/244855"
   ],
   "pelandobr": [
-   "pelandobr/104456",
-   "pelandobr/104457",
    "pelandobr/104458",
    "pelandobr/104459",
    "pelandobr/104460",
@@ -35741,7 +35792,9 @@
    "pelandobr/104752",
    "pelandobr/104753",
    "pelandobr/104754",
-   "pelandobr/104755"
+   "pelandobr/104755",
+   "pelandobr/104756",
+   "pelandobr/104757"
   ]
  }
 }
