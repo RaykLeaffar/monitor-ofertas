@@ -625,7 +625,7 @@
    "OBRAPRO": "2026-12-04T12:00:34.570991+00:00",
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
    "OFERTATECHCASA": "2026-12-07T21:50:24.380178+00:00",
-   "OFFPRATECHCASA": "2026-12-08T13:40:24.788007+00:00",
+   "OFFPRATECHCASA": "2026-12-08T13:50:23.273121+00:00",
    "OFFPRAVC30": "2026-12-04T12:30:28.383680+00:00",
    "PAGUEMENOS": "2026-12-04T18:50:24.641363+00:00",
    "PAGUEMENOSJA": "2026-12-04T16:10:35.275330+00:00",
@@ -1332,10 +1332,10 @@
    "dia": {
     "data": "2026-12-08",
     "min": {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/caixa-de-som-bluetooth/caixa-de-som-bluetooth-jbl-boombox-4",
-     "preco": 2149.0,
-     "quando": "2026-12-08T00:10-03:00"
+     "fonte": "@pechinchou",
+     "link": "https://t.me/pechinchou/244759",
+     "preco": 1944.0,
+     "quando": "2026-12-08T10:50-03:00"
     }
    },
    "min": {
@@ -1345,12 +1345,6 @@
     "quando": "2026-12-02T17:10-03:00"
    },
    "ultimos": [
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1581455032",
-     "preco": 2879.1,
-     "quando": "2026-12-08T09:40-03:00"
-    },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1580105194",
@@ -1524,6 +1518,12 @@
      "link": "https://www.buscape.com.br/lead?oid=1582387708",
      "preco": 2287.12,
      "quando": "2026-12-08T10:40-03:00"
+    },
+    {
+     "fonte": "@pechinchou",
+     "link": "https://t.me/pechinchou/244759",
+     "preco": 1944.0,
+     "quando": "2026-12-08T10:50-03:00"
     }
    ]
   },
@@ -14089,6 +14089,10 @@
   },
   "35w a30 amplificador bluetooth loxjie": {
    "quando": "2026-12-07T16:20:25.423958+00:00",
+   "regs": []
+  },
+  "37 8 alexa antes aparece barato echo mais natal show": {
+   "quando": "2026-12-08T13:50:26.574816+00:00",
    "regs": []
   },
   "3d 45h anc basike bateria fone som": {
@@ -30577,6 +30581,18 @@
    "normal": 103.0,
    "nota": 55,
    "post": "https://t.me/pelandobr/104702"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-08T13:50:26.574864+00:00",
+   "final": 1263.98,
+   "link": "https://tecno.click/6cb",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Echo Show 8 com Alexa aparece 37% mais barato antes do Natal",
+   "normal": 1263.98,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14067"
   }
  ],
  "radar_vistos": {
@@ -30930,6 +30946,9 @@
   "2027 4k 55 ai oled s85h samsung vision|5580": {
    "achadosdotb": "2026-12-07T19:33:22.001805+00:00"
   },
+  "220 9000 ar btu condicionado frio hi inverter|1400": {
+   "pelandobr": "2026-12-08T13:50:25.807085+00:00"
+  },
   "220v 32x 44 800w arome cafeteira digital dolce|160": {
    "pechinchou": "2026-12-08T01:10:52.568644+00:00"
   },
@@ -31002,6 +31021,9 @@
   },
   "360mm argb aura cooler kalkan lcd water|220": {
    "achadosdotb": "2026-12-07T15:50:28.798813+00:00"
+  },
+  "37 8 alexa antes aparece barato echo mais|1260": {
+   "achadosdotb": "2026-12-08T13:50:25.813750+00:00"
   },
   "377 app consul crm44mb duplex free frost geladeira|2340": {
    "pechinchou": "2026-12-07T20:30:30.622325+00:00"
@@ -31304,6 +31326,9 @@
   "bicicleta profissional smartphone spinning suporte|580": {
    "achadosdotb": "2026-12-07T14:20:27.668743+00:00"
   },
+  "bluetooth fone gamer h510 led pro redragon|260": {
+   "achadosdotb": "2026-12-08T13:50:26.575755+00:00"
+  },
   "book4 galaxy leve notebook potente samsung|3940": {
    "achadosdotb": "2026-12-07T20:00:33.647540+00:00"
   },
@@ -31380,31 +31405,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T13:40:25.872238+00:00"
+   "ultimo_ok": "2026-12-08T13:50:24.636102+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T13:40:25.396074+00:00"
+   "ultimo_ok": "2026-12-08T13:50:24.019484+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T13:40:26.365609+00:00"
+   "ultimo_ok": "2026-12-08T13:50:25.233030+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T13:40:26.574128+00:00"
+   "ultimo_ok": "2026-12-08T13:50:25.499292+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T13:40:26.800078+00:00"
+   "ultimo_ok": "2026-12-08T13:50:25.787478+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T13:40:26.115469+00:00"
+   "ultimo_ok": "2026-12-08T13:50:24.942359+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T13:40:25.622549+00:00"
+   "ultimo_ok": "2026-12-08T13:50:24.312729+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -31415,7 +31440,7 @@
  "telegram": {
   "offset": 617969540
  },
- "ultima_execucao": "2026-12-08T10:40:44-03:00",
+ "ultima_execucao": "2026-12-08T10:50:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -31608,8 +31633,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13766",
-   "achadosdotb/13767",
    "achadosdotb/13768",
    "achadosdotb/13769",
    "achadosdotb/13770",
@@ -31907,7 +31930,9 @@
    "achadosdotb/14063",
    "achadosdotb/14064",
    "achadosdotb/14065",
-   "achadosdotb/14066"
+   "achadosdotb/14066",
+   "achadosdotb/14067",
+   "achadosdotb/14069"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -32564,11 +32589,10 @@
    "passageirodeprimeira/30011",
    "passageirodeprimeira/30012",
    "passageirodeprimeira/30013",
-   "passageirodeprimeira/30014"
+   "passageirodeprimeira/30014",
+   "passageirodeprimeira/30015"
   ],
   "pechinchou": [
-   "pechinchou/244458",
-   "pechinchou/244459",
    "pechinchou/244460",
    "pechinchou/244461",
    "pechinchou/244462",
@@ -32866,11 +32890,11 @@
    "pechinchou/244754",
    "pechinchou/244755",
    "pechinchou/244756",
-   "pechinchou/244757"
+   "pechinchou/244757",
+   "pechinchou/244758",
+   "pechinchou/244759"
   ],
   "pelandobr": [
-   "pelandobr/104404",
-   "pelandobr/104405",
    "pelandobr/104406",
    "pelandobr/104407",
    "pelandobr/104408",
@@ -33168,7 +33192,9 @@
    "pelandobr/104700",
    "pelandobr/104701",
    "pelandobr/104702",
-   "pelandobr/104703"
+   "pelandobr/104703",
+   "pelandobr/104704",
+   "pelandobr/104705"
   ]
  }
 }
