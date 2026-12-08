@@ -57,6 +57,26 @@
    "tipo": "viagem",
    "ultimo": "2026-12-04T16:00:41.508227+00:00"
   },
+  "25d181c683": {
+   "ativo_ate": null,
+   "chave": "radar|4 app aquecimento cooktop fogao inducao mesa suggar|780|magalu",
+   "chave_produto": "radar|4 app aquecimento cooktop fogao inducao mesa suggar|780|magalu",
+   "destino": "radar",
+   "enviado": "2026-12-08T00:30:31.556058+00:00",
+   "ids": [
+    84
+   ],
+   "link": "https://pechin.co/83987",
+   "loja": "magalu",
+   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>APP Fogão De Mesa Cooktop De Indução 4 Zonas De Aquecimento Suggar</b>\n<b>R$ 788</b> final\n📉 Menor em promoção: R$ 839 em 04/12/2026 (<a href=\"https://t.me/pechinchou/244056\">@pechinchou</a>) · típico em promoção: R$ 968,61\nHistórico: 5 promoções em 23 meses nos canais\nMagazine Luiza: R$ 788 · cupom RENE50 (já no preço do post) · pix (já no preço do post)\nCondições: só no app\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @pechinchou · <a href=\"https://t.me/pechinchou/244673\">post</a> · <a href=\"https://pechin.co/83987\">oferta</a>",
+   "nome": "APP Fogão De Mesa Cooktop De Indução 4 Zonas De Aquecimento Suggar",
+   "preco": 788.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "APP Fogão De Mesa Cooktop De Indução 4 Zonas De Aquecimento Suggar",
+   "tipo": "radar",
+   "ultimo": "2026-12-08T00:30:31.556075+00:00"
+  },
   "268391b92d": {
    "ativo_ate": null,
    "chave": "radar|lifestyle masculino og park puma tenis|220|netshoes",
@@ -505,6 +525,7 @@
    "PROMO10": "2026-12-04T20:20:26.000865+00:00",
    "RELOGIO200": "2026-12-03T17:20:24.165019+00:00",
    "RELOGIOS200": "2026-12-05T01:00:30.168413+00:00",
+   "RENE50": "2026-12-08T00:30:27.374021+00:00",
    "S26OFF100": "2026-12-04T18:30:26.509390+00:00",
    "SEULAR100": "2026-12-04T22:50:24.034322+00:00",
    "SEULAR50": "2026-12-04T22:20:21.817620+00:00",
@@ -2530,6 +2551,10 @@
   "radar|200w 909 caixa dr sabala som|1120|mercadolivre": {
    "final": 1119.0,
    "quando": "2026-12-07T00:20:32.522095+00:00"
+  },
+  "radar|4 app aquecimento cooktop fogao inducao mesa suggar|780|magalu": {
+   "final": 788.0,
+   "quando": "2026-12-08T00:30:31.556085+00:00"
   },
   "radar|adidas base court grand masculino tenis|180|netshoes": {
    "final": 170.91,
@@ -13763,6 +13788,65 @@
       "un"
      ],
      "url": "https://t.me/gurudaspromos/29058"
+    }
+   ]
+  },
+  "4 app aquecimento cooktop fogao inducao mesa suggar zonas": {
+   "quando": "2026-12-08T00:30:30.846566+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-12-30",
+     "id": "cupons_desconto/56136",
+     "nome": "Fogão de Mesa Cooktop de Indução 4 Zonas de Aquecimento Suggar",
+     "preco": 968.61,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/56136"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-01",
+     "id": "pechinchou/218867",
+     "nome": "Fogão de Mesa Cooktop de Indução 4 Zonas de Aquecimento Suggar",
+     "preco": 1069.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/218867"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-09",
+     "id": "pechinchou/220414",
+     "nome": "Fogão de Mesa Cooktop de Indução 4 Zonas de Aquecimento Suggar",
+     "preco": 989.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/220414"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-19",
+     "id": "pechinchou/238952",
+     "nome": "Fogão De Mesa Cooktop De Indução 4 Zonas De Aquecimento Suggar",
+     "preco": 959.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/238952"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-04",
+     "id": "pechinchou/244056",
+     "nome": "Fogão De Mesa Cooktop De Indução 4 Zonas De Aquecimento Suggar",
+     "preco": 839.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/244056"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-08",
+     "id": "pechinchou/244673",
+     "nome": "APP Fogão De Mesa Cooktop De Indução 4 Zonas De Aquecimento Suggar",
+     "preco": 788.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/244673"
     }
    ]
   },
@@ -28244,9 +28328,6 @@
   "200mp 256gb 5g 6 9 amoled f9 poco|5100": {
    "achadosdotb": "2026-12-07T16:00:32.013008+00:00"
   },
-  "200w 909 caixa dr sabala som|1120": {
-   "achadosdotb": "2026-12-07T00:20:31.069564+00:00"
-  },
   "2024 alexa despertador echo inteligente spot|460": {
    "achadosdotb": "2026-12-07T12:50:25.225305+00:00"
   },
@@ -28397,6 +28478,9 @@
   },
   "4 aloe aparelho barbear carga gillette mach3 sensitive|40": {
    "pechinchou": "2026-12-07T18:30:37.014144+00:00"
+  },
+  "4 app aquecimento cooktop fogao inducao mesa suggar|780": {
+   "pechinchou": "2026-12-08T00:30:29.948371+00:00"
   },
   "4 controle dualshock fio playstation sem|200": {
    "pechinchou": "2026-12-07T19:33:22.008302+00:00"
@@ -28667,9 +28751,6 @@
   "asics japan tenis|180": {
    "pelandobr": "2026-12-07T12:00:40.961253+00:00"
   },
-  "asus notebook s14 s3407ca vivobook|4920": {
-   "gurudaspromos": "2026-12-07T00:20:32.527929+00:00"
-  },
   "ate bocas cinco conta daquelas dar elaboradas mais|380": {
    "gurudaspromos": "2026-12-07T23:10:40.316450+00:00"
   },
@@ -28711,9 +28792,6 @@
   },
   "buzz disney drone interativo lightyear pixar|300": {
    "achadosdotb": "2026-12-07T15:00:36.234223+00:00"
-  },
-  "cadeira hidraulica poltrona reclinavel|1420": {
-   "gurudaspromos": "2026-12-07T00:30:26.995653+00:00"
   },
   "calvin elite|100": {
    "gurudaspromos": "2026-12-07T16:40:53.708642+00:00"
@@ -28791,31 +28869,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T00:20:26.957128+00:00"
+   "ultimo_ok": "2026-12-08T00:30:28.732918+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T00:20:26.336212+00:00"
+   "ultimo_ok": "2026-12-08T00:30:28.120084+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T00:20:27.588767+00:00"
+   "ultimo_ok": "2026-12-08T00:30:29.343024+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T00:20:27.889951+00:00"
+   "ultimo_ok": "2026-12-08T00:30:29.625128+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T00:20:28.187748+00:00"
+   "ultimo_ok": "2026-12-08T00:30:29.922239+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T00:20:27.266861+00:00"
+   "ultimo_ok": "2026-12-08T00:30:29.026078+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T00:20:26.630748+00:00"
+   "ultimo_ok": "2026-12-08T00:30:28.407764+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -28826,7 +28904,7 @@
  "telegram": {
   "offset": 617969540
  },
- "ultima_execucao": "2026-12-07T21:20:28-03:00",
+ "ultima_execucao": "2026-12-07T21:30:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -29490,7 +29568,6 @@
    "cupons_desconto/85133"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53682",
    "gurudaspromos/53683",
    "gurudaspromos/53684",
    "gurudaspromos/53685",
@@ -29789,7 +29866,8 @@
    "gurudaspromos/53978",
    "gurudaspromos/53979",
    "gurudaspromos/53980",
-   "gurudaspromos/53981"
+   "gurudaspromos/53981",
+   "gurudaspromos/53982"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -29958,11 +30036,6 @@
    "passageirodeprimeira/30010"
   ],
   "pechinchou": [
-   "pechinchou/244373",
-   "pechinchou/244374",
-   "pechinchou/244375",
-   "pechinchou/244376",
-   "pechinchou/244377",
    "pechinchou/244378",
    "pechinchou/244379",
    "pechinchou/244380",
@@ -30257,11 +30330,14 @@
    "pechinchou/244669",
    "pechinchou/244670",
    "pechinchou/244671",
-   "pechinchou/244672"
+   "pechinchou/244672",
+   "pechinchou/244673",
+   "pechinchou/244674",
+   "pechinchou/244675",
+   "pechinchou/244676",
+   "pechinchou/244677"
   ],
   "pelandobr": [
-   "pelandobr/104363",
-   "pelandobr/104364",
    "pelandobr/104365",
    "pelandobr/104366",
    "pelandobr/104367",
@@ -30559,7 +30635,9 @@
    "pelandobr/104659",
    "pelandobr/104660",
    "pelandobr/104661",
-   "pelandobr/104662"
+   "pelandobr/104662",
+   "pelandobr/104663",
+   "pelandobr/104664"
   ]
  }
 }
