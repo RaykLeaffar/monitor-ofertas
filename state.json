@@ -528,6 +528,7 @@
    "GAMES15OFF": "2026-12-06T22:10:21.754809+00:00",
    "IMPERDIVEL25": "2026-12-06T10:20:34.290195+00:00",
    "IMPERDIVEL30": "2026-12-06T12:00:33.531387+00:00",
+   "MODAPRIME20": "2026-12-08T19:20:24.049728+00:00",
    "NATALFELIZ": "2026-12-08T15:30:28.341883+00:00",
    "OFFPLAR50": "2026-12-07T11:00:35.751760+00:00",
    "PORTO15OFF": "2026-12-08T12:10:22.369892+00:00",
@@ -630,7 +631,7 @@
    "BASEFORTE": "2026-12-07T21:40:22.869829+00:00",
    "BOAESCOLHAMELI": "2026-12-04T17:00:34.038848+00:00",
    "BUMELI": "2026-12-08T17:10:25.385369+00:00",
-   "CANTONOVO": "2026-12-08T17:00:29.996112+00:00",
+   "CANTONOVO": "2026-12-08T19:20:24.049728+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAMELI": "2026-12-03T17:20:24.165019+00:00",
    "CLIENTEVIP": "2026-12-08T16:10:21.002938+00:00",
@@ -33252,6 +33253,9 @@
   "10 4k 65 65qd68sg ai antirreflexo atmos dolby|3300": {
    "pechinchou": "2026-12-08T17:20:28.876121+00:00"
   },
+  "10 antiaderente black ceramic ceramico decker inducao jogo|260": {
+   "pechinchou": "2026-12-08T19:20:25.904494+00:00"
+  },
   "10 antiaderente cuscuzeira jogo panelas pecas|160": {
    "pelandobr": "2026-12-07T23:00:31.317753+00:00"
   },
@@ -33687,6 +33691,9 @@
   "4k 75 75q6qv alexa atmos compativel dolby game|3700": {
    "pechinchou": "2026-12-07T22:00:31.997617+00:00"
   },
+  "5 aspirador k800 kabum laser modos robo|600": {
+   "pelandobr": "2026-12-08T19:20:25.894989+00:00"
+  },
   "5 bianchini jogo panelas pecas provence revestimento|180": {
    "pechinchou": "2026-12-07T21:00:35.916578+00:00"
   },
@@ -33774,6 +33781,9 @@
   },
   "8 blf08bs brastemp inox lava loucas servicos|1520": {
    "pechinchou": "2026-12-08T13:20:23.430051+00:00"
+  },
+  "8 casal guarda mdf mobilia moderna naturale off|1040": {
+   "pechinchou": "2026-12-08T19:20:25.903686+00:00"
   },
   "8k anticolisao brushless drone mini motor sensor|240": {
    "achadosdotb": "2026-12-07T21:50:27.170202+00:00"
@@ -33902,31 +33912,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T19:10:28.328614+00:00"
+   "ultimo_ok": "2026-12-08T19:20:25.002894+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T19:10:27.637334+00:00"
+   "ultimo_ok": "2026-12-08T19:20:24.565543+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T19:10:29.006737+00:00"
+   "ultimo_ok": "2026-12-08T19:20:25.456314+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T19:10:29.329102+00:00"
+   "ultimo_ok": "2026-12-08T19:20:25.667867+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T19:10:29.653816+00:00"
+   "ultimo_ok": "2026-12-08T19:20:25.877935+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T19:10:28.677712+00:00"
+   "ultimo_ok": "2026-12-08T19:20:25.252297+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T19:10:27.971140+00:00"
+   "ultimo_ok": "2026-12-08T19:20:24.770247+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -33937,7 +33947,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-08T16:11:00-03:00",
+ "ultima_execucao": "2026-12-08T16:20:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -34143,7 +34153,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13831",
    "achadosdotb/13832",
    "achadosdotb/13833",
    "achadosdotb/13834",
@@ -34442,7 +34451,8 @@
    "achadosdotb/14130",
    "achadosdotb/14131",
    "achadosdotb/14132",
-   "achadosdotb/14133"
+   "achadosdotb/14133",
+   "achadosdotb/14134"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -34637,7 +34647,6 @@
    "cupons_desconto/85152"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53772",
    "gurudaspromos/53773",
    "gurudaspromos/53774",
    "gurudaspromos/53775",
@@ -34936,7 +34945,8 @@
    "gurudaspromos/54068",
    "gurudaspromos/54069",
    "gurudaspromos/54070",
-   "gurudaspromos/54071"
+   "gurudaspromos/54071",
+   "gurudaspromos/54072"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -35130,10 +35140,6 @@
    "passageirodeprimeira/30026"
   ],
   "pechinchou": [
-   "pechinchou/244549",
-   "pechinchou/244550",
-   "pechinchou/244551",
-   "pechinchou/244552",
    "pechinchou/244553",
    "pechinchou/244554",
    "pechinchou/244555",
@@ -35429,11 +35435,13 @@
    "pechinchou/244845",
    "pechinchou/244846",
    "pechinchou/244847",
-   "pechinchou/244848"
+   "pechinchou/244848",
+   "pechinchou/244849",
+   "pechinchou/244850",
+   "pechinchou/244851",
+   "pechinchou/244852"
   ],
   "pelandobr": [
-   "pelandobr/104454",
-   "pelandobr/104455",
    "pelandobr/104456",
    "pelandobr/104457",
    "pelandobr/104458",
@@ -35731,7 +35739,9 @@
    "pelandobr/104750",
    "pelandobr/104751",
    "pelandobr/104752",
-   "pelandobr/104753"
+   "pelandobr/104753",
+   "pelandobr/104754",
+   "pelandobr/104755"
   ]
  }
 }
