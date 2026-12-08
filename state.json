@@ -17,6 +17,26 @@
   "viagem|passageirodeprimeira/30023|america-sul-campanha": "2026-12-08T17:20:31.270865+00:00"
  },
  "alertas": {
+  "01bd58d7b9": {
+   "ativo_ate": null,
+   "chave": "radar|4 casal comoda corredicas gavetas multiuso nature off|180|mercadolivre",
+   "chave_produto": "radar|4 casal comoda corredicas gavetas multiuso nature off|180|mercadolivre",
+   "destino": "radar",
+   "enviado": "2026-12-08T21:20:28.005560+00:00",
+   "ids": [
+    102
+   ],
+   "link": "https://pechin.co/139598",
+   "loja": "mercadolivre",
+   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>Cômoda 4 Gavetas Multiuso Para Quarto De Casal Organizadora De Roupas Com Pés Corrediças Telescópica Cor Off Nature</b>\n<b>R$ 173</b> final\n📉 Menor em promoção: R$ 174 em 12/11/2026 (<a href=\"https://t.me/pechinchou/236535\">@pechinchou</a>) · típico em promoção: R$ 187\nHistórico: 5 promoções em 4 meses nos canais\nMercado Livre: R$ 173 · cupom CANTONOVO (já no preço do post) · à vista (já no preço do post)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @pechinchou · <a href=\"https://t.me/pechinchou/244878\">post</a> · <a href=\"https://pechin.co/139598\">oferta</a>",
+   "nome": "Cômoda 4 Gavetas Multiuso Para Quarto De Casal Organizadora De Roupas Com Pés Corrediças Telescópica Cor Off Nature",
+   "preco": 173.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Cômoda 4 Gavetas Multiuso Para Quarto De Casal Organizadora De Roupas Com Pés Corrediças Telescópica Cor Off Nature",
+   "tipo": "radar",
+   "ultimo": "2026-12-08T21:20:28.005575+00:00"
+  },
   "0daf24467a": {
    "ativo_ate": "2026-12-04T23:12:55+00:00",
    "chave": "viagem|melhoresdestinos/20568|europa",
@@ -522,7 +542,7 @@
    "APROVEITA50": "2026-12-07T12:30:25.807838+00:00",
    "BOMAR30": "2026-12-07T13:40:21.850144+00:00",
    "BOOKS10OFF": "2026-12-05T08:50:22.525064+00:00",
-   "CASANATAL40": "2026-12-08T17:50:23.485633+00:00",
+   "CASANATAL40": "2026-12-08T21:20:24.402156+00:00",
    "CURTENATAL": "2026-12-08T20:10:36.926872+00:00",
    "ELETRONATAL": "2026-12-07T22:10:32.557458+00:00",
    "GAMES150FF": "2026-12-07T00:30:24.997456+00:00",
@@ -554,6 +574,7 @@
   },
   "magalu": {
    "15PCMDEC": "2026-12-08T02:40:25.764620+00:00",
+   "300PAYDAY": "2026-12-08T21:20:24.402156+00:00",
    "3GREINFO2": "2026-12-04T22:40:22.578152+00:00",
    "ACABA": "2026-12-07T20:40:24.879079+00:00",
    "BELEZA30": "2026-12-07T21:50:24.380178+00:00",
@@ -593,6 +614,7 @@
    "NATALINA12": "2026-12-07T14:30:24.093184+00:00",
    "NOT300": "2026-12-03T15:50:23.131221+00:00",
    "PAYDAY150": "2026-12-07T20:00:30.517523+00:00",
+   "PAYDAY200": "2026-12-08T21:20:24.402156+00:00",
    "PAYDAYCASA100": "2026-12-07T10:50:23.402456+00:00",
    "PAYDAYELETRO150": "2026-12-05T14:40:20.788918+00:00",
    "PAYDAYELETRO300": "2026-12-04T22:30:29.134759+00:00",
@@ -632,7 +654,7 @@
    "BASEFORTE": "2026-12-07T21:40:22.869829+00:00",
    "BOAESCOLHAMELI": "2026-12-04T17:00:34.038848+00:00",
    "BUMELI": "2026-12-08T17:10:25.385369+00:00",
-   "CANTONOVO": "2026-12-08T19:20:24.049728+00:00",
+   "CANTONOVO": "2026-12-08T21:20:24.402156+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAMELI": "2026-12-03T17:20:24.165019+00:00",
    "CLIENTEVIP": "2026-12-08T16:10:21.002938+00:00",
@@ -2645,6 +2667,10 @@
   "radar|4 app aquecimento cooktop fogao inducao mesa suggar|780|magalu": {
    "final": 788.0,
    "quando": "2026-12-08T00:30:31.556085+00:00"
+  },
+  "radar|4 casal comoda corredicas gavetas multiuso nature off|180|mercadolivre": {
+   "final": 173.0,
+   "quando": "2026-12-08T21:20:28.005583+00:00"
   },
   "radar|4k 65 ambilight philips polegadas smart tv|2680|magalu": {
    "final": 2678.0,
@@ -10529,6 +10555,10 @@
    "quando": "2026-12-07T17:10:42.401093+00:00",
    "regs": []
   },
+  "2 4k hagibis hdmi hub kvm pcs pd usb": {
+   "quando": "2026-12-08T21:20:26.857609+00:00",
+   "regs": []
+  },
   "2 4k hagibis hdmi kvm pcs switch": {
    "quando": "2026-12-06T03:40:38.264471+00:00",
    "regs": []
@@ -16911,6 +16941,65 @@
      "preco": 788.0,
      "qtd": null,
      "url": "https://t.me/pechinchou/244673"
+    }
+   ]
+  },
+  "4 casal comoda corredicas gavetas multiuso nature off organizadora pes quarto roupas telescopica": {
+   "quando": "2026-12-08T21:20:27.576880+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-07-16",
+     "id": "pechinchou/208293",
+     "nome": "Cômoda 4 Gavetas Para Quarto De Casal Multiuso Organizadora De Roupas Com Pés Co",
+     "preco": 196.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/208293"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-16",
+     "id": "pechinchou/222007",
+     "nome": "Cômoda 4 Gavetas Para Quarto De Casal Multiuso Organizadora De Roupas Com Pés Co",
+     "preco": 196.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/222007"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-16",
+     "id": "pechinchou/222155",
+     "nome": "Cômoda 4 Gavetas Para Quarto De Casal Multiuso Organizadora De Roupas Com Pés Co",
+     "preco": 187.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/222155"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-26",
+     "id": "pechinchou/223993",
+     "nome": "Cômoda 4 Gavetas Multiuso Para Quarto De Casal Organizadora De Roupas Com Pés Co",
+     "preco": 187.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/223993"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-12",
+     "id": "pechinchou/236535",
+     "nome": "Cômoda 4 Gavetas Multiuso Para Quarto De Casal Organizadora De Roupas Com Pés Co",
+     "preco": 174.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/236535"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-08",
+     "id": "pechinchou/244878",
+     "nome": "Cômoda 4 Gavetas Multiuso Para Quarto De Casal Organizadora De Roupas Com Pés Co",
+     "preco": 173.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/244878"
     }
    ]
   },
@@ -34855,6 +34944,18 @@
    "normal": 241.55,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14150"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-08T21:20:26.857640+00:00",
+   "final": 218.99,
+   "link": "https://s.click.aliexpress.com/e/_c4K4XfK9",
+   "loja": "aliexpress",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Hagibis KVM USB-C 4K HDMI Hub PD para 2 PCs",
+   "normal": 218.99,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14156"
   }
  ],
  "radar_vistos": {
@@ -35087,6 +35188,9 @@
   "15 3 512gb 7 lenovo notebook ryzen slim|3120": {
    "achadosdotb": "2026-12-08T11:50:20.229399+00:00"
   },
+  "15iwc11 256gb 3 83was02100 8gb blue core cosmic|2460": {
+   "pechinchou": "2026-12-08T21:20:28.007510+00:00"
+  },
   "15kg care cesto clean control electrolux inox jet|1700": {
    "pechinchou": "2026-12-08T16:00:40.897716+00:00"
   },
@@ -35135,6 +35239,9 @@
   "2 431l autosense bivolt by electrolux es40s free|4800": {
    "pechinchou": "2026-12-07T21:40:25.547663+00:00"
   },
+  "2 4k hagibis hdmi hub kvm pcs pd|220": {
+   "achadosdotb": "2026-12-08T21:20:26.333653+00:00"
+  },
   "2 5k atmos dolby idea lenovo som tab|1440": {
    "achadosdotb": "2026-12-08T12:20:24.912552+00:00"
   },
@@ -35155,6 +35262,9 @@
   },
   "2026 4k 50 ai lg nano nu850 polegadas|2120": {
    "pechinchou": "2026-12-08T12:30:31.193452+00:00"
+  },
+  "2026 4k 65 65p7l app google qled smart|2840": {
+   "pechinchou": "2026-12-08T21:20:28.006759+00:00"
   },
   "2026 4k 65 65p7l google qled smart tcl|2820": {
    "pechinchou": "2026-12-07T22:40:38.829244+00:00"
@@ -35247,6 +35357,9 @@
   "4 app aquecimento cooktop fogao inducao mesa suggar|780": {
    "pechinchou": "2026-12-08T00:30:29.948371+00:00"
   },
+  "4 casal comoda corredicas gavetas multiuso nature off|180": {
+   "pechinchou": "2026-12-08T21:20:26.861393+00:00"
+  },
   "4 controle dualshock fio playstation sem|200": {
    "pechinchou": "2026-12-07T19:33:22.008302+00:00",
    "pelandobr": "2026-12-08T12:10:45.035938+00:00"
@@ -35317,6 +35430,9 @@
   },
   "4k 65 65pug8100 78 ambilight atmos dolby hdr10|2680": {
    "pechinchou": "2026-12-07T22:30:39.227720+00:00"
+  },
+  "4k 65 65pug8100 78 ambilight atmos dolby hdr10|2700": {
+   "pechinchou": "2026-12-08T21:20:28.006269+00:00"
   },
   "4k 65 ambilight philips polegadas smart tv|2680": {
    "achadosdotb": "2026-12-08T19:10:58.653493+00:00"
@@ -35536,31 +35652,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T21:10:32.278682+00:00"
+   "ultimo_ok": "2026-12-08T21:20:25.417883+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T21:10:31.823888+00:00"
+   "ultimo_ok": "2026-12-08T21:20:24.977644+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T21:10:32.718872+00:00"
+   "ultimo_ok": "2026-12-08T21:20:25.896396+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T21:10:32.929107+00:00"
+   "ultimo_ok": "2026-12-08T21:20:26.097323+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T21:10:33.127769+00:00"
+   "ultimo_ok": "2026-12-08T21:20:26.314140+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T21:10:32.514596+00:00"
+   "ultimo_ok": "2026-12-08T21:20:25.688472+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T21:10:32.017715+00:00"
+   "ultimo_ok": "2026-12-08T21:20:25.182554+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -35571,7 +35687,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-08T18:10:58-03:00",
+ "ultima_execucao": "2026-12-08T18:20:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -35777,8 +35893,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13853",
-   "achadosdotb/13854",
    "achadosdotb/13855",
    "achadosdotb/13856",
    "achadosdotb/13857",
@@ -36076,7 +36190,9 @@
    "achadosdotb/14152",
    "achadosdotb/14153",
    "achadosdotb/14154",
-   "achadosdotb/14155"
+   "achadosdotb/14155",
+   "achadosdotb/14156",
+   "achadosdotb/14157"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -36274,7 +36390,6 @@
    "cupons_desconto/85155"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53783",
    "gurudaspromos/53784",
    "gurudaspromos/53785",
    "gurudaspromos/53786",
@@ -36573,7 +36688,8 @@
    "gurudaspromos/54079",
    "gurudaspromos/54080",
    "gurudaspromos/54081",
-   "gurudaspromos/54082"
+   "gurudaspromos/54082",
+   "gurudaspromos/54083"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -36664,7 +36780,8 @@
    "melhoresdestinos/20610",
    "melhoresdestinos/20611",
    "melhoresdestinos/20612",
-   "melhoresdestinos/20613"
+   "melhoresdestinos/20613",
+   "melhoresdestinos/20614"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -36772,11 +36889,6 @@
    "passageirodeprimeira/30029"
   ],
   "pechinchou": [
-   "pechinchou/244578",
-   "pechinchou/244579",
-   "pechinchou/244580",
-   "pechinchou/244581",
-   "pechinchou/244582",
    "pechinchou/244583",
    "pechinchou/244584",
    "pechinchou/244585",
@@ -37071,7 +37183,12 @@
    "pechinchou/244874",
    "pechinchou/244875",
    "pechinchou/244876",
-   "pechinchou/244877"
+   "pechinchou/244877",
+   "pechinchou/244878",
+   "pechinchou/244879",
+   "pechinchou/244880",
+   "pechinchou/244881",
+   "pechinchou/244882"
   ],
   "pelandobr": [
    "pelandobr/104472",
