@@ -659,7 +659,7 @@
    "BASEFORTE": "2026-12-07T21:40:22.869829+00:00",
    "BOAESCOLHAMELI": "2026-12-04T17:00:34.038848+00:00",
    "BUMELI": "2026-12-08T17:10:25.385369+00:00",
-   "CANTONOVO": "2026-12-08T21:20:24.402156+00:00",
+   "CANTONOVO": "2026-12-08T23:50:32.933373+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAMELI": "2026-12-03T17:20:24.165019+00:00",
    "CLIENTEVIP": "2026-12-08T23:10:23.821686+00:00",
@@ -732,6 +732,7 @@
    "PAGUEMENOS": "2026-12-04T18:50:24.641363+00:00",
    "PAGUEMENOSJA": "2026-12-04T16:10:35.275330+00:00",
    "PELEILUMINADA": "2026-12-08T16:30:25.442194+00:00",
+   "PLANO": "2026-12-08T23:50:32.933373+00:00",
    "POUPAMAIS": "2026-12-05T12:40:21.939176+00:00",
    "PRECOESPECIAL": "2026-12-08T12:30:27.187772+00:00",
    "PROMOCERTAML": "2026-12-08T23:30:26.713169+00:00",
@@ -36454,9 +36455,6 @@
   "144hz 24 freesync hdr10 ips lg monitor polegadas|480": {
    "achadosdotb": "2026-12-08T12:50:23.924861+00:00"
   },
-  "144hz 27 acer fhd gamer hdmi monitor|560": {
-   "pelandobr": "2026-12-07T23:50:24.278181+00:00"
-  },
   "15 256gb 5 8gb asus go ryzen ssd|2480": {
    "achadosdotb": "2026-12-08T20:11:11.896298+00:00"
   },
@@ -36738,9 +36736,6 @@
   "5 dagua jbl potente prova som xtreme|1280": {
    "achadosdotb": "2026-12-08T16:20:24.230581+00:00"
   },
-  "50 50v45ss 60hz band bivolt bluetooth dual fi|1700": {
-   "pechinchou": "2026-12-07T23:50:24.280127+00:00"
-  },
   "50 60hz aliexpress despenca preco qled smart toshiba|1740": {
    "achadosdotb": "2026-12-08T06:20:21.813976+00:00"
   },
@@ -36765,6 +36760,9 @@
   },
   "6 ax fi force intelbras roteador twibi wi|340": {
    "achadosdotb": "2026-12-08T15:20:27.972848+00:00"
+  },
+  "6 ax1500 band dual fi link roteador tp|160": {
+   "pelandobr": "2026-12-08T23:50:35.494576+00:00"
   },
   "60w bassike bluetooth caixa ipx6 powerbank som|280": {
    "achadosdotb": "2026-12-08T18:00:36.495418+00:00"
@@ -36813,6 +36811,9 @@
   },
   "adidas camisa flamengo iii masculina vermelho|160": {
    "pelandobr": "2026-12-08T13:20:22.544510+00:00"
+  },
+  "airtech bau box cama casal colchao ensacadas molas|1220": {
+   "pechinchou": "2026-12-08T23:50:35.496451+00:00"
   },
   "alimentacao baby bebe cadeira maxi portatil zest|160": {
    "pechinchou": "2026-12-08T15:50:37.613000+00:00"
@@ -36905,31 +36906,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T23:40:22.697609+00:00"
+   "ultimo_ok": "2026-12-08T23:50:34.247373+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T23:40:22.219097+00:00"
+   "ultimo_ok": "2026-12-08T23:50:33.625903+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T23:40:23.210369+00:00"
+   "ultimo_ok": "2026-12-08T23:50:34.863364+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T23:40:23.428078+00:00"
+   "ultimo_ok": "2026-12-08T23:50:35.170218+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T23:40:23.663732+00:00"
+   "ultimo_ok": "2026-12-08T23:50:35.473845+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T23:40:22.952001+00:00"
+   "ultimo_ok": "2026-12-08T23:50:34.559881+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T23:40:22.445247+00:00"
+   "ultimo_ok": "2026-12-08T23:50:33.925533+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -36940,7 +36941,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-08T20:40:46-03:00",
+ "ultima_execucao": "2026-12-08T20:50:35-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -37146,8 +37147,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13876",
-   "achadosdotb/13877",
    "achadosdotb/13878",
    "achadosdotb/13879",
    "achadosdotb/13880",
@@ -37445,7 +37444,9 @@
    "achadosdotb/14175",
    "achadosdotb/14176",
    "achadosdotb/14177",
-   "achadosdotb/14178"
+   "achadosdotb/14178",
+   "achadosdotb/14179",
+   "achadosdotb/14180"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -37647,7 +37648,6 @@
    "cupons_desconto/85159"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53813",
    "gurudaspromos/53814",
    "gurudaspromos/53815",
    "gurudaspromos/53816",
@@ -37946,7 +37946,8 @@
    "gurudaspromos/54109",
    "gurudaspromos/54110",
    "gurudaspromos/54111",
-   "gurudaspromos/54112"
+   "gurudaspromos/54112",
+   "gurudaspromos/54113"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -38146,7 +38147,6 @@
    "passageirodeprimeira/30029"
   ],
   "pechinchou": [
-   "pechinchou/244604",
    "pechinchou/244605",
    "pechinchou/244606",
    "pechinchou/244607",
@@ -38445,11 +38445,10 @@
    "pechinchou/244900",
    "pechinchou/244901",
    "pechinchou/244902",
-   "pechinchou/244903"
+   "pechinchou/244903",
+   "pechinchou/244904"
   ],
   "pelandobr": [
-   "pelandobr/104495",
-   "pelandobr/104496",
    "pelandobr/104497",
    "pelandobr/104498",
    "pelandobr/104499",
@@ -38747,7 +38746,9 @@
    "pelandobr/104791",
    "pelandobr/104792",
    "pelandobr/104793",
-   "pelandobr/104794"
+   "pelandobr/104794",
+   "pelandobr/104795",
+   "pelandobr/104796"
   ]
  }
 }
