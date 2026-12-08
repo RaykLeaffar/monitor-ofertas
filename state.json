@@ -104,17 +104,18 @@
    "ids": [
     89,
     93,
-    97
+    97,
+    99
    ],
    "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-29-mil-milhas-smiles-taxas/",
    "msg": "✈️ <b>Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul) — R$ 801,24 por pessoa</b> (teto R$ 1.000)\nGatilho: ≤ teto de R$ 1.000\n29 mil milhas Smiles × R$ 15,56 = R$ 451,24 + ~R$ 350 de taxas = <b>R$ 801,24</b> por pessoa (milheiro: melhor compra vista em 30 dias (2026-12-07)), contra R$ 926 em dinheiro\nTotal para 4: ~R$ 3.204,96\n📉 Recorde conhecido: Gol vendeu internacional ida e volta por R$ 999 (nov/2026)\n📅 Conferir se há datas em abril ou agosto de 2027\n👥 Conferir 4 lugares nas datas.\n<i>5 sugestões de voos internacionais a partir de 29 mil milhas Smiles + taxas</i>\nFonte: @passageirodeprimeira · <a href=\"https://t.me/passageirodeprimeira/30023\">post</a> · <a href=\"https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-29-mil-milhas-smiles-taxas/\">matéria/oferta</a>",
    "nome": "Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul)",
    "preco": 801.24,
-   "rep": 2,
+   "rep": 3,
    "rota": "america-sul-campanha",
    "status": "pendente",
    "tipo": "viagem",
-   "ultimo": "2026-12-08T18:00:37.447880+00:00"
+   "ultimo": "2026-12-08T18:20:26.511187+00:00"
   },
   "34ea5ac677": {
    "ativo_ate": null,
@@ -33722,31 +33723,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:10:21.379740+00:00"
+   "ultimo_ok": "2026-12-08T18:20:24.120736+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:10:20.916198+00:00"
+   "ultimo_ok": "2026-12-08T18:20:23.548085+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:10:21.895429+00:00"
+   "ultimo_ok": "2026-12-08T18:20:24.721783+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:10:22.090597+00:00"
+   "ultimo_ok": "2026-12-08T18:20:24.988286+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:10:22.315772+00:00"
+   "ultimo_ok": "2026-12-08T18:20:25.263283+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:10:21.644405+00:00"
+   "ultimo_ok": "2026-12-08T18:20:24.428325+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T18:10:21.146405+00:00"
+   "ultimo_ok": "2026-12-08T18:20:23.818704+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -33757,7 +33758,7 @@
  "telegram": {
   "offset": 617969547
  },
- "ultima_execucao": "2026-12-08T15:10:38-03:00",
+ "ultima_execucao": "2026-12-08T15:20:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -33963,8 +33964,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13819",
-   "achadosdotb/13820",
    "achadosdotb/13821",
    "achadosdotb/13822",
    "achadosdotb/13823",
@@ -34262,7 +34261,9 @@
    "achadosdotb/14118",
    "achadosdotb/14119",
    "achadosdotb/14120",
-   "achadosdotb/14121"
+   "achadosdotb/14121",
+   "achadosdotb/14122",
+   "achadosdotb/14123"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -34454,7 +34455,6 @@
    "cupons_desconto/85149"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53766",
    "gurudaspromos/53767",
    "gurudaspromos/53768",
    "gurudaspromos/53769",
@@ -34753,7 +34753,8 @@
    "gurudaspromos/54062",
    "gurudaspromos/54063",
    "gurudaspromos/54064",
-   "gurudaspromos/54065"
+   "gurudaspromos/54065",
+   "gurudaspromos/54066"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -35247,8 +35248,6 @@
    "pechinchou/244830"
   ],
   "pelandobr": [
-   "pelandobr/104444",
-   "pelandobr/104445",
    "pelandobr/104446",
    "pelandobr/104447",
    "pelandobr/104448",
@@ -35546,7 +35545,9 @@
    "pelandobr/104740",
    "pelandobr/104741",
    "pelandobr/104742",
-   "pelandobr/104743"
+   "pelandobr/104743",
+   "pelandobr/104744",
+   "pelandobr/104745"
   ]
  }
 }
