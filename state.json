@@ -27967,9 +27967,6 @@
   "0 2 copo dias gelo mantem quencher stanley|160": {
    "achadosdotb": "2026-12-07T17:00:39.246688+00:00"
   },
-  "0 25h 6 anc basike bluetooth ear headset|160": {
-   "achadosdotb": "2026-12-07T01:40:51.891341+00:00"
-  },
   "0 3 adidas couro court masculino tenis vl|180": {
    "pelandobr": "2026-12-07T18:10:37.479873+00:00"
   },
@@ -28373,6 +28370,9 @@
   "220v 333 consul crm40mb duplex free frost geladeira|1780": {
    "pechinchou": "2026-12-07T14:30:27.475745+00:00"
   },
+  "220v 455 consul crm53mk duplex free frost geladeira|2600": {
+   "pechinchou": "2026-12-08T01:50:20.888149+00:00"
+  },
   "220v 6 800w app brocas martelete perfurador plus|280": {
    "pechinchou": "2026-12-07T12:30:28.010045+00:00"
   },
@@ -28589,9 +28589,6 @@
   },
   "4k aquario box plus smart stv3000 tv|220": {
    "achadosdotb": "2026-12-07T11:00:38.191892+00:00"
-  },
-  "5 airpods audio cancelamento espacial traducao|1320": {
-   "achadosdotb": "2026-12-07T01:40:51.888809+00:00"
   },
   "5 bianchini jogo panelas pecas provence revestimento|180": {
    "pechinchou": "2026-12-07T21:00:35.916578+00:00"
@@ -28850,31 +28847,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T01:40:26.080273+00:00"
+   "ultimo_ok": "2026-12-08T01:50:20.037316+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T01:40:25.492574+00:00"
+   "ultimo_ok": "2026-12-08T01:50:19.597880+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T01:40:26.653921+00:00"
+   "ultimo_ok": "2026-12-08T01:50:20.468002+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T01:40:26.926889+00:00"
+   "ultimo_ok": "2026-12-08T01:50:20.667893+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T01:40:27.222879+00:00"
+   "ultimo_ok": "2026-12-08T01:50:20.871894+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T01:40:26.376164+00:00"
+   "ultimo_ok": "2026-12-08T01:50:20.250925+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T01:40:25.767797+00:00"
+   "ultimo_ok": "2026-12-08T01:50:19.812926+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -28885,7 +28882,7 @@
  "telegram": {
   "offset": 617969540
  },
- "ultima_execucao": "2026-12-07T22:40:51-03:00",
+ "ultima_execucao": "2026-12-07T22:50:21-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -29552,7 +29549,6 @@
    "cupons_desconto/85136"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53689",
    "gurudaspromos/53690",
    "gurudaspromos/53691",
    "gurudaspromos/53692",
@@ -29851,7 +29847,8 @@
    "gurudaspromos/53985",
    "gurudaspromos/53986",
    "gurudaspromos/53987",
-   "gurudaspromos/53988"
+   "gurudaspromos/53988",
+   "gurudaspromos/53989"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -30020,8 +30017,6 @@
    "passageirodeprimeira/30010"
   ],
   "pechinchou": [
-   "pechinchou/244384",
-   "pechinchou/244385",
    "pechinchou/244386",
    "pechinchou/244387",
    "pechinchou/244388",
@@ -30319,7 +30314,9 @@
    "pechinchou/244680",
    "pechinchou/244681",
    "pechinchou/244682",
-   "pechinchou/244683"
+   "pechinchou/244683",
+   "pechinchou/244684",
+   "pechinchou/244685"
   ],
   "pelandobr": [
    "pelandobr/104369",
