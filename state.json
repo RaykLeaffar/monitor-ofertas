@@ -643,7 +643,7 @@
    "VALEAPENANOML": "2026-12-04T11:40:20.941622+00:00",
    "VEMHOJE": "2026-12-06T18:00:30.230023+00:00",
    "VFMELI": "2026-12-04T16:00:37.016579+00:00",
-   "VIDASAUDAVEL": "2026-12-07T18:20:23.224841+00:00",
+   "VIDASAUDAVEL": "2026-12-08T00:50:18.165946+00:00",
    "VOLTAAQUI25": "2026-12-05T19:20:22.035658+00:00",
    "WJMELI": "2026-12-04T12:40:24.827473+00:00",
    "Y5MELI": "2026-12-07T20:50:24.735543+00:00",
@@ -27997,6 +27997,9 @@
   "000mah 128gb 4gb 6 7 a08 galaxy ram|740": {
    "pechinchou": "2026-12-07T19:33:22.009971+00:00"
   },
+  "01 110v 1200w 21 micro mo mondial ondas|380": {
+   "pechinchou": "2026-12-08T00:50:19.902125+00:00"
+  },
   "01 af air fryer ultra ut|180": {
    "gurudaspromos": "2026-12-07T18:30:38.685655+00:00"
   },
@@ -28056,6 +28059,9 @@
   },
   "10 antiaderente cuscuzeira jogo panelas pecas|160": {
    "pelandobr": "2026-12-07T23:00:31.317753+00:00"
+  },
+  "100 100w 14h 4 alok alto ate autonomia|700": {
+   "cupons_desconto": "2026-12-08T00:50:19.897509+00:00"
   },
   "100 900g avela concentrado dr max peanut pote|140": {
    "pechinchou": "2026-12-07T18:20:26.394194+00:00"
@@ -28315,6 +28321,9 @@
   },
   "2 encore essential jbl partybox|900": {
    "pelandobr": "2026-12-07T18:50:25.800896+00:00"
+  },
+  "2 jogo legend nintendo ocarina of switch the|320": {
+   "cupons_desconto": "2026-12-08T00:50:19.901514+00:00"
   },
   "2 oral pro refil sensitive series|20": {
    "pelandobr": "2026-12-07T16:50:22.266176+00:00"
@@ -28866,31 +28875,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T00:40:24.000813+00:00"
+   "ultimo_ok": "2026-12-08T00:50:19.082338+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T00:40:23.271890+00:00"
+   "ultimo_ok": "2026-12-08T00:50:18.627400+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T00:40:24.559390+00:00"
+   "ultimo_ok": "2026-12-08T00:50:19.484466+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T00:40:24.819311+00:00"
+   "ultimo_ok": "2026-12-08T00:50:19.676988+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T00:40:25.097708+00:00"
+   "ultimo_ok": "2026-12-08T00:50:19.883306+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T00:40:24.276028+00:00"
+   "ultimo_ok": "2026-12-08T00:50:19.286026+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T00:40:23.531741+00:00"
+   "ultimo_ok": "2026-12-08T00:50:18.824557+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -28901,7 +28910,7 @@
  "telegram": {
   "offset": 617969540
  },
- "ultima_execucao": "2026-12-07T21:40:49-03:00",
+ "ultima_execucao": "2026-12-07T21:50:20-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -29562,7 +29571,10 @@
    "cupons_desconto/85130",
    "cupons_desconto/85131",
    "cupons_desconto/85132",
-   "cupons_desconto/85133"
+   "cupons_desconto/85133",
+   "cupons_desconto/85134",
+   "cupons_desconto/85135",
+   "cupons_desconto/85136"
   ],
   "gurudaspromos": [
    "gurudaspromos/53684",
@@ -30033,9 +30045,6 @@
    "passageirodeprimeira/30010"
   ],
   "pechinchou": [
-   "pechinchou/244379",
-   "pechinchou/244380",
-   "pechinchou/244381",
    "pechinchou/244382",
    "pechinchou/244383",
    "pechinchou/244384",
@@ -30332,11 +30341,12 @@
    "pechinchou/244675",
    "pechinchou/244676",
    "pechinchou/244677",
-   "pechinchou/244678"
+   "pechinchou/244678",
+   "pechinchou/244679",
+   "pechinchou/244680",
+   "pechinchou/244681"
   ],
   "pelandobr": [
-   "pelandobr/104366",
-   "pelandobr/104367",
    "pelandobr/104368",
    "pelandobr/104369",
    "pelandobr/104370",
@@ -30634,7 +30644,9 @@
    "pelandobr/104662",
    "pelandobr/104663",
    "pelandobr/104664",
-   "pelandobr/104665"
+   "pelandobr/104665",
+   "pelandobr/104666",
+   "pelandobr/104667"
   ]
  }
 }
