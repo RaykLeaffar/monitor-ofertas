@@ -28127,9 +28127,6 @@
   "120fps 2 4k con gamechat joy nintendo switch|3800": {
    "achadosdotb": "2026-12-07T13:00:35.472328+00:00"
   },
-  "120hz 256gb 8gb c73 ram realme|1040": {
-   "achadosdotb": "2026-12-07T01:50:23.643703+00:00"
-  },
   "120hz 27 fhd gamer ips monitor samsung|640": {
    "achadosdotb": "2026-12-07T13:20:20.541534+00:00"
   },
@@ -28678,6 +28675,9 @@
   "9k ar condicionado electrolux inverter|1440": {
    "pelandobr": "2026-12-07T14:00:38.650149+00:00"
   },
+  "9k ar condicionado frio ia inverter lg smart|1880": {
+   "pechinchou": "2026-12-08T02:00:34.511513+00:00"
+  },
   "a30 anc deteccao ronco sleep soundcore|1040": {
    "achadosdotb": "2026-12-07T03:40:41.609060+00:00"
   },
@@ -28847,31 +28847,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T01:50:20.037316+00:00"
+   "ultimo_ok": "2026-12-08T02:00:33.358094+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T01:50:19.597880+00:00"
+   "ultimo_ok": "2026-12-08T02:00:32.782357+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T01:50:20.468002+00:00"
+   "ultimo_ok": "2026-12-08T02:00:33.939402+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T01:50:20.667893+00:00"
+   "ultimo_ok": "2026-12-08T02:00:34.215179+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T01:50:20.871894+00:00"
+   "ultimo_ok": "2026-12-08T02:00:34.489954+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T01:50:20.250925+00:00"
+   "ultimo_ok": "2026-12-08T02:00:33.656245+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T01:50:19.812926+00:00"
+   "ultimo_ok": "2026-12-08T02:00:33.053620+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -28882,7 +28882,7 @@
  "telegram": {
   "offset": 617969540
  },
- "ultima_execucao": "2026-12-07T22:50:21-03:00",
+ "ultima_execucao": "2026-12-07T23:00:34-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -29549,7 +29549,6 @@
    "cupons_desconto/85136"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53690",
    "gurudaspromos/53691",
    "gurudaspromos/53692",
    "gurudaspromos/53693",
@@ -29848,7 +29847,8 @@
    "gurudaspromos/53986",
    "gurudaspromos/53987",
    "gurudaspromos/53988",
-   "gurudaspromos/53989"
+   "gurudaspromos/53989",
+   "gurudaspromos/53990"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -30017,7 +30017,6 @@
    "passageirodeprimeira/30010"
   ],
   "pechinchou": [
-   "pechinchou/244386",
    "pechinchou/244387",
    "pechinchou/244388",
    "pechinchou/244389",
@@ -30316,7 +30315,8 @@
    "pechinchou/244682",
    "pechinchou/244683",
    "pechinchou/244684",
-   "pechinchou/244685"
+   "pechinchou/244685",
+   "pechinchou/244686"
   ],
   "pelandobr": [
    "pelandobr/104369",
