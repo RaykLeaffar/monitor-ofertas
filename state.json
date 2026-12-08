@@ -455,7 +455,7 @@
    "APROVEITA50": "2026-12-07T12:30:25.807838+00:00",
    "BOMAR30": "2026-12-07T13:40:21.850144+00:00",
    "BOOKS10OFF": "2026-12-05T08:50:22.525064+00:00",
-   "CASANATAL40": "2026-12-07T17:40:24.746018+00:00",
+   "CASANATAL40": "2026-12-08T12:00:32.321795+00:00",
    "CURTENATAL": "2026-12-08T11:30:26.668690+00:00",
    "ELETRONATAL": "2026-12-07T22:10:32.557458+00:00",
    "GAMES150FF": "2026-12-07T00:30:24.997456+00:00",
@@ -29257,6 +29257,9 @@
   "000 127v 32 7 ar btus condicionado frio|1440": {
    "pechinchou": "2026-12-07T18:40:45.759827+00:00"
   },
+  "000 220v 24 ar btus condicionado frio inverter|3300": {
+   "pechinchou": "2026-12-08T12:00:34.290285+00:00"
+  },
   "000 220v 32 9 ar btus condicionado eco|1600": {
    "pechinchou": "2026-12-07T14:50:35.142663+00:00"
   },
@@ -29357,17 +29360,11 @@
   "11 128gb 8gb caneta idea lenovo ram tab|1520": {
    "achadosdotb": "2026-12-07T20:30:30.620099+00:00"
   },
-  "11 15 3 5 512gb 6 7535hs 8gb|2940": {
-   "pelandobr": "2026-12-07T11:50:29.462287+00:00"
-  },
   "11 19 26 gta lancamento ps5 vi|360": {
    "achadosdotb": "2026-12-07T16:20:25.425257+00:00"
   },
   "11 alexa black echo friday hd show tela|1640": {
    "achadosdotb": "2026-12-07T15:50:28.090517+00:00"
-  },
-  "110v 12kg ai eos esr212vb piso regional roupas|1700": {
-   "pechinchou": "2026-12-07T11:50:32.498442+00:00"
   },
   "110v 1600w 42 42l eletrico family forno frn|320": {
    "pechinchou": "2026-12-07T15:00:36.241057+00:00"
@@ -29425,6 +29422,9 @@
   },
   "127v 20 24h 6l panela pressao receitas timer|540": {
    "pechinchou": "2026-12-08T11:10:39.199230+00:00"
+  },
+  "127v 24h 6l panela pressao timer touch wap|540": {
+   "gurudaspromos": "2026-12-08T12:00:34.302136+00:00"
   },
   "127v 380 duplex electrolux free frost geladeira if41|2100": {
    "pelandobr": "2026-12-08T11:20:26.095478+00:00"
@@ -29560,6 +29560,9 @@
   },
   "1tb arquivos espaco fotos guardar pra projetos|860": {
    "gurudaspromos": "2026-12-07T18:00:39.818119+00:00"
+  },
+  "2 3 90g anti branqueador cada contra creme|20": {
+   "pechinchou": "2026-12-08T12:00:34.292631+00:00"
   },
   "2 30m confort premium sofa|2160": {
    "gurudaspromos": "2026-12-07T23:30:36.438160+00:00"
@@ -29702,9 +29705,6 @@
   },
   "3 596l electrolux free frost geladeira im8b inverter|6040": {
    "pechinchou": "2026-12-07T12:40:49.319661+00:00"
-  },
-  "3050 512gb gamer i5 lenovo loq notebook rtx|4480": {
-   "achadosdotb": "2026-12-07T11:50:29.463618+00:00"
   },
   "32 32s5155 78g aoc dolby hd hdmi led|780": {
    "pechinchou": "2026-12-07T12:50:26.052998+00:00"
@@ -30007,9 +30007,6 @@
   "bar c14 led link lumina notebook positivo tecla|1600": {
    "achadosdotb": "2026-12-07T20:10:42.834548+00:00"
   },
-  "barbeador eletrico oneblade philips|120": {
-   "achadosdotb": "2026-12-07T11:50:31.118432+00:00"
-  },
   "batata crocante mais muito petiscos|180": {
    "gurudaspromos": "2026-12-08T00:10:45.013155+00:00"
   },
@@ -30110,31 +30107,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T11:50:19.313610+00:00"
+   "ultimo_ok": "2026-12-08T12:00:33.327842+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T11:50:18.867641+00:00"
+   "ultimo_ok": "2026-12-08T12:00:32.852322+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T11:50:19.773090+00:00"
+   "ultimo_ok": "2026-12-08T12:00:33.817165+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T11:50:19.976535+00:00"
+   "ultimo_ok": "2026-12-08T12:00:34.019200+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T11:50:20.209593+00:00"
+   "ultimo_ok": "2026-12-08T12:00:34.259117+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T11:50:19.558094+00:00"
+   "ultimo_ok": "2026-12-08T12:00:33.584566+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T11:50:19.067666+00:00"
+   "ultimo_ok": "2026-12-08T12:00:33.066398+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -30145,7 +30142,7 @@
  "telegram": {
   "offset": 617969540
  },
- "ultima_execucao": "2026-12-08T08:50:21-03:00",
+ "ultima_execucao": "2026-12-08T09:00:34-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -30334,8 +30331,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13746",
-   "achadosdotb/13747",
    "achadosdotb/13748",
    "achadosdotb/13749",
    "achadosdotb/13750",
@@ -30633,7 +30628,9 @@
    "achadosdotb/14043",
    "achadosdotb/14044",
    "achadosdotb/14045",
-   "achadosdotb/14046"
+   "achadosdotb/14046",
+   "achadosdotb/14047",
+   "achadosdotb/14048"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -30813,7 +30810,6 @@
    "cupons_desconto/85137"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53695",
    "gurudaspromos/53696",
    "gurudaspromos/53697",
    "gurudaspromos/53698",
@@ -31112,7 +31108,8 @@
    "gurudaspromos/53991",
    "gurudaspromos/53992",
    "gurudaspromos/53993",
-   "gurudaspromos/53994"
+   "gurudaspromos/53994",
+   "gurudaspromos/53995"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -31285,11 +31282,6 @@
    "passageirodeprimeira/30012"
   ],
   "pechinchou": [
-   "pechinchou/244417",
-   "pechinchou/244418",
-   "pechinchou/244419",
-   "pechinchou/244420",
-   "pechinchou/244421",
    "pechinchou/244422",
    "pechinchou/244423",
    "pechinchou/244424",
@@ -31584,10 +31576,14 @@
    "pechinchou/244713",
    "pechinchou/244714",
    "pechinchou/244715",
-   "pechinchou/244716"
+   "pechinchou/244716",
+   "pechinchou/244717",
+   "pechinchou/244718",
+   "pechinchou/244719",
+   "pechinchou/244720",
+   "pechinchou/244721"
   ],
   "pelandobr": [
-   "pelandobr/104386",
    "pelandobr/104387",
    "pelandobr/104388",
    "pelandobr/104389",
@@ -31886,7 +31882,8 @@
    "pelandobr/104682",
    "pelandobr/104683",
    "pelandobr/104684",
-   "pelandobr/104685"
+   "pelandobr/104685",
+   "pelandobr/104686"
   ]
  }
 }
