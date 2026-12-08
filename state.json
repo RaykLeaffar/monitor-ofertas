@@ -17,7 +17,8 @@
   "viagem|melhoresdestinos/20568|europa": "2026-12-04T17:20:30.206043+00:00",
   "viagem|passageirodeprimeira/29959|europa": "2026-12-03T20:50:27.935067+00:00",
   "viagem|passageirodeprimeira/29962|buenos-aires": "2026-12-04T11:50:26.757661+00:00",
-  "viagem|passageirodeprimeira/29969|america-sul-campanha": "2026-12-04T14:30:28.568139+00:00"
+  "viagem|passageirodeprimeira/29969|america-sul-campanha": "2026-12-04T14:30:28.568139+00:00",
+  "viagem|passageirodeprimeira/30023|america-sul-campanha": "2026-12-08T17:20:31.270865+00:00"
  },
  "alertas": {
   "0daf24467a": {
@@ -97,6 +98,25 @@
    "termo": "Tênis Puma Park Lifestyle OG Masculino",
    "tipo": "radar",
    "ultimo": "2026-12-06T00:40:52.182750+00:00"
+  },
+  "29dcb66834": {
+   "ativo_ate": "2026-12-08T23:18:30+00:00",
+   "chave": "viagem|passageirodeprimeira/30023|america-sul-campanha",
+   "chave_produto": "viagem|america-sul-campanha|801",
+   "destino": "lista",
+   "enviado": "2026-12-08T17:20:31.270840+00:00",
+   "ids": [
+    89
+   ],
+   "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-29-mil-milhas-smiles-taxas/",
+   "msg": "✈️ <b>Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul) — R$ 801,24 por pessoa</b> (teto R$ 1.000)\nGatilho: ≤ teto de R$ 1.000\n29 mil milhas Smiles × R$ 15,56 = R$ 451,24 + ~R$ 350 de taxas = <b>R$ 801,24</b> por pessoa (milheiro: melhor compra vista em 30 dias (2026-12-07)), contra R$ 926 em dinheiro\nTotal para 4: ~R$ 3.204,96\n📉 Recorde conhecido: Gol vendeu internacional ida e volta por R$ 999 (nov/2026)\n📅 Conferir se há datas em abril ou agosto de 2027\n👥 Conferir 4 lugares nas datas.\n<i>5 sugestões de voos internacionais a partir de 29 mil milhas Smiles + taxas</i>\nFonte: @passageirodeprimeira · <a href=\"https://t.me/passageirodeprimeira/30023\">post</a> · <a href=\"https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-29-mil-milhas-smiles-taxas/\">matéria/oferta</a>",
+   "nome": "Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul)",
+   "preco": 801.24,
+   "rep": 0,
+   "rota": "america-sul-campanha",
+   "status": "pendente",
+   "tipo": "viagem",
+   "ultimo": "2026-12-08T17:20:31.270854+00:00"
   },
   "34ea5ac677": {
    "ativo_ate": null,
@@ -355,7 +375,8 @@
    "fonte": "Buscapé",
    "ids": [
     85,
-    87
+    87,
+    91
    ],
    "item_id": "jbl-boombox-4",
    "link": "https://www.buscape.com.br/caixa-de-som-bluetooth/caixa-de-som-bluetooth-jbl-boombox-4",
@@ -363,10 +384,10 @@
    "msg": "🔥 <b>JBL Boombox 4 — R$ 1.700 final</b> (alvo R$ 1.750)\nAmazon: R$ 1.700\nFrete: não informado (confira no carrinho)\n🏆 <b>Menor preço do último ano!</b> O recorde anterior era R$ 1.705, jul/2026, caso isolado\n<i>Caixa de Som Bluetooth JBL Boombox 4 210 W</i>\nFonte: Buscapé · 13:40 · <a href=\"https://www.buscape.com.br/caixa-de-som-bluetooth/caixa-de-som-bluetooth-jbl-boombox-4\">link</a>",
    "nome": "JBL Boombox 4",
    "preco": 1700.0,
-   "rep": 1,
+   "rep": 2,
    "status": "pendente",
    "tipo": "lista",
-   "ultimo": "2026-12-08T17:00:34.215821+00:00"
+   "ultimo": "2026-12-08T17:20:32.189517+00:00"
   },
   "d8436ac05a": {
    "ativo_ate": "2026-12-04T20:23:42+00:00",
@@ -455,7 +476,6 @@
    "BLACKAE3": "2026-12-02T22:50:23.669842+00:00",
    "BLACKAE4": "2026-12-04T02:20:25.924015+00:00",
    "BLACKAE6": "2026-12-04T13:10:27.485588+00:00",
-   "BLACKAE8": "2026-12-01T17:12:26.247432+00:00",
    "CYBERAE3": "2026-12-03T14:00:37.049926+00:00",
    "IFP958TE": "2026-12-03T15:20:26.257893+00:00",
    "ISAHL011": "2026-12-03T14:30:28.160714+00:00",
@@ -468,7 +488,7 @@
    "TDP4": "2026-12-08T11:00:37.929112+00:00",
    "TDP5": "2026-12-08T06:20:20.000753+00:00",
    "TDP6": "2026-12-07T14:30:24.093184+00:00",
-   "TDP7": "2026-12-08T15:50:32.277887+00:00",
+   "TDP7": "2026-12-08T17:20:24.587866+00:00",
    "U4GUST": "2026-12-02T18:20:20.527003+00:00"
   },
   "amazon": {
@@ -591,7 +611,6 @@
    "BUMELI": "2026-12-08T17:10:25.385369+00:00",
    "CANTONOVO": "2026-12-08T17:00:29.996112+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
-   "CASAINTELIGENTE": "2026-12-01T17:12:26.247432+00:00",
    "CASAMELI": "2026-12-03T17:20:24.165019+00:00",
    "CLIENTEVIP": "2026-12-08T16:10:21.002938+00:00",
    "CONECTAMELI": "2026-12-04T14:40:20.912698+00:00",
@@ -10233,6 +10252,227 @@
     }
    ]
   },
+  "2026 4k 65 google qled smart tcl tv": {
+   "quando": "2026-12-08T17:20:28.873164+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-10-02",
+     "id": "cupons_desconto/83449",
+     "nome": "Smart TV 65 TCL 4K UHD Qled 65t6c Google TV 2026",
+     "preco": 3071.28,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/83449"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-12-07",
+     "id": "cupons_desconto/85126",
+     "nome": "Smart TV 65 TCL 4K UHD QLED 65P7L Google TV 2026",
+     "preco": 2849.1,
+     "qtd": [
+      7000.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/85126"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-09-18",
+     "id": "pelandobr/95378",
+     "nome": "Smart TV 65 TCL 4K UHD QLED 65P7L Google TV 2026",
+     "preco": 3094.0,
+     "qtd": [
+      7000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/95378"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-10-05",
+     "id": "pelandobr/96395",
+     "nome": "Smart TV TCL 65 QLED 4K WiFi Bluetooth Google",
+     "preco": 3164.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/96395"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-10-16",
+     "id": "pelandobr/97755",
+     "nome": "Smart TV TCL 65 QLED 4K WiFi Bluetooth Google TV",
+     "preco": 3068.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/97755"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-10-29",
+     "id": "pelandobr/99118",
+     "nome": "Smart TV TCL 65 QLED 4K WiFi Bluetooth Google TV",
+     "preco": 2975.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/99118"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-05",
+     "id": "pelandobr/100050",
+     "nome": "Smart TV 65 TCL 4K UHD QLED 65T6C Google TV 2026",
+     "preco": 2929.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/100050"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-11",
+     "id": "pelandobr/100921",
+     "nome": "Smart TV 65 TCL 4K UHD QLED 65P7L Google TV 2026",
+     "preco": 2859.0,
+     "qtd": [
+      7000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/100921"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-23",
+     "id": "pelandobr/102693",
+     "nome": "Smart TV 65 TCL 4K UHD QLED 65P7L Google TV 2026",
+     "preco": 2839.0,
+     "qtd": [
+      7000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/102693"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-24",
+     "id": "pelandobr/102784",
+     "nome": "Smart TV 65 TCL 4K UHD QLED 65T6C Google TV 2026",
+     "preco": 2899.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/102784"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-29",
+     "id": "pelandobr/103683",
+     "nome": "Smart TV 65 TCL 4K UHD QLED 65T6C Google TV 2026",
+     "preco": 2665.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/103683"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-11",
+     "id": "pechinchou/236025",
+     "nome": "Magalu Smart TV 65 TCL 4K UHD QLED 65P7L Google TV 2026",
+     "preco": 2869.0,
+     "qtd": [
+      7000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/236025"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-12",
+     "id": "pechinchou/236370",
+     "nome": "Smart TV 65 TCL 4K UHD QLED 65P7L Google TV 2026",
+     "preco": 2849.0,
+     "qtd": [
+      7000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/236370"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-12",
+     "id": "pechinchou/236375",
+     "nome": "Smart TV 65 TCL 4K UHD QLED 65T6C Google TV 2026",
+     "preco": 2855.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/236375"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-23",
+     "id": "pechinchou/239799",
+     "nome": "Magalu Smart TV 65 TCL 4K UHD QLED 65P7L Google TV 2026",
+     "preco": 2799.0,
+     "qtd": [
+      7000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/239799"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-27",
+     "id": "pechinchou/241695",
+     "nome": "Smart TV 65 TCL 4K UHD QLED 65P7L Google TV 2026",
+     "preco": 2738.0,
+     "qtd": [
+      7000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/241695"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-27",
+     "id": "pechinchou/242186",
+     "nome": "Magalu Smart TV 65 TCL 4K UHD QLED 65T6C Google TV 2026",
+     "preco": 2698.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/242186"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-29",
+     "id": "pechinchou/242910",
+     "nome": "Magalu Smart TV 65 TCL 4K UHD QLED 65T6C Google TV 2026",
+     "preco": 2679.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/242910"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-07",
+     "id": "pechinchou/244660",
+     "nome": "Smart TV 65 TCL 4K UHD QLED 65P7L Google TV 2026",
+     "preco": 2823.0,
+     "qtd": [
+      7000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/244660"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-07-05",
+     "id": "gurudaspromos/31873",
+     "nome": "Smart TV TCL 65 QLED 4K",
+     "preco": 2781.9,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/31873"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-10",
+     "id": "gurudaspromos/49658",
+     "nome": "Smart TV TCL 65 4K QLED Google TV",
+     "preco": 2901.59,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/49658"
+    }
+   ]
+  },
   "2026 4k 65 imersao inteligencia qled tcl tv": {
    "quando": "2026-12-07T14:10:39.227811+00:00",
    "regs": [
@@ -13087,6 +13327,47 @@
      "preco": 1310.32,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/52321"
+    }
+   ]
+  },
+  "3 51 laminas oneblade philips qp630 reposicao un": {
+   "quando": "2026-12-08T17:20:27.406137+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-16",
+     "id": "pechinchou/228075",
+     "nome": "Lâminas de Reposição Originais Philips OneBlade QP630/51 Aço Inoxidável - Raspa,",
+     "preco": 109.0,
+     "qtd": [
+      3.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/228075"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-20",
+     "id": "pechinchou/228688",
+     "nome": "Lâminas de Reposição Originais Philips OneBlade QP630/51 Aço Inoxidável - Raspa,",
+     "preco": 103.0,
+     "qtd": [
+      3.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/228688"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-10",
+     "id": "pechinchou/235347",
+     "nome": "Lâminas De Reposição Originais Philips Oneblade Qp630/51 Aço Inoxidável - Raspa,",
+     "preco": 112.0,
+     "qtd": [
+      3.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/235347"
     }
    ]
   },
@@ -32267,6 +32548,31 @@
    "normal": 303.97,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/54057"
+  },
+  {
+   "canal": "pelandobr",
+   "data": "2026-12-08T17:20:27.406180+00:00",
+   "final": 100.8,
+   "link": "https://pelando.promo/gQ5ao",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (3 promoções em 1 meses)",
+   "nome": "Lâminas Reposição Philips OneBlade QP630/51, 3 un",
+   "normal": 109.0,
+   "nota": 55,
+   "post": "https://t.me/pelandobr/104735"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-08T17:20:28.873235+00:00",
+   "final": 3153.0,
+   "link": "https://tecno.click/f0p",
+   "loja": "aliexpress",
+   "minimo": 2665.0,
+   "motivo": "+18% do menor preço do histórico",
+   "nome": "Smart TV TCL 65 QLED 4K Google TV 2026",
+   "normal": 2855.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14112"
   }
  ],
  "radar_vistos": {
@@ -32354,6 +32660,9 @@
   },
   "1 5l alcool bucal cool enxaguante listerine mint|20": {
    "pechinchou": "2026-12-08T02:20:20.763745+00:00"
+  },
+  "10 4k 65 65qd68sg ai antirreflexo atmos dolby|3300": {
+   "pechinchou": "2026-12-08T17:20:28.876121+00:00"
   },
   "10 allegra inox jogo panelas pecas tramontina|700": {
    "pelandobr": "2026-12-07T18:20:25.336432+00:00"
@@ -32610,6 +32919,9 @@
   "2026 4k 65 65p7l google qled smart tcl|2840": {
    "cupons_desconto": "2026-12-07T18:50:25.797754+00:00"
   },
+  "2026 4k 65 google qled smart tcl tv|3160": {
+   "achadosdotb": "2026-12-08T17:20:27.413401+00:00"
+  },
   "2026 4k 75 ai led lg mini polegadas|4440": {
    "pechinchou": "2026-12-07T22:50:39.645432+00:00"
   },
@@ -32658,6 +32970,9 @@
   },
   "3 5 600w bluetooth caixa partybox portatil rms|560": {
    "achadosdotb": "2026-12-07T18:30:35.505031+00:00"
+  },
+  "3 51 laminas oneblade philips qp630 reposicao un|100": {
+   "pelandobr": "2026-12-08T17:20:26.711297+00:00"
   },
   "32 75hz freesync full hd monitor samsung|880": {
    "achadosdotb": "2026-12-08T14:40:50.127650+00:00"
@@ -33063,31 +33378,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T17:10:26.490133+00:00"
+   "ultimo_ok": "2026-12-08T17:20:25.731125+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T17:10:25.975683+00:00"
+   "ultimo_ok": "2026-12-08T17:20:25.202973+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T17:10:27.010438+00:00"
+   "ultimo_ok": "2026-12-08T17:20:26.245019+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T17:10:27.231914+00:00"
+   "ultimo_ok": "2026-12-08T17:20:26.461003+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T17:10:27.461166+00:00"
+   "ultimo_ok": "2026-12-08T17:20:26.685107+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T17:10:26.743297+00:00"
+   "ultimo_ok": "2026-12-08T17:20:25.994842+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T17:10:26.241284+00:00"
+   "ultimo_ok": "2026-12-08T17:20:25.451142+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -33096,9 +33411,9 @@
   }
  },
  "telegram": {
-  "offset": 617969541
+  "offset": 617969542
  },
- "ultima_execucao": "2026-12-08T14:10:46-03:00",
+ "ultima_execucao": "2026-12-08T14:20:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -33107,19 +33422,23 @@
     [
      "2026-12-04",
      926.0
+    ],
+    [
+     "2026-12-08",
+     801.24
     ]
    ],
    "melhor": {
-    "link": "https://t.me/passageirodeprimeira/29969",
+    "link": "https://t.me/passageirodeprimeira/30023",
     "nome": "Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul)",
-    "quando": "2026-12-04T14:30+00:00",
-    "valor": 926.0
+    "quando": "2026-12-08T17:20+00:00",
+    "valor": 801.24
    },
    "ultimo": {
-    "link": "https://t.me/passageirodeprimeira/29969",
+    "link": "https://t.me/passageirodeprimeira/30023",
     "nome": "Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul)",
-    "quando": "2026-12-04T14:30+00:00",
-    "valor": 926.0
+    "quando": "2026-12-08T17:20+00:00",
+    "valor": 801.24
    }
   },
   "buenos-aires": {
@@ -33251,6 +33570,10 @@
    "quando": "2026-12-07T13:00:37.830248+00:00",
    "texto": ""
   },
+  "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-29-mil-milhas-smiles-taxas/": {
+   "datas": "?",
+   "quando": "2026-12-08T17:20:29.217359+00:00"
+  },
   "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas/": {
    "datas": "?",
    "quando": "2026-12-04T14:30:27.471825+00:00"
@@ -33296,8 +33619,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13808",
-   "achadosdotb/13809",
    "achadosdotb/13810",
    "achadosdotb/13811",
    "achadosdotb/13812",
@@ -33595,7 +33916,9 @@
    "achadosdotb/14107",
    "achadosdotb/14108",
    "achadosdotb/14109",
-   "achadosdotb/14110"
+   "achadosdotb/14110",
+   "achadosdotb/14111",
+   "achadosdotb/14112"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -33787,7 +34110,6 @@
    "cupons_desconto/85149"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53761",
    "gurudaspromos/53762",
    "gurudaspromos/53763",
    "gurudaspromos/53764",
@@ -34086,7 +34408,8 @@
    "gurudaspromos/54057",
    "gurudaspromos/54058",
    "gurudaspromos/54059",
-   "gurudaspromos/54060"
+   "gurudaspromos/54060",
+   "gurudaspromos/54061"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -34273,11 +34596,10 @@
    "passageirodeprimeira/30019",
    "passageirodeprimeira/30020",
    "passageirodeprimeira/30021",
-   "passageirodeprimeira/30022"
+   "passageirodeprimeira/30022",
+   "passageirodeprimeira/30023"
   ],
   "pechinchou": [
-   "pechinchou/244515",
-   "pechinchou/244516",
    "pechinchou/244517",
    "pechinchou/244518",
    "pechinchou/244519",
@@ -34575,10 +34897,11 @@
    "pechinchou/244811",
    "pechinchou/244812",
    "pechinchou/244813",
-   "pechinchou/244814"
+   "pechinchou/244814",
+   "pechinchou/244815",
+   "pechinchou/244816"
   ],
   "pelandobr": [
-   "pelandobr/104435",
    "pelandobr/104436",
    "pelandobr/104437",
    "pelandobr/104438",
@@ -34877,7 +35200,8 @@
    "pelandobr/104731",
    "pelandobr/104732",
    "pelandobr/104733",
-   "pelandobr/104734"
+   "pelandobr/104734",
+   "pelandobr/104735"
   ]
  }
 }
