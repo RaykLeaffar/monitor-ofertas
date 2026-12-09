@@ -709,7 +709,7 @@
    "BASEFORTE": "2026-12-09T17:10:27.649173+00:00",
    "BOAESCOLHAMELI": "2026-12-04T17:00:34.038848+00:00",
    "BUMELI": "2026-12-08T17:10:25.385369+00:00",
-   "CANTONOVO": "2026-12-09T13:30:32.976860+00:00",
+   "CANTONOVO": "2026-12-09T17:20:20.540441+00:00",
    "CASAELUZ": "2026-12-02T18:10:21.797278+00:00",
    "CASAMELI": "2026-12-03T17:20:24.165019+00:00",
    "CLIENTEVIP": "2026-12-08T23:10:23.821686+00:00",
@@ -35098,6 +35098,20 @@
     }
    ]
   },
+  "esse jogo olha panelas rapaz": {
+   "quando": "2026-12-09T17:20:23.177140+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-09",
+     "id": "gurudaspromos/54225",
+     "nome": "RAPAZ, OLHA ESSE JOGO DE PANELAS",
+     "preco": 198.92,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54225"
+    }
+   ]
+  },
   "faceis mais massas preparar receitas": {
    "quando": "2026-12-06T13:40:53.496743+00:00",
    "regs": []
@@ -40577,6 +40591,18 @@
    "normal": 279.0,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/54223"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-09T17:20:23.177172+00:00",
+   "final": 198.92,
+   "link": "https://meli.la/2fMsiaZ",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "RAPAZ, OLHA ESSE JOGO DE PANELAS",
+   "normal": 198.92,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54225"
   }
  ],
  "radar_vistos": {
@@ -41048,6 +41074,9 @@
   "36l efficient electrolux micro ondas|500": {
    "pelandobr": "2026-12-09T01:00:32.004633+00:00"
   },
+  "379 cloud gamer headset hyperx iii|380": {
+   "achadosdotb": "2026-12-09T17:20:22.548864+00:00"
+  },
   "38 512 70 barato chega edge fica gb|3700": {
    "achadosdotb": "2026-12-09T14:10:57.276601+00:00"
   },
@@ -41228,6 +41257,9 @@
   "a520m ddr4 mae msi placa pro ryzen|340": {
    "achadosdotb": "2026-12-08T21:10:57.943007+00:00"
   },
+  "abnt2 jax marrom mecanico pro redragon switch teclado|160": {
+   "pelandobr": "2026-12-09T17:20:22.548016+00:00"
+  },
   "abnt2 jax mecanico pro redragon teclado|160": {
    "achadosdotb": "2026-12-09T17:10:52.009717+00:00"
   },
@@ -41322,6 +41354,9 @@
   "essa lavadora olha wap|280": {
    "gurudaspromos": "2026-12-09T17:10:52.638688+00:00"
   },
+  "esse jogo olha panelas rapaz|200": {
+   "gurudaspromos": "2026-12-09T17:20:22.550690+00:00"
+  },
   "esse jogo olha panelas|280": {
    "gurudaspromos": "2026-12-09T01:10:44.112850+00:00"
   },
@@ -41338,31 +41373,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T17:10:28.773201+00:00"
+   "ultimo_ok": "2026-12-09T17:20:21.583825+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T17:10:28.263008+00:00"
+   "ultimo_ok": "2026-12-09T17:20:21.112216+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T17:10:29.298778+00:00"
+   "ultimo_ok": "2026-12-09T17:20:22.075729+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T17:10:29.544013+00:00"
+   "ultimo_ok": "2026-12-09T17:20:22.293730+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T17:10:29.780978+00:00"
+   "ultimo_ok": "2026-12-09T17:20:22.529650+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T17:10:29.053409+00:00"
+   "ultimo_ok": "2026-12-09T17:20:21.827629+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T17:10:28.513257+00:00"
+   "ultimo_ok": "2026-12-09T17:20:21.337543+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -41373,7 +41408,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-09T14:10:53-03:00",
+ "ultima_execucao": "2026-12-09T14:20:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -41618,8 +41653,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13984",
-   "achadosdotb/13985",
    "achadosdotb/13986",
    "achadosdotb/13987",
    "achadosdotb/13988",
@@ -41917,7 +41950,9 @@
    "achadosdotb/14283",
    "achadosdotb/14284",
    "achadosdotb/14285",
-   "achadosdotb/14286"
+   "achadosdotb/14286",
+   "achadosdotb/14287",
+   "achadosdotb/14288"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -42134,7 +42169,6 @@
    "cupons_desconto/85174"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53925",
    "gurudaspromos/53926",
    "gurudaspromos/53927",
    "gurudaspromos/53928",
@@ -42433,7 +42467,8 @@
    "gurudaspromos/54221",
    "gurudaspromos/54222",
    "gurudaspromos/54223",
-   "gurudaspromos/54224"
+   "gurudaspromos/54224",
+   "gurudaspromos/54225"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -42652,7 +42687,6 @@
    "passageirodeprimeira/30041"
   ],
   "pechinchou": [
-   "pechinchou/244709",
    "pechinchou/244710",
    "pechinchou/244711",
    "pechinchou/244712",
@@ -42951,11 +42985,10 @@
    "pechinchou/245005",
    "pechinchou/245006",
    "pechinchou/245007",
-   "pechinchou/245008"
+   "pechinchou/245008",
+   "pechinchou/245010"
   ],
   "pelandobr": [
-   "pelandobr/104578",
-   "pelandobr/104579",
    "pelandobr/104580",
    "pelandobr/104581",
    "pelandobr/104582",
@@ -43253,7 +43286,9 @@
    "pelandobr/104874",
    "pelandobr/104875",
    "pelandobr/104876",
-   "pelandobr/104877"
+   "pelandobr/104877",
+   "pelandobr/104878",
+   "pelandobr/104879"
   ]
  }
 }
