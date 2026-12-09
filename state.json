@@ -566,7 +566,7 @@
    "TDP1": "2026-12-09T02:30:25.898922+00:00",
    "TDP2": "2026-12-09T20:10:24.445951+00:00",
    "TDP3": "2026-12-09T19:00:33.329149+00:00",
-   "TDP4": "2026-12-09T15:20:20.534509+00:00",
+   "TDP4": "2026-12-09T20:30:26.670964+00:00",
    "TDP5": "2026-12-08T06:20:20.000753+00:00",
    "TDP6": "2026-12-09T02:40:22.661354+00:00",
    "TDP7": "2026-12-08T17:20:24.587866+00:00",
@@ -41615,6 +41615,9 @@
   "2026 26 4k 7 75 75qned70bsa ai bluetooth|4480": {
    "pechinchou": "2026-12-09T11:20:23.553422+00:00"
   },
+  "2026 32 full hd led roku semp smart|900": {
+   "achadosdotb": "2026-12-09T20:30:28.887633+00:00"
+  },
   "2026 43 4k frame qled samsung smart the|3680": {
    "achadosdotb": "2026-12-09T02:00:32.660218+00:00"
   },
@@ -41626,9 +41629,6 @@
   },
   "2026 4k 65 65p7l app google qled smart|2840": {
    "pechinchou": "2026-12-08T21:20:28.006759+00:00"
-  },
-  "20l micro ondas philco|520": {
-   "gurudaspromos": "2026-12-08T20:30:26.796855+00:00"
   },
   "220v 80w air climatizador flash mondial|280": {
    "gurudaspromos": "2026-12-08T23:10:47.316921+00:00"
@@ -42043,31 +42043,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T20:20:35.404258+00:00"
+   "ultimo_ok": "2026-12-09T20:30:27.847649+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T20:20:34.771028+00:00"
+   "ultimo_ok": "2026-12-09T20:30:27.336847+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T20:20:36.039189+00:00"
+   "ultimo_ok": "2026-12-09T20:30:28.366166+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T20:20:36.317371+00:00"
+   "ultimo_ok": "2026-12-09T20:30:28.598589+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T20:20:36.629865+00:00"
+   "ultimo_ok": "2026-12-09T20:30:28.857616+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T20:20:35.719286+00:00"
+   "ultimo_ok": "2026-12-09T20:30:28.110350+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T20:20:35.073477+00:00"
+   "ultimo_ok": "2026-12-09T20:30:27.579051+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -42078,7 +42078,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-09T17:20:36-03:00",
+ "ultima_execucao": "2026-12-09T17:30:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -42343,8 +42343,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14019",
-   "achadosdotb/14020",
    "achadosdotb/14021",
    "achadosdotb/14022",
    "achadosdotb/14023",
@@ -42642,7 +42640,9 @@
    "achadosdotb/14318",
    "achadosdotb/14319",
    "achadosdotb/14320",
-   "achadosdotb/14321"
+   "achadosdotb/14321",
+   "achadosdotb/14322",
+   "achadosdotb/14323"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -42863,7 +42863,6 @@
    "cupons_desconto/85178"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53958",
    "gurudaspromos/53959",
    "gurudaspromos/53960",
    "gurudaspromos/53961",
@@ -43162,7 +43161,8 @@
    "gurudaspromos/54254",
    "gurudaspromos/54255",
    "gurudaspromos/54256",
-   "gurudaspromos/54257"
+   "gurudaspromos/54257",
+   "gurudaspromos/54258"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -43687,8 +43687,6 @@
    "pechinchou/245020"
   ],
   "pelandobr": [
-   "pelandobr/104608",
-   "pelandobr/104609",
    "pelandobr/104610",
    "pelandobr/104611",
    "pelandobr/104612",
@@ -43986,7 +43984,9 @@
    "pelandobr/104904",
    "pelandobr/104905",
    "pelandobr/104906",
-   "pelandobr/104907"
+   "pelandobr/104907",
+   "pelandobr/104908",
+   "pelandobr/104909"
   ]
  }
 }
