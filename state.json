@@ -41401,6 +41401,9 @@
   "1 4 alarme anti arrombamento biometrica cartao chave|180": {
    "pechinchou": "2026-12-09T13:50:25.109310+00:00"
   },
+  "100100000457box 5 5500 amd ceramica processador ryzen|460": {
+   "pechinchou": "2026-12-09T21:30:29.422747+00:00"
+  },
   "100l bivolt flexbeer freezer horizontal inverter midea|1300": {
    "pechinchou": "2026-12-08T21:41:05.177234+00:00"
   },
@@ -42066,31 +42069,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T21:20:32.731097+00:00"
+   "ultimo_ok": "2026-12-09T21:30:28.350793+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T21:20:32.117139+00:00"
+   "ultimo_ok": "2026-12-09T21:30:27.887485+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T21:20:33.354338+00:00"
+   "ultimo_ok": "2026-12-09T21:30:28.825470+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T21:20:33.647661+00:00"
+   "ultimo_ok": "2026-12-09T21:30:29.147828+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T21:20:33.953214+00:00"
+   "ultimo_ok": "2026-12-09T21:30:29.387910+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T21:20:33.044602+00:00"
+   "ultimo_ok": "2026-12-09T21:30:28.587717+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T21:20:32.405386+00:00"
+   "ultimo_ok": "2026-12-09T21:30:28.103983+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -42101,7 +42104,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-09T18:20:33-03:00",
+ "ultima_execucao": "2026-12-09T18:30:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -42282,6 +42285,11 @@
   "https://melhores.la/3VPv4G": {
    "datas": "sim",
    "quando": "2026-12-04T17:20:29.228769+00:00"
+  },
+  "https://melhores.la/Ah8oJ8": {
+   "datas": "?",
+   "quando": "2026-12-09T21:30:30.580602+00:00",
+   "texto": "  \n \n \n milheiro smiles a partir de r$ 15,55 enviando pontos uau caixa mais dinheiro com bonus \n |  \n \n \n \n \n daniel gadelha \n \n\t\t\t\t\t\t\t\t\t09/12/2026 as 18:22\t\t\t\t\t\t\t\t \n \n \n \n milheiro smiles a partir de r$ 15,55 enviando pontos uau caixa mais dinheiro com bonus \n |  para os demais clientes que forem elegiveis somente a 40% de bonus, o valor do milheiro fica em r$ 20, muito caro"
   },
   "https://melhores.la/CxJL6v": {
    "datas": "?",
@@ -42890,7 +42898,6 @@
    "cupons_desconto/85182"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53966",
    "gurudaspromos/53967",
    "gurudaspromos/53968",
    "gurudaspromos/53969",
@@ -43189,7 +43196,8 @@
    "gurudaspromos/54262",
    "gurudaspromos/54263",
    "gurudaspromos/54264",
-   "gurudaspromos/54265"
+   "gurudaspromos/54265",
+   "gurudaspromos/54266"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -43290,7 +43298,8 @@
    "melhoresdestinos/20620",
    "melhoresdestinos/20621",
    "melhoresdestinos/20622",
-   "melhoresdestinos/20623"
+   "melhoresdestinos/20623",
+   "melhoresdestinos/20624"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -43411,10 +43420,10 @@
    "passageirodeprimeira/30042",
    "passageirodeprimeira/30043",
    "passageirodeprimeira/30044",
-   "passageirodeprimeira/30045"
+   "passageirodeprimeira/30045",
+   "passageirodeprimeira/30046"
   ],
   "pechinchou": [
-   "pechinchou/244726",
    "pechinchou/244727",
    "pechinchou/244728",
    "pechinchou/244729",
@@ -43713,11 +43722,10 @@
    "pechinchou/245023",
    "pechinchou/245024",
    "pechinchou/245025",
-   "pechinchou/245026"
+   "pechinchou/245026",
+   "pechinchou/245027"
   ],
   "pelandobr": [
-   "pelandobr/104618",
-   "pelandobr/104619",
    "pelandobr/104620",
    "pelandobr/104621",
    "pelandobr/104622",
@@ -44015,7 +44023,9 @@
    "pelandobr/104914",
    "pelandobr/104915",
    "pelandobr/104916",
-   "pelandobr/104917"
+   "pelandobr/104917",
+   "pelandobr/104918",
+   "pelandobr/104919"
   ]
  }
 }
