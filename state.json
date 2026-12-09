@@ -752,7 +752,7 @@
    "SONOMELI": "2026-12-06T21:10:20.230552+00:00",
    "SUPER15NATAL": "2026-12-04T19:00:34.929878+00:00",
    "SUPERDESCONTO": "2026-12-08T00:40:22.569802+00:00",
-   "SUPERPROMO35": "2026-12-08T16:30:25.442194+00:00",
+   "SUPERPROMO35": "2026-12-09T02:50:25.685763+00:00",
    "TECHMELI": "2026-12-02T23:10:21.130571+00:00",
    "TVCASASBAHIA": "2026-12-02T21:20:23.696714+00:00",
    "TVMELI": "2026-12-03T17:50:39.496226+00:00",
@@ -16420,6 +16420,38 @@
   "37 8 alexa antes aparece barato echo mais natal show": {
    "quando": "2026-12-08T13:50:26.574816+00:00",
    "regs": []
+  },
+  "3atm agua aurafit g12 gps resistente smartwatch": {
+   "quando": "2026-12-09T02:50:28.214737+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-19",
+     "id": "pelandobr/102052",
+     "nome": "Smartwatch Aurafit G12 GPS Resistência Água Preto",
+     "preco": 219.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/102052"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-03",
+     "id": "pechinchou/243716",
+     "nome": "Relógio Smartwatch Aurafit G12, Gps, Resistência À Água 3atm Preto Mesh Preto Ve",
+     "preco": 178.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/243716"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-16",
+     "id": "gurudaspromos/50650",
+     "nome": "Smartwatch Aurafit G12, Gps",
+     "preco": 228.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/50650"
+    }
+   ]
   },
   "3d 45h anc basike bateria fone som": {
    "quando": "2026-12-07T18:00:39.804472+00:00",
@@ -36277,6 +36309,18 @@
    "normal": 2099.9,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14202"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-09T02:50:28.214773+00:00",
+   "final": 217.88,
+   "link": "https://tecno.click/f1i",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (3 promoções em 1 meses)",
+   "nome": "Smartwatch Aurafit G12 GPS Resistente à Água 3ATM",
+   "normal": 219.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14203"
   }
  ],
  "radar_vistos": {
@@ -36698,6 +36742,9 @@
   "3a 5 alexa amazon geracao show smart speaker|580": {
    "achadosdotb": "2026-12-08T16:50:22.665775+00:00"
   },
+  "3atm agua aurafit g12 gps resistente smartwatch|220": {
+   "achadosdotb": "2026-12-09T02:50:27.609889+00:00"
+  },
   "3d 6 70 branqueadora dente oral pasta white|20": {
    "pechinchou": "2026-12-08T13:09:27.024453+00:00"
   },
@@ -36993,31 +37040,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T02:40:23.685352+00:00"
+   "ultimo_ok": "2026-12-09T02:50:26.715432+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T02:40:23.235718+00:00"
+   "ultimo_ok": "2026-12-09T02:50:26.257418+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T02:40:24.187645+00:00"
+   "ultimo_ok": "2026-12-09T02:50:27.184278+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T02:40:24.381455+00:00"
+   "ultimo_ok": "2026-12-09T02:50:27.380023+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T02:40:24.603374+00:00"
+   "ultimo_ok": "2026-12-09T02:50:27.581997+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T02:40:23.922502+00:00"
+   "ultimo_ok": "2026-12-09T02:50:26.951921+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T02:40:23.444397+00:00"
+   "ultimo_ok": "2026-12-09T02:50:26.474610+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -37028,7 +37075,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-08T23:40:44-03:00",
+ "ultima_execucao": "2026-12-08T23:50:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -37234,7 +37281,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13900",
    "achadosdotb/13901",
    "achadosdotb/13902",
    "achadosdotb/13903",
@@ -37533,7 +37579,8 @@
    "achadosdotb/14199",
    "achadosdotb/14200",
    "achadosdotb/14201",
-   "achadosdotb/14202"
+   "achadosdotb/14202",
+   "achadosdotb/14203"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
