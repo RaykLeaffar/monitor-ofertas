@@ -840,7 +840,6 @@
    "TENISOFERTAS": "2026-12-03T11:30:25.957011+00:00"
   },
   "shopee": {
-   "70D3D3SC0NT0": "2026-12-02T18:50:35.852910+00:00",
    "APLIC": "2026-12-08T13:40:24.788007+00:00",
    "APROVEIT4AF": "2026-12-05T14:10:19.233891+00:00",
    "CLASSICO50": "2026-12-08T21:00:31.444580+00:00",
@@ -41373,9 +41372,6 @@
   "11 gigante litros|320": {
    "gurudaspromos": "2026-12-09T12:40:45.407432+00:00"
   },
-  "110v 13 16 220v 5kg cesto inox lavadora|1600": {
-   "pelandobr": "2026-12-08T18:50:23.752636+00:00"
-  },
   "120 160w bluetooth caixa jbl partybox rms som|1520": {
    "pechinchou": "2026-12-09T12:40:45.406426+00:00"
   },
@@ -41631,6 +41627,9 @@
   "240gb a400 beneficio custo kingston otimo sata ssd|320": {
    "achadosdotb": "2026-12-09T16:30:32.401145+00:00"
   },
+  "240gb a400 kingston sata ssd|320": {
+   "cupons_desconto": "2026-12-09T18:50:37.887060+00:00"
+  },
   "24gb 50mp 512gb 5g 70 camera edge fusion|2400": {
    "achadosdotb": "2026-12-09T13:50:23.907151+00:00"
   },
@@ -41648,6 +41647,9 @@
   },
   "25 65 c7l magalu natal off presente tcl|5680": {
    "achadosdotb": "2026-12-08T22:20:25.306753+00:00"
+  },
+  "27 300hz full gamer hd hdr ips monitor|900": {
+   "pelandobr": "2026-12-09T18:50:37.889048+00:00"
   },
   "27 512gb 5g floresta motorola smartphone verde|5560": {
    "pelandobr": "2026-12-09T14:30:34.460933+00:00"
@@ -41748,6 +41750,9 @@
   "41 activate hyrox masculino nitro puma tam tenis|780": {
    "cupons_desconto": "2026-12-09T14:30:32.954168+00:00"
   },
+  "43 audio dolby full hd hdr10 p43cra philco|1360": {
+   "cupons_desconto": "2026-12-09T18:50:37.888686+00:00"
+  },
   "43 audio dolby full hd hdr10 philco roku|1360": {
    "achadosdotb": "2026-12-09T10:00:32.628456+00:00"
   },
@@ -41789,9 +41794,6 @@
   },
   "4k 55 livre mercado roku s62r semp smart|2500": {
    "achadosdotb": "2026-12-09T03:10:43.862100+00:00"
-  },
-  "4k 58 philco roku smart tv|2400": {
-   "achadosdotb": "2026-12-08T18:50:23.755604+00:00"
   },
   "4k 65 65pug8100 78 ambilight atmos dolby hdr10|2700": {
    "pechinchou": "2026-12-08T21:20:28.006269+00:00"
@@ -42032,31 +42034,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T18:40:28.327895+00:00"
+   "ultimo_ok": "2026-12-09T18:50:36.653695+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T18:40:27.708789+00:00"
+   "ultimo_ok": "2026-12-09T18:50:36.032625+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T18:40:28.940813+00:00"
+   "ultimo_ok": "2026-12-09T18:50:37.279815+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T18:40:29.250238+00:00"
+   "ultimo_ok": "2026-12-09T18:50:37.570616+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T18:40:29.538100+00:00"
+   "ultimo_ok": "2026-12-09T18:50:37.870518+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T18:40:28.626230+00:00"
+   "ultimo_ok": "2026-12-09T18:50:36.971571+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T18:40:28.000997+00:00"
+   "ultimo_ok": "2026-12-09T18:50:36.330717+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -42067,7 +42069,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-09T15:40:56-03:00",
+ "ultima_execucao": "2026-12-09T15:50:37-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -42332,7 +42334,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13998",
    "achadosdotb/13999",
    "achadosdotb/14000",
    "achadosdotb/14001",
@@ -42631,7 +42632,8 @@
    "achadosdotb/14297",
    "achadosdotb/14298",
    "achadosdotb/14299",
-   "achadosdotb/14300"
+   "achadosdotb/14300",
+   "achadosdotb/14301"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -42846,10 +42848,12 @@
    "cupons_desconto/85172",
    "cupons_desconto/85173",
    "cupons_desconto/85174",
-   "cupons_desconto/85175"
+   "cupons_desconto/85175",
+   "cupons_desconto/85176",
+   "cupons_desconto/85177",
+   "cupons_desconto/85178"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53946",
    "gurudaspromos/53947",
    "gurudaspromos/53948",
    "gurudaspromos/53949",
@@ -43148,7 +43152,8 @@
    "gurudaspromos/54242",
    "gurudaspromos/54243",
    "gurudaspromos/54244",
-   "gurudaspromos/54245"
+   "gurudaspromos/54245",
+   "gurudaspromos/54246"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -43671,8 +43676,6 @@
    "pechinchou/245012"
   ],
   "pelandobr": [
-   "pelandobr/104593",
-   "pelandobr/104594",
    "pelandobr/104595",
    "pelandobr/104596",
    "pelandobr/104597",
@@ -43970,7 +43973,9 @@
    "pelandobr/104889",
    "pelandobr/104890",
    "pelandobr/104891",
-   "pelandobr/104892"
+   "pelandobr/104892",
+   "pelandobr/104893",
+   "pelandobr/104894"
   ]
  }
 }
