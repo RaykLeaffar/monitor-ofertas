@@ -621,6 +621,7 @@
    "PAYDAY150": "2026-12-07T20:00:30.517523+00:00",
    "PAYDAY200": "2026-12-08T21:20:24.402156+00:00",
    "PAYDAYCASA100": "2026-12-07T10:50:23.402456+00:00",
+   "PAYDAYCASA50": "2026-12-09T00:00:27.590886+00:00",
    "PAYDAYELETRO150": "2026-12-05T14:40:20.788918+00:00",
    "PAYDAYELETRO300": "2026-12-04T22:30:29.134759+00:00",
    "PERF30": "2026-12-02T14:17:13.493251+00:00",
@@ -36416,6 +36417,9 @@
   "128gb 5g a57 combo lte preco ultra2 unico|3000": {
    "achadosdotb": "2026-12-08T21:41:03.273153+00:00"
   },
+  "128gb fe galaxy prata s10 samsung tab|3240": {
+   "achadosdotb": "2026-12-09T00:00:29.542299+00:00"
+  },
   "12gb 256gb 5g ai galaxy ram s25 samsung|4020": {
    "achadosdotb": "2026-12-08T20:40:56.207293+00:00"
   },
@@ -36457,6 +36461,9 @@
   },
   "15 256gb 5 8gb asus go ryzen ssd|2480": {
    "achadosdotb": "2026-12-08T20:11:11.896298+00:00"
+  },
+  "15 256gb 8gb asus fhd i5 ssd vivobook|3100": {
+   "achadosdotb": "2026-12-09T00:00:29.541398+00:00"
   },
   "15 3 512gb 7 lenovo notebook ryzen slim|3120": {
    "achadosdotb": "2026-12-08T11:50:20.229399+00:00"
@@ -36906,31 +36913,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T23:50:34.247373+00:00"
+   "ultimo_ok": "2026-12-09T00:00:28.687665+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T23:50:33.625903+00:00"
+   "ultimo_ok": "2026-12-09T00:00:28.267808+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T23:50:34.863364+00:00"
+   "ultimo_ok": "2026-12-09T00:00:29.126344+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T23:50:35.170218+00:00"
+   "ultimo_ok": "2026-12-09T00:00:29.319481+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T23:50:35.473845+00:00"
+   "ultimo_ok": "2026-12-09T00:00:29.522289+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T23:50:34.559881+00:00"
+   "ultimo_ok": "2026-12-09T00:00:28.911562+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-08T23:50:33.925533+00:00"
+   "ultimo_ok": "2026-12-09T00:00:28.463193+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -36941,7 +36948,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-08T20:50:35-03:00",
+ "ultima_execucao": "2026-12-08T21:00:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -37147,8 +37154,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13878",
-   "achadosdotb/13879",
    "achadosdotb/13880",
    "achadosdotb/13881",
    "achadosdotb/13882",
@@ -37446,7 +37451,9 @@
    "achadosdotb/14177",
    "achadosdotb/14178",
    "achadosdotb/14179",
-   "achadosdotb/14180"
+   "achadosdotb/14180",
+   "achadosdotb/14181",
+   "achadosdotb/14182"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -37648,7 +37655,6 @@
    "cupons_desconto/85159"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53814",
    "gurudaspromos/53815",
    "gurudaspromos/53816",
    "gurudaspromos/53817",
@@ -37947,7 +37953,8 @@
    "gurudaspromos/54110",
    "gurudaspromos/54111",
    "gurudaspromos/54112",
-   "gurudaspromos/54113"
+   "gurudaspromos/54113",
+   "gurudaspromos/54114"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -38147,7 +38154,6 @@
    "passageirodeprimeira/30029"
   ],
   "pechinchou": [
-   "pechinchou/244605",
    "pechinchou/244606",
    "pechinchou/244607",
    "pechinchou/244608",
@@ -38446,10 +38452,10 @@
    "pechinchou/244901",
    "pechinchou/244902",
    "pechinchou/244903",
-   "pechinchou/244904"
+   "pechinchou/244904",
+   "pechinchou/244905"
   ],
   "pelandobr": [
-   "pelandobr/104497",
    "pelandobr/104498",
    "pelandobr/104499",
    "pelandobr/104500",
@@ -38748,7 +38754,8 @@
    "pelandobr/104793",
    "pelandobr/104794",
    "pelandobr/104795",
-   "pelandobr/104796"
+   "pelandobr/104796",
+   "pelandobr/104797"
   ]
  }
 }
