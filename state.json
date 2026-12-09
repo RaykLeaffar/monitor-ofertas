@@ -42113,6 +42113,9 @@
   "4k 55 ai hd lg smart thinq tv|2440": {
    "achadosdotb": "2026-12-09T13:00:35.700350+00:00"
   },
+  "4k 55 audio dolby hdr10 roku semp smart|1800": {
+   "achadosdotb": "2026-12-09T23:30:26.130230+00:00"
+  },
   "4k 55 livre mercado roku s62r semp smart|2500": {
    "achadosdotb": "2026-12-09T03:10:43.862100+00:00"
   },
@@ -42331,31 +42334,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T23:20:24.022357+00:00"
+   "ultimo_ok": "2026-12-09T23:30:25.267600+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T23:20:23.387368+00:00"
+   "ultimo_ok": "2026-12-09T23:30:24.838712+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T23:20:24.645381+00:00"
+   "ultimo_ok": "2026-12-09T23:30:25.707759+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T23:20:24.942787+00:00"
+   "ultimo_ok": "2026-12-09T23:30:25.896558+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T23:20:25.235726+00:00"
+   "ultimo_ok": "2026-12-09T23:30:26.107272+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T23:20:24.338205+00:00"
+   "ultimo_ok": "2026-12-09T23:30:25.488634+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T23:20:23.693411+00:00"
+   "ultimo_ok": "2026-12-09T23:30:25.032052+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -42366,7 +42369,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-09T20:20:25-03:00",
+ "ultima_execucao": "2026-12-09T20:30:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -42641,7 +42644,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14048",
    "achadosdotb/14049",
    "achadosdotb/14050",
    "achadosdotb/14051",
@@ -42940,7 +42942,8 @@
    "achadosdotb/14349",
    "achadosdotb/14350",
    "achadosdotb/14351",
-   "achadosdotb/14352"
+   "achadosdotb/14352",
+   "achadosdotb/14353"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -43168,7 +43171,6 @@
    "cupons_desconto/85185"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53984",
    "gurudaspromos/53985",
    "gurudaspromos/53986",
    "gurudaspromos/53987",
@@ -43467,7 +43469,8 @@
    "gurudaspromos/54280",
    "gurudaspromos/54281",
    "gurudaspromos/54282",
-   "gurudaspromos/54283"
+   "gurudaspromos/54283",
+   "gurudaspromos/54284"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -44000,7 +44003,6 @@
    "pechinchou/245048"
   ],
   "pelandobr": [
-   "pelandobr/104638",
    "pelandobr/104639",
    "pelandobr/104640",
    "pelandobr/104641",
@@ -44299,7 +44301,8 @@
    "pelandobr/104934",
    "pelandobr/104935",
    "pelandobr/104936",
-   "pelandobr/104937"
+   "pelandobr/104937",
+   "pelandobr/104938"
   ]
  }
 }
