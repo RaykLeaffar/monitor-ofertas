@@ -564,7 +564,7 @@
    "SAMSUNG200": "2026-12-03T22:20:35.062864+00:00",
    "SAMSUNG5": "2026-12-03T23:10:19.950357+00:00",
    "SAMSUNGSMART": "2026-12-04T11:40:20.941622+00:00",
-   "SEUNATAL": "2026-12-08T20:10:36.926872+00:00",
+   "SEUNATAL": "2026-12-09T09:20:23.812133+00:00",
    "SMICE20OFF": "2026-12-07T13:10:28.757972+00:00",
    "SSG250": "2026-12-03T23:20:19.200816+00:00",
    "TAVALENDO20": "2026-12-08T00:00:31.872616+00:00",
@@ -36766,6 +36766,9 @@
   "17 256 8 autorizado distribuidor gb iphone|4800": {
    "cupons_desconto": "2026-12-09T00:50:26.751254+00:00"
   },
+  "17 2tb cosmico iphone laranja max pro|13260": {
+   "achadosdotb": "2026-12-09T09:20:25.969110+00:00"
+  },
   "17kg care cesto clean electrolux essential filter inox|1740": {
    "pechinchou": "2026-12-08T16:00:40.898334+00:00"
   },
@@ -37232,31 +37235,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T09:10:26.172608+00:00"
+   "ultimo_ok": "2026-12-09T09:20:24.951156+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T09:10:25.557058+00:00"
+   "ultimo_ok": "2026-12-09T09:20:24.439162+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T09:10:26.819016+00:00"
+   "ultimo_ok": "2026-12-09T09:20:25.461586+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T09:10:27.093207+00:00"
+   "ultimo_ok": "2026-12-09T09:20:25.708736+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T09:10:27.376174+00:00"
+   "ultimo_ok": "2026-12-09T09:20:25.947531+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T09:10:26.488034+00:00"
+   "ultimo_ok": "2026-12-09T09:20:25.217721+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T09:10:25.847917+00:00"
+   "ultimo_ok": "2026-12-09T09:20:24.681310+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -37267,7 +37270,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-09T06:10:55-03:00",
+ "ultima_execucao": "2026-12-09T06:20:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -37473,7 +37476,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13908",
    "achadosdotb/13909",
    "achadosdotb/13910",
    "achadosdotb/13911",
@@ -37772,7 +37774,8 @@
    "achadosdotb/14207",
    "achadosdotb/14208",
    "achadosdotb/14209",
-   "achadosdotb/14210"
+   "achadosdotb/14210",
+   "achadosdotb/14211"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
