@@ -425,6 +425,26 @@
    "tipo": "radar",
    "ultimo": "2026-12-07T13:30:29.331892+00:00"
   },
+  "ad48b2fec0": {
+   "ativo_ate": null,
+   "chave": "radar|16e beneficio custo|3040|amazon",
+   "chave_produto": "radar|16e beneficio custo|3040|amazon",
+   "destino": "radar",
+   "enviado": "2026-12-09T22:50:26.149124+00:00",
+   "ids": [
+    106
+   ],
+   "link": "https://link.amazon/B0fIHnW9I",
+   "loja": "amazon",
+   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>16e É CUSTO BENEFÍCIO</b>\n<b>R$ 3.035,08</b> final\n📉 Menor em promoção: R$ 3.239,10 em 10/09/2025 (<a href=\"https://t.me/gurudaspromos/10490\">@gurudaspromos</a>) · típico em promoção: R$ 3.336,55\nHistórico: 4 promoções em 13 meses nos canais\nAmazon: R$ 3.035,08\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @gurudaspromos · <a href=\"https://t.me/gurudaspromos/54277\">post</a> · <a href=\"https://link.amazon/B0fIHnW9I\">oferta</a>",
+   "nome": "16e É CUSTO BENEFÍCIO",
+   "preco": 3035.08,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "16e É CUSTO BENEFÍCIO",
+   "tipo": "radar",
+   "ultimo": "2026-12-09T22:50:26.149140+00:00"
+  },
   "b9fe07dea0": {
    "ativo_ate": null,
    "chave": "radar|adidas base court grand masculino tenis|180|netshoes",
@@ -570,7 +590,6 @@
    "AFFBF05": "2026-12-03T20:40:39.684724+00:00",
    "BLACK800": "2026-12-03T19:20:24.216544+00:00",
    "BLACKAE12": "2026-12-03T21:50:25.644591+00:00",
-   "BLACKAE3": "2026-12-02T22:50:23.669842+00:00",
    "BLACKAE4": "2026-12-04T02:20:25.924015+00:00",
    "BLACKAE6": "2026-12-04T13:10:27.485588+00:00",
    "CYBERAE3": "2026-12-03T14:00:37.049926+00:00",
@@ -787,7 +806,7 @@
    "MELIXV": "2026-12-05T15:00:33.122636+00:00",
    "MELIYR": "2026-12-09T19:00:33.329149+00:00",
    "MELIZA": "2026-12-05T20:10:24.548171+00:00",
-   "MERCADO": "2026-12-09T12:30:30.314365+00:00",
+   "MERCADO": "2026-12-09T22:50:22.228895+00:00",
    "MEUDESCONTO": "2026-12-04T01:00:55.010219+00:00",
    "MODODIVA": "2026-12-04T12:10:22.200512+00:00",
    "MUNDOINFANTIL": "2026-12-05T22:00:27.941236+00:00",
@@ -2727,6 +2746,10 @@
   "radar|144hz 1ms 24 5 gamer gigabyte ips monitor|480|mercadolivre": {
    "final": 474.0,
    "quando": "2026-12-09T12:40:45.404759+00:00"
+  },
+  "radar|16e beneficio custo|3040|amazon": {
+   "final": 3035.08,
+   "quando": "2026-12-09T22:50:26.149147+00:00"
   },
   "radar|1ms 24 fhd ips lg monitor tela|460|mercadolivre": {
    "final": 469.39,
@@ -11379,6 +11402,56 @@
   "169 maleta parafusadeira pecas": {
    "quando": "2026-12-09T17:00:41.969421+00:00",
    "regs": []
+  },
+  "16e beneficio custo": {
+   "quando": "2026-12-09T22:50:25.559402+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2025-09-10",
+     "id": "gurudaspromos/10490",
+     "nome": "PAU A PAU COM O 16e NO QUESITO CUSTO BENEFÍCIO DOS IPHONES",
+     "preco": 3239.1,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/10490"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-03-04",
+     "id": "gurudaspromos/19836",
+     "nome": "IPHONE 16e EXCELENTE CUSTO BENEFICIO",
+     "preco": 3399.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/19836"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-06-06",
+     "id": "gurudaspromos/28978",
+     "nome": "16e É CUSTO BENEFÍCIO NA VEIA",
+     "preco": 3374.1,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/28978"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-10-02",
+     "id": "gurudaspromos/43768",
+     "nome": "16e É MUITO CUSTO BENEFÍCIO",
+     "preco": 3299.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/43768"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-09",
+     "id": "gurudaspromos/54277",
+     "nome": "16e É CUSTO BENEFÍCIO",
+     "preco": 3035.08,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54277"
+    }
+   ]
   },
   "16gb 240gb completo forge gamer i5 pc ssd": {
    "quando": "2026-12-08T19:40:43.865380+00:00",
@@ -41752,6 +41825,9 @@
   "169 maleta parafusadeira pecas|200": {
    "gurudaspromos": "2026-12-09T17:00:41.194422+00:00"
   },
+  "16e beneficio custo|3040": {
+   "gurudaspromos": "2026-12-09T22:50:24.742928+00:00"
+  },
   "16gb 3200mhz cl22 ddr4 macrovip memoria ram|560": {
    "achadosdotb": "2026-12-09T12:30:32.827330+00:00"
   },
@@ -41895,6 +41971,9 @@
   },
   "3 assinatura bros bundle mario meses nintendo online|1360": {
    "cupons_desconto": "2026-12-09T20:40:52.448050+00:00"
+  },
+  "3 assinatura bros console mario meses nintendo online|1600": {
+   "cupons_desconto": "2026-12-09T22:50:24.737140+00:00"
   },
   "3 casal correr guarda madesa monaco portas roupa|740": {
    "pechinchou": "2026-12-09T16:00:40.513092+00:00"
@@ -42233,6 +42312,9 @@
   "corrida mizuno neo pryzma tenis|240": {
    "pelandobr": "2026-12-09T03:20:24.519153+00:00"
   },
+  "demais electrolux precinho|1620": {
+   "gurudaspromos": "2026-12-09T22:50:26.149601+00:00"
+  },
   "disco drive pro ps5 slim|580": {
    "achadosdotb": "2026-12-09T09:50:21.326734+00:00"
   },
@@ -42254,6 +42336,9 @@
   "esse moral smartwatch tem|240": {
    "gurudaspromos": "2026-12-09T17:50:24.915861+00:00"
   },
+  "gateron kt68 machenike pro rgb teclado tela white|320": {
+   "achadosdotb": "2026-12-09T22:50:24.741329+00:00"
+  },
   "ia m5 macbook potencia pro|14800": {
    "achadosdotb": "2026-12-09T22:10:59.997933+00:00"
   },
@@ -42267,31 +42352,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T22:40:19.898607+00:00"
+   "ultimo_ok": "2026-12-09T22:50:23.593084+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T22:40:19.462379+00:00"
+   "ultimo_ok": "2026-12-09T22:50:23.010033+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T22:40:20.379074+00:00"
+   "ultimo_ok": "2026-12-09T22:50:24.175134+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T22:40:20.589947+00:00"
+   "ultimo_ok": "2026-12-09T22:50:24.438041+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T22:40:20.805937+00:00"
+   "ultimo_ok": "2026-12-09T22:50:24.717273+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T22:40:20.145677+00:00"
+   "ultimo_ok": "2026-12-09T22:50:23.880448+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T22:40:19.665185+00:00"
+   "ultimo_ok": "2026-12-09T22:50:23.290731+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -42302,7 +42387,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-09T19:40:39-03:00",
+ "ultima_execucao": "2026-12-09T19:50:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -42577,8 +42662,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14041",
-   "achadosdotb/14042",
    "achadosdotb/14043",
    "achadosdotb/14044",
    "achadosdotb/14045",
@@ -42876,7 +42959,9 @@
    "achadosdotb/14342",
    "achadosdotb/14343",
    "achadosdotb/14344",
-   "achadosdotb/14345"
+   "achadosdotb/14345",
+   "achadosdotb/14346",
+   "achadosdotb/14347"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -43098,13 +43183,12 @@
    "cupons_desconto/85179",
    "cupons_desconto/85180",
    "cupons_desconto/85181",
-   "cupons_desconto/85182"
+   "cupons_desconto/85182",
+   "cupons_desconto/85183",
+   "cupons_desconto/85184",
+   "cupons_desconto/85185"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53977",
-   "gurudaspromos/53978",
-   "gurudaspromos/53979",
-   "gurudaspromos/53980",
    "gurudaspromos/53981",
    "gurudaspromos/53982",
    "gurudaspromos/53983",
@@ -43400,7 +43484,11 @@
    "gurudaspromos/54273",
    "gurudaspromos/54274",
    "gurudaspromos/54275",
-   "gurudaspromos/54276"
+   "gurudaspromos/54276",
+   "gurudaspromos/54277",
+   "gurudaspromos/54278",
+   "gurudaspromos/54279",
+   "gurudaspromos/54280"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -43933,8 +44021,6 @@
    "pechinchou/245045"
   ],
   "pelandobr": [
-   "pelandobr/104631",
-   "pelandobr/104632",
    "pelandobr/104633",
    "pelandobr/104634",
    "pelandobr/104635",
@@ -44232,7 +44318,9 @@
    "pelandobr/104927",
    "pelandobr/104928",
    "pelandobr/104929",
-   "pelandobr/104930"
+   "pelandobr/104930",
+   "pelandobr/104931",
+   "pelandobr/104932"
   ]
  }
 }
