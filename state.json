@@ -525,7 +525,7 @@
    "TDP1": "2026-12-08T15:30:28.341883+00:00",
    "TDP2": "2026-12-08T13:20:20.632005+00:00",
    "TDP3": "2026-12-08T23:30:26.713169+00:00",
-   "TDP4": "2026-12-08T11:00:37.929112+00:00",
+   "TDP4": "2026-12-09T00:50:24.748481+00:00",
    "TDP5": "2026-12-08T06:20:20.000753+00:00",
    "TDP6": "2026-12-07T14:30:24.093184+00:00",
    "TDP7": "2026-12-08T17:20:24.587866+00:00",
@@ -689,7 +689,7 @@
    "LEVEAGORA25": "2026-12-07T14:50:32.530358+00:00",
    "LEVEAGORA35": "2026-12-04T18:00:33.291294+00:00",
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
-   "LOOKDODIA": "2026-12-08T16:30:25.442194+00:00",
+   "LOOKDODIA": "2026-12-09T00:50:24.748481+00:00",
    "M4MELI": "2026-12-04T19:30:29.253282+00:00",
    "MAISCUPONS30": "2026-12-05T23:18:57.488638+00:00",
    "MAISDESCONTO": "2026-12-08T15:30:28.341883+00:00",
@@ -36254,9 +36254,6 @@
   "007 amazon edicao especial first light ps5|200": {
    "achadosdotb": "2026-12-08T19:30:33.445209+00:00"
   },
-  "01 110v 1200w 21 micro mo mondial ondas|380": {
-   "pechinchou": "2026-12-08T00:50:19.902125+00:00"
-  },
   "01b 200w aiwa aws bbs bluetooth boombox caixa|1100": {
    "pechinchou": "2026-12-08T17:10:46.458444+00:00"
   },
@@ -36317,9 +36314,6 @@
   },
   "10 aparador oneblade pelos philips qp1424|80": {
    "pelandobr": "2026-12-08T20:50:24.674630+00:00"
-  },
-  "100 100w 14h 4 alok alto ate autonomia|700": {
-   "cupons_desconto": "2026-12-08T00:50:19.897509+00:00"
   },
   "100 5 anti aplicativo aspirador automatico carregamento kabum|400": {
    "cupons_desconto": "2026-12-08T13:30:28.054955+00:00"
@@ -36486,6 +36480,9 @@
   "16gb 3200mhz ddr4 memoria power ram silicon|200": {
    "pelandobr": "2026-12-08T10:00:36.539787+00:00"
   },
+  "17 256 8 autorizado distribuidor gb iphone|4800": {
+   "cupons_desconto": "2026-12-09T00:50:26.751254+00:00"
+  },
   "17kg care cesto clean electrolux essential filter inox|1740": {
    "pechinchou": "2026-12-08T16:00:40.898334+00:00"
   },
@@ -36527,9 +36524,6 @@
   },
   "2 endless fantasy granblue ragnarok relink switch|260": {
    "achadosdotb": "2026-12-08T18:10:38.903923+00:00"
-  },
-  "2 jogo legend nintendo ocarina of switch the|320": {
-   "cupons_desconto": "2026-12-08T00:50:19.901514+00:00"
   },
   "2 legend nintendo ocarina of switch the time|320": {
    "achadosdotb": "2026-12-08T23:10:46.294434+00:00"
@@ -36655,6 +36649,9 @@
    "pechinchou": "2026-12-07T19:33:22.008302+00:00",
    "pelandobr": "2026-12-08T12:10:45.035938+00:00"
   },
+  "40mm 8 bluetooth galaxy samsung smartwatch watch|840": {
+   "achadosdotb": "2026-12-09T00:50:26.753277+00:00"
+  },
   "40mm ai bt galaxy samsung smartwatch watch9|1220": {
    "pechinchou": "2026-12-08T16:41:00.629065+00:00"
   },
@@ -36754,6 +36751,9 @@
   },
   "5700x 7 criacao jogos potencia ryzen|1160": {
    "achadosdotb": "2026-12-08T17:00:32.023254+00:00"
+  },
+  "5a alexa dot echo geracao som vibrante|360": {
+   "achadosdotb": "2026-12-09T00:50:26.754816+00:00"
   },
   "5g bateria desempenho duradoura g37 moto|980": {
    "achadosdotb": "2026-12-08T18:30:28.298176+00:00"
@@ -36913,31 +36913,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T00:40:21.465569+00:00"
+   "ultimo_ok": "2026-12-09T00:50:25.814015+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T00:40:20.991752+00:00"
+   "ultimo_ok": "2026-12-09T00:50:25.335164+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T00:40:21.973332+00:00"
+   "ultimo_ok": "2026-12-09T00:50:26.284399+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T00:40:22.201379+00:00"
+   "ultimo_ok": "2026-12-09T00:50:26.498474+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T00:40:22.435502+00:00"
+   "ultimo_ok": "2026-12-09T00:50:26.715456+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T00:40:21.728892+00:00"
+   "ultimo_ok": "2026-12-09T00:50:26.052318+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T00:40:21.221007+00:00"
+   "ultimo_ok": "2026-12-09T00:50:25.557138+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -36948,7 +36948,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-08T21:40:40-03:00",
+ "ultima_execucao": "2026-12-08T21:50:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -37154,8 +37154,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13882",
-   "achadosdotb/13883",
    "achadosdotb/13884",
    "achadosdotb/13885",
    "achadosdotb/13886",
@@ -37453,7 +37451,9 @@
    "achadosdotb/14181",
    "achadosdotb/14182",
    "achadosdotb/14183",
-   "achadosdotb/14184"
+   "achadosdotb/14184",
+   "achadosdotb/14185",
+   "achadosdotb/14186"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -37652,13 +37652,12 @@
    "cupons_desconto/85156",
    "cupons_desconto/85157",
    "cupons_desconto/85158",
-   "cupons_desconto/85159"
+   "cupons_desconto/85159",
+   "cupons_desconto/85160",
+   "cupons_desconto/85161",
+   "cupons_desconto/85162"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53824",
-   "gurudaspromos/53825",
-   "gurudaspromos/53826",
-   "gurudaspromos/53827",
    "gurudaspromos/53828",
    "gurudaspromos/53829",
    "gurudaspromos/53830",
@@ -37954,7 +37953,11 @@
    "gurudaspromos/54120",
    "gurudaspromos/54121",
    "gurudaspromos/54122",
-   "gurudaspromos/54123"
+   "gurudaspromos/54123",
+   "gurudaspromos/54124",
+   "gurudaspromos/54125",
+   "gurudaspromos/54126",
+   "gurudaspromos/54127"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -38456,8 +38459,6 @@
    "pechinchou/244912"
   ],
   "pelandobr": [
-   "pelandobr/104505",
-   "pelandobr/104506",
    "pelandobr/104507",
    "pelandobr/104508",
    "pelandobr/104509",
@@ -38755,7 +38756,9 @@
    "pelandobr/104801",
    "pelandobr/104802",
    "pelandobr/104803",
-   "pelandobr/104804"
+   "pelandobr/104804",
+   "pelandobr/104805",
+   "pelandobr/104806"
   ]
  }
 }
