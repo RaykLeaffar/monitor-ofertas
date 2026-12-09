@@ -301,6 +301,26 @@
    "tipo": "viagem",
    "ultimo": "2026-12-04T12:50:31.411673+00:00"
   },
+  "806343ce75": {
+   "ativo_ate": null,
+   "chave": "radar|1ms 24 fhd ips lg monitor tela|460|mercadolivre",
+   "chave_produto": "radar|1ms 24 fhd ips lg monitor tela|460|mercadolivre",
+   "destino": "radar",
+   "enviado": "2026-12-09T13:00:38.615217+00:00",
+   "ids": [
+    104
+   ],
+   "link": "https://meli.la/1JuzH7j",
+   "loja": "mercadolivre",
+   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>Monitor LG FHD, tela IPS 24, 1ms</b>\n<b>R$ 469,39</b> final\n📉 Menor em promoção: R$ 492 em 14/11/2026 (<a href=\"https://t.me/pechinchou/237138\">@pechinchou</a>) · típico em promoção: R$ 578,50\nHistórico: 18 promoções em 29 meses nos canais\nMercado Livre: R$ 469,39\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @gurudaspromos · <a href=\"https://t.me/gurudaspromos/54169\">post</a> · <a href=\"https://meli.la/1JuzH7j\">oferta</a>",
+   "nome": "Monitor LG FHD, tela IPS 24, 1ms",
+   "preco": 469.39,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Monitor LG FHD, tela IPS 24, 1ms",
+   "tipo": "radar",
+   "ultimo": "2026-12-09T13:00:38.615238+00:00"
+  },
   "93c4cd28cd": {
    "ativo_ate": null,
    "chave": "radar|lifestyle masculino og park puma tenis verde|220|netshoes",
@@ -681,7 +701,7 @@
    "AOPLFFKWFJIOQWFN": "2026-12-02T17:05:10.923266+00:00",
    "APROVEITA22": "2026-12-04T13:50:23.681361+00:00",
    "AQUINOMELI": "2026-12-09T12:30:30.314365+00:00",
-   "AQUITEMPROMO": "2026-12-09T12:50:24.050511+00:00",
+   "AQUITEMPROMO": "2026-12-09T13:00:33.584956+00:00",
    "BASEFORTE": "2026-12-07T21:40:22.869829+00:00",
    "BOAESCOLHAMELI": "2026-12-04T17:00:34.038848+00:00",
    "BUMELI": "2026-12-08T17:10:25.385369+00:00",
@@ -716,10 +736,10 @@
    "LIQUIDAOU": "2026-12-02T18:40:22.264978+00:00",
    "LOOKDODIA": "2026-12-09T00:50:24.748481+00:00",
    "M4MELI": "2026-12-04T19:30:29.253282+00:00",
-   "M9MELI": "2026-12-09T12:40:21.265453+00:00",
+   "M9MELI": "2026-12-09T13:00:33.584956+00:00",
    "MAISCUPONS30": "2026-12-05T23:18:57.488638+00:00",
    "MAISDESCONTO": "2026-12-08T15:30:28.341883+00:00",
-   "MELI03": "2026-12-09T12:40:21.265453+00:00",
+   "MELI03": "2026-12-09T13:00:33.584956+00:00",
    "MELI0R": "2026-12-07T16:50:19.549237+00:00",
    "MELI2A": "2026-12-06T17:00:28.828029+00:00",
    "MELI2E": "2026-12-05T14:30:23.533543+00:00",
@@ -2691,6 +2711,10 @@
   "radar|144hz 1ms 24 5 gamer gigabyte ips monitor|480|mercadolivre": {
    "final": 474.0,
    "quando": "2026-12-09T12:40:45.404759+00:00"
+  },
+  "radar|1ms 24 fhd ips lg monitor tela|460|mercadolivre": {
+   "final": 469.39,
+   "quando": "2026-12-09T13:00:38.615248+00:00"
   },
   "radar|2 600g creatina monohidratada nutrition soldiers|80|amazon": {
    "final": 73.0,
@@ -11545,6 +11569,182 @@
       "kg"
      ],
      "url": "https://t.me/gurudaspromos/53799"
+    }
+   ]
+  },
+  "1ms 24 fhd ips lg monitor tela": {
+   "quando": "2026-12-09T13:00:38.143104+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-11-24",
+     "id": "cupons_desconto/74137",
+     "nome": "Parcelado Monitor Gamer LG Tela LED 23,8 FHD UltraGear IPS 180hz Nvidia G-Sync e",
+     "preco": 529.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/74137"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2024-07-12",
+     "id": "pelandobr/57884",
+     "nome": "R$ 624,00 MONITOR GAMER LG ULTRAWIDE 26WQ500 - TELA IPS DE 25.7, 219, FHD 2560X1",
+     "preco": 624.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/57884"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-09",
+     "id": "pelandobr/100587",
+     "nome": "Monitor LG FHD Gamer & Office tela IPS 27, 1ms MBR, 144Hz Nativo, FreeSync, HDR1",
+     "preco": 597.64,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/100587"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-02-19",
+     "id": "pechinchou/178240",
+     "nome": "Monitor LG UltraGear 24G411A-B 24,FHD, 144Hz, 1ms MBR, NVIDIA G-SYNC, AMD FreeSy",
+     "preco": 659.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/178240"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-04-13",
+     "id": "pechinchou/189198",
+     "nome": "Monitor LG UltraGear 24G411A-B 24,FHD, 144Hz, 1ms MBR, NVIDIA G-SYNC, AMD FreeSy",
+     "preco": 578.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/189198"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-04-20",
+     "id": "pechinchou/190773",
+     "nome": "Monitor LG UltraGear 24G411A-B 24,FHD, 144Hz, 1ms MBR, NVIDIA G-SYNC, AMD FreeSy",
+     "preco": 553.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/190773"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-07-02",
+     "id": "pechinchou/204933",
+     "nome": "Monitor LG UltraGear 24G411A-B 24,FHD, 144Hz, 1ms MBR, NVIDIA G-SYNC, AMD FreeSy",
+     "preco": 579.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/204933"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-07-07",
+     "id": "pechinchou/206143",
+     "nome": "Monitor LG UltraGear 24G411A-B 24,FHD, 144Hz, 1ms MBR, NVIDIA G-SYNC, AMD FreeSy",
+     "preco": 548.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/206143"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-07-07",
+     "id": "pechinchou/206209",
+     "nome": "Monitor LG UltraGear 27G411A-B 27,FHD, 144Hz, 1ms MBR, NVIDIA G-SYNC, AMD FreeSy",
+     "preco": 628.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/206209"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-07-13",
+     "id": "pechinchou/207539",
+     "nome": "Monitor LG Ultragear 27g411a-b 27 ,fhd, 144hz, 1ms mbr, Nvidia G-sync, Amd Frees",
+     "preco": 639.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/207539"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-08-17",
+     "id": "pechinchou/215370",
+     "nome": "Monitor LG UltraGear 24G411A-B 24,FHD, 144Hz, 1ms MBR, NVIDIA G-SYNC, AMD FreeSy",
+     "preco": 539.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/215370"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-08-24",
+     "id": "pechinchou/217012",
+     "nome": "Monitor Lg Ultragear 24g411a-b 24,fhd, 144hz, 1ms mbr, Nvidia G-sync, Amd Freesy",
+     "preco": 539.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/217012"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-08-26",
+     "id": "pechinchou/217540",
+     "nome": "Monitor LG UltraGear 24G411A-B 24,FHD, 144Hz, 1ms MBR, NVIDIA G-SYNC, AMD FreeSy",
+     "preco": 502.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/217540"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-01",
+     "id": "pechinchou/218828",
+     "nome": "Monitor LG UltraGear 24G411A-B 24,FHD, 144Hz, 1ms MBR, NVIDIA G-SYNC, AMD FreeSy",
+     "preco": 520.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/218828"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-05",
+     "id": "pechinchou/233376",
+     "nome": "Monitor Lg Ultragear - Tela Va Fhd 32, 144hz Nativo, 1ms mbr, Amd Freesync, Hdr1",
+     "preco": 899.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/233376"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-14",
+     "id": "pechinchou/237138",
+     "nome": "Monitor Lg Ultragear 24g411a-b 24,fhd, 144hz, 1ms mbr, Nvidia G-sync, Amd Freesy",
+     "preco": 492.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/237138"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-19",
+     "id": "pechinchou/238921",
+     "nome": "Monitor LG UltraGear, Tela IPS FHD de 27, 300Hz, 1ms GtG, sRGB, NVIDIA G-Sync, A",
+     "preco": 1036.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/238921"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-25",
+     "id": "pechinchou/240788",
+     "nome": "Monitor LG UltraGear, Tela IPS FHD de 27, 300Hz, 1ms GtG, sRGB, NVIDIA G-Sync, A",
+     "preco": 761.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/240788"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-09",
+     "id": "gurudaspromos/54169",
+     "nome": "Monitor LG FHD, tela IPS 24, 1ms",
+     "preco": 469.39,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54169"
     }
    ]
   },
@@ -20963,6 +21163,10 @@
   },
   "46mm apple design rosa s11 saude watch": {
    "quando": "2026-12-09T09:30:49.944075+00:00",
+   "regs": []
+  },
+  "4k 55 ai hd lg smart thinq tv ultra": {
+   "quando": "2026-12-09T13:00:37.173242+00:00",
    "regs": []
   },
   "4k 58 philco roku smart tv": {
@@ -38730,11 +38934,26 @@
    "normal": 329.0,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/54158"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-09T13:00:37.173283+00:00",
+   "final": 2449.0,
+   "link": "https://tecno.click/vpp",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Smart TV LG 55 4K Ultra HD com AI ThinQ",
+   "normal": 2449.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14231"
   }
  ],
  "radar_vistos": {
   "0 180hz 32 5ms aoc curvo gamer monitor|1140": {
    "achadosdotb": "2026-12-08T16:20:24.229257+00:00"
+  },
+  "0 2 2tb 3 5 plus sandisk sata|1400": {
+   "pelandobr": "2026-12-09T13:00:35.699460+00:00"
   },
   "0 2 3 3650mb 512gb cusu nvme pcie|200": {
    "achadosdotb": "2026-12-09T01:40:58.153300+00:00"
@@ -38744,6 +38963,9 @@
   },
   "000 12 ar btu condicionado frio hi inverter|1640": {
    "pechinchou": "2026-12-08T13:00:40.524226+00:00"
+  },
+  "000 12 ar btus condicionado d6dna gree gwc12atbxb|2000": {
+   "pechinchou": "2026-12-09T13:00:37.176349+00:00"
   },
   "000 24 ar btus condicionado frio pac24qi philco|2200": {
    "pechinchou": "2026-12-08T18:10:38.904553+00:00"
@@ -38778,6 +39000,9 @@
   },
   "1 1080p 16 arzopa games ips monitor portatil|480": {
    "achadosdotb": "2026-12-08T20:00:35.709420+00:00"
+  },
+  "1 11 15 20 256gb 4 4ghz 6|2800": {
+   "pechinchou": "2026-12-09T13:00:37.174951+00:00"
   },
   "1 12 256gb 8gb m1 pad poco tablet|2180": {
    "achadosdotb": "2026-12-08T20:20:23.707631+00:00"
@@ -38989,6 +39214,9 @@
   "1800w 220v aspirador bocal eas41 easybox electrolux filtro|540": {
    "pechinchou": "2026-12-09T01:40:58.960429+00:00"
   },
+  "1ms 24 fhd ips lg monitor tela|460": {
+   "gurudaspromos": "2026-12-09T13:00:37.180762+00:00"
+  },
   "1ms 25 300hz freesync full gamer hd led|860": {
    "gurudaspromos": "2026-12-08T22:30:28.116489+00:00"
   },
@@ -39109,6 +39337,9 @@
   "256gb 6 7 8gb a16 galaxy parcelado ram|900": {
    "cupons_desconto": "2026-12-08T18:40:55.245846+00:00"
   },
+  "28 719 amazon cai desconto dot echo max|720": {
+   "achadosdotb": "2026-12-09T13:00:37.174368+00:00"
+  },
   "3 51 laminas oneblade philips qp630 reposicao un|100": {
    "pelandobr": "2026-12-08T17:20:26.711297+00:00"
   },
@@ -39157,6 +39388,12 @@
   "3x1 ecotank epson fi impressora l3250 wi|840": {
    "achadosdotb": "2026-12-08T15:50:34.903275+00:00"
   },
+  "4 acendimento bocas consul fogao inox|920": {
+   "pelandobr": "2026-12-09T13:00:35.699694+00:00"
+  },
+  "4 bocas cooktop even inducao midea pro|920": {
+   "pechinchou": "2026-12-09T13:00:37.180385+00:00"
+  },
   "4 casal comoda corredicas gavetas multiuso nature off|180": {
    "pechinchou": "2026-12-08T21:20:26.861393+00:00"
   },
@@ -39198,6 +39435,9 @@
   },
   "4k 50 polegadas qled smart tcl tv|2140": {
    "achadosdotb": "2026-12-08T14:10:38.254073+00:00"
+  },
+  "4k 55 ai hd lg smart thinq tv|2440": {
+   "achadosdotb": "2026-12-09T13:00:35.700350+00:00"
   },
   "4k 55 apps bluetooth fi hq netflix polegadas|1960": {
    "pechinchou": "2026-12-08T13:09:28.024527+00:00"
@@ -39285,6 +39525,9 @@
   },
   "64159 bomba casal colchao embutida inflavel intex queen|280": {
    "pechinchou": "2026-12-09T03:30:25.551513+00:00"
+  },
+  "650w caixa karaoke led pcx6700 philco som|480": {
+   "achadosdotb": "2026-12-09T13:00:37.174045+00:00"
   },
   "6e b550m essa fi ja montando msi pc|680": {
    "gurudaspromos": "2026-12-09T12:40:46.107598+00:00"
@@ -39449,31 +39692,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T12:50:25.184956+00:00"
+   "ultimo_ok": "2026-12-09T13:00:34.689067+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T12:50:24.660192+00:00"
+   "ultimo_ok": "2026-12-09T13:00:34.211200+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T12:50:25.700036+00:00"
+   "ultimo_ok": "2026-12-09T13:00:35.211033+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T12:50:25.923173+00:00"
+   "ultimo_ok": "2026-12-09T13:00:35.453477+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T12:50:26.186820+00:00"
+   "ultimo_ok": "2026-12-09T13:00:35.685398+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T12:50:25.447784+00:00"
+   "ultimo_ok": "2026-12-09T13:00:34.935108+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T12:50:24.919914+00:00"
+   "ultimo_ok": "2026-12-09T13:00:34.431269+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -39484,7 +39727,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-09T09:50:27-03:00",
+ "ultima_execucao": "2026-12-09T10:00:38-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -39690,9 +39933,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/13928",
-   "achadosdotb/13929",
-   "achadosdotb/13930",
    "achadosdotb/13932",
    "achadosdotb/13933",
    "achadosdotb/13934",
@@ -39989,7 +40229,10 @@
    "achadosdotb/14227",
    "achadosdotb/14228",
    "achadosdotb/14229",
-   "achadosdotb/14230"
+   "achadosdotb/14230",
+   "achadosdotb/14231",
+   "achadosdotb/14232",
+   "achadosdotb/14233"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -40197,7 +40440,6 @@
    "cupons_desconto/85165"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53869",
    "gurudaspromos/53870",
    "gurudaspromos/53871",
    "gurudaspromos/53872",
@@ -40496,7 +40738,8 @@
    "gurudaspromos/54165",
    "gurudaspromos/54166",
    "gurudaspromos/54167",
-   "gurudaspromos/54168"
+   "gurudaspromos/54168",
+   "gurudaspromos/54169"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -40701,12 +40944,6 @@
    "passageirodeprimeira/30033"
   ],
   "pechinchou": [
-   "pechinchou/244652",
-   "pechinchou/244653",
-   "pechinchou/244654",
-   "pechinchou/244655",
-   "pechinchou/244656",
-   "pechinchou/244657",
    "pechinchou/244658",
    "pechinchou/244659",
    "pechinchou/244660",
@@ -41000,11 +41237,15 @@
    "pechinchou/244948",
    "pechinchou/244949",
    "pechinchou/244950",
-   "pechinchou/244951"
+   "pechinchou/244951",
+   "pechinchou/244952",
+   "pechinchou/244953",
+   "pechinchou/244954",
+   "pechinchou/244955",
+   "pechinchou/244956",
+   "pechinchou/244957"
   ],
   "pelandobr": [
-   "pelandobr/104537",
-   "pelandobr/104538",
    "pelandobr/104539",
    "pelandobr/104540",
    "pelandobr/104541",
@@ -41302,7 +41543,9 @@
    "pelandobr/104833",
    "pelandobr/104834",
    "pelandobr/104835",
-   "pelandobr/104836"
+   "pelandobr/104836",
+   "pelandobr/104837",
+   "pelandobr/104838"
   ]
  }
 }
