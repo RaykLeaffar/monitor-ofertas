@@ -588,7 +588,7 @@
    "TDP4": "2026-12-09T20:30:26.670964+00:00",
    "TDP5": "2026-12-08T06:20:20.000753+00:00",
    "TDP6": "2026-12-09T02:40:22.661354+00:00",
-   "TDP7": "2026-12-08T17:20:24.587866+00:00",
+   "TDP7": "2026-12-09T22:20:24.061371+00:00",
    "TDP8": "2026-12-09T21:40:25.707227+00:00",
    "TDP9": "2026-12-09T21:50:25.472813+00:00"
   },
@@ -4633,6 +4633,59 @@
      "preco": 10567.0,
      "qtd": null,
      "url": "https://t.me/pechinchou/244418"
+    }
+   ]
+  },
+  "1 18l copo flip protour quencher stanley straw": {
+   "quando": "2026-12-09T22:20:26.564550+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-29",
+     "id": "pechinchou/231132",
+     "nome": "Stanley Copo Quencher Protour Flip Straw Frost Fade 1.18l",
+     "preco": 152.0,
+     "qtd": [
+      1180.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/231132"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-03",
+     "id": "pechinchou/232267",
+     "nome": "Stanley Copo Quencher Protour Flip Straw Frost Fade 1.18l",
+     "preco": 161.0,
+     "qtd": [
+      1180.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/232267"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-14",
+     "id": "pechinchou/237141",
+     "nome": "Stanley Copo Quencher Protour Flip Straw Frost Fade 1.18L",
+     "preco": 161.0,
+     "qtd": [
+      1180.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/237141"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-09",
+     "id": "gurudaspromos/54273",
+     "nome": "Stanley Copo Quencher Protour Flip Straw 1.18l",
+     "preco": 179.0,
+     "qtd": [
+      1180.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/54273"
     }
    ]
   },
@@ -41433,6 +41486,18 @@
    "normal": 279.9,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14326"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-09T22:20:26.564613+00:00",
+   "final": 179.0,
+   "link": "https://www.amazon.com.br/dp/B0FFD3W272?tag=gurudaspro0b8-20",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (3 promoções em 1 meses)",
+   "nome": "Stanley Copo Quencher Protour Flip Straw 1.18l",
+   "normal": 161.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54273"
   }
  ],
  "radar_vistos": {
@@ -41474,6 +41539,9 @@
   },
   "1 16 180hz 2 5k arzopa monitor portatil|660": {
    "achadosdotb": "2026-12-08T23:30:29.199096+00:00"
+  },
+  "1 18l copo flip protour quencher stanley straw|180": {
+   "gurudaspromos": "2026-12-09T22:20:25.974125+00:00"
   },
   "1 2 50m adonai bege estofados lugares mirela|720": {
    "pechinchou": "2026-12-09T16:10:41.846692+00:00"
@@ -41744,9 +41812,6 @@
   },
   "25 300hz gamer led mini monitor qd tcl|920": {
    "achadosdotb": "2026-12-09T15:20:22.584756+00:00"
-  },
-  "25 65 c7l magalu natal off presente tcl|5680": {
-   "achadosdotb": "2026-12-08T22:20:25.306753+00:00"
   },
   "27 300hz full gamer hd hdr ips monitor|900": {
    "pelandobr": "2026-12-09T18:50:37.889048+00:00"
@@ -42137,31 +42202,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T22:10:32.291675+00:00"
+   "ultimo_ok": "2026-12-09T22:20:25.040217+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T22:10:31.644973+00:00"
+   "ultimo_ok": "2026-12-09T22:20:24.581448+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T22:10:32.929720+00:00"
+   "ultimo_ok": "2026-12-09T22:20:25.502129+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T22:10:33.232045+00:00"
+   "ultimo_ok": "2026-12-09T22:20:25.709700+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T22:10:33.547613+00:00"
+   "ultimo_ok": "2026-12-09T22:20:25.941882+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T22:10:32.614829+00:00"
+   "ultimo_ok": "2026-12-09T22:20:25.264176+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-09T22:10:31.959063+00:00"
+   "ultimo_ok": "2026-12-09T22:20:24.801651+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -42172,7 +42237,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-09T19:11:00-03:00",
+ "ultima_execucao": "2026-12-09T19:20:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -42442,7 +42507,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14037",
    "achadosdotb/14038",
    "achadosdotb/14039",
    "achadosdotb/14040",
@@ -42741,7 +42805,8 @@
    "achadosdotb/14338",
    "achadosdotb/14339",
    "achadosdotb/14340",
-   "achadosdotb/14341"
+   "achadosdotb/14341",
+   "achadosdotb/14342"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -42966,7 +43031,6 @@
    "cupons_desconto/85182"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53973",
    "gurudaspromos/53974",
    "gurudaspromos/53975",
    "gurudaspromos/53976",
@@ -43265,7 +43329,8 @@
    "gurudaspromos/54269",
    "gurudaspromos/54270",
    "gurudaspromos/54271",
-   "gurudaspromos/54272"
+   "gurudaspromos/54272",
+   "gurudaspromos/54273"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -43494,7 +43559,6 @@
    "passageirodeprimeira/30047"
   ],
   "pechinchou": [
-   "pechinchou/244741",
    "pechinchou/244742",
    "pechinchou/244743",
    "pechinchou/244744",
@@ -43793,11 +43857,10 @@
    "pechinchou/245038",
    "pechinchou/245039",
    "pechinchou/245040",
-   "pechinchou/245041"
+   "pechinchou/245041",
+   "pechinchou/245042"
   ],
   "pelandobr": [
-   "pelandobr/104626",
-   "pelandobr/104627",
    "pelandobr/104628",
    "pelandobr/104629",
    "pelandobr/104630",
@@ -44095,7 +44158,9 @@
    "pelandobr/104922",
    "pelandobr/104923",
    "pelandobr/104924",
-   "pelandobr/104925"
+   "pelandobr/104925",
+   "pelandobr/104926",
+   "pelandobr/104927"
   ]
  }
 }
