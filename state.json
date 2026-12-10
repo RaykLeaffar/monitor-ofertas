@@ -652,6 +652,7 @@
    "GAMES15OFF": "2026-12-06T22:10:21.754809+00:00",
    "IMPERDIVEL25": "2026-12-06T10:20:34.290195+00:00",
    "IMPERDIVEL30": "2026-12-06T12:00:33.531387+00:00",
+   "LIMPEZA20": "2026-12-10T12:00:32.517127+00:00",
    "MARVEL15": "2026-12-09T23:40:23.451262+00:00",
    "MODAPRIME20": "2026-12-08T19:20:24.049728+00:00",
    "NATALFELIZ": "2026-12-09T23:20:22.598462+00:00",
@@ -659,7 +660,6 @@
    "P4NELAS10": "2026-12-10T11:50:24.450294+00:00",
    "PORTO15OFF": "2026-12-10T01:27:46.133966+00:00",
    "PRIMENATAL25": "2026-12-08T15:20:25.328473+00:00",
-   "RECORD20": "2026-12-03T11:50:31.708350+00:00",
    "SAMSUNG": "2026-12-05T13:50:23.113774+00:00",
    "SAMSUNG100": "2026-12-04T21:00:40.806341+00:00",
    "SAMSUNG200": "2026-12-03T22:20:35.062864+00:00",
@@ -1554,12 +1554,6 @@
    "ultimos": [
     {
      "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1578989747",
-     "preco": 2439.22,
-     "quando": "2026-12-10T07:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1580105194",
      "preco": 2619.9,
      "quando": "2026-12-10T07:40-03:00"
@@ -1731,6 +1725,12 @@
      "link": "https://t.me/pechinchou/245106",
      "preco": 1990.0,
      "quando": "2026-12-10T08:50-03:00"
+    },
+    {
+     "fonte": "@pechinchou",
+     "link": "https://t.me/pechinchou/245108",
+     "preco": 1852.0,
+     "quando": "2026-12-10T09:00-03:00"
     }
    ]
   },
@@ -42670,8 +42670,14 @@
   "07 100w aiwa caixa partybox pb rgb som|540": {
    "achadosdotb": "2026-12-09T21:10:38.511254+00:00"
   },
+  "09rc1map 220v 9000 active ar btu condicionado cool|1380": {
+   "pechinchou": "2026-12-10T12:00:35.218479+00:00"
+  },
   "1 11 15 20 256gb 4 4ghz 6|2800": {
    "pechinchou": "2026-12-09T13:00:37.174951+00:00"
+  },
+  "1 160hz 34 507 curvo gamer monitor ultrawide|1500": {
+   "achadosdotb": "2026-12-10T12:00:35.216477+00:00"
   },
   "1 18l copo flip protour quencher stanley straw|180": {
    "gurudaspromos": "2026-12-09T22:20:25.974125+00:00"
@@ -43153,6 +43159,9 @@
   "4k 55 hdr10 hisense qled smart tv|2100": {
    "achadosdotb": "2026-12-10T11:40:41.796987+00:00"
   },
+  "4k 55 hisense qled smart tv uhd|2100": {
+   "gurudaspromos": "2026-12-10T12:00:35.218830+00:00"
+  },
   "4k 55 imperdivel m450rs qled smart toshiba tv|2100": {
    "achadosdotb": "2026-12-09T23:40:40.901164+00:00"
   },
@@ -43350,31 +43359,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T11:50:25.605871+00:00"
+   "ultimo_ok": "2026-12-10T12:00:33.744456+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T11:50:25.065690+00:00"
+   "ultimo_ok": "2026-12-10T12:00:33.204478+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T11:50:26.117623+00:00"
+   "ultimo_ok": "2026-12-10T12:00:34.654694+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T11:50:26.353476+00:00"
+   "ultimo_ok": "2026-12-10T12:00:34.897682+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T11:50:26.597637+00:00"
+   "ultimo_ok": "2026-12-10T12:00:35.185199+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T11:50:25.874248+00:00"
+   "ultimo_ok": "2026-12-10T12:00:34.370110+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T11:50:25.324105+00:00"
+   "ultimo_ok": "2026-12-10T12:00:33.453438+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -43385,7 +43394,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-10T08:50:27-03:00",
+ "ultima_execucao": "2026-12-10T09:00:35-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -43660,8 +43669,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14094",
-   "achadosdotb/14095",
    "achadosdotb/14096",
    "achadosdotb/14097",
    "achadosdotb/14098",
@@ -43959,7 +43966,9 @@
    "achadosdotb/14393",
    "achadosdotb/14394",
    "achadosdotb/14395",
-   "achadosdotb/14396"
+   "achadosdotb/14396",
+   "achadosdotb/14397",
+   "achadosdotb/14398"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -44190,9 +44199,6 @@
    "cupons_desconto/85188"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54004",
-   "gurudaspromos/54005",
-   "gurudaspromos/54006",
    "gurudaspromos/54007",
    "gurudaspromos/54008",
    "gurudaspromos/54009",
@@ -44489,7 +44495,10 @@
    "gurudaspromos/54300",
    "gurudaspromos/54301",
    "gurudaspromos/54302",
-   "gurudaspromos/54303"
+   "gurudaspromos/54303",
+   "gurudaspromos/54304",
+   "gurudaspromos/54305",
+   "gurudaspromos/54306"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -44721,9 +44730,6 @@
    "passageirodeprimeira/30047"
   ],
   "pechinchou": [
-   "pechinchou/244807",
-   "pechinchou/244808",
-   "pechinchou/244809",
    "pechinchou/244810",
    "pechinchou/244811",
    "pechinchou/244812",
@@ -45020,11 +45026,12 @@
    "pechinchou/245104",
    "pechinchou/245105",
    "pechinchou/245106",
-   "pechinchou/245107"
+   "pechinchou/245107",
+   "pechinchou/245108",
+   "pechinchou/245109",
+   "pechinchou/245110"
   ],
   "pelandobr": [
-   "pelandobr/104674",
-   "pelandobr/104675",
    "pelandobr/104676",
    "pelandobr/104677",
    "pelandobr/104678",
@@ -45322,7 +45329,9 @@
    "pelandobr/104970",
    "pelandobr/104971",
    "pelandobr/104972",
-   "pelandobr/104973"
+   "pelandobr/104973",
+   "pelandobr/104974",
+   "pelandobr/104975"
   ]
  }
 }
