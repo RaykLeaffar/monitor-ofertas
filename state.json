@@ -805,6 +805,7 @@
    "INFLU100": "2026-12-10T00:30:28.686838+00:00",
    "INFLU120": "2026-12-10T21:50:23.652600+00:00",
    "INFLU200": "2026-12-09T00:20:21.575872+00:00",
+   "INFLU220": "2026-12-10T22:30:30.992750+00:00",
    "INFLU300": "2026-12-08T06:50:30.565960+00:00",
    "INFLU320": "2026-12-10T22:00:32.661397+00:00",
    "INFLUDEZ200": "2026-12-10T02:00:28.375232+00:00",
@@ -813,7 +814,7 @@
    "LU200": "2026-12-10T19:00:30.659591+00:00",
    "LU350": "2026-12-05T01:00:30.168413+00:00",
    "LU50": "2026-12-04T13:10:27.485588+00:00",
-   "MAGALU": "2026-12-04T15:20:30.781381+00:00",
+   "MAGALU": "2026-12-10T22:30:30.992750+00:00",
    "MAGALU200": "2026-12-04T14:40:20.912698+00:00",
    "MAGALU300": "2026-12-07T19:50:28.192201+00:00",
    "MERCADO15": "2026-12-08T17:10:25.385369+00:00",
@@ -1660,12 +1661,6 @@
    "ultimos": [
     {
      "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582070281",
-     "preco": 3149.0,
-     "quando": "2026-12-10T18:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1582700932",
      "preco": 2659.05,
      "quando": "2026-12-10T18:10-03:00"
@@ -1837,6 +1832,12 @@
      "link": "https://www.buscape.com.br/lead?oid=1583051197",
      "preco": 2243.33,
      "quando": "2026-12-10T19:10-03:00"
+    },
+    {
+     "fonte": "@achadosdotb",
+     "link": "https://t.me/achadosdotb/14532",
+     "preco": 1990.88,
+     "quando": "2026-12-10T19:30-03:00"
     }
    ]
   },
@@ -49012,6 +49013,9 @@
   "02 1500w alta amarela aqua gy ii lap|260": {
    "pechinchou": "2026-12-10T20:40:52.969950+00:00"
   },
+  "04 260w aiwa aws box caixa party pb|1120": {
+   "achadosdotb": "2026-12-10T22:30:32.792716+00:00"
+  },
   "09rc1map 220v 9000 active ar btu condicionado cool|1380": {
    "pechinchou": "2026-12-10T12:00:35.218479+00:00"
   },
@@ -49421,6 +49425,9 @@
   "3 enigma mizuno tenis|220": {
    "pechinchou": "2026-12-10T21:10:49.805958+00:00"
   },
+  "3 lugares reclinavel retratil sofa|2600": {
+   "gurudaspromos": "2026-12-10T22:30:32.793648+00:00"
+  },
   "30 antissinais creme dia facial fps nivea power|40": {
    "gurudaspromos": "2026-12-10T20:10:53.684988+00:00"
   },
@@ -49738,9 +49745,6 @@
   "book eficiente galaxy go leve samsung silencioso|2300": {
    "achadosdotb": "2026-12-10T19:00:32.682396+00:00"
   },
-  "boost facial hydro neutrogena protetor solar|80": {
-   "gurudaspromos": "2026-12-09T22:30:32.373406+00:00"
-  },
   "buds core galaxy samsung|180": {
    "gurudaspromos": "2026-12-10T17:20:24.859358+00:00"
   },
@@ -49820,31 +49824,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T22:20:34.320947+00:00"
+   "ultimo_ok": "2026-12-10T22:30:31.924519+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T22:20:33.708682+00:00"
+   "ultimo_ok": "2026-12-10T22:30:31.494548+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T22:20:34.936454+00:00"
+   "ultimo_ok": "2026-12-10T22:30:32.363052+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T22:20:35.220359+00:00"
+   "ultimo_ok": "2026-12-10T22:30:32.557238+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T22:20:35.510657+00:00"
+   "ultimo_ok": "2026-12-10T22:30:32.769448+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T22:20:34.636660+00:00"
+   "ultimo_ok": "2026-12-10T22:30:32.155306+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T22:20:33.994553+00:00"
+   "ultimo_ok": "2026-12-10T22:30:31.700709+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -49855,7 +49859,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-10T19:20:37-03:00",
+ "ultima_execucao": "2026-12-10T19:30:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -50157,8 +50161,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14225",
-   "achadosdotb/14226",
    "achadosdotb/14227",
    "achadosdotb/14228",
    "achadosdotb/14229",
@@ -50456,7 +50458,9 @@
    "achadosdotb/14528",
    "achadosdotb/14529",
    "achadosdotb/14530",
-   "achadosdotb/14531"
+   "achadosdotb/14531",
+   "achadosdotb/14532",
+   "achadosdotb/14533"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -50707,8 +50711,6 @@
    "cupons_desconto/85208"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54135",
-   "gurudaspromos/54136",
    "gurudaspromos/54137",
    "gurudaspromos/54138",
    "gurudaspromos/54139",
@@ -51006,7 +51008,9 @@
    "gurudaspromos/54431",
    "gurudaspromos/54432",
    "gurudaspromos/54433",
-   "gurudaspromos/54434"
+   "gurudaspromos/54434",
+   "gurudaspromos/54435",
+   "gurudaspromos/54436"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -51572,8 +51576,6 @@
    "pechinchou/245268"
   ],
   "pelandobr": [
-   "pelandobr/104772",
-   "pelandobr/104773",
    "pelandobr/104774",
    "pelandobr/104775",
    "pelandobr/104776",
@@ -51871,7 +51873,9 @@
    "pelandobr/105068",
    "pelandobr/105069",
    "pelandobr/105070",
-   "pelandobr/105071"
+   "pelandobr/105071",
+   "pelandobr/105072",
+   "pelandobr/105073"
   ]
  }
 }
