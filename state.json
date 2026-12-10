@@ -42662,6 +42662,9 @@
   "16 240h 5060 512gb 7 8gb acer core|6640": {
    "pelandobr": "2026-12-09T15:20:22.583098+00:00"
   },
+  "16 256 apple gb iphone plus|5820": {
+   "pechinchou": "2026-12-10T11:00:33.238466+00:00"
+  },
   "16 eletrico forno grill|700": {
    "gurudaspromos": "2026-12-09T14:50:30.352485+00:00"
   },
@@ -42983,6 +42986,9 @@
   "4k 55 imperdivel m450rs qled smart toshiba tv|2100": {
    "achadosdotb": "2026-12-09T23:40:40.901164+00:00"
   },
+  "4k 65 65un85cbpsa ai bwz hdr10 lg nanocell|3120": {
+   "pechinchou": "2026-12-10T11:00:33.239375+00:00"
+  },
   "4k 65 ai lg nanocell smart tv|2800": {
    "achadosdotb": "2026-12-10T04:30:30.157244+00:00"
   },
@@ -43180,31 +43186,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:50:28.779909+00:00"
+   "ultimo_ok": "2026-12-10T11:00:32.293991+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:50:28.379067+00:00"
+   "ultimo_ok": "2026-12-10T11:00:31.811128+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:50:29.194765+00:00"
+   "ultimo_ok": "2026-12-10T11:00:32.759041+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:50:29.387438+00:00"
+   "ultimo_ok": "2026-12-10T11:00:32.955774+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:50:29.588100+00:00"
+   "ultimo_ok": "2026-12-10T11:00:33.202234+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:50:28.985960+00:00"
+   "ultimo_ok": "2026-12-10T11:00:32.524760+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:50:28.565944+00:00"
+   "ultimo_ok": "2026-12-10T11:00:32.038570+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -43215,7 +43221,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-10T07:50:29-03:00",
+ "ultima_execucao": "2026-12-10T08:00:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -44550,8 +44556,6 @@
    "passageirodeprimeira/30047"
   ],
   "pechinchou": [
-   "pechinchou/244787",
-   "pechinchou/244788",
    "pechinchou/244789",
    "pechinchou/244790",
    "pechinchou/244791",
@@ -44849,11 +44853,11 @@
    "pechinchou/245084",
    "pechinchou/245085",
    "pechinchou/245086",
-   "pechinchou/245087"
+   "pechinchou/245087",
+   "pechinchou/245088",
+   "pechinchou/245089"
   ],
   "pelandobr": [
-   "pelandobr/104664",
-   "pelandobr/104665",
    "pelandobr/104666",
    "pelandobr/104667",
    "pelandobr/104668",
@@ -45151,7 +45155,9 @@
    "pelandobr/104960",
    "pelandobr/104961",
    "pelandobr/104962",
-   "pelandobr/104963"
+   "pelandobr/104963",
+   "pelandobr/104964",
+   "pelandobr/104965"
   ]
  }
 }
