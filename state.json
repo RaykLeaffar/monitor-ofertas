@@ -5,6 +5,7 @@
  },
  "alertados": {
   "cupons_desconto/85053|lava-loucas-10|1999": "2026-12-04T18:40:26.801273+00:00",
+  "milhas|melhoresdestinos/20637": "2026-12-10T16:00:45.452455+00:00",
   "milhas|passageirodeprimeira/29972": "2026-12-04T16:00:41.508234+00:00",
   "milhas|passageirodeprimeira/30008": "2026-12-07T20:40:50.947683+00:00",
   "product13993160|jbl-boombox-4|1700": "2026-12-08T16:40:55.336446+00:00",
@@ -135,6 +136,22 @@
    "status": "pendente",
    "tipo": "viagem",
    "ultimo": "2026-12-08T18:20:26.511187+00:00"
+  },
+  "31328bf41c": {
+   "ativo_ate": null,
+   "chave": "milhas|melhoresdestinos/20637",
+   "destino": "lista",
+   "enviado": "2026-12-10T16:00:45.452419+00:00",
+   "ids": [
+    109
+   ],
+   "msg": "✈️💳 <b>Milheiro barato: Smiles a R$ 15,46</b> (alvo R$ 16)\nmilheiro informado no post: R$ 15,46\n<i>Smiles &amp; Livelo</i>\nPara 4 pessoas, multiplique as milhas da emissão por 4.\nFonte: @melhoresdestinos · <a href=\"https://t.me/melhoresdestinos/20637\">post</a>",
+   "nome": "milhas Smiles",
+   "preco": 15.46,
+   "rep": 0,
+   "status": "enviado",
+   "tipo": "viagem",
+   "ultimo": "2026-12-10T16:00:45.452441+00:00"
   },
   "34ea5ac677": {
    "ativo_ate": null,
@@ -771,7 +788,7 @@
    "0UMELI": "2026-12-07T12:20:24.790610+00:00",
    "15OFFWATCH": "2026-12-09T14:30:30.827594+00:00",
    "1XMELI": "2026-12-03T16:50:26.107883+00:00",
-   "2OMELI": "2026-12-10T15:50:30.230314+00:00",
+   "2OMELI": "2026-12-10T16:00:38.712716+00:00",
    "4UMELI": "2026-12-07T02:20:20.522352+00:00",
    "5YMELI": "2026-12-08T17:00:29.996112+00:00",
    "6OMELI": "2026-12-04T14:30:24.493677+00:00",
@@ -858,7 +875,7 @@
    "OFERTAS": "2026-12-08T15:40:21.124698+00:00",
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
    "OFERTATECHCASA": "2026-12-07T21:50:24.380178+00:00",
-   "OFFHOJE": "2026-12-10T15:50:30.230314+00:00",
+   "OFFHOJE": "2026-12-10T16:00:38.712716+00:00",
    "OFFPRATECHCASA": "2026-12-08T16:50:20.342102+00:00",
    "OFFPRAVC30": "2026-12-04T12:30:28.383680+00:00",
    "PAGUEMENOS": "2026-12-09T16:20:28.839174+00:00",
@@ -939,9 +956,9 @@
    "quando": "2026-12-09T14:00:39.486550+00:00"
   },
   "smiles": {
-   "custo": 15.56,
-   "link": "https://t.me/passageirodeprimeira/30008",
-   "quando": "2026-12-07T20:40:49.724781+00:00"
+   "custo": 15.46,
+   "link": "https://t.me/melhoresdestinos/20637",
+   "quando": "2026-12-10T16:00:44.093100+00:00"
   }
  },
  "paginas": {
@@ -34389,7 +34406,7 @@
    ]
   },
   "black controle fio midnight ps5 sem": {
-   "quando": "2026-12-06T17:30:31.861935+00:00",
+   "quando": "2026-12-10T16:00:42.737639+00:00",
    "regs": [
     {
      "canal": "cupons_desconto",
@@ -34885,6 +34902,15 @@
      "preco": 270.66,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/52515"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-10",
+     "id": "gurudaspromos/54337",
+     "nome": "CONTROLE ORIGINAL DO PS5 NA COR MIDNIGHT BLACK",
+     "preco": 385.2,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54337"
     }
    ]
   },
@@ -36934,6 +36960,434 @@
      "preco": 464.0,
      "qtd": null,
      "url": "https://t.me/pechinchou/239123"
+    }
+   ]
+  },
+  "corrida goya masculino mizuno tenis": {
+   "quando": "2026-12-10T16:00:44.058141+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-09-15",
+     "id": "cupons_desconto/48716",
+     "nome": "Tênis Mizuno Goya 2 Masculino",
+     "preco": 273.59,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/48716"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-09-23",
+     "id": "cupons_desconto/49185",
+     "nome": "Tênis Mizuno Goya 2 Masculino",
+     "preco": 254.99,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/49185"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-10-07",
+     "id": "cupons_desconto/50414",
+     "nome": "Tênis Mizuno Goya - Masculino",
+     "preco": 179.99,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/50414"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-10-16",
+     "id": "cupons_desconto/50991",
+     "nome": "Tênis Mizuno Goya - Masculino",
+     "preco": 170.99,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/50991"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-11-07",
+     "id": "cupons_desconto/52262",
+     "nome": "APP Tênis Mizuno Goya - Masculino",
+     "preco": 130.05,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/52262"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-11-12",
+     "id": "cupons_desconto/52699",
+     "nome": "Parcelado Tênis Mizuno Goya - Unissex",
+     "preco": 161.49,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/52699"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-01-12",
+     "id": "cupons_desconto/56780",
+     "nome": "Tênis Mizuno Goya - Unissex",
+     "preco": 161.49,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/56780"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-02-10",
+     "id": "cupons_desconto/58468",
+     "nome": "Tênis Mizuno Goya Masculino",
+     "preco": 152.99,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/58468"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-03-14",
+     "id": "cupons_desconto/59803",
+     "nome": "Tênis De Corrida Masculino Mizuno Goya",
+     "preco": 129.94,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/59803"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-05-26",
+     "id": "cupons_desconto/65753",
+     "nome": "Tênis Mizuno Goya 2 - Masculino",
+     "preco": 163.75,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/65753"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-06-18",
+     "id": "cupons_desconto/66702",
+     "nome": "Tênis Mizuno Goya - Masculino Tam 42",
+     "preco": 137.69,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/66702"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-01-05",
+     "id": "cupons_desconto/75911",
+     "nome": "Parcelado Tênis Mizuno Goya 3 - Masculino",
+     "preco": 183.99,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/75911"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-03-07",
+     "id": "cupons_desconto/77657",
+     "nome": "APP Tênis de Corrida Mizuno Goya",
+     "preco": 152.99,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/77657"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-08-31",
+     "id": "cupons_desconto/82664",
+     "nome": "Tênis Mizuno Goya 2",
+     "preco": 206.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/82664"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-10-20",
+     "id": "cupons_desconto/83913",
+     "nome": "Tênis Esportivo Masculino Goya 3 Mizuno",
+     "preco": 83.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/83913"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2024-12-15",
+     "id": "pelandobr/65623",
+     "nome": "R$ 130,04 Tênis Mizuno Goya Tam 38 ao 44",
+     "preco": 130.04,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/65623"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-08-31",
+     "id": "pelandobr/93286",
+     "nome": "WHATSAPP Tênis de Corrida Masculino Mizuno Goya",
+     "preco": 145.49,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/93286"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-09-17",
+     "id": "pelandobr/95246",
+     "nome": "Tênis De Corrida Masculino Mizuno Goya",
+     "preco": 213.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/95246"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-09-21",
+     "id": "pelandobr/95637",
+     "nome": "Tênis Mizuno Goya 2 Unissex",
+     "preco": 224.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/95637"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-10-19",
+     "id": "pelandobr/98005",
+     "nome": "Tênis Esportivo Masculino Goya 3 Mizuno",
+     "preco": 83.5,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/98005"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-18",
+     "id": "pelandobr/102013",
+     "nome": "Tênis Mizuno Goya Masculino Preto Vermelho",
+     "preco": 179.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/102013"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-01-05",
+     "id": "pechinchou/170163",
+     "nome": "Tênis Esportivo Masculino Goya 3 Mizuno",
+     "preco": 183.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/170163"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-03-27",
+     "id": "pechinchou/186220",
+     "nome": "Tênis Mizuno Goya Masculino - Preto+vermelho",
+     "preco": 179.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/186220"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-04-09",
+     "id": "pechinchou/188765",
+     "nome": "Tênis Mizuno Goya Masculino - Preto+vermelho",
+     "preco": 170.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/188765"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-04-14",
+     "id": "pechinchou/189507",
+     "nome": "Tênis Esportivo Masculino Goya 3 Mizuno",
+     "preco": 196.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/189507"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-04-28",
+     "id": "pechinchou/192136",
+     "nome": "Tênis De Corrida Masculino Mizuno Goya",
+     "preco": 180.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/192136"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-05-12",
+     "id": "pechinchou/194977",
+     "nome": "Tênis De Corrida Masculino Mizuno Goya",
+     "preco": 188.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/194977"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-05-12",
+     "id": "pechinchou/195099",
+     "nome": "Tênis de Corrida Masculino Mizuno Goya",
+     "preco": 186.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/195099"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-05-25",
+     "id": "pechinchou/197311",
+     "nome": "Tênis Mizuno Goya 2 Unissex",
+     "preco": 206.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/197311"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-06-01",
+     "id": "pechinchou/198733",
+     "nome": "Tênis De Corrida Masculino Mizuno Goya",
+     "preco": 193.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/198733"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-07-07",
+     "id": "pechinchou/206503",
+     "nome": "Tênis De Corrida Masculino Mizuno Goya",
+     "preco": 175.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/206503"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-07-09",
+     "id": "pechinchou/206952",
+     "nome": "Tênis Esportivo Masculino Goya 3 Mizuno",
+     "preco": 188.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/206952"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-07-10",
+     "id": "pechinchou/207169",
+     "nome": "Tênis Masculino Goya 3 Mizuno",
+     "preco": 174.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/207169"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-07-31",
+     "id": "pechinchou/211411",
+     "nome": "Tênis Masculino Goya 3 Mizuno",
+     "preco": 177.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/211411"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-05",
+     "id": "pechinchou/219798",
+     "nome": "Tênis Mizuno Goya Masculino - Preto+Vermelho",
+     "preco": 183.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/219798"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-19",
+     "id": "pechinchou/228592",
+     "nome": "Tênis Esportivo Masculino Goya 3 Mizuno",
+     "preco": 83.5,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/228592"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-18",
+     "id": "pechinchou/238689",
+     "nome": "Tênis Mizuno Goya Masculino",
+     "preco": 179.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/238689"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-22",
+     "id": "pechinchou/239549",
+     "nome": "Tênis De Corrida Masculino Mizuno Goya",
+     "preco": 197.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/239549"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-26",
+     "id": "pechinchou/241259",
+     "nome": "Tênis Mizuno Goya Masculino",
+     "preco": 170.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/241259"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-29",
+     "id": "pechinchou/242811",
+     "nome": "Tênis De Corrida Masculino Mizuno Goya",
+     "preco": 179.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/242811"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-10",
+     "id": "pechinchou/245172",
+     "nome": "Tênis De Corrida Masculino Mizuno Goya",
+     "preco": 183.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245172"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2025-11-11",
+     "id": "gurudaspromos/11998",
+     "nome": "Tênis Mizuno Goya",
+     "preco": 159.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/11998"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-04-24",
+     "id": "gurudaspromos/24860",
+     "nome": "Tênis Mizuno Goya",
+     "preco": 188.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/24860"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-06-02",
+     "id": "gurudaspromos/28470",
+     "nome": "Tênis Mizuno Goya",
+     "preco": 193.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/28470"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-07-07",
+     "id": "gurudaspromos/32165",
+     "nome": "Tênis Mizuno Goya",
+     "preco": 175.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/32165"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-27",
+     "id": "gurudaspromos/52403",
+     "nome": "Tênis Mizuno Goya Masculino de Corrida",
+     "preco": 159.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/52403"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-29",
+     "id": "gurudaspromos/52752",
+     "nome": "Tenis De Corrida Mizuno Goya",
+     "preco": 179.99,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/52752"
     }
    ]
   },
@@ -45311,6 +45765,9 @@
   "120u 15 5 acer aspire core ddr5 go|3060": {
    "achadosdotb": "2026-12-09T17:00:39.671532+00:00"
   },
+  "127v 14l afon air fritadeira fryer gray mondial|380": {
+   "pechinchou": "2026-12-10T16:00:44.062686+00:00"
+  },
   "127v 417l bottom free freezer frost geladeira hisense|2700": {
    "pechinchou": "2026-12-10T11:50:27.928306+00:00"
   },
@@ -45461,6 +45918,9 @@
   "191 3650mb 80 cusu m2 nvme ssd|200": {
    "achadosdotb": "2026-12-10T00:50:21.325193+00:00"
   },
+  "2 200 acesso aplicativo ate automatico chaves digital|180": {
+   "pechinchou": "2026-12-10T16:00:44.061922+00:00"
+  },
   "2 27 amazon bundle despenca ea fc nintendo|3800": {
    "achadosdotb": "2026-12-09T20:20:36.652198+00:00"
   },
@@ -45496,9 +45956,6 @@
   },
   "20000mah 65w bank display geonav power|160": {
    "achadosdotb": "2026-12-10T15:41:04.390578+00:00"
-  },
-  "2000w 20h bateria bluetooth caixa philco som|860": {
-   "achadosdotb": "2026-12-09T16:00:39.592011+00:00"
   },
   "200mp 256gb 5g 6 9 amoled f9 poco|5100": {
    "achadosdotb": "2026-12-09T20:10:54.971699+00:00"
@@ -45584,9 +46041,6 @@
   "3 assinatura bros console mario meses nintendo online|1600": {
    "cupons_desconto": "2026-12-09T22:50:24.737140+00:00"
   },
-  "3 casal correr guarda madesa monaco portas roupa|740": {
-   "pechinchou": "2026-12-09T16:00:40.513092+00:00"
-  },
   "3 console mario meses neon nintendo online switch|1580": {
    "pechinchou": "2026-12-09T23:20:25.259165+00:00"
   },
@@ -45655,9 +46109,6 @@
   },
   "4 ultimas|2600": {
    "gurudaspromos": "2026-12-10T13:50:30.085778+00:00"
-  },
-  "40cm 6 air arno force mesa pas va46|180": {
-   "gurudaspromos": "2026-12-09T16:00:41.766674+00:00"
   },
   "40cm 6 air arno force mesa pas va46|200": {
    "pelandobr": "2026-12-09T20:00:32.576704+00:00"
@@ -45818,6 +46269,9 @@
   "adidas corrida duramo rc2 tenis|160": {
    "pechinchou": "2026-12-10T15:41:05.905855+00:00"
   },
+  "agua ainda aspira funcao po sopro tem|200": {
+   "gurudaspromos": "2026-12-10T16:00:44.063344+00:00"
+  },
   "air bancada completo essa forno fryer oven quase|380": {
    "gurudaspromos": "2026-12-10T13:40:51.269542+00:00"
   },
@@ -45871,6 +46325,9 @@
   "black controle dualsense imersao midnight preco|360": {
    "achadosdotb": "2026-12-09T18:10:56.736696+00:00"
   },
+  "black controle fio midnight ps5 sem|380": {
+   "achadosdotb": "2026-12-10T16:00:41.301815+00:00"
+  },
   "black controle midnight ps5|380": {
    "gurudaspromos": "2026-12-10T13:40:51.268943+00:00"
   },
@@ -45901,11 +46358,17 @@
   "controle dualsense edicao ghost limitada of yotei|480": {
    "achadosdotb": "2026-12-10T00:20:23.799511+00:00"
   },
+  "corrida goya masculino mizuno tenis|180": {
+   "pechinchou": "2026-12-10T16:00:42.740101+00:00"
+  },
   "demais electrolux precinho|1620": {
    "gurudaspromos": "2026-12-09T22:50:26.149601+00:00"
   },
   "demons remake souls|160": {
    "achadosdotb": "2026-12-10T14:30:30.009071+00:00"
+  },
+  "desculpa nao perfeita pra sair serie sofa tv|1020": {
+   "gurudaspromos": "2026-12-10T16:00:44.064050+00:00"
   },
   "driving experiencia force g920 imersiva logitech|1460": {
    "achadosdotb": "2026-12-10T13:50:28.715369+00:00"
@@ -45953,31 +46416,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T15:50:31.295815+00:00"
+   "ultimo_ok": "2026-12-10T16:00:40.066770+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T15:50:30.821174+00:00"
+   "ultimo_ok": "2026-12-10T16:00:39.458936+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T15:50:31.804930+00:00"
+   "ultimo_ok": "2026-12-10T16:00:40.702357+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T15:50:32.028411+00:00"
+   "ultimo_ok": "2026-12-10T16:00:40.976187+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T15:50:32.265523+00:00"
+   "ultimo_ok": "2026-12-10T16:00:41.271423+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T15:50:31.557532+00:00"
+   "ultimo_ok": "2026-12-10T16:00:40.397991+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T15:50:31.056606+00:00"
+   "ultimo_ok": "2026-12-10T16:00:39.748638+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -45988,7 +46451,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-10T12:50:33-03:00",
+ "ultima_execucao": "2026-12-10T13:00:45-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -46277,8 +46740,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14145",
-   "achadosdotb/14146",
    "achadosdotb/14147",
    "achadosdotb/14148",
    "achadosdotb/14149",
@@ -46576,7 +47037,9 @@
    "achadosdotb/14445",
    "achadosdotb/14446",
    "achadosdotb/14447",
-   "achadosdotb/14448"
+   "achadosdotb/14448",
+   "achadosdotb/14449",
+   "achadosdotb/14450"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -46815,9 +47278,6 @@
    "cupons_desconto/85196"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54057",
-   "gurudaspromos/54058",
-   "gurudaspromos/54059",
    "gurudaspromos/54060",
    "gurudaspromos/54061",
    "gurudaspromos/54062",
@@ -47114,7 +47574,10 @@
    "gurudaspromos/54353",
    "gurudaspromos/54354",
    "gurudaspromos/54355",
-   "gurudaspromos/54356"
+   "gurudaspromos/54356",
+   "gurudaspromos/54357",
+   "gurudaspromos/54358",
+   "gurudaspromos/54359"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -47228,7 +47691,8 @@
    "melhoresdestinos/20633",
    "melhoresdestinos/20634",
    "melhoresdestinos/20635",
-   "melhoresdestinos/20636"
+   "melhoresdestinos/20636",
+   "melhoresdestinos/20637"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -47363,12 +47827,6 @@
    "passageirodeprimeira/30056"
   ],
   "pechinchou": [
-   "pechinchou/244869",
-   "pechinchou/244870",
-   "pechinchou/244871",
-   "pechinchou/244872",
-   "pechinchou/244873",
-   "pechinchou/244874",
    "pechinchou/244875",
    "pechinchou/244876",
    "pechinchou/244877",
@@ -47662,10 +48120,15 @@
    "pechinchou/245166",
    "pechinchou/245167",
    "pechinchou/245168",
-   "pechinchou/245169"
+   "pechinchou/245169",
+   "pechinchou/245170",
+   "pechinchou/245171",
+   "pechinchou/245172",
+   "pechinchou/245173",
+   "pechinchou/245174",
+   "pechinchou/245175"
   ],
   "pelandobr": [
-   "pelandobr/104712",
    "pelandobr/104713",
    "pelandobr/104714",
    "pelandobr/104715",
@@ -47964,7 +48427,8 @@
    "pelandobr/105008",
    "pelandobr/105009",
    "pelandobr/105010",
-   "pelandobr/105011"
+   "pelandobr/105011",
+   "pelandobr/105012"
   ]
  }
 }
