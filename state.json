@@ -425,6 +425,26 @@
    "tipo": "radar",
    "ultimo": "2026-12-07T13:30:29.331892+00:00"
   },
+  "a7958a8835": {
+   "ativo_ate": null,
+   "chave": "radar|1 50 694 full google hd hdr10 semp|1700|shopee",
+   "chave_produto": "radar|1 50 694 full google hd hdr10 semp|1700|shopee",
+   "destino": "radar",
+   "enviado": "2026-12-10T11:50:27.923260+00:00",
+   "ids": [
+    107
+   ],
+   "link": "https://tecno.click/s3g",
+   "loja": "shopee",
+   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>Smart TV Semp 50 Full HD Google TV HDR10 - R$1.694</b>\n<b>R$ 1.694</b> final\n📉 Menor em promoção: R$ 1.709 em 04/11/2026 (<a href=\"https://t.me/pechinchou/232912\">@pechinchou</a>) · típico em promoção: R$ 1.910\nHistórico: 9 promoções em 3 meses nos canais\nShopee: R$ 1.694\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @achadosdotb · <a href=\"https://t.me/achadosdotb/14395\">post</a> · <a href=\"https://tecno.click/s3g\">oferta</a>",
+   "nome": "Smart TV Semp 50 Full HD Google TV HDR10 - R$1.694",
+   "preco": 1694.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Smart TV Semp 50 Full HD Google TV HDR10 - R$1.694",
+   "tipo": "radar",
+   "ultimo": "2026-12-10T11:50:27.923276+00:00"
+  },
   "ad48b2fec0": {
    "ativo_ate": null,
    "chave": "radar|16e beneficio custo|3040|amazon",
@@ -636,6 +656,7 @@
    "MODAPRIME20": "2026-12-08T19:20:24.049728+00:00",
    "NATALFELIZ": "2026-12-09T23:20:22.598462+00:00",
    "OFFPLAR50": "2026-12-07T11:00:35.751760+00:00",
+   "P4NELAS10": "2026-12-10T11:50:24.450294+00:00",
    "PORTO15OFF": "2026-12-10T01:27:46.133966+00:00",
    "PRIMENATAL25": "2026-12-08T15:20:25.328473+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
@@ -1533,12 +1554,6 @@
    "ultimos": [
     {
      "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582376024",
-     "preco": 2564.05,
-     "quando": "2026-12-10T07:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1578989747",
      "preco": 2439.22,
      "quando": "2026-12-10T07:40-03:00"
@@ -1710,6 +1725,12 @@
      "link": "https://www.buscape.com.br/lead?oid=1582387708",
      "preco": 2287.12,
      "quando": "2026-12-10T08:40-03:00"
+    },
+    {
+     "fonte": "@pechinchou",
+     "link": "https://t.me/pechinchou/245106",
+     "preco": 1990.0,
+     "quando": "2026-12-10T08:50-03:00"
     }
    ]
   },
@@ -2745,6 +2766,10 @@
   "radar|0 03ms 240hz 27 lg monitor oled qhd|3400|mercadolivre": {
    "final": 3399.0,
    "quando": "2026-12-07T20:50:28.231076+00:00"
+  },
+  "radar|1 50 694 full google hd hdr10 semp|1700|shopee": {
+   "final": 1694.0,
+   "quando": "2026-12-10T11:50:27.923284+00:00"
   },
   "radar|1 512gb 80 camera huawei polegada pro pura|3440|aliexpress": {
    "final": 3444.54,
@@ -4797,6 +4822,92 @@
      "preco": 151.0,
      "qtd": null,
      "url": "https://t.me/pelandobr/104600"
+    }
+   ]
+  },
+  "1 50 694 full google hd hdr10 semp smart tv": {
+   "quando": "2026-12-10T11:50:27.439782+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-08-12",
+     "id": "pechinchou/214236",
+     "nome": "Smart TV Semp 50 Polegadas LED Full HD S42 Wi-Fi Bluetooth Google TV HDR10 Dolby",
+     "preco": 1949.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/214236"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-08-17",
+     "id": "pechinchou/215476",
+     "nome": "Smart TV Semp 50 Polegadas LED Full HD S42 Wi-Fi Bluetooth Google TV HDR10 Dolby",
+     "preco": 2099.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/215476"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-08-25",
+     "id": "pechinchou/217464",
+     "nome": "Smart TV Semp 50 Polegadas LED Full HD S42 Wi-Fi Bluetooth Google TV HDR10 Dolby",
+     "preco": 2099.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/217464"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-08-27",
+     "id": "pechinchou/217818",
+     "nome": "Smart Tv Semp 50 Polegadas Led Full Hd S42 Wi-fi Bluetooth Google Tv Hdr10 Dolby",
+     "preco": 1860.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/217818"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-08-28",
+     "id": "pechinchou/218160",
+     "nome": "Smart TV Semp 50 Polegadas LED Full HD S42 Wi-Fi Bluetooth Google TV HDR10 Dolby",
+     "preco": 1910.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/218160"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-03",
+     "id": "pechinchou/232574",
+     "nome": "Smart Tv Semp 50 Polegadas Led Full Hd S42 Wi-Fi Bluetooth Google Tv Hdr10 Dolby",
+     "preco": 1799.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/232574"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-04",
+     "id": "pechinchou/232912",
+     "nome": "Smart Tv Semp 50 Polegadas Led Full Hd S42 Wi-fi Bluetooth Google Tv Hdr10 Dolby",
+     "preco": 1709.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/232912"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-15",
+     "id": "pechinchou/237391",
+     "nome": "Smart Tv Semp 50 Polegadas Led Full Hd S42 Wi-Fi Bluetooth Google Tv Hdr10 Dolby",
+     "preco": 1999.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/237391"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-15",
+     "id": "pechinchou/237413",
+     "nome": "Smart Tv Semp 50 Polegadas Led Full Hd S42 Wi-Fi Bluetooth Google Tv Hdr10 Dolby",
+     "preco": 1849.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/237413"
     }
    ]
   },
@@ -42577,8 +42688,14 @@
   "1 4 alarme anti arrombamento biometrica cartao chave|180": {
    "pechinchou": "2026-12-09T13:50:25.109310+00:00"
   },
+  "1 50 694 full google hd hdr10 semp|1700": {
+   "achadosdotb": "2026-12-10T11:50:26.629323+00:00"
+  },
   "1 512gb 80 camera huawei polegada pro pura|3440": {
    "achadosdotb": "2026-12-09T21:40:55.578449+00:00"
+  },
+  "1 7 77 7700x3d 783 8 am5 nucleos|1780": {
+   "achadosdotb": "2026-12-10T11:50:26.628539+00:00"
   },
   "100100000457box 5 5500 amd ceramica processador ryzen|460": {
    "pechinchou": "2026-12-09T21:30:29.422747+00:00"
@@ -42618,6 +42735,9 @@
   },
   "120u 15 5 acer aspire core ddr5 go|3060": {
    "achadosdotb": "2026-12-09T17:00:39.671532+00:00"
+  },
+  "127v 417l bottom free freezer frost geladeira hisense|2700": {
+   "pechinchou": "2026-12-10T11:50:27.928306+00:00"
   },
   "128 15 apple gb iphone|3500": {
    "pechinchou": "2026-12-09T19:00:35.337830+00:00"
@@ -42661,6 +42781,9 @@
   "13kg agitator digital lavar ma512w130a maquina midea timer|1200": {
    "pechinchou": "2026-12-10T11:30:33.460977+00:00"
   },
+  "13kg agitator digital lavar maquina midea timer wave|1200": {
+   "gurudaspromos": "2026-12-10T11:50:27.928662+00:00"
+  },
   "14 14600kf 20 core i5 intel nucleos processador|1080": {
    "pelandobr": "2026-12-09T14:40:43.187993+00:00"
   },
@@ -42681,6 +42804,9 @@
   },
   "144hz 1ms 24 5 gamer gigabyte ips monitor|480": {
    "achadosdotb": "2026-12-09T12:40:44.140274+00:00"
+  },
+  "144hz 1ms 32 fhd lg monitor ultragear|940": {
+   "achadosdotb": "2026-12-10T11:50:27.924870+00:00"
   },
   "144hz 1ms acer full gamer hd kg0 monitor|560": {
    "gurudaspromos": "2026-12-09T13:50:25.112263+00:00"
@@ -42745,9 +42871,6 @@
   "17 256gb 48mp 6 9 intenso iphone max|10740": {
    "achadosdotb": "2026-12-09T21:40:57.392941+00:00"
   },
-  "17 512 apple cosmico gb iphone laranja pro|9000": {
-   "pechinchou": "2026-12-09T11:40:57.438165+00:00"
-  },
   "17 asics gel masculino pulse se tenis verde|300": {
    "pechinchou": "2026-12-10T00:30:30.713644+00:00"
   },
@@ -42786,9 +42909,6 @@
   },
   "2 59 barato encore essential fica jbl livre|1260": {
    "achadosdotb": "2026-12-09T12:40:45.405875+00:00"
-  },
-  "2 agua auricular bluetooth buds fio fone intra|200": {
-   "achadosdotb": "2026-12-09T11:50:26.302586+00:00"
   },
   "2 amazon bundle nintendo resort sports switch|4000": {
    "achadosdotb": "2026-12-09T18:00:35.582658+00:00"
@@ -42966,6 +43086,9 @@
   },
   "41 chumbo mizuno neo pryzma tamanho tenis|260": {
    "pelandobr": "2026-12-10T10:40:40.188239+00:00"
+  },
+  "43 43a4nvv bivolt bluetooth dled fi full hd|1120": {
+   "pechinchou": "2026-12-10T11:50:27.927790+00:00"
   },
   "43 4k ai led lg nano smart tv|1860": {
    "gurudaspromos": "2026-12-09T20:50:35.314339+00:00"
@@ -43145,9 +43268,6 @@
   "arrumado cantinho comeca dessas mesa trabalho|240": {
    "gurudaspromos": "2026-12-09T17:00:41.973664+00:00"
   },
-  "bege masculino oakley tenis|240": {
-   "pelandobr": "2026-12-09T11:40:56.697153+00:00"
-  },
   "black controle dualsense imersao midnight preco|360": {
    "achadosdotb": "2026-12-09T18:10:56.736696+00:00"
   },
@@ -43230,31 +43350,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T11:40:21.812422+00:00"
+   "ultimo_ok": "2026-12-10T11:50:25.605871+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T11:40:21.313859+00:00"
+   "ultimo_ok": "2026-12-10T11:50:25.065690+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T11:40:22.343062+00:00"
+   "ultimo_ok": "2026-12-10T11:50:26.117623+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T11:40:22.568703+00:00"
+   "ultimo_ok": "2026-12-10T11:50:26.353476+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T11:40:22.814366+00:00"
+   "ultimo_ok": "2026-12-10T11:50:26.597637+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T11:40:22.106164+00:00"
+   "ultimo_ok": "2026-12-10T11:50:25.874248+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T11:40:21.546214+00:00"
+   "ultimo_ok": "2026-12-10T11:50:25.324105+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -43265,7 +43385,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-10T08:40:41-03:00",
+ "ultima_execucao": "2026-12-10T08:50:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -43540,9 +43660,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14091",
-   "achadosdotb/14092",
-   "achadosdotb/14093",
    "achadosdotb/14094",
    "achadosdotb/14095",
    "achadosdotb/14096",
@@ -43839,7 +43956,10 @@
    "achadosdotb/14390",
    "achadosdotb/14391",
    "achadosdotb/14392",
-   "achadosdotb/14393"
+   "achadosdotb/14393",
+   "achadosdotb/14394",
+   "achadosdotb/14395",
+   "achadosdotb/14396"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -44070,8 +44190,6 @@
    "cupons_desconto/85188"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54002",
-   "gurudaspromos/54003",
    "gurudaspromos/54004",
    "gurudaspromos/54005",
    "gurudaspromos/54006",
@@ -44369,7 +44487,9 @@
    "gurudaspromos/54298",
    "gurudaspromos/54299",
    "gurudaspromos/54300",
-   "gurudaspromos/54301"
+   "gurudaspromos/54301",
+   "gurudaspromos/54302",
+   "gurudaspromos/54303"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -44601,11 +44721,6 @@
    "passageirodeprimeira/30047"
   ],
   "pechinchou": [
-   "pechinchou/244802",
-   "pechinchou/244803",
-   "pechinchou/244804",
-   "pechinchou/244805",
-   "pechinchou/244806",
    "pechinchou/244807",
    "pechinchou/244808",
    "pechinchou/244809",
@@ -44900,11 +45015,14 @@
    "pechinchou/245099",
    "pechinchou/245100",
    "pechinchou/245101",
-   "pechinchou/245102"
+   "pechinchou/245102",
+   "pechinchou/245103",
+   "pechinchou/245104",
+   "pechinchou/245105",
+   "pechinchou/245106",
+   "pechinchou/245107"
   ],
   "pelandobr": [
-   "pelandobr/104672",
-   "pelandobr/104673",
    "pelandobr/104674",
    "pelandobr/104675",
    "pelandobr/104676",
@@ -45202,7 +45320,9 @@
    "pelandobr/104968",
    "pelandobr/104969",
    "pelandobr/104970",
-   "pelandobr/104971"
+   "pelandobr/104971",
+   "pelandobr/104972",
+   "pelandobr/104973"
   ]
  }
 }
