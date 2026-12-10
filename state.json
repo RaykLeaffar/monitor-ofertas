@@ -705,7 +705,6 @@
  "cupons_vistos": {
   "aliexpress": {
    "23SZL7R07P25": "2026-12-07T04:20:23.491108+00:00",
-   "BLACKAE12": "2026-12-03T21:50:25.644591+00:00",
    "BLACKAE4": "2026-12-04T02:20:25.924015+00:00",
    "BLACKAE6": "2026-12-04T13:10:27.485588+00:00",
    "IFP51OPR": "2026-12-09T15:00:38.776949+00:00",
@@ -805,6 +804,7 @@
    "GROO7OFF": "2026-12-07T11:00:35.751760+00:00",
    "HOHOHO220": "2026-12-07T21:00:33.864493+00:00",
    "INFLU100": "2026-12-10T00:30:28.686838+00:00",
+   "INFLU120": "2026-12-10T21:50:23.652600+00:00",
    "INFLU200": "2026-12-09T00:20:21.575872+00:00",
    "INFLU300": "2026-12-08T06:50:30.565960+00:00",
    "INFLUDEZ200": "2026-12-10T02:00:28.375232+00:00",
@@ -874,7 +874,6 @@
    "CUPOMRELAMPAGO": "2026-12-07T17:40:24.746018+00:00",
    "DESCONTABF300": "2026-12-08T18:30:25.538666+00:00",
    "DESCONTOJUSTO": "2026-12-04T12:40:24.827473+00:00",
-   "DISPON": "2026-12-03T21:50:25.644591+00:00",
    "ECONOMIZEI22": "2026-12-04T13:50:23.681361+00:00",
    "ESPORTES": "2026-12-08T17:40:33.638463+00:00",
    "ESQUENTA": "2026-12-09T18:00:32.977383+00:00",
@@ -6649,6 +6648,10 @@
      "url": "https://t.me/gurudaspromos/43429"
     }
    ]
+  },
+  "11 34 alexa cai conectado echo natal parcelado pode ser show": {
+   "quando": "2026-12-10T21:50:26.049846+00:00",
+   "regs": []
   },
   "11 alexa black echo friday hd show tela": {
    "quando": "2026-12-07T15:50:28.796546+00:00",
@@ -48714,6 +48717,18 @@
    "normal": 199.0,
    "nota": 55,
    "post": "https://t.me/pechinchou/245257"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-10T21:50:26.049877+00:00",
+   "final": 1649.0,
+   "link": "https://tecno.click/n93",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Natal conectado Echo Show 11 com 11 e Alexa+ cai 34% e pode ser parcelado",
+   "normal": 1649.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14523"
   }
  ],
  "radar_vistos": {
@@ -48790,6 +48805,9 @@
   "100hz 29 full hd hdr10 ips lg monitor|740": {
    "pelandobr": "2026-12-10T13:00:35.544441+00:00"
   },
+  "11 34 alexa cai conectado echo natal parcelado|1640": {
+   "achadosdotb": "2026-12-10T21:50:25.550370+00:00"
+  },
   "11 512gb 8gb pad poco ram tablet x1|2320": {
    "achadosdotb": "2026-12-10T20:30:35.205709+00:00"
   },
@@ -48862,6 +48880,9 @@
   },
   "128gb 5g fone g67 moto motorola|1180": {
    "achadosdotb": "2026-12-10T00:30:30.712690+00:00"
+  },
+  "128gb 6gb c1 pad poco ram tablet xiaomi|1360": {
+   "achadosdotb": "2026-12-10T21:50:26.050837+00:00"
   },
   "12a estudar geracao i5 ips mais muito notebook|3060": {
    "gurudaspromos": "2026-12-10T13:10:42.044336+00:00"
@@ -49058,6 +49079,9 @@
   "2026 43 4k ai lg nano nu850 polegadas|1760": {
    "pechinchou": "2026-12-10T19:10:40.712711+00:00"
   },
+  "2026 4k 65 65p7l google qled smart tcl|2820": {
+   "pelandobr": "2026-12-10T21:50:25.546231+00:00"
+  },
   "220v 24000 ar btus condicionado eco elgin fi|2780": {
    "pelandobr": "2026-12-10T19:20:24.786888+00:00"
   },
@@ -49111,6 +49135,9 @@
   },
   "289 amazon nintendo pokemon switch violet|280": {
    "achadosdotb": "2026-12-10T20:30:35.204535+00:00"
+  },
+  "294l cycle defrost duplex geladeira md midea refrigerador|1680": {
+   "pechinchou": "2026-12-10T21:50:26.051431+00:00"
   },
   "2a backbone controle geracao iphone lightning one|380": {
    "achadosdotb": "2026-12-10T18:50:23.389727+00:00"
@@ -49547,31 +49574,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T21:40:29.024634+00:00"
+   "ultimo_ok": "2026-12-10T21:50:24.635328+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T21:40:28.371803+00:00"
+   "ultimo_ok": "2026-12-10T21:50:24.190174+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T21:40:29.650430+00:00"
+   "ultimo_ok": "2026-12-10T21:50:25.092876+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T21:40:29.954781+00:00"
+   "ultimo_ok": "2026-12-10T21:50:25.292236+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T21:40:30.251934+00:00"
+   "ultimo_ok": "2026-12-10T21:50:25.520100+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T21:40:29.334604+00:00"
+   "ultimo_ok": "2026-12-10T21:50:24.862403+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T21:40:28.699407+00:00"
+   "ultimo_ok": "2026-12-10T21:50:24.407345+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -49582,7 +49609,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-10T18:41:03-03:00",
+ "ultima_execucao": "2026-12-10T18:50:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -49884,9 +49911,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14216",
-   "achadosdotb/14217",
-   "achadosdotb/14218",
    "achadosdotb/14219",
    "achadosdotb/14220",
    "achadosdotb/14221",
@@ -50183,7 +50207,10 @@
    "achadosdotb/14519",
    "achadosdotb/14520",
    "achadosdotb/14521",
-   "achadosdotb/14522"
+   "achadosdotb/14522",
+   "achadosdotb/14523",
+   "achadosdotb/14524",
+   "achadosdotb/14525"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -50434,7 +50461,6 @@
    "cupons_desconto/85208"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54129",
    "gurudaspromos/54130",
    "gurudaspromos/54131",
    "gurudaspromos/54132",
@@ -50733,7 +50759,8 @@
    "gurudaspromos/54425",
    "gurudaspromos/54426",
    "gurudaspromos/54427",
-   "gurudaspromos/54428"
+   "gurudaspromos/54428",
+   "gurudaspromos/54429"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -50995,7 +51022,6 @@
    "passageirodeprimeira/30063"
   ],
   "pechinchou": [
-   "pechinchou/244961",
    "pechinchou/244962",
    "pechinchou/244963",
    "pechinchou/244964",
@@ -51294,11 +51320,10 @@
    "pechinchou/245258",
    "pechinchou/245259",
    "pechinchou/245260",
-   "pechinchou/245261"
+   "pechinchou/245261",
+   "pechinchou/245262"
   ],
   "pelandobr": [
-   "pelandobr/104765",
-   "pelandobr/104766",
    "pelandobr/104767",
    "pelandobr/104768",
    "pelandobr/104769",
@@ -51596,7 +51621,9 @@
    "pelandobr/105061",
    "pelandobr/105062",
    "pelandobr/105063",
-   "pelandobr/105064"
+   "pelandobr/105064",
+   "pelandobr/105065",
+   "pelandobr/105066"
   ]
  }
 }
