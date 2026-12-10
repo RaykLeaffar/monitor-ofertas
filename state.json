@@ -635,7 +635,7 @@
    "MODAPRIME20": "2026-12-08T19:20:24.049728+00:00",
    "NATALFELIZ": "2026-12-09T23:20:22.598462+00:00",
    "OFFPLAR50": "2026-12-07T11:00:35.751760+00:00",
-   "PORTO15OFF": "2026-12-08T12:10:22.369892+00:00",
+   "PORTO15OFF": "2026-12-10T01:27:46.133966+00:00",
    "PRIMENATAL25": "2026-12-08T15:20:25.328473+00:00",
    "RECORD20": "2026-12-03T11:50:31.708350+00:00",
    "SAMSUNG": "2026-12-05T13:50:23.113774+00:00",
@@ -42272,9 +42272,6 @@
   "220v 9000 ar btus condicionado electrolux frio maxcomfort|1480": {
    "pechinchou": "2026-12-09T12:50:26.213953+00:00"
   },
-  "24 despenca hd livre mercado philco preco roku|860": {
-   "achadosdotb": "2026-12-09T01:20:26.468079+00:00"
-  },
   "240gb a400 beneficio custo kingston otimo sata ssd|320": {
    "achadosdotb": "2026-12-09T16:30:32.401145+00:00"
   },
@@ -42454,6 +42451,9 @@
   },
   "4k 50 crystal samsung smart tv uhd|2160": {
    "achadosdotb": "2026-12-09T17:30:31.313418+00:00"
+  },
+  "4k 50 google neo smart tv vizzion|1800": {
+   "achadosdotb": "2026-12-10T01:27:48.001891+00:00"
   },
   "4k 55 55m450ss ai antirreflexo app aprimorado game|2120": {
    "pechinchou": "2026-12-09T23:40:42.412824+00:00"
@@ -42682,31 +42682,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:20:20.608096+00:00"
+   "ultimo_ok": "2026-12-10T01:27:47.112413+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:20:20.134807+00:00"
+   "ultimo_ok": "2026-12-10T01:27:46.661193+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:20:21.110134+00:00"
+   "ultimo_ok": "2026-12-10T01:27:47.559300+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:20:21.332127+00:00"
+   "ultimo_ok": "2026-12-10T01:27:47.757814+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:20:21.567335+00:00"
+   "ultimo_ok": "2026-12-10T01:27:47.975040+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:20:20.855964+00:00"
+   "ultimo_ok": "2026-12-10T01:27:47.338634+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:20:20.366876+00:00"
+   "ultimo_ok": "2026-12-10T01:27:46.880968+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -42717,7 +42717,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-09T22:20:22-03:00",
+ "ultima_execucao": "2026-12-09T22:27:48-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -42992,7 +42992,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14066",
    "achadosdotb/14067",
    "achadosdotb/14069",
    "achadosdotb/14070",
@@ -43291,7 +43290,8 @@
    "achadosdotb/14367",
    "achadosdotb/14368",
    "achadosdotb/14369",
-   "achadosdotb/14370"
+   "achadosdotb/14370",
+   "achadosdotb/14371"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -43522,7 +43522,6 @@
    "cupons_desconto/85188"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53995",
    "gurudaspromos/53996",
    "gurudaspromos/53997",
    "gurudaspromos/53998",
@@ -43821,7 +43820,8 @@
    "gurudaspromos/54291",
    "gurudaspromos/54292",
    "gurudaspromos/54293",
-   "gurudaspromos/54294"
+   "gurudaspromos/54294",
+   "gurudaspromos/54295"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -44052,7 +44052,6 @@
    "passageirodeprimeira/30047"
   ],
   "pechinchou": [
-   "pechinchou/244770",
    "pechinchou/244771",
    "pechinchou/244772",
    "pechinchou/244773",
@@ -44351,7 +44350,8 @@
    "pechinchou/245067",
    "pechinchou/245068",
    "pechinchou/245069",
-   "pechinchou/245070"
+   "pechinchou/245070",
+   "pechinchou/245071"
   ],
   "pelandobr": [
    "pelandobr/104653",
