@@ -712,7 +712,7 @@
    "IFPUZUQ6": "2026-12-09T01:40:24.350330+00:00",
    "IFPWYXQR": "2026-12-10T02:10:23.044024+00:00",
    "L32AH328VM0M": "2026-12-06T15:40:21.078690+00:00",
-   "TDP1": "2026-12-09T02:30:25.898922+00:00",
+   "TDP1": "2026-12-10T22:00:32.661397+00:00",
    "TDP2": "2026-12-09T20:10:24.445951+00:00",
    "TDP3": "2026-12-10T16:40:20.786646+00:00",
    "TDP4": "2026-12-10T00:20:21.922604+00:00",
@@ -807,6 +807,7 @@
    "INFLU120": "2026-12-10T21:50:23.652600+00:00",
    "INFLU200": "2026-12-09T00:20:21.575872+00:00",
    "INFLU300": "2026-12-08T06:50:30.565960+00:00",
+   "INFLU320": "2026-12-10T22:00:32.661397+00:00",
    "INFLUDEZ200": "2026-12-10T02:00:28.375232+00:00",
    "INFLUDEZ300": "2026-12-09T20:40:24.453975+00:00",
    "LU200": "2026-12-10T19:00:30.659591+00:00",
@@ -837,7 +838,7 @@
    "SEULAR50": "2026-12-04T22:20:21.817620+00:00",
    "TDP4": "2026-12-07T14:30:24.093184+00:00",
    "TEL300": "2026-12-04T15:30:27.796156+00:00",
-   "TEL500": "2026-12-10T20:40:24.227122+00:00",
+   "TEL500": "2026-12-10T22:00:32.661397+00:00",
    "UD10": "2026-12-04T15:50:21.946286+00:00",
    "UD10OFF": "2026-12-04T23:00:38.887803+00:00",
    "UD20": "2026-12-04T18:20:23.587438+00:00",
@@ -14921,6 +14922,20 @@
    "quando": "2026-12-07T04:11:07.298107+00:00",
    "regs": []
   },
+  "2 controle fio gamesir iron lite man sem versatil": {
+   "quando": "2026-12-10T22:00:36.882764+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-07",
+     "id": "pelandobr/104639",
+     "nome": "Controle GameSir Nova 2 Lite Iron Man",
+     "preco": 192.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/104639"
+    }
+   ]
+  },
   "2 corrida lite puma skyrocket tenis": {
    "quando": "2026-12-10T20:10:53.142059+00:00",
    "regs": [
@@ -16213,7 +16228,7 @@
    ]
   },
   "2026 4k 65 imersao inteligencia qled tcl tv": {
-   "quando": "2026-12-07T14:10:39.227811+00:00",
+   "quando": "2026-12-10T22:00:36.205449+00:00",
    "regs": [
     {
      "canal": "gurudaspromos",
@@ -48729,6 +48744,30 @@
    "normal": 1649.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14523"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-10T22:00:36.205474+00:00",
+   "final": 2823.0,
+   "link": "https://tecno.click/023",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "TV TCL 65 QLED 4K 2026 Imersão e Inteligência",
+   "normal": 2781.9,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14526"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-10T22:00:36.882782+00:00",
+   "final": 180.17,
+   "link": "https://tecno.click/2t2",
+   "loja": "aliexpress",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "GameSir Nova 2 Lite Iron Man - Controle Sem Fio Versátil",
+   "normal": 192.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14527"
   }
  ],
  "radar_vistos": {
@@ -48868,6 +48907,9 @@
   },
   "128gb 12mp 50mp 5g 6 6gb 7 a36|1240": {
    "pechinchou": "2026-12-10T12:20:30.223289+00:00"
+  },
+  "128gb 12mp 5g 6 7 8gb cam fe|3000": {
+   "pechinchou": "2026-12-10T22:00:36.883330+00:00"
   },
   "128gb 15 8gb asus celeron go notebook vivobook|2200": {
    "achadosdotb": "2026-12-10T01:20:21.580625+00:00"
@@ -49052,6 +49094,9 @@
   "2 console kart mario nintendo switch world|4140": {
    "gurudaspromos": "2026-12-10T20:40:52.970964+00:00"
   },
+  "2 controle fio gamesir iron lite man sem|180": {
+   "achadosdotb": "2026-12-10T22:00:36.206384+00:00"
+  },
   "2 corrida lite puma skyrocket tenis|140": {
    "pechinchou": "2026-12-10T20:10:51.986980+00:00"
   },
@@ -49081,6 +49126,9 @@
   },
   "2026 4k 65 65p7l google qled smart tcl|2820": {
    "pelandobr": "2026-12-10T21:50:25.546231+00:00"
+  },
+  "2026 4k 65 imersao inteligencia qled tcl tv|2820": {
+   "achadosdotb": "2026-12-10T22:00:34.769612+00:00"
   },
   "220v 24000 ar btus condicionado eco elgin fi|2780": {
    "pelandobr": "2026-12-10T19:20:24.786888+00:00"
@@ -49181,9 +49229,6 @@
   "31 amazon bundle desconto mario nintendo oled super|1900": {
    "achadosdotb": "2026-12-10T21:41:03.280274+00:00"
   },
-  "310 4k black friday roku stick streaming|380": {
-   "achadosdotb": "2026-12-09T21:50:27.356080+00:00"
-  },
   "32 75hz freesync full hd monitor samsung|880": {
    "achadosdotb": "2026-12-10T18:20:26.601593+00:00"
   },
@@ -49213,9 +49258,6 @@
   },
   "4 50h anc endurance esportivo jbl peak tws|560": {
    "achadosdotb": "2026-12-10T14:00:42.440919+00:00"
-  },
-  "4 base cadeiras charles decor eames eiffel estofada|360": {
-   "pechinchou": "2026-12-09T21:50:27.363192+00:00"
   },
   "4 bivolt bocas ferro fogao fundido grades mesa|740": {
    "pechinchou": "2026-12-10T18:40:54.222935+00:00"
@@ -49574,31 +49616,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T21:50:24.635328+00:00"
+   "ultimo_ok": "2026-12-10T22:00:33.774196+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T21:50:24.190174+00:00"
+   "ultimo_ok": "2026-12-10T22:00:33.277387+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T21:50:25.092876+00:00"
+   "ultimo_ok": "2026-12-10T22:00:34.286797+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T21:50:25.292236+00:00"
+   "ultimo_ok": "2026-12-10T22:00:34.514032+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T21:50:25.520100+00:00"
+   "ultimo_ok": "2026-12-10T22:00:34.751278+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T21:50:24.862403+00:00"
+   "ultimo_ok": "2026-12-10T22:00:34.033199+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T21:50:24.407345+00:00"
+   "ultimo_ok": "2026-12-10T22:00:33.529076+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -49609,7 +49651,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-10T18:50:26-03:00",
+ "ultima_execucao": "2026-12-10T19:00:36-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -49911,8 +49953,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14219",
-   "achadosdotb/14220",
    "achadosdotb/14221",
    "achadosdotb/14222",
    "achadosdotb/14223",
@@ -50210,7 +50250,9 @@
    "achadosdotb/14522",
    "achadosdotb/14523",
    "achadosdotb/14524",
-   "achadosdotb/14525"
+   "achadosdotb/14525",
+   "achadosdotb/14526",
+   "achadosdotb/14527"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -50461,7 +50503,6 @@
    "cupons_desconto/85208"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54130",
    "gurudaspromos/54131",
    "gurudaspromos/54132",
    "gurudaspromos/54133",
@@ -50760,7 +50801,8 @@
    "gurudaspromos/54426",
    "gurudaspromos/54427",
    "gurudaspromos/54428",
-   "gurudaspromos/54429"
+   "gurudaspromos/54429",
+   "gurudaspromos/54430"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -50880,7 +50922,8 @@
    "melhoresdestinos/20639",
    "melhoresdestinos/20640",
    "melhoresdestinos/20641",
-   "melhoresdestinos/20642"
+   "melhoresdestinos/20642",
+   "melhoresdestinos/20643"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -51019,11 +51062,10 @@
    "passageirodeprimeira/30060",
    "passageirodeprimeira/30061",
    "passageirodeprimeira/30062",
-   "passageirodeprimeira/30063"
+   "passageirodeprimeira/30063",
+   "passageirodeprimeira/30064"
   ],
   "pechinchou": [
-   "pechinchou/244962",
-   "pechinchou/244963",
    "pechinchou/244964",
    "pechinchou/244965",
    "pechinchou/244966",
@@ -51321,10 +51363,11 @@
    "pechinchou/245259",
    "pechinchou/245260",
    "pechinchou/245261",
-   "pechinchou/245262"
+   "pechinchou/245262",
+   "pechinchou/245263",
+   "pechinchou/245264"
   ],
   "pelandobr": [
-   "pelandobr/104767",
    "pelandobr/104768",
    "pelandobr/104769",
    "pelandobr/104770",
@@ -51623,7 +51666,8 @@
    "pelandobr/105063",
    "pelandobr/105064",
    "pelandobr/105065",
-   "pelandobr/105066"
+   "pelandobr/105066",
+   "pelandobr/105067"
   ]
  }
 }
