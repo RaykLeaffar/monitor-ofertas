@@ -832,6 +832,7 @@
    "PAYDAYELETRO300": "2026-12-04T22:30:29.134759+00:00",
    "PRESENTE320": "2026-12-08T19:10:26.862959+00:00",
    "PRESENTE50": "2026-12-06T18:40:22.913884+00:00",
+   "PRIMPIROU": "2026-12-10T22:50:21.968682+00:00",
    "PROMO10": "2026-12-04T20:20:26.000865+00:00",
    "RELOGIOS200": "2026-12-05T01:00:30.168413+00:00",
    "RENE50": "2026-12-08T00:30:27.374021+00:00",
@@ -986,11 +987,10 @@
   },
   "netshoes": {
    "25JBL": "2026-12-07T16:40:24.959565+00:00",
-   "ACHADO": "2026-12-03T22:50:22.547132+00:00",
    "ENERGIA": "2026-12-04T01:20:21.172861+00:00",
    "FUT20": "2026-12-07T20:00:30.517523+00:00",
    "PARCEIRONETS": "2026-12-08T15:40:21.124698+00:00",
-   "PECHINCHOU": "2026-12-10T21:30:28.003572+00:00",
+   "PECHINCHOU": "2026-12-10T22:50:21.968682+00:00",
    "PROMOBIT": "2026-12-10T12:10:21.568408+00:00"
   },
   "outras": {
@@ -30143,6 +30143,29 @@
     }
    ]
   },
+  "6 adidas grafite masculino rosa runfalcon tenis": {
+   "quando": "2026-12-10T22:50:24.526797+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-03",
+     "id": "pechinchou/243935",
+     "nome": "Tênis Adidas Runfalcon 6 Masculino - Rosa+Grafite",
+     "preco": 196.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/243935"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-10",
+     "id": "pechinchou/245272",
+     "nome": "Tênis Adidas Runfalcon 6 Masculino - Rosa+Grafite",
+     "preco": 196.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245272"
+    }
+   ]
+  },
   "6 alexa fi fire full hd stick streaming tv wi": {
    "quando": "2026-12-08T20:50:26.065352+00:00",
    "regs": [
@@ -48996,6 +49019,18 @@
    "normal": 533.54,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/54437"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-10T22:50:24.526831+00:00",
+   "final": 196.0,
+   "link": "https://pechin.co/159360",
+   "loja": "netshoes",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Tênis Adidas Runfalcon 6 Masculino - Rosa+Grafite",
+   "normal": 196.0,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/245272"
   }
  ],
  "radar_vistos": {
@@ -49004,6 +49039,9 @@
   },
   "0 144hz 27 5ms evnia fhd ips monitor|580": {
    "achadosdotb": "2026-12-10T12:30:29.112968+00:00"
+  },
+  "0 1tb 2 2280 3 disco lexar nm610|660": {
+   "cupons_desconto": "2026-12-10T22:50:23.980480+00:00"
   },
   "0 1tb 2 2280 3 lexar nm610 pcie|660": {
    "pelandobr": "2026-12-10T17:10:49.194819+00:00"
@@ -49382,6 +49420,9 @@
   "220v express moedor prata tramontina|1400": {
    "cupons_desconto": "2026-12-10T20:30:35.200820+00:00"
   },
+  "24 bateria bluetooth caixa dagua horas ip67 lg|820": {
+   "pechinchou": "2026-12-10T22:50:24.528393+00:00"
+  },
   "24000 ar btus condicionado easm24000fi eos frio regional|2700": {
    "pechinchou": "2026-12-10T12:50:23.566069+00:00"
   },
@@ -49444,6 +49485,9 @@
   },
   "3 assinatura bros console mario meses nintendo online|1600": {
    "cupons_desconto": "2026-12-09T22:50:24.737140+00:00"
+  },
+  "3 bluetooth caixa go harman kardon play som|1380": {
+   "pechinchou": "2026-12-10T22:50:23.988823+00:00"
   },
   "3 console mario meses neon nintendo online switch|1580": {
    "pechinchou": "2026-12-09T23:20:25.259165+00:00"
@@ -49574,6 +49618,9 @@
   "4k 60 black friday philco roku smart tv|2620": {
    "achadosdotb": "2026-12-10T20:50:22.316883+00:00"
   },
+  "4k 65 65pqg7811 78 atmos bordas comando dolby|3120": {
+   "pechinchou": "2026-12-10T22:50:23.989618+00:00"
+  },
   "4k 65 65un85cbpsa ai bwz hdr10 lg nanocell|3120": {
    "pechinchou": "2026-12-10T11:00:33.239375+00:00"
   },
@@ -49630,6 +49677,9 @@
   },
   "5g a27 atinge galaxy livre menor mercado preco|1160": {
    "achadosdotb": "2026-12-10T14:00:42.439798+00:00"
+  },
+  "6 adidas grafite masculino rosa runfalcon tenis|200": {
+   "pechinchou": "2026-12-10T22:50:23.991806+00:00"
   },
   "6 antena fi internet mini roteador satelite starlink|360": {
    "pechinchou": "2026-12-10T11:40:41.800247+00:00"
@@ -49853,31 +49903,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T22:40:23.294252+00:00"
+   "ultimo_ok": "2026-12-10T22:50:23.042740+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T22:40:22.824010+00:00"
+   "ultimo_ok": "2026-12-10T22:50:22.554977+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T22:40:23.765589+00:00"
+   "ultimo_ok": "2026-12-10T22:50:23.510798+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T22:40:23.980145+00:00"
+   "ultimo_ok": "2026-12-10T22:50:23.737531+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T22:40:24.202723+00:00"
+   "ultimo_ok": "2026-12-10T22:50:23.951451+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T22:40:23.530543+00:00"
+   "ultimo_ok": "2026-12-10T22:50:23.270232+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T22:40:23.052491+00:00"
+   "ultimo_ok": "2026-12-10T22:50:22.786696+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -49888,7 +49938,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-10T19:40:53-03:00",
+ "ultima_execucao": "2026-12-10T19:50:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -50738,10 +50788,11 @@
    "cupons_desconto/85206",
    "cupons_desconto/85207",
    "cupons_desconto/85208",
-   "cupons_desconto/85209"
+   "cupons_desconto/85209",
+   "cupons_desconto/85210",
+   "cupons_desconto/85211"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54138",
    "gurudaspromos/54139",
    "gurudaspromos/54140",
    "gurudaspromos/54141",
@@ -51040,7 +51091,8 @@
    "gurudaspromos/54434",
    "gurudaspromos/54435",
    "gurudaspromos/54436",
-   "gurudaspromos/54437"
+   "gurudaspromos/54437",
+   "gurudaspromos/54438"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -51304,12 +51356,6 @@
    "passageirodeprimeira/30064"
   ],
   "pechinchou": [
-   "pechinchou/244968",
-   "pechinchou/244969",
-   "pechinchou/244970",
-   "pechinchou/244971",
-   "pechinchou/244972",
-   "pechinchou/244973",
    "pechinchou/244974",
    "pechinchou/244975",
    "pechinchou/244976",
@@ -51603,11 +51649,15 @@
    "pechinchou/245265",
    "pechinchou/245266",
    "pechinchou/245267",
-   "pechinchou/245268"
+   "pechinchou/245268",
+   "pechinchou/245269",
+   "pechinchou/245270",
+   "pechinchou/245271",
+   "pechinchou/245272",
+   "pechinchou/245273",
+   "pechinchou/245274"
   ],
   "pelandobr": [
-   "pelandobr/104775",
-   "pelandobr/104776",
    "pelandobr/104777",
    "pelandobr/104778",
    "pelandobr/104779",
@@ -51905,7 +51955,9 @@
    "pelandobr/105071",
    "pelandobr/105072",
    "pelandobr/105073",
-   "pelandobr/105074"
+   "pelandobr/105074",
+   "pelandobr/105075",
+   "pelandobr/105076"
   ]
  }
 }
