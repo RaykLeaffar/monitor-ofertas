@@ -789,7 +789,7 @@
    "INFLU300": "2026-12-08T06:50:30.565960+00:00",
    "INFLUDEZ200": "2026-12-10T02:00:28.375232+00:00",
    "INFLUDEZ300": "2026-12-09T20:40:24.453975+00:00",
-   "LU200": "2026-12-10T09:40:25.141440+00:00",
+   "LU200": "2026-12-10T19:00:30.659591+00:00",
    "LU350": "2026-12-05T01:00:30.168413+00:00",
    "LU50": "2026-12-04T13:10:27.485588+00:00",
    "MAGALU": "2026-12-04T15:20:30.781381+00:00",
@@ -839,13 +839,14 @@
    "AQUINOMELI": "2026-12-09T12:30:30.314365+00:00",
    "AQUITEMPROMO": "2026-12-09T15:10:35.201828+00:00",
    "ATENTU12": "2026-12-10T18:00:30.561761+00:00",
-   "BASEFORTE": "2026-12-10T13:20:24.656372+00:00",
+   "BASEFORTE": "2026-12-10T19:00:30.659591+00:00",
    "BOAESCOLHAMELI": "2026-12-04T17:00:34.038848+00:00",
    "BUMELI": "2026-12-08T17:10:25.385369+00:00",
    "CANTONOVO": "2026-12-09T17:40:20.860765+00:00",
    "CLIENTETOP": "2026-12-10T14:10:28.579850+00:00",
    "CLIENTEVIP": "2026-12-08T23:10:23.821686+00:00",
    "CONECTAMELI": "2026-12-04T14:40:20.912698+00:00",
+   "CORREAQUINOML": "2026-12-10T19:00:30.659591+00:00",
    "CUIDADOESSENCIAL": "2026-12-04T17:50:23.524957+00:00",
    "CUPOMDEOURO": "2026-12-09T22:10:30.945739+00:00",
    "CUPOMRELAMPAGO": "2026-12-07T17:40:24.746018+00:00",
@@ -46971,6 +46972,9 @@
   "09rc1map 220v 9000 active ar btu condicionado cool|1380": {
    "pechinchou": "2026-12-10T12:00:35.218479+00:00"
   },
+  "1 1400w 300l 500 alta aplicador compacta detergente|240": {
+   "pechinchou": "2026-12-10T19:00:32.682870+00:00"
+  },
   "1 160hz 34 507 curvo gamer monitor ultrawide|1500": {
    "achadosdotb": "2026-12-10T12:00:35.216477+00:00"
   },
@@ -47257,9 +47261,6 @@
   "24000 ar btus condicionado easm24000fi eos frio regional|2700": {
    "pechinchou": "2026-12-10T12:50:23.566069+00:00"
   },
-  "240gb a400 kingston sata ssd|320": {
-   "cupons_desconto": "2026-12-09T18:50:37.887060+00:00"
-  },
   "240hz 27 asrock dp full gamer hd hdmi|740": {
    "pelandobr": "2026-12-10T13:30:31.172415+00:00"
   },
@@ -47283,9 +47284,6 @@
   },
   "26k dpi fio gamer king mouse pro redragon|160": {
    "achadosdotb": "2026-12-10T03:00:33.661991+00:00"
-  },
-  "27 300hz full gamer hd hdr ips monitor|900": {
-   "pelandobr": "2026-12-09T18:50:37.889048+00:00"
   },
   "2a backbone controle geracao iphone lightning one|380": {
    "achadosdotb": "2026-12-10T18:50:23.389727+00:00"
@@ -47389,9 +47387,6 @@
   "43 4k ai led lg nano smart tv|1860": {
    "gurudaspromos": "2026-12-09T20:50:35.314339+00:00"
   },
-  "43 audio dolby full hd hdr10 p43cra philco|1360": {
-   "cupons_desconto": "2026-12-09T18:50:37.888686+00:00"
-  },
   "43 fhd ls43f6000fgxzd monitor samsung smart tizen tv|1360": {
    "pelandobr": "2026-12-09T21:10:38.509269+00:00"
   },
@@ -47403,6 +47398,9 @@
   },
   "473l duplex free frost geladeira inox inverter midea|2900": {
    "pechinchou": "2026-12-10T17:20:24.859104+00:00"
+  },
+  "475 amazon bounce caixa lg som xboom|480": {
+   "achadosdotb": "2026-12-10T19:00:32.681711+00:00"
   },
   "48v fifine mixer phantom power rgb usb xlr|220": {
    "pelandobr": "2026-12-09T19:41:02.919503+00:00"
@@ -47628,6 +47626,9 @@
   "bom growth mto preco whey|140": {
    "gurudaspromos": "2026-12-10T17:30:29.923125+00:00"
   },
+  "book eficiente galaxy go leve samsung silencioso|2300": {
+   "achadosdotb": "2026-12-10T19:00:32.682396+00:00"
+  },
   "boost facial hydro neutrogena protetor solar|80": {
    "gurudaspromos": "2026-12-09T22:30:32.373406+00:00"
   },
@@ -47716,31 +47717,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T18:50:22.417135+00:00"
+   "ultimo_ok": "2026-12-10T19:00:31.788145+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T18:50:21.900497+00:00"
+   "ultimo_ok": "2026-12-10T19:00:31.362451+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T18:50:22.911765+00:00"
+   "ultimo_ok": "2026-12-10T19:00:32.233335+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T18:50:23.140172+00:00"
+   "ultimo_ok": "2026-12-10T19:00:32.433855+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T18:50:23.370406+00:00"
+   "ultimo_ok": "2026-12-10T19:00:32.662754+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T18:50:22.655174+00:00"
+   "ultimo_ok": "2026-12-10T19:00:32.007243+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T18:50:22.160882+00:00"
+   "ultimo_ok": "2026-12-10T19:00:31.566949+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -47749,9 +47750,9 @@
   }
  },
  "telegram": {
-  "offset": 617969550
+  "offset": 617969551
  },
- "ultima_execucao": "2026-12-10T15:50:24-03:00",
+ "ultima_execucao": "2026-12-10T16:00:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -48053,8 +48054,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14181",
-   "achadosdotb/14182",
    "achadosdotb/14183",
    "achadosdotb/14184",
    "achadosdotb/14185",
@@ -48352,7 +48351,9 @@
    "achadosdotb/14484",
    "achadosdotb/14485",
    "achadosdotb/14486",
-   "achadosdotb/14487"
+   "achadosdotb/14487",
+   "achadosdotb/14488",
+   "achadosdotb/14489"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -48599,7 +48600,6 @@
    "cupons_desconto/85204"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54102",
    "gurudaspromos/54103",
    "gurudaspromos/54104",
    "gurudaspromos/54105",
@@ -48898,7 +48898,8 @@
    "gurudaspromos/54398",
    "gurudaspromos/54399",
    "gurudaspromos/54400",
-   "gurudaspromos/54401"
+   "gurudaspromos/54401",
+   "gurudaspromos/54402"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -49154,9 +49155,6 @@
    "passageirodeprimeira/30060"
   ],
   "pechinchou": [
-   "pechinchou/244911",
-   "pechinchou/244912",
-   "pechinchou/244913",
    "pechinchou/244914",
    "pechinchou/244915",
    "pechinchou/244916",
@@ -49453,7 +49451,10 @@
    "pechinchou/245208",
    "pechinchou/245209",
    "pechinchou/245210",
-   "pechinchou/245211"
+   "pechinchou/245211",
+   "pechinchou/245212",
+   "pechinchou/245213",
+   "pechinchou/245214"
   ],
   "pelandobr": [
    "pelandobr/104740",
