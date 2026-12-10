@@ -772,7 +772,7 @@
    "0UMELI": "2026-12-07T12:20:24.790610+00:00",
    "15OFFWATCH": "2026-12-09T14:30:30.827594+00:00",
    "1XMELI": "2026-12-03T16:50:26.107883+00:00",
-   "2OMELI": "2026-12-10T15:40:26.029112+00:00",
+   "2OMELI": "2026-12-10T15:46:48.649464+00:00",
    "4UMELI": "2026-12-07T02:20:20.522352+00:00",
    "5YMELI": "2026-12-08T17:00:29.996112+00:00",
    "6OMELI": "2026-12-04T14:30:24.493677+00:00",
@@ -45307,9 +45307,6 @@
   "2 3d centauri dual elegoo fdm gear impressora|3620": {
    "achadosdotb": "2026-12-10T12:20:30.217489+00:00"
   },
-  "2 400ml cremes hidratantes neutrogena|40": {
-   "pelandobr": "2026-12-09T15:41:09.911698+00:00"
-  },
   "2 4k atom camera certificada gimbal hdr leve|2060": {
    "achadosdotb": "2026-12-09T16:20:31.617008+00:00"
   },
@@ -45786,9 +45783,6 @@
   "makita|200": {
    "gurudaspromos": "2026-12-10T13:20:26.758828+00:00"
   },
-  "mario nintendo oled online switch wonder|1660": {
-   "achadosdotb": "2026-12-09T15:41:10.859249+00:00"
-  },
   "pc potencia pra turbinar|1080": {
    "gurudaspromos": "2026-12-10T12:20:30.224002+00:00"
   }
@@ -45796,31 +45790,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T15:40:27.412283+00:00"
+   "ultimo_ok": "2026-12-10T15:46:49.886536+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T15:40:26.781906+00:00"
+   "ultimo_ok": "2026-12-10T15:46:49.339672+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T15:40:28.009136+00:00"
+   "ultimo_ok": "2026-12-10T15:46:50.453579+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T15:40:28.278212+00:00"
+   "ultimo_ok": "2026-12-10T15:46:50.709978+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T15:40:28.572248+00:00"
+   "ultimo_ok": "2026-12-10T15:46:50.994604+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T15:40:27.714558+00:00"
+   "ultimo_ok": "2026-12-10T15:46:50.172140+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T15:40:27.082325+00:00"
+   "ultimo_ok": "2026-12-10T15:46:49.604914+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -45831,7 +45825,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-10T12:41:07-03:00",
+ "ultima_execucao": "2026-12-10T12:46:51-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -46120,7 +46114,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14143",
    "achadosdotb/14144",
    "achadosdotb/14145",
    "achadosdotb/14146",
@@ -46419,7 +46412,8 @@
    "achadosdotb/14443",
    "achadosdotb/14444",
    "achadosdotb/14445",
-   "achadosdotb/14446"
+   "achadosdotb/14446",
+   "achadosdotb/14447"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -46658,8 +46652,6 @@
    "cupons_desconto/85196"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54055",
-   "gurudaspromos/54056",
    "gurudaspromos/54057",
    "gurudaspromos/54058",
    "gurudaspromos/54059",
@@ -46957,7 +46949,9 @@
    "gurudaspromos/54351",
    "gurudaspromos/54352",
    "gurudaspromos/54353",
-   "gurudaspromos/54354"
+   "gurudaspromos/54354",
+   "gurudaspromos/54355",
+   "gurudaspromos/54356"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -47205,7 +47199,6 @@
    "passageirodeprimeira/30055"
   ],
   "pechinchou": [
-   "pechinchou/244865",
    "pechinchou/244866",
    "pechinchou/244867",
    "pechinchou/244868",
@@ -47504,10 +47497,10 @@
    "pechinchou/245162",
    "pechinchou/245163",
    "pechinchou/245164",
-   "pechinchou/245165"
+   "pechinchou/245165",
+   "pechinchou/245166"
   ],
   "pelandobr": [
-   "pelandobr/104710",
    "pelandobr/104711",
    "pelandobr/104712",
    "pelandobr/104713",
@@ -47806,7 +47799,8 @@
    "pelandobr/105006",
    "pelandobr/105007",
    "pelandobr/105008",
-   "pelandobr/105009"
+   "pelandobr/105009",
+   "pelandobr/105010"
   ]
  }
 }
