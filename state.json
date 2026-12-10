@@ -723,7 +723,6 @@
    "SEULAR50": "2026-12-04T22:20:21.817620+00:00",
    "TDP4": "2026-12-07T14:30:24.093184+00:00",
    "TEL300": "2026-12-04T15:30:27.796156+00:00",
-   "TEMGOLDENOVO": "2026-12-03T01:20:20.161504+00:00",
    "UD10": "2026-12-04T15:50:21.946286+00:00",
    "UD10OFF": "2026-12-04T23:00:38.887803+00:00",
    "UD20": "2026-12-04T18:20:23.587438+00:00",
@@ -42072,6 +42071,9 @@
   "128gb 12gb 749 g17 moto ram rosa|740": {
    "achadosdotb": "2026-12-09T17:50:24.913414+00:00"
   },
+  "128gb 15 8gb asus celeron go notebook vivobook|2200": {
+   "achadosdotb": "2026-12-10T01:20:21.580625+00:00"
+  },
   "128gb 16e autorizado distribuidor iphone|3160": {
    "pelandobr": "2026-12-09T16:50:23.809875+00:00"
   },
@@ -42680,31 +42682,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:10:24.963178+00:00"
+   "ultimo_ok": "2026-12-10T01:20:20.608096+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:10:24.315307+00:00"
+   "ultimo_ok": "2026-12-10T01:20:20.134807+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:10:25.645276+00:00"
+   "ultimo_ok": "2026-12-10T01:20:21.110134+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:10:25.940567+00:00"
+   "ultimo_ok": "2026-12-10T01:20:21.332127+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:10:26.259537+00:00"
+   "ultimo_ok": "2026-12-10T01:20:21.567335+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:10:25.317500+00:00"
+   "ultimo_ok": "2026-12-10T01:20:20.855964+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:10:24.625726+00:00"
+   "ultimo_ok": "2026-12-10T01:20:20.366876+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -42715,7 +42717,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-09T22:10:54-03:00",
+ "ultima_execucao": "2026-12-09T22:20:22-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -42990,7 +42992,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14065",
    "achadosdotb/14066",
    "achadosdotb/14067",
    "achadosdotb/14069",
@@ -43289,7 +43290,8 @@
    "achadosdotb/14366",
    "achadosdotb/14367",
    "achadosdotb/14368",
-   "achadosdotb/14369"
+   "achadosdotb/14369",
+   "achadosdotb/14370"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -43520,7 +43522,6 @@
    "cupons_desconto/85188"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53994",
    "gurudaspromos/53995",
    "gurudaspromos/53996",
    "gurudaspromos/53997",
@@ -43819,7 +43820,8 @@
    "gurudaspromos/54290",
    "gurudaspromos/54291",
    "gurudaspromos/54292",
-   "gurudaspromos/54293"
+   "gurudaspromos/54293",
+   "gurudaspromos/54294"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -44050,7 +44052,6 @@
    "passageirodeprimeira/30047"
   ],
   "pechinchou": [
-   "pechinchou/244769",
    "pechinchou/244770",
    "pechinchou/244771",
    "pechinchou/244772",
@@ -44349,7 +44350,8 @@
    "pechinchou/245066",
    "pechinchou/245067",
    "pechinchou/245068",
-   "pechinchou/245069"
+   "pechinchou/245069",
+   "pechinchou/245070"
   ],
   "pelandobr": [
    "pelandobr/104653",
