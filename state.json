@@ -11,6 +11,7 @@
   "product13993160|jbl-boombox-4|1700": "2026-12-08T16:40:55.336446+00:00",
   "viagem|melhoresdestinos/20561|europa": "2026-12-04T12:40:56.965459+00:00",
   "viagem|melhoresdestinos/20568|europa": "2026-12-04T17:20:30.206043+00:00",
+  "viagem|melhoresdestinos/20639|montevideu": "2026-12-10T18:30:36.919320+00:00",
   "viagem|passageirodeprimeira/29959|europa": "2026-12-03T20:50:27.935067+00:00",
   "viagem|passageirodeprimeira/29962|buenos-aires": "2026-12-04T11:50:26.757661+00:00",
   "viagem|passageirodeprimeira/29969|america-sul-campanha": "2026-12-04T14:30:28.568139+00:00",
@@ -298,6 +299,25 @@
    "termo": "Monitor Gamer Gigabyte 24.5 IPS 144Hz 1ms",
    "tipo": "radar",
    "ultimo": "2026-12-09T12:40:45.404751+00:00"
+  },
+  "7934793688": {
+   "ativo_ate": "2026-12-11T00:22:50+00:00",
+   "chave": "viagem|melhoresdestinos/20639|montevideu",
+   "chave_produto": "viagem|montevideu|509",
+   "destino": "lista",
+   "enviado": "2026-12-10T18:30:36.919295+00:00",
+   "ids": [
+    110
+   ],
+   "link": "https://melhores.la/cLSlSQ",
+   "msg": "✈️ <b>Recife → Montevidéu — R$ 508,76 por pessoa</b> (teto R$ 1.100)\nGatilho: ≤ teto de R$ 1.100\n14 mil milhas Azul Fidelidade × R$ 11,34 = R$ 158,76 + ~R$ 350 de taxas = <b>R$ 508,76</b> por pessoa (milheiro: melhor compra vista em 30 dias (2026-12-04)), contra R$ 1.742 em dinheiro ✅\nTotal para 4: ~R$ 2.035,04\n📉 Recorde conhecido: Azul a partir de R$ 1.389\n📅 A matéria cita datas em abril/agosto de 2027 ✅\n👥 Conferir 4 lugares nas datas.\n<i>Uruguai com milhas</i>\nFonte: @melhoresdestinos · <a href=\"https://t.me/melhoresdestinos/20639\">post</a> · <a href=\"https://melhores.la/cLSlSQ\">matéria/oferta</a>",
+   "nome": "Recife → Montevidéu",
+   "preco": 508.76,
+   "rep": 0,
+   "rota": "montevideu",
+   "status": "pendente",
+   "tipo": "viagem",
+   "ultimo": "2026-12-10T18:30:36.919310+00:00"
   },
   "7a8c26837e": {
    "ativo_ate": null,
@@ -46936,6 +46956,9 @@
   "2 395 b392px geladeira gn inox lg litros|2240": {
    "pechinchou": "2026-12-09T22:40:39.394127+00:00"
   },
+  "2 3d 4 500mm centauri combo cores corexy|2920": {
+   "pelandobr": "2026-12-10T18:30:34.344253+00:00"
+  },
   "2 3d 500mm carbon centauri combo corexy elegoo|3340": {
    "pelandobr": "2026-12-10T17:40:52.767298+00:00"
   },
@@ -47358,9 +47381,6 @@
   "cabeca entrar jogo pra|180": {
    "gurudaspromos": "2026-12-10T16:40:48.364587+00:00"
   },
-  "cadeira fly gamer marrom python|820": {
-   "achadosdotb": "2026-12-09T18:30:31.284060+00:00"
-  },
   "cafeteira espresso oster superautomatica|2340": {
    "gurudaspromos": "2026-12-10T16:20:23.934095+00:00"
   },
@@ -47396,9 +47416,6 @@
   },
   "dual fuxi gamer h7se havit headset wireless|200": {
    "achadosdotb": "2026-12-10T18:10:59.998469+00:00"
-  },
-  "dualsense edicao limitada marathon|420": {
-   "achadosdotb": "2026-12-09T18:30:31.284915+00:00"
   },
   "ebernon low masculino nike premium tenis|260": {
    "pechinchou": "2026-12-10T15:30:36.183710+00:00"
@@ -47437,31 +47454,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T18:20:25.574343+00:00"
+   "ultimo_ok": "2026-12-10T18:30:33.311161+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T18:20:25.057561+00:00"
+   "ultimo_ok": "2026-12-10T18:30:32.809882+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T18:20:26.082861+00:00"
+   "ultimo_ok": "2026-12-10T18:30:33.836399+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T18:20:26.334930+00:00"
+   "ultimo_ok": "2026-12-10T18:30:34.066478+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T18:20:26.571604+00:00"
+   "ultimo_ok": "2026-12-10T18:30:34.324343+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T18:20:25.829473+00:00"
+   "ultimo_ok": "2026-12-10T18:30:33.585858+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T18:20:25.297250+00:00"
+   "ultimo_ok": "2026-12-10T18:30:33.049997+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -47472,7 +47489,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-10T15:20:26-03:00",
+ "ultima_execucao": "2026-12-10T15:30:36-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -47576,20 +47593,20 @@
     ],
     [
      "2026-12-10",
-     1742.0
+     508.76
     ]
    ],
    "melhor": {
-    "link": "https://t.me/melhoresdestinos/20638",
+    "link": "https://t.me/melhoresdestinos/20639",
     "nome": "Recife → Montevidéu",
-    "quando": "2026-12-10T17:40+00:00",
-    "valor": 1742.0
+    "quando": "2026-12-10T18:30+00:00",
+    "valor": 508.76
    },
    "ultimo": {
-    "link": "https://t.me/melhoresdestinos/20638",
+    "link": "https://t.me/melhoresdestinos/20639",
     "nome": "Recife → Montevidéu",
-    "quando": "2026-12-10T17:40+00:00",
-    "valor": 1742.0
+    "quando": "2026-12-10T18:30+00:00",
+    "valor": 508.76
    }
   },
   "pacote-america-sul": {
@@ -47686,6 +47703,10 @@
    "quando": "2026-12-09T14:20:30.456408+00:00",
    "texto": "000 milhas na hora – milheiro a partir de r$ 13,07 \n o bonus e limitado a 300"
   },
+  "https://melhores.la/cLSlSQ": {
+   "datas": "sim",
+   "quando": "2026-12-10T18:30:35.876182+00:00"
+  },
   "https://melhores.la/icZTKU": {
    "datas": "?",
    "quando": "2026-12-09T22:40:39.955332+00:00",
@@ -47770,8 +47791,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14175",
-   "achadosdotb/14176",
    "achadosdotb/14177",
    "achadosdotb/14178",
    "achadosdotb/14179",
@@ -48069,7 +48088,9 @@
    "achadosdotb/14478",
    "achadosdotb/14479",
    "achadosdotb/14480",
-   "achadosdotb/14481"
+   "achadosdotb/14481",
+   "achadosdotb/14482",
+   "achadosdotb/14483"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -48313,7 +48334,6 @@
    "cupons_desconto/85201"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54099",
    "gurudaspromos/54100",
    "gurudaspromos/54101",
    "gurudaspromos/54102",
@@ -48612,7 +48632,8 @@
    "gurudaspromos/54395",
    "gurudaspromos/54396",
    "gurudaspromos/54397",
-   "gurudaspromos/54398"
+   "gurudaspromos/54398",
+   "gurudaspromos/54399"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -48728,7 +48749,8 @@
    "melhoresdestinos/20635",
    "melhoresdestinos/20636",
    "melhoresdestinos/20637",
-   "melhoresdestinos/20638"
+   "melhoresdestinos/20638",
+   "melhoresdestinos/20639"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -48866,7 +48888,6 @@
    "passageirodeprimeira/30059"
   ],
   "pechinchou": [
-   "pechinchou/244903",
    "pechinchou/244904",
    "pechinchou/244905",
    "pechinchou/244906",
@@ -49165,10 +49186,10 @@
    "pechinchou/245200",
    "pechinchou/245201",
    "pechinchou/245202",
-   "pechinchou/245203"
+   "pechinchou/245203",
+   "pechinchou/245204"
   ],
   "pelandobr": [
-   "pelandobr/104736",
    "pelandobr/104737",
    "pelandobr/104738",
    "pelandobr/104739",
@@ -49467,7 +49488,8 @@
    "pelandobr/105032",
    "pelandobr/105033",
    "pelandobr/105034",
-   "pelandobr/105035"
+   "pelandobr/105035",
+   "pelandobr/105036"
   ]
  }
 }
