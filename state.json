@@ -703,7 +703,7 @@
   },
   "kabum": {
    "CASATECH15": "2026-12-08T13:30:25.921925+00:00",
-   "PLAYER2": "2026-12-10T00:40:22.481245+00:00"
+   "PLAYER2": "2026-12-10T12:30:27.028351+00:00"
   },
   "magalu": {
    "15PCMDEC": "2026-12-08T02:40:25.764620+00:00",
@@ -810,6 +810,7 @@
    "GARAGEMPRO": "2026-12-08T12:30:27.187772+00:00",
    "GMMELI": "2026-12-05T19:20:22.035658+00:00",
    "HORADABRINCADEIRA": "2026-12-10T02:00:28.375232+00:00",
+   "HORADAPROMO": "2026-12-10T12:30:27.028351+00:00",
    "IKMELI": "2026-12-03T14:00:37.049926+00:00",
    "ISDIN15": "2026-12-10T02:00:28.375232+00:00",
    "KFMELI": "2026-12-07T22:10:32.557458+00:00",
@@ -826,7 +827,7 @@
    "MELI0R": "2026-12-07T16:50:19.549237+00:00",
    "MELI2A": "2026-12-06T17:00:28.828029+00:00",
    "MELI2E": "2026-12-05T14:30:23.533543+00:00",
-   "MELI4A": "2026-12-10T12:20:27.263337+00:00",
+   "MELI4A": "2026-12-10T12:30:27.028351+00:00",
    "MELI4J": "2026-12-07T19:00:47.223367+00:00",
    "MELI7A": "2026-12-05T20:10:24.548171+00:00",
    "MELIACHA25": "2026-12-05T12:20:25.966851+00:00",
@@ -849,20 +850,19 @@
    "MELIVIP15": "2026-12-06T20:20:22.739677+00:00",
    "MELIVIP18": "2026-12-04T13:50:23.681361+00:00",
    "MELIVY": "2026-12-06T18:10:19.715917+00:00",
-   "MELIXD": "2026-12-10T12:20:27.263337+00:00",
+   "MELIXD": "2026-12-10T12:30:27.028351+00:00",
    "MELIXV": "2026-12-05T15:00:33.122636+00:00",
    "MELIYR": "2026-12-09T19:00:33.329149+00:00",
    "MELIZA": "2026-12-05T20:10:24.548171+00:00",
-   "MERCADO": "2026-12-10T12:10:21.568408+00:00",
+   "MERCADO": "2026-12-10T12:30:27.028351+00:00",
    "MEUDESCONTO": "2026-12-04T01:00:55.010219+00:00",
    "MODODIVA": "2026-12-04T12:10:22.200512+00:00",
    "MUNDOINFANTIL": "2026-12-05T22:00:27.941236+00:00",
-   "NOVO": "2026-12-03T12:30:27.899129+00:00",
    "OBRAPRO": "2026-12-04T12:00:34.570991+00:00",
    "OFERTAS": "2026-12-08T15:40:21.124698+00:00",
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
    "OFERTATECHCASA": "2026-12-07T21:50:24.380178+00:00",
-   "OFFHOJE": "2026-12-10T12:20:27.263337+00:00",
+   "OFFHOJE": "2026-12-10T12:30:27.028351+00:00",
    "OFFPRATECHCASA": "2026-12-08T16:50:20.342102+00:00",
    "OFFPRAVC30": "2026-12-04T12:30:28.383680+00:00",
    "PAGUEMENOS": "2026-12-09T16:20:28.839174+00:00",
@@ -4231,6 +4231,56 @@
      "preco": 505.0,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/46480"
+    }
+   ]
+  },
+  "0 144hz 27 5ms evnia fhd ips monitor philips": {
+   "quando": "2026-12-10T12:30:29.787684+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-10-07",
+     "id": "pelandobr/96763",
+     "nome": "Monitor Gamer Philips EVNIA 27 IPS FHD, 144Hz, 0,5ms, NVIDIA G-Sync - 27M2N3200N",
+     "preco": 634.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/96763"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-18",
+     "id": "pechinchou/222446",
+     "nome": "Monitor Gamer Philips Evnia 27 Ips 144hz 0.5ms Fhd27m2n3200nf Preto",
+     "preco": 530.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/222446"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-30",
+     "id": "pechinchou/231464",
+     "nome": "Monitor Gamer Philips Evnia 27 144hz 0,5ms Ips Full Hd Preto 127/220v",
+     "preco": 566.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/231464"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-16",
+     "id": "pechinchou/237735",
+     "nome": "Monitor Gamer Philips Evnia 27 Ips 144hz 0.5ms Fhd27m2n3200nf Preto",
+     "preco": 529.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/237735"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-10-07",
+     "id": "gurudaspromos/44534",
+     "nome": "Monitor Gamer Philips EVNIA 27 inch IPS FHD 144Hz 0,5ms",
+     "preco": 634.9,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/44534"
     }
    ]
   },
@@ -42924,17 +42974,38 @@
    "normal": 120.0,
    "nota": 55,
    "post": "https://t.me/pechinchou/245094"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-10T12:30:29.787725+00:00",
+   "final": 589.0,
+   "link": "https://tecno.click/r79",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (5 promoções em 2 meses)",
+   "nome": "Philips Evnia 27 144Hz IPS 0.5ms FHD Monitor",
+   "normal": 566.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14403"
   }
  ],
  "radar_vistos": {
   "0 14 32 android smart tv weyon|800": {
    "achadosdotb": "2026-12-10T01:50:22.618001+00:00"
   },
+  "0 144hz 27 5ms evnia fhd ips monitor|580": {
+   "achadosdotb": "2026-12-10T12:30:29.112968+00:00"
+  },
   "0 2 2tb 3 5 plus sandisk sata|1400": {
    "pelandobr": "2026-12-09T13:00:35.699460+00:00"
   },
+  "000 12 ar btu condicionado frio hi inverter|1600": {
+   "pechinchou": "2026-12-10T12:30:29.790099+00:00"
+  },
   "000 12 ar btus condicionado d6dna gree gwc12atbxb|2000": {
    "pechinchou": "2026-12-10T12:10:42.971420+00:00"
+  },
+  "001 03 178 5 601 baixa controle d2c|280": {
+   "cupons_desconto": "2026-12-10T12:30:29.111860+00:00"
   },
   "02 1 130w 16 5 automatica climatizador clin16l|380": {
    "pechinchou": "2026-12-09T20:20:36.653749+00:00"
@@ -42992,6 +43063,9 @@
   },
   "11 gigante litros|320": {
    "gurudaspromos": "2026-12-09T12:40:45.407432+00:00"
+  },
+  "110v 8 blf08bs brastemp lava loucas servicos|1560": {
+   "pechinchou": "2026-12-10T12:30:29.789677+00:00"
   },
   "120 160w bluetooth caixa jbl partybox rms som|1520": {
    "pechinchou": "2026-12-09T12:40:45.406426+00:00"
@@ -43103,6 +43177,9 @@
   },
   "15 256gb acer aspire go i3 notebook ssd|2440": {
    "achadosdotb": "2026-12-10T04:20:23.521784+00:00"
+  },
+  "15 48 acer aspire barato core fica go|3060": {
+   "achadosdotb": "2026-12-10T12:30:29.789350+00:00"
   },
   "15 64gb a11 android galaxy samsung tab tablet|900": {
    "achadosdotb": "2026-12-09T14:40:43.188849+00:00"
@@ -43549,6 +43626,9 @@
   "amazon metaphor ps5 refantazio|160": {
    "achadosdotb": "2026-12-09T19:50:23.336864+00:00"
   },
+  "antena internet mini roteador satelite starlink via|360": {
+   "gurudaspromos": "2026-12-10T12:30:29.794127+00:00"
+  },
   "aparador intimate intimos mulheres oneblade pelos philips|120": {
    "pechinchou": "2026-12-10T11:20:28.670728+00:00"
   },
@@ -43646,31 +43726,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T12:20:28.734327+00:00"
+   "ultimo_ok": "2026-12-10T12:30:28.151104+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T12:20:28.084212+00:00"
+   "ultimo_ok": "2026-12-10T12:30:27.666346+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T12:20:29.575991+00:00"
+   "ultimo_ok": "2026-12-10T12:30:28.631259+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T12:20:29.874501+00:00"
+   "ultimo_ok": "2026-12-10T12:30:28.868578+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T12:20:30.195092+00:00"
+   "ultimo_ok": "2026-12-10T12:30:29.095854+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T12:20:29.249453+00:00"
+   "ultimo_ok": "2026-12-10T12:30:28.390281+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T12:20:28.392292+00:00"
+   "ultimo_ok": "2026-12-10T12:30:27.898220+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -43681,7 +43761,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-10T09:20:30-03:00",
+ "ultima_execucao": "2026-12-10T09:30:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -43956,8 +44036,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14100",
-   "achadosdotb/14101",
    "achadosdotb/14102",
    "achadosdotb/14103",
    "achadosdotb/14104",
@@ -44255,7 +44333,9 @@
    "achadosdotb/14399",
    "achadosdotb/14400",
    "achadosdotb/14401",
-   "achadosdotb/14402"
+   "achadosdotb/14402",
+   "achadosdotb/14403",
+   "achadosdotb/14404"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -44484,11 +44564,10 @@
    "cupons_desconto/85186",
    "cupons_desconto/85187",
    "cupons_desconto/85188",
-   "cupons_desconto/85189"
+   "cupons_desconto/85189",
+   "cupons_desconto/85190"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54012",
-   "gurudaspromos/54013",
    "gurudaspromos/54014",
    "gurudaspromos/54015",
    "gurudaspromos/54016",
@@ -44786,7 +44865,9 @@
    "gurudaspromos/54308",
    "gurudaspromos/54309",
    "gurudaspromos/54310",
-   "gurudaspromos/54311"
+   "gurudaspromos/54311",
+   "gurudaspromos/54312",
+   "gurudaspromos/54313"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -45021,9 +45102,6 @@
    "passageirodeprimeira/30049"
   ],
   "pechinchou": [
-   "pechinchou/244816",
-   "pechinchou/244817",
-   "pechinchou/244818",
    "pechinchou/244819",
    "pechinchou/244820",
    "pechinchou/244821",
@@ -45320,10 +45398,12 @@
    "pechinchou/245113",
    "pechinchou/245114",
    "pechinchou/245115",
-   "pechinchou/245116"
+   "pechinchou/245116",
+   "pechinchou/245117",
+   "pechinchou/245118",
+   "pechinchou/245119"
   ],
   "pelandobr": [
-   "pelandobr/104679",
    "pelandobr/104680",
    "pelandobr/104681",
    "pelandobr/104682",
@@ -45622,7 +45702,8 @@
    "pelandobr/104975",
    "pelandobr/104976",
    "pelandobr/104977",
-   "pelandobr/104978"
+   "pelandobr/104978",
+   "pelandobr/104979"
   ]
  }
 }
