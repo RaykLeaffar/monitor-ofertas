@@ -690,6 +690,7 @@
    "INFLU100": "2026-12-10T00:30:28.686838+00:00",
    "INFLU200": "2026-12-09T00:20:21.575872+00:00",
    "INFLU300": "2026-12-08T06:50:30.565960+00:00",
+   "INFLUDEZ200": "2026-12-10T02:00:28.375232+00:00",
    "INFLUDEZ300": "2026-12-09T20:40:24.453975+00:00",
    "LU200": "2026-12-08T18:40:25.185711+00:00",
    "LU350": "2026-12-05T01:00:30.168413+00:00",
@@ -767,8 +768,9 @@
    "FORTUNADEZEMBRO": "2026-12-04T13:20:26.643987+00:00",
    "GARAGEMPRO": "2026-12-08T12:30:27.187772+00:00",
    "GMMELI": "2026-12-05T19:20:22.035658+00:00",
-   "HORADABRINCADEIRA": "2026-12-07T23:30:34.789444+00:00",
+   "HORADABRINCADEIRA": "2026-12-10T02:00:28.375232+00:00",
    "IKMELI": "2026-12-03T14:00:37.049926+00:00",
+   "ISDIN15": "2026-12-10T02:00:28.375232+00:00",
    "KFMELI": "2026-12-07T22:10:32.557458+00:00",
    "LARCONECTADO": "2026-12-06T01:00:27.160049+00:00",
    "LEVEAGORA25": "2026-12-07T14:50:32.530358+00:00",
@@ -19059,7 +19061,7 @@
    ]
   },
   "30ml 60 facial fps fusion isdin protetor sem solar water": {
-   "quando": "2026-12-06T11:50:23.225781+00:00",
+   "quando": "2026-12-10T02:00:31.038699+00:00",
    "regs": [
     {
      "canal": "cupons_desconto",
@@ -19120,6 +19122,18 @@
       "ml"
      ],
      "url": "https://t.me/pechinchou/172236"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-10",
+     "id": "pechinchou/245075",
+     "nome": "Protetor Solar Facial Isdin Fusion Water Sem Cor Fps 60 30ml",
+     "preco": 49.17,
+     "qtd": [
+      30.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/245075"
     },
     {
      "canal": "gurudaspromos",
@@ -42005,6 +42019,19 @@
    "normal": 792.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14375"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-10T02:00:31.038764+00:00",
+   "final": 49.17,
+   "link": "https://pechin.co/112314",
+   "loja": "mercadolivre",
+   "minimo": 42.66,
+   "motivo": "+15% do menor preço do histórico",
+   "nome": "Protetor Solar Facial Isdin Fusion Water Sem Cor Fps 60 30ml",
+   "normal": 49.59,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/245075"
   }
  ],
  "radar_vistos": {
@@ -42362,6 +42389,9 @@
   "300 360 camera completa lens seguranca wap|180": {
    "achadosdotb": "2026-12-09T02:00:32.658949+00:00"
   },
+  "30ml 60 facial fps fusion isdin protetor sem|40": {
+   "pechinchou": "2026-12-10T02:00:30.183042+00:00"
+  },
   "30w aiwa bluetooth caixa ipx5 led som|260": {
    "achadosdotb": "2026-12-09T15:11:06.018453+00:00"
   },
@@ -42394,6 +42424,9 @@
   },
   "39 4k 65 ano antes desconto festas fim|2840": {
    "achadosdotb": "2026-12-09T20:40:52.449295+00:00"
+  },
+  "394l duplex free frost geladeira inverter midea refrigerador|2200": {
+   "pechinchou": "2026-12-10T02:00:31.039214+00:00"
   },
   "3a 5 alexa amazon geracao show|560": {
    "pechinchou": "2026-12-09T15:00:41.164112+00:00"
@@ -42712,31 +42745,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:50:21.705270+00:00"
+   "ultimo_ok": "2026-12-10T02:00:29.367404+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:50:21.250175+00:00"
+   "ultimo_ok": "2026-12-10T02:00:28.963282+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:50:22.167298+00:00"
+   "ultimo_ok": "2026-12-10T02:00:29.777957+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:50:22.382999+00:00"
+   "ultimo_ok": "2026-12-10T02:00:29.964428+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:50:22.605655+00:00"
+   "ultimo_ok": "2026-12-10T02:00:30.162978+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:50:21.938544+00:00"
+   "ultimo_ok": "2026-12-10T02:00:29.581287+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:50:21.468629+00:00"
+   "ultimo_ok": "2026-12-10T02:00:29.155566+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -42747,7 +42780,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-09T22:50:23-03:00",
+ "ultima_execucao": "2026-12-09T23:00:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -43022,7 +43055,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14074",
    "achadosdotb/14075",
    "achadosdotb/14076",
    "achadosdotb/14077",
@@ -43321,7 +43353,8 @@
    "achadosdotb/14373",
    "achadosdotb/14374",
    "achadosdotb/14375",
-   "achadosdotb/14376"
+   "achadosdotb/14376",
+   "achadosdotb/14377"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -43552,7 +43585,6 @@
    "cupons_desconto/85188"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53999",
    "gurudaspromos/54000",
    "gurudaspromos/54001",
    "gurudaspromos/54002",
@@ -43851,7 +43883,8 @@
    "gurudaspromos/54295",
    "gurudaspromos/54296",
    "gurudaspromos/54297",
-   "gurudaspromos/54298"
+   "gurudaspromos/54298",
+   "gurudaspromos/54299"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -44082,10 +44115,6 @@
    "passageirodeprimeira/30047"
   ],
   "pechinchou": [
-   "pechinchou/244773",
-   "pechinchou/244774",
-   "pechinchou/244775",
-   "pechinchou/244776",
    "pechinchou/244777",
    "pechinchou/244778",
    "pechinchou/244779",
@@ -44381,7 +44410,11 @@
    "pechinchou/245070",
    "pechinchou/245071",
    "pechinchou/245072",
-   "pechinchou/245073"
+   "pechinchou/245073",
+   "pechinchou/245074",
+   "pechinchou/245075",
+   "pechinchou/245076",
+   "pechinchou/245077"
   ],
   "pelandobr": [
    "pelandobr/104653",
