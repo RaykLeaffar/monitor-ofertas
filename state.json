@@ -679,7 +679,6 @@
    "CUPOMDIAPOTES": "2026-12-07T13:50:32.035371+00:00",
    "CUPOMESCOVA10": "2026-12-08T18:40:25.185711+00:00",
    "CUPOMLU20": "2026-12-03T03:20:20.346334+00:00",
-   "CUPOMMAGALU99": "2026-12-03T01:30:27.733988+00:00",
    "CUPOMMANTA": "2026-12-03T20:20:21.150028+00:00",
    "CUPOMNUT10": "2026-12-09T17:00:36.937165+00:00",
    "CUPOMUD30": "2026-12-09T14:50:27.148885+00:00",
@@ -880,7 +879,6 @@
    "APROVEIT4AF": "2026-12-05T14:10:19.233891+00:00",
    "CLASSICO50": "2026-12-08T21:00:31.444580+00:00",
    "DEZEMBROSH0AF": "2026-12-08T13:00:38.003415+00:00",
-   "RESGATE": "2026-12-03T01:30:27.733988+00:00",
    "SHOPEE": "2026-12-08T13:00:38.003415+00:00"
   }
  },
@@ -42488,9 +42486,6 @@
   "5 8600g amd desempenho graficos integrados ryzen|1080": {
    "achadosdotb": "2026-12-09T18:10:56.735566+00:00"
   },
-  "5 alexa compacta echo potente show som tela|620": {
-   "achadosdotb": "2026-12-09T01:30:27.717787+00:00"
-  },
   "5 bivolt bocas cooktop efficient electrolux gas mesa|500": {
    "gurudaspromos": "2026-12-09T16:10:41.847126+00:00"
   },
@@ -42682,31 +42677,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:27:47.112413+00:00"
+   "ultimo_ok": "2026-12-10T01:30:29.637622+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:27:46.661193+00:00"
+   "ultimo_ok": "2026-12-10T01:30:29.196556+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:27:47.559300+00:00"
+   "ultimo_ok": "2026-12-10T01:30:30.093789+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:27:47.757814+00:00"
+   "ultimo_ok": "2026-12-10T01:30:30.302795+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:27:47.975040+00:00"
+   "ultimo_ok": "2026-12-10T01:30:30.527323+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:27:47.338634+00:00"
+   "ultimo_ok": "2026-12-10T01:30:29.867748+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:27:46.880968+00:00"
+   "ultimo_ok": "2026-12-10T01:30:29.404820+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -42717,7 +42712,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-09T22:27:48-03:00",
+ "ultima_execucao": "2026-12-09T22:30:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -42992,7 +42987,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14067",
    "achadosdotb/14069",
    "achadosdotb/14070",
    "achadosdotb/14072",
@@ -43291,7 +43285,8 @@
    "achadosdotb/14368",
    "achadosdotb/14369",
    "achadosdotb/14370",
-   "achadosdotb/14371"
+   "achadosdotb/14371",
+   "achadosdotb/14372"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
