@@ -637,7 +637,6 @@
    "IFPS38KE": "2026-12-09T01:40:24.350330+00:00",
    "IFPUZUQ6": "2026-12-09T01:40:24.350330+00:00",
    "IFPWYXQR": "2026-12-10T02:10:23.044024+00:00",
-   "ISAHL011": "2026-12-03T14:30:28.160714+00:00",
    "L32AH328VM0M": "2026-12-06T15:40:21.078690+00:00",
    "TDP1": "2026-12-09T02:30:25.898922+00:00",
    "TDP2": "2026-12-09T20:10:24.445951+00:00",
@@ -762,6 +761,7 @@
    "SEULAR50": "2026-12-04T22:20:21.817620+00:00",
    "TDP4": "2026-12-07T14:30:24.093184+00:00",
    "TEL300": "2026-12-04T15:30:27.796156+00:00",
+   "TEL500": "2026-12-10T14:30:27.515083+00:00",
    "UD10": "2026-12-04T15:50:21.946286+00:00",
    "UD10OFF": "2026-12-04T23:00:38.887803+00:00",
    "UD20": "2026-12-04T18:20:23.587438+00:00",
@@ -15379,6 +15379,20 @@
      "preco": 6569.0,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/19114"
+    }
+   ]
+  },
+  "256 500 barato cupom fica galaxy gb magalu mais off s25": {
+   "quando": "2026-12-10T14:30:30.007947+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-03-19",
+     "id": "cupons_desconto/78021",
+     "nome": "Samsung Galaxy S25 256 GB",
+     "preco": 3599.1,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/78021"
     }
    ]
   },
@@ -44258,6 +44272,18 @@
    "normal": 312.49,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/54345"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-10T14:30:30.007986+00:00",
+   "final": 3399.0,
+   "link": "https://tecno.click/b26",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Galaxy S25 256 GB fica mais barato com cupom de R$ 500 OFF no Magalu",
+   "normal": 3599.1,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14428"
   }
  ],
  "radar_vistos": {
@@ -44448,9 +44474,6 @@
   "144hz 1ms 32 fhd lg monitor ultragear|940": {
    "achadosdotb": "2026-12-10T11:50:27.924870+00:00"
   },
-  "144hz 23 8 acer gamer hdmi ips kg243y|460": {
-   "pelandobr": "2026-12-09T14:20:28.536662+00:00"
-  },
   "144hz 24 fhd freesync gamer ips lg monitor|400": {
    "pelandobr": "2026-12-10T12:50:22.816784+00:00"
   },
@@ -44604,6 +44627,9 @@
   "25 300hz gamer led mini monitor qd tcl|920": {
    "achadosdotb": "2026-12-09T15:20:22.584756+00:00"
   },
+  "256 500 barato cupom fica galaxy gb magalu|3400": {
+   "achadosdotb": "2026-12-10T14:30:29.453657+00:00"
+  },
   "256gb 7 8gb fhd lenovo notebook ryzen slim3|3500": {
    "achadosdotb": "2026-12-10T14:20:27.945047+00:00"
   },
@@ -44675,9 +44701,6 @@
   },
   "32 4k freesync hdmi monitor samsung uhd|1100": {
    "pelandobr": "2026-12-09T16:50:23.809524+00:00"
-  },
-  "32 audio dolby philco roku smart tv|880": {
-   "achadosdotb": "2026-12-09T14:20:28.537638+00:00"
   },
   "32 bordas fina hd hqs32nkhm sem smart tv|800": {
    "achadosdotb": "2026-12-10T07:00:27.527953+00:00"
@@ -44951,6 +44974,9 @@
   "demais electrolux precinho|1620": {
    "gurudaspromos": "2026-12-09T22:50:26.149601+00:00"
   },
+  "demons remake souls|160": {
+   "achadosdotb": "2026-12-10T14:30:30.009071+00:00"
+  },
   "driving experiencia force g920 imersiva logitech|1460": {
    "achadosdotb": "2026-12-10T13:50:28.715369+00:00"
   },
@@ -44997,31 +45023,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:20:26.959356+00:00"
+   "ultimo_ok": "2026-12-10T14:30:28.534291+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:20:26.454425+00:00"
+   "ultimo_ok": "2026-12-10T14:30:28.083318+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:20:27.457899+00:00"
+   "ultimo_ok": "2026-12-10T14:30:28.998049+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:20:27.676954+00:00"
+   "ultimo_ok": "2026-12-10T14:30:29.204435+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:20:27.924843+00:00"
+   "ultimo_ok": "2026-12-10T14:30:29.425472+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:20:27.213982+00:00"
+   "ultimo_ok": "2026-12-10T14:30:28.769625+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:20:26.698152+00:00"
+   "ultimo_ok": "2026-12-10T14:30:28.304199+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -45032,7 +45058,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-10T11:20:27-03:00",
+ "ultima_execucao": "2026-12-10T11:30:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -45316,9 +45342,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14124",
-   "achadosdotb/14125",
-   "achadosdotb/14126",
    "achadosdotb/14127",
    "achadosdotb/14128",
    "achadosdotb/14129",
@@ -45615,7 +45638,10 @@
    "achadosdotb/14424",
    "achadosdotb/14425",
    "achadosdotb/14426",
-   "achadosdotb/14427"
+   "achadosdotb/14427",
+   "achadosdotb/14428",
+   "achadosdotb/14429",
+   "achadosdotb/14430"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -45851,7 +45877,6 @@
    "cupons_desconto/85193"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54048",
    "gurudaspromos/54049",
    "gurudaspromos/54050",
    "gurudaspromos/54051",
@@ -46150,7 +46175,8 @@
    "gurudaspromos/54344",
    "gurudaspromos/54345",
    "gurudaspromos/54346",
-   "gurudaspromos/54347"
+   "gurudaspromos/54347",
+   "gurudaspromos/54348"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -46260,7 +46286,8 @@
    "melhoresdestinos/20629",
    "melhoresdestinos/20630",
    "melhoresdestinos/20631",
-   "melhoresdestinos/20632"
+   "melhoresdestinos/20632",
+   "melhoresdestinos/20633"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -46392,7 +46419,6 @@
    "passageirodeprimeira/30053"
   ],
   "pechinchou": [
-   "pechinchou/244851",
    "pechinchou/244852",
    "pechinchou/244853",
    "pechinchou/244854",
@@ -46691,10 +46717,10 @@
    "pechinchou/245148",
    "pechinchou/245149",
    "pechinchou/245150",
-   "pechinchou/245151"
+   "pechinchou/245151",
+   "pechinchou/245152"
   ],
   "pelandobr": [
-   "pelandobr/104698",
    "pelandobr/104699",
    "pelandobr/104700",
    "pelandobr/104701",
@@ -46993,7 +47019,8 @@
    "pelandobr/104994",
    "pelandobr/104995",
    "pelandobr/104996",
-   "pelandobr/104997"
+   "pelandobr/104997",
+   "pelandobr/104998"
   ]
  }
 }
