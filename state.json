@@ -751,7 +751,6 @@
    "MAGALU": "2026-12-04T15:20:30.781381+00:00",
    "MAGALU200": "2026-12-04T14:40:20.912698+00:00",
    "MAGALU300": "2026-12-07T19:50:28.192201+00:00",
-   "MERCADO10": "2026-12-03T16:30:31.205693+00:00",
    "MERCADO15": "2026-12-08T17:10:25.385369+00:00",
    "MOTOROLA100": "2026-12-10T15:50:30.230314+00:00",
    "MOTOROLA200": "2026-12-03T17:30:31.146073+00:00",
@@ -875,7 +874,7 @@
    "OFERTAS": "2026-12-08T15:40:21.124698+00:00",
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
    "OFERTATECHCASA": "2026-12-07T21:50:24.380178+00:00",
-   "OFFHOJE": "2026-12-10T16:10:24.750439+00:00",
+   "OFFHOJE": "2026-12-10T16:30:29.558550+00:00",
    "OFFPRATECHCASA": "2026-12-08T16:50:20.342102+00:00",
    "OFFPRAVC30": "2026-12-04T12:30:28.383680+00:00",
    "PAGUEMENOS": "2026-12-09T16:20:28.839174+00:00",
@@ -37170,6 +37169,20 @@
     }
    ]
   },
+  "controle desse jogar pra que se seja": {
+   "quando": "2026-12-10T16:30:32.173507+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-10",
+     "id": "gurudaspromos/54363",
+     "nome": "SE É PRA JOGAR, QUE SEJA COM UM CONTROLE DESSE",
+     "preco": 258.09,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54363"
+    }
+   ]
+  },
   "controle dualsense edicao limitada wolverine": {
    "quando": "2026-12-08T21:41:05.176688+00:00",
    "regs": [
@@ -45973,6 +45986,18 @@
    "normal": 4176.5,
    "nota": 60,
    "post": "https://t.me/achadosdotb/14451"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-10T16:30:32.173547+00:00",
+   "final": 258.09,
+   "link": "https://meli.la/2FBhRS5",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "SE É PRA JOGAR, QUE SEJA COM UM CONTROLE DESSE",
+   "normal": 258.09,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54363"
   }
  ],
  "radar_vistos": {
@@ -46054,6 +46079,9 @@
   },
   "12 bem btus calor longe mandar mil pra|2040": {
    "gurudaspromos": "2026-12-10T12:50:23.569287+00:00"
+  },
+  "12000 220v ar btus condicionado fi frio hisense|1600": {
+   "pechinchou": "2026-12-10T16:30:31.596255+00:00"
   },
   "1200w bivolt bluetooth bt305 caixa gcz som|960": {
    "achadosdotb": "2026-12-10T01:10:52.685057+00:00"
@@ -46244,9 +46272,6 @@
   "2 3d centauri dual elegoo fdm gear impressora|3620": {
    "achadosdotb": "2026-12-10T12:20:30.217489+00:00"
   },
-  "2 4k atom camera certificada gimbal hdr leve|2060": {
-   "achadosdotb": "2026-12-09T16:20:31.617008+00:00"
-  },
   "2 75 attack cores fio mecanico sem shark|260": {
    "gurudaspromos": "2026-12-10T13:00:35.548711+00:00"
   },
@@ -46408,9 +46433,6 @@
   },
   "4 bocas cooktop inducao mueller|720": {
    "pelandobr": "2026-12-10T13:10:41.463793+00:00"
-  },
-  "4 cadeiras conjunto jantar laura mesa|660": {
-   "gurudaspromos": "2026-12-09T16:20:31.620241+00:00"
   },
   "4 controle dualshock fio ps4 sem|200": {
    "achadosdotb": "2026-12-09T19:50:23.335954+00:00"
@@ -46678,6 +46700,12 @@
   "cara flui game ganha imagem outra|560": {
    "gurudaspromos": "2026-12-10T13:10:41.470147+00:00"
   },
+  "confortavel g335 gamer headset leve logitech|360": {
+   "achadosdotb": "2026-12-10T16:30:31.593442+00:00"
+  },
+  "controle desse jogar pra que se seja|260": {
+   "gurudaspromos": "2026-12-10T16:30:31.596945+00:00"
+  },
   "controle dualsense edicao ghost limitada of yotei|480": {
    "achadosdotb": "2026-12-10T00:20:23.799511+00:00"
   },
@@ -46742,31 +46770,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T16:20:23.151168+00:00"
+   "ultimo_ok": "2026-12-10T16:30:30.620457+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T16:20:22.755688+00:00"
+   "ultimo_ok": "2026-12-10T16:30:30.145869+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T16:20:23.545162+00:00"
+   "ultimo_ok": "2026-12-10T16:30:31.109527+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T16:20:23.723811+00:00"
+   "ultimo_ok": "2026-12-10T16:30:31.340213+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T16:20:23.910147+00:00"
+   "ultimo_ok": "2026-12-10T16:30:31.562483+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T16:20:23.345660+00:00"
+   "ultimo_ok": "2026-12-10T16:30:30.881475+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T16:20:22.938192+00:00"
+   "ultimo_ok": "2026-12-10T16:30:30.376418+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -46777,7 +46805,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-10T13:20:24-03:00",
+ "ultima_execucao": "2026-12-10T13:30:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -47071,9 +47099,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14151",
-   "achadosdotb/14152",
-   "achadosdotb/14153",
    "achadosdotb/14154",
    "achadosdotb/14155",
    "achadosdotb/14156",
@@ -47370,7 +47395,10 @@
    "achadosdotb/14451",
    "achadosdotb/14452",
    "achadosdotb/14453",
-   "achadosdotb/14454"
+   "achadosdotb/14454",
+   "achadosdotb/14455",
+   "achadosdotb/14456",
+   "achadosdotb/14457"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -47606,11 +47634,10 @@
    "cupons_desconto/85193",
    "cupons_desconto/85194",
    "cupons_desconto/85195",
-   "cupons_desconto/85196"
+   "cupons_desconto/85196",
+   "cupons_desconto/85197"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54063",
-   "gurudaspromos/54064",
    "gurudaspromos/54065",
    "gurudaspromos/54066",
    "gurudaspromos/54067",
@@ -47908,7 +47935,9 @@
    "gurudaspromos/54359",
    "gurudaspromos/54360",
    "gurudaspromos/54361",
-   "gurudaspromos/54362"
+   "gurudaspromos/54362",
+   "gurudaspromos/54363",
+   "gurudaspromos/54364"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -48159,9 +48188,6 @@
    "passageirodeprimeira/30057"
   ],
   "pechinchou": [
-   "pechinchou/244877",
-   "pechinchou/244878",
-   "pechinchou/244879",
    "pechinchou/244880",
    "pechinchou/244881",
    "pechinchou/244882",
@@ -48458,11 +48484,12 @@
    "pechinchou/245174",
    "pechinchou/245175",
    "pechinchou/245176",
-   "pechinchou/245177"
+   "pechinchou/245177",
+   "pechinchou/245178",
+   "pechinchou/245179",
+   "pechinchou/245180"
   ],
   "pelandobr": [
-   "pelandobr/104716",
-   "pelandobr/104717",
    "pelandobr/104718",
    "pelandobr/104719",
    "pelandobr/104720",
@@ -48760,7 +48787,9 @@
    "pelandobr/105012",
    "pelandobr/105013",
    "pelandobr/105014",
-   "pelandobr/105015"
+   "pelandobr/105015",
+   "pelandobr/105016",
+   "pelandobr/105017"
   ]
  }
 }
