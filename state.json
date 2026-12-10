@@ -624,6 +624,7 @@
    "BOMAR30": "2026-12-07T13:40:21.850144+00:00",
    "BOOKS10OFF": "2026-12-05T08:50:22.525064+00:00",
    "CASANATAL40": "2026-12-10T00:10:22.903833+00:00",
+   "CC15": "2026-12-10T10:30:27.238755+00:00",
    "CURTENATAL": "2026-12-10T00:10:22.903833+00:00",
    "ELETRONATAL": "2026-12-09T22:10:30.945739+00:00",
    "ELO20PRIME": "2026-12-09T19:50:21.445965+00:00",
@@ -42536,6 +42537,9 @@
   "120hz 13a 15 6 dell fhd geracao i5|3800": {
    "achadosdotb": "2026-12-09T16:50:23.810930+00:00"
   },
+  "120hz 1ms 21 22b30hm23 aoc fhd monitor|320": {
+   "pechinchou": "2026-12-10T10:30:29.339354+00:00"
+  },
   "120hz 4k 65 qled smart tcl tv vrr|2740": {
    "achadosdotb": "2026-12-10T04:00:30.884881+00:00"
   },
@@ -42634,6 +42638,9 @@
   },
   "16 eletrico forno grill|700": {
    "gurudaspromos": "2026-12-09T14:50:30.352485+00:00"
+  },
+  "165hz 32 hdr10 lg monitor qhd ultragear|900": {
+   "pelandobr": "2026-12-10T10:30:29.330899+00:00"
   },
   "169 maleta parafusadeira pecas|200": {
    "gurudaspromos": "2026-12-09T17:00:41.194422+00:00"
@@ -43144,31 +43151,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:20:32.494982+00:00"
+   "ultimo_ok": "2026-12-10T10:30:28.365216+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:20:32.070746+00:00"
+   "ultimo_ok": "2026-12-10T10:30:27.863222+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:20:32.883639+00:00"
+   "ultimo_ok": "2026-12-10T10:30:28.828857+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:20:33.080016+00:00"
+   "ultimo_ok": "2026-12-10T10:30:29.049625+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:20:33.290327+00:00"
+   "ultimo_ok": "2026-12-10T10:30:29.302548+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:20:32.693570+00:00"
+   "ultimo_ok": "2026-12-10T10:30:28.604379+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:20:32.279806+00:00"
+   "ultimo_ok": "2026-12-10T10:30:28.098178+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -43179,7 +43186,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-10T07:20:33-03:00",
+ "ultima_execucao": "2026-12-10T07:30:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -44514,8 +44521,6 @@
    "passageirodeprimeira/30047"
   ],
   "pechinchou": [
-   "pechinchou/244782",
-   "pechinchou/244783",
    "pechinchou/244784",
    "pechinchou/244785",
    "pechinchou/244786",
@@ -44813,10 +44818,11 @@
    "pechinchou/245079",
    "pechinchou/245080",
    "pechinchou/245081",
-   "pechinchou/245082"
+   "pechinchou/245082",
+   "pechinchou/245083",
+   "pechinchou/245084"
   ],
   "pelandobr": [
-   "pelandobr/104659",
    "pelandobr/104660",
    "pelandobr/104661",
    "pelandobr/104662",
@@ -45115,7 +45121,8 @@
    "pelandobr/104955",
    "pelandobr/104956",
    "pelandobr/104957",
-   "pelandobr/104958"
+   "pelandobr/104958",
+   "pelandobr/104959"
   ]
  }
 }
