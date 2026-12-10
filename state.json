@@ -799,7 +799,7 @@
    "MELIOFF18": "2026-12-03T23:50:23.263490+00:00",
    "MELIOFF35": "2026-12-04T01:50:18.481251+00:00",
    "MELIQJ": "2026-12-04T14:10:23.227168+00:00",
-   "MELISUPERCLUB": "2026-12-09T20:50:32.738860+00:00",
+   "MELISUPERCLUB": "2026-12-10T01:50:20.712240+00:00",
    "MELIUM": "2026-12-08T19:10:26.862959+00:00",
    "MELIVC": "2026-12-09T12:20:22.769471+00:00",
    "MELIVIP15": "2026-12-06T20:20:22.739677+00:00",
@@ -4116,6 +4116,10 @@
      "url": "https://t.me/pelandobr/78571"
     }
    ]
+  },
+  "0 14 32 android smart tv weyon": {
+   "quando": "2026-12-10T01:50:23.404878+00:00",
+   "regs": []
   },
   "0 144hz 24 5ms gamer ips monitor phillips": {
    "quando": "2026-12-07T12:20:27.742983+00:00",
@@ -41989,9 +41993,24 @@
    "normal": 539.64,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14374"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-10T01:50:23.404895+00:00",
+   "final": 792.0,
+   "link": "https://tecno.click/mzh",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Smart TV Weyon 32 com Android 14.0",
+   "normal": 792.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14375"
   }
  ],
  "radar_vistos": {
+  "0 14 32 android smart tv weyon|800": {
+   "achadosdotb": "2026-12-10T01:50:22.618001+00:00"
+  },
   "0 2 2tb 3 5 plus sandisk sata|1400": {
    "pelandobr": "2026-12-09T13:00:35.699460+00:00"
   },
@@ -42514,6 +42533,9 @@
   "5060 512gb 8gb acer nitro ram rtx ssd|6840": {
    "achadosdotb": "2026-12-09T11:06:42.891158+00:00"
   },
+  "5060 7 999 acer despenca gamer nitro notebook|8000": {
+   "achadosdotb": "2026-12-10T01:50:23.405964+00:00"
+  },
   "51 512 air cai gb iphone liquida menor|6120": {
    "achadosdotb": "2026-12-09T19:20:25.136834+00:00"
   },
@@ -42690,31 +42712,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:40:42.462397+00:00"
+   "ultimo_ok": "2026-12-10T01:50:21.705270+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:40:42.065796+00:00"
+   "ultimo_ok": "2026-12-10T01:50:21.250175+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:40:42.850183+00:00"
+   "ultimo_ok": "2026-12-10T01:50:22.167298+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:40:43.032458+00:00"
+   "ultimo_ok": "2026-12-10T01:50:22.382999+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:40:43.229846+00:00"
+   "ultimo_ok": "2026-12-10T01:50:22.605655+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:40:42.659491+00:00"
+   "ultimo_ok": "2026-12-10T01:50:21.938544+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T01:40:42.252319+00:00"
+   "ultimo_ok": "2026-12-10T01:50:21.468629+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -42725,7 +42747,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-09T22:41:01-03:00",
+ "ultima_execucao": "2026-12-09T22:50:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -43000,8 +43022,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14072",
-   "achadosdotb/14073",
    "achadosdotb/14074",
    "achadosdotb/14075",
    "achadosdotb/14076",
@@ -43299,7 +43319,9 @@
    "achadosdotb/14371",
    "achadosdotb/14372",
    "achadosdotb/14373",
-   "achadosdotb/14374"
+   "achadosdotb/14374",
+   "achadosdotb/14375",
+   "achadosdotb/14376"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -43530,8 +43552,6 @@
    "cupons_desconto/85188"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53997",
-   "gurudaspromos/53998",
    "gurudaspromos/53999",
    "gurudaspromos/54000",
    "gurudaspromos/54001",
@@ -43829,7 +43849,9 @@
    "gurudaspromos/54293",
    "gurudaspromos/54294",
    "gurudaspromos/54295",
-   "gurudaspromos/54296"
+   "gurudaspromos/54296",
+   "gurudaspromos/54297",
+   "gurudaspromos/54298"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -44060,7 +44082,6 @@
    "passageirodeprimeira/30047"
   ],
   "pechinchou": [
-   "pechinchou/244772",
    "pechinchou/244773",
    "pechinchou/244774",
    "pechinchou/244775",
@@ -44359,7 +44380,8 @@
    "pechinchou/245069",
    "pechinchou/245070",
    "pechinchou/245071",
-   "pechinchou/245072"
+   "pechinchou/245072",
+   "pechinchou/245073"
   ],
   "pelandobr": [
    "pelandobr/104653",
