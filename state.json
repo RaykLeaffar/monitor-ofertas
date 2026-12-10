@@ -42815,14 +42815,14 @@
   "3 49mm apple cellular gps ultra watch|4800": {
    "pelandobr": "2026-12-09T18:40:56.037363+00:00"
   },
-  "3 8 aparelho barbear carga gillette laminas mach3|40": {
-   "pechinchou": "2026-12-09T10:40:54.235822+00:00"
-  },
   "3 apus fans gabinete mid pichau tower white|240": {
    "achadosdotb": "2026-12-09T20:40:54.409544+00:00"
   },
   "3 assinatura bros bundle mario meses nintendo online|1360": {
    "cupons_desconto": "2026-12-09T20:40:52.448050+00:00"
+  },
+  "3 assinatura bros console mario meses nintendo nt000054nsw|1480": {
+   "pechinchou": "2026-12-10T10:50:29.605845+00:00"
   },
   "3 assinatura bros console mario meses nintendo online|1600": {
    "cupons_desconto": "2026-12-09T22:50:24.737140+00:00"
@@ -42835,9 +42835,6 @@
   },
   "3 console mario meses neon nintendo online switch|1620": {
    "cupons_desconto": "2026-12-09T14:50:29.602545+00:00"
-  },
-  "3 console mario meses neon nintendo switch wonder|1620": {
-   "achadosdotb": "2026-12-09T10:40:54.234487+00:00"
   },
   "3 mario meses online super switch wonder|1480": {
    "achadosdotb": "2026-12-09T16:10:41.842528+00:00"
@@ -43046,6 +43043,9 @@
   "700 ferramenta forca nm pesado pra rapaz servico|260": {
    "gurudaspromos": "2026-12-09T16:50:23.817162+00:00"
   },
+  "9000 ar btus condicionado ia lg voice|1660": {
+   "pelandobr": "2026-12-10T10:50:29.603980+00:00"
+  },
   "90cm ar depurador inox mondial|280": {
    "gurudaspromos": "2026-12-09T12:30:32.830824+00:00"
   },
@@ -43180,31 +43180,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:40:24.070145+00:00"
+   "ultimo_ok": "2026-12-10T10:50:28.779909+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:40:23.596934+00:00"
+   "ultimo_ok": "2026-12-10T10:50:28.379067+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:40:24.530755+00:00"
+   "ultimo_ok": "2026-12-10T10:50:29.194765+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:40:24.734595+00:00"
+   "ultimo_ok": "2026-12-10T10:50:29.387438+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:40:24.960142+00:00"
+   "ultimo_ok": "2026-12-10T10:50:29.588100+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:40:24.321920+00:00"
+   "ultimo_ok": "2026-12-10T10:50:28.985960+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T10:40:23.823949+00:00"
+   "ultimo_ok": "2026-12-10T10:50:28.565944+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -43215,7 +43215,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-10T07:40:40-03:00",
+ "ultima_execucao": "2026-12-10T07:50:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -44550,7 +44550,6 @@
    "passageirodeprimeira/30047"
   ],
   "pechinchou": [
-   "pechinchou/244786",
    "pechinchou/244787",
    "pechinchou/244788",
    "pechinchou/244789",
@@ -44849,11 +44848,10 @@
    "pechinchou/245083",
    "pechinchou/245084",
    "pechinchou/245085",
-   "pechinchou/245086"
+   "pechinchou/245086",
+   "pechinchou/245087"
   ],
   "pelandobr": [
-   "pelandobr/104662",
-   "pelandobr/104663",
    "pelandobr/104664",
    "pelandobr/104665",
    "pelandobr/104666",
@@ -45151,7 +45149,9 @@
    "pelandobr/104958",
    "pelandobr/104959",
    "pelandobr/104960",
-   "pelandobr/104961"
+   "pelandobr/104961",
+   "pelandobr/104962",
+   "pelandobr/104963"
   ]
  }
 }
