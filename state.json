@@ -852,6 +852,7 @@
    "VOLTAAQUI25": "2026-12-05T19:20:22.035658+00:00",
    "WJMELI": "2026-12-04T12:40:24.827473+00:00",
    "Y5MELI": "2026-12-07T20:50:24.735543+00:00",
+   "ZFMELI": "2026-12-10T04:00:28.863995+00:00",
    "ZTMELI": "2026-12-06T20:40:26.531846+00:00"
   },
   "netshoes": {
@@ -6831,6 +6832,20 @@
       "ml"
      ],
      "url": "https://t.me/pechinchou/240627"
+    }
+   ]
+  },
+  "120hz 4k 65 qled smart tcl tv vrr": {
+   "quando": "2026-12-10T04:00:32.265857+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-07-05",
+     "id": "gurudaspromos/31873",
+     "nome": "Smart TV TCL 65 QLED 4K",
+     "preco": 2781.9,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/31873"
     }
    ]
   },
@@ -42030,6 +42045,18 @@
    "normal": 49.59,
    "nota": 55,
    "post": "https://t.me/pechinchou/245075"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-10T04:00:32.265902+00:00",
+   "final": 2736.0,
+   "link": "https://tecno.click/fwd",
+   "loja": "shopee",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Smart TV TCL 65 QLED 4K 120Hz VRR",
+   "normal": 2781.9,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14383"
   }
  ],
  "radar_vistos": {
@@ -42110,6 +42137,9 @@
   },
   "120hz 13a 15 6 dell fhd geracao i5|3800": {
    "achadosdotb": "2026-12-09T16:50:23.810930+00:00"
+  },
+  "120hz 4k 65 qled smart tcl tv vrr|2740": {
+   "achadosdotb": "2026-12-10T04:00:30.884881+00:00"
   },
   "120u 15 5 acer aspire core ddr5 go|3060": {
    "achadosdotb": "2026-12-09T17:00:39.671532+00:00"
@@ -42716,31 +42746,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T03:50:24.340089+00:00"
+   "ultimo_ok": "2026-12-10T04:00:29.915622+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T03:50:23.783615+00:00"
+   "ultimo_ok": "2026-12-10T04:00:29.435892+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T03:50:24.867318+00:00"
+   "ultimo_ok": "2026-12-10T04:00:30.403237+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T03:50:25.132661+00:00"
+   "ultimo_ok": "2026-12-10T04:00:30.616942+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T03:50:25.397188+00:00"
+   "ultimo_ok": "2026-12-10T04:00:30.858336+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T03:50:24.614255+00:00"
+   "ultimo_ok": "2026-12-10T04:00:30.166016+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T03:50:24.045764+00:00"
+   "ultimo_ok": "2026-12-10T04:00:29.663995+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -42751,7 +42781,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-10T00:50:25-03:00",
+ "ultima_execucao": "2026-12-10T01:00:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -43026,8 +43056,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14080",
-   "achadosdotb/14081",
    "achadosdotb/14082",
    "achadosdotb/14083",
    "achadosdotb/14084",
@@ -43325,7 +43353,9 @@
    "achadosdotb/14379",
    "achadosdotb/14380",
    "achadosdotb/14381",
-   "achadosdotb/14382"
+   "achadosdotb/14382",
+   "achadosdotb/14383",
+   "achadosdotb/14384"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -44086,7 +44116,6 @@
    "passageirodeprimeira/30047"
   ],
   "pechinchou": [
-   "pechinchou/244781",
    "pechinchou/244782",
    "pechinchou/244783",
    "pechinchou/244784",
@@ -44385,7 +44414,8 @@
    "pechinchou/245078",
    "pechinchou/245079",
    "pechinchou/245080",
-   "pechinchou/245081"
+   "pechinchou/245081",
+   "pechinchou/245082"
   ],
   "pelandobr": [
    "pelandobr/104655",
