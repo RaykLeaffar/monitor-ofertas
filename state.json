@@ -329,17 +329,18 @@
    "ids": [
     110,
     113,
-    115
+    115,
+    117
    ],
    "link": "https://melhores.la/cLSlSQ",
    "msg": "✈️ <b>Recife → Montevidéu — R$ 508,76 por pessoa</b> (teto R$ 1.100)\nGatilho: ≤ teto de R$ 1.100\n14 mil milhas Azul Fidelidade × R$ 11,34 = R$ 158,76 + ~R$ 350 de taxas = <b>R$ 508,76</b> por pessoa (milheiro: melhor compra vista em 30 dias (2026-12-04)), contra R$ 1.742 em dinheiro ✅\nTotal para 4: ~R$ 2.035,04\n📉 Recorde conhecido: Azul a partir de R$ 1.389\n📅 A matéria cita datas em abril/agosto de 2027 ✅\n👥 Conferir 4 lugares nas datas.\n<i>Uruguai com milhas</i>\nFonte: @melhoresdestinos · <a href=\"https://t.me/melhoresdestinos/20639\">post</a> · <a href=\"https://melhores.la/cLSlSQ\">matéria/oferta</a>",
    "nome": "Recife → Montevidéu",
    "preco": 508.76,
-   "rep": 2,
+   "rep": 3,
    "rota": "montevideu",
    "status": "pendente",
    "tipo": "viagem",
-   "ultimo": "2026-12-10T19:10:41.700043+00:00"
+   "ultimo": "2026-12-10T19:30:32.852831+00:00"
   },
   "7a8c26837e": {
    "ativo_ate": null,
@@ -718,6 +719,7 @@
    "BOOKS10OFF": "2026-12-05T08:50:22.525064+00:00",
    "CASANATAL40": "2026-12-10T00:10:22.903833+00:00",
    "CC15": "2026-12-10T10:30:27.238755+00:00",
+   "COLLECT20": "2026-12-10T19:30:29.177893+00:00",
    "CURTENATAL": "2026-12-10T00:10:22.903833+00:00",
    "ELETRONATAL": "2026-12-10T19:10:21.208650+00:00",
    "ELO20PRIME": "2026-12-09T19:50:21.445965+00:00",
@@ -864,7 +866,7 @@
    "FORTUNATAL": "2026-12-10T18:00:30.561761+00:00",
    "GARAGEMPRO": "2026-12-08T12:30:27.187772+00:00",
    "GMMELI": "2026-12-05T19:20:22.035658+00:00",
-   "HORADABRINCADEIRA": "2026-12-10T17:50:26.048415+00:00",
+   "HORADABRINCADEIRA": "2026-12-10T19:30:29.177893+00:00",
    "HORADAPROMO": "2026-12-10T12:30:27.028351+00:00",
    "ISDIN15": "2026-12-10T02:00:28.375232+00:00",
    "KFMELI": "2026-12-07T22:10:32.557458+00:00",
@@ -47142,9 +47144,6 @@
   "1500w 36l britania eletrico forno|280": {
    "gurudaspromos": "2026-12-10T12:20:30.223581+00:00"
   },
-  "1500w 40 4l afn air bft fritadeira fryer|220": {
-   "pelandobr": "2026-12-09T19:30:25.780941+00:00"
-  },
   "15kg 220v f150b1t lavar maquina panasonic titanio|1780": {
    "pechinchou": "2026-12-10T11:30:33.461871+00:00"
   },
@@ -47559,6 +47558,9 @@
   "agua ainda aspira funcao po sopro tem|200": {
    "gurudaspromos": "2026-12-10T16:00:44.063344+00:00"
   },
+  "agua bivolt consul purificador refrigerado|420": {
+   "pelandobr": "2026-12-10T19:30:31.581581+00:00"
+  },
   "air bancada completo essa forno fryer oven quase|380": {
    "gurudaspromos": "2026-12-10T13:40:51.269542+00:00"
   },
@@ -47742,31 +47744,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T19:20:23.791716+00:00"
+   "ultimo_ok": "2026-12-10T19:30:30.435378+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T19:20:23.286440+00:00"
+   "ultimo_ok": "2026-12-10T19:30:29.864048+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T19:20:24.282798+00:00"
+   "ultimo_ok": "2026-12-10T19:30:31.003807+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T19:20:24.505674+00:00"
+   "ultimo_ok": "2026-12-10T19:30:31.280294+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T19:20:24.770151+00:00"
+   "ultimo_ok": "2026-12-10T19:30:31.560980+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T19:20:24.042350+00:00"
+   "ultimo_ok": "2026-12-10T19:30:30.719231+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T19:20:23.514245+00:00"
+   "ultimo_ok": "2026-12-10T19:30:30.132170+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -47777,7 +47779,7 @@
  "telegram": {
   "offset": 617969552
  },
- "ultima_execucao": "2026-12-10T16:20:25-03:00",
+ "ultima_execucao": "2026-12-10T16:30:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -48079,8 +48081,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14186",
-   "achadosdotb/14187",
    "achadosdotb/14188",
    "achadosdotb/14189",
    "achadosdotb/14190",
@@ -48378,7 +48378,9 @@
    "achadosdotb/14489",
    "achadosdotb/14490",
    "achadosdotb/14491",
-   "achadosdotb/14492"
+   "achadosdotb/14492",
+   "achadosdotb/14493",
+   "achadosdotb/14494"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -48625,7 +48627,6 @@
    "cupons_desconto/85204"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54107",
    "gurudaspromos/54108",
    "gurudaspromos/54109",
    "gurudaspromos/54110",
@@ -48924,7 +48925,8 @@
    "gurudaspromos/54403",
    "gurudaspromos/54404",
    "gurudaspromos/54405",
-   "gurudaspromos/54406"
+   "gurudaspromos/54406",
+   "gurudaspromos/54407"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -49180,9 +49182,6 @@
    "passageirodeprimeira/30060"
   ],
   "pechinchou": [
-   "pechinchou/244916",
-   "pechinchou/244917",
-   "pechinchou/244918",
    "pechinchou/244919",
    "pechinchou/244920",
    "pechinchou/244921",
@@ -49479,11 +49478,12 @@
    "pechinchou/245213",
    "pechinchou/245214",
    "pechinchou/245215",
-   "pechinchou/245216"
+   "pechinchou/245216",
+   "pechinchou/245217",
+   "pechinchou/245218",
+   "pechinchou/245219"
   ],
   "pelandobr": [
-   "pelandobr/104744",
-   "pelandobr/104745",
    "pelandobr/104746",
    "pelandobr/104747",
    "pelandobr/104748",
@@ -49781,7 +49781,9 @@
    "pelandobr/105040",
    "pelandobr/105041",
    "pelandobr/105042",
-   "pelandobr/105043"
+   "pelandobr/105043",
+   "pelandobr/105044",
+   "pelandobr/105045"
   ]
  }
 }
