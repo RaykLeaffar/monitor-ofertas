@@ -639,7 +639,6 @@
    "IFPWYXQR": "2026-12-10T02:10:23.044024+00:00",
    "ISAHL011": "2026-12-03T14:30:28.160714+00:00",
    "L32AH328VM0M": "2026-12-06T15:40:21.078690+00:00",
-   "P6MAZ6BCHZW2": "2026-12-03T14:20:23.573998+00:00",
    "TDP1": "2026-12-09T02:30:25.898922+00:00",
    "TDP2": "2026-12-09T20:10:24.445951+00:00",
    "TDP3": "2026-12-10T09:30:39.002617+00:00",
@@ -868,6 +867,7 @@
    "PAGUEMENOSJA": "2026-12-04T16:10:35.275330+00:00",
    "PELEILUMINADA": "2026-12-10T13:00:33.166215+00:00",
    "PLANO": "2026-12-08T23:50:32.933373+00:00",
+   "POUPAAGORA35": "2026-12-10T14:20:25.900992+00:00",
    "POUPAMAIS": "2026-12-05T12:40:21.939176+00:00",
    "PRECOESPECIAL": "2026-12-08T12:30:27.187772+00:00",
    "PROMOCERTAML": "2026-12-08T23:30:26.713169+00:00",
@@ -44306,9 +44306,6 @@
   "1 2 50m adonai bege estofados lugares mirela|720": {
    "pechinchou": "2026-12-09T16:10:41.846692+00:00"
   },
-  "1 3 black mixer oster processador versatil|200": {
-   "gurudaspromos": "2026-12-09T14:10:58.421509+00:00"
-  },
   "1 50 694 full google hd hdr10 semp|1700": {
    "achadosdotb": "2026-12-10T11:50:26.629323+00:00"
   },
@@ -44607,8 +44604,14 @@
   "25 300hz gamer led mini monitor qd tcl|920": {
    "achadosdotb": "2026-12-09T15:20:22.584756+00:00"
   },
+  "256gb 7 8gb fhd lenovo notebook ryzen slim3|3500": {
+   "achadosdotb": "2026-12-10T14:20:27.945047+00:00"
+  },
   "26 32 32lb650bpsa ai bluetooth fi hd led|980": {
    "pechinchou": "2026-12-10T13:40:50.645138+00:00"
+  },
+  "260hz 27 asus freesync full gamer hd monitor|740": {
+   "pelandobr": "2026-12-10T14:20:27.941170+00:00"
   },
   "26k dpi fio gamer king mouse pro redragon|160": {
    "achadosdotb": "2026-12-10T03:00:33.661991+00:00"
@@ -44691,9 +44694,6 @@
   "379 cloud gamer headset hyperx iii|380": {
    "achadosdotb": "2026-12-09T17:20:22.548864+00:00"
   },
-  "38 512 70 barato chega edge fica gb|3700": {
-   "achadosdotb": "2026-12-09T14:10:57.276601+00:00"
-  },
   "39 4k 65 ano antes desconto festas fim|2840": {
    "achadosdotb": "2026-12-09T20:40:52.449295+00:00"
   },
@@ -44727,9 +44727,6 @@
   "40cm 6 air arno force mesa pas va46|200": {
    "pelandobr": "2026-12-09T20:00:32.576704+00:00"
   },
-  "41 5g a36 atinge desconto galaxy livre menor|1260": {
-   "achadosdotb": "2026-12-09T14:10:58.413874+00:00"
-  },
   "41 activate hyrox masculino nitro puma tam tenis|780": {
    "cupons_desconto": "2026-12-09T14:30:32.954168+00:00"
   },
@@ -44756,9 +44753,6 @@
   },
   "44 8 atinge galaxy ja menor mm natalino|900": {
    "achadosdotb": "2026-12-09T14:30:34.462021+00:00"
-  },
-  "44mm galaxy inteligente relogio samsung watch8|900": {
-   "pelandobr": "2026-12-09T14:10:57.275701+00:00"
   },
   "480 balance bege claro low new tenis unissex|200": {
    "pelandobr": "2026-12-09T18:10:55.180546+00:00"
@@ -45003,31 +44997,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:10:29.425079+00:00"
+   "ultimo_ok": "2026-12-10T14:20:26.959356+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:10:29.014706+00:00"
+   "ultimo_ok": "2026-12-10T14:20:26.454425+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:10:29.869219+00:00"
+   "ultimo_ok": "2026-12-10T14:20:27.457899+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:10:30.056873+00:00"
+   "ultimo_ok": "2026-12-10T14:20:27.676954+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:10:30.281171+00:00"
+   "ultimo_ok": "2026-12-10T14:20:27.924843+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:10:29.652795+00:00"
+   "ultimo_ok": "2026-12-10T14:20:27.213982+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:10:29.211382+00:00"
+   "ultimo_ok": "2026-12-10T14:20:26.698152+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -45038,7 +45032,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-10T11:10:51-03:00",
+ "ultima_execucao": "2026-12-10T11:20:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -45322,8 +45316,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14122",
-   "achadosdotb/14123",
    "achadosdotb/14124",
    "achadosdotb/14125",
    "achadosdotb/14126",
@@ -45621,7 +45613,9 @@
    "achadosdotb/14422",
    "achadosdotb/14423",
    "achadosdotb/14424",
-   "achadosdotb/14425"
+   "achadosdotb/14425",
+   "achadosdotb/14426",
+   "achadosdotb/14427"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -45857,8 +45851,6 @@
    "cupons_desconto/85193"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54046",
-   "gurudaspromos/54047",
    "gurudaspromos/54048",
    "gurudaspromos/54049",
    "gurudaspromos/54050",
@@ -46156,7 +46148,9 @@
    "gurudaspromos/54342",
    "gurudaspromos/54343",
    "gurudaspromos/54344",
-   "gurudaspromos/54345"
+   "gurudaspromos/54345",
+   "gurudaspromos/54346",
+   "gurudaspromos/54347"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -46394,12 +46388,10 @@
    "passageirodeprimeira/30049",
    "passageirodeprimeira/30050",
    "passageirodeprimeira/30051",
-   "passageirodeprimeira/30052"
+   "passageirodeprimeira/30052",
+   "passageirodeprimeira/30053"
   ],
   "pechinchou": [
-   "pechinchou/244848",
-   "pechinchou/244849",
-   "pechinchou/244850",
    "pechinchou/244851",
    "pechinchou/244852",
    "pechinchou/244853",
@@ -46696,10 +46688,12 @@
    "pechinchou/245145",
    "pechinchou/245146",
    "pechinchou/245147",
-   "pechinchou/245148"
+   "pechinchou/245148",
+   "pechinchou/245149",
+   "pechinchou/245150",
+   "pechinchou/245151"
   ],
   "pelandobr": [
-   "pelandobr/104697",
    "pelandobr/104698",
    "pelandobr/104699",
    "pelandobr/104700",
@@ -46998,7 +46992,8 @@
    "pelandobr/104993",
    "pelandobr/104994",
    "pelandobr/104995",
-   "pelandobr/104996"
+   "pelandobr/104996",
+   "pelandobr/104997"
   ]
  }
 }
