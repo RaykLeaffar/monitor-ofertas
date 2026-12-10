@@ -597,6 +597,7 @@
    "IFP958TE": "2026-12-03T15:20:26.257893+00:00",
    "IFPS38KE": "2026-12-09T01:40:24.350330+00:00",
    "IFPUZUQ6": "2026-12-09T01:40:24.350330+00:00",
+   "IFPWYXQR": "2026-12-10T00:50:19.265779+00:00",
    "ISAHL011": "2026-12-03T14:30:28.160714+00:00",
    "KR0864": "2026-12-03T01:10:20.768021+00:00",
    "L32AH328VM0M": "2026-12-06T15:40:21.078690+00:00",
@@ -11512,6 +11513,10 @@
   },
   "189 24w 99 caixa m166 oraolo rgb som": {
    "quando": "2026-12-06T18:30:28.488175+00:00",
+   "regs": []
+  },
+  "191 3650mb 80 cusu m2 nvme ssd": {
+   "quando": "2026-12-10T00:50:21.930518+00:00",
    "regs": []
   },
   "1k curvado gigante menos samsung": {
@@ -41945,6 +41950,18 @@
    "normal": 854.1,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14365"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-10T00:50:21.930552+00:00",
+   "final": 191.8,
+   "link": "https://tecno.click/w3e",
+   "loja": "aliexpress",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "SSD Cusu M2 NVMe 3650MB/s - R$191,80",
+   "normal": 191.8,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14366"
   }
  ],
  "radar_vistos": {
@@ -42160,6 +42177,9 @@
   },
   "19 aco cirurgico fogao gas inducao inox jogo|240": {
    "pechinchou": "2026-12-09T13:40:45.039996+00:00"
+  },
+  "191 3650mb 80 cusu m2 nvme ssd|200": {
+   "achadosdotb": "2026-12-10T00:50:21.325193+00:00"
   },
   "1ms 24 fhd ips lg monitor tela|460": {
    "gurudaspromos": "2026-12-09T13:00:37.180762+00:00"
@@ -42458,6 +42478,9 @@
   "4k alexa fire stick streaming tv|380": {
    "achadosdotb": "2026-12-09T15:00:41.159806+00:00"
   },
+  "5 7 astro bot gt playstation slim|4500": {
+   "cupons_desconto": "2026-12-10T00:50:21.321366+00:00"
+  },
   "5 8600g amd desempenho graficos integrados ryzen|1080": {
    "achadosdotb": "2026-12-09T18:10:56.735566+00:00"
   },
@@ -42664,31 +42687,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T00:40:23.468513+00:00"
+   "ultimo_ok": "2026-12-10T00:50:20.363779+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T00:40:23.028145+00:00"
+   "ultimo_ok": "2026-12-10T00:50:19.881075+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T00:40:23.917752+00:00"
+   "ultimo_ok": "2026-12-10T00:50:20.853120+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T00:40:24.133960+00:00"
+   "ultimo_ok": "2026-12-10T00:50:21.067897+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T00:40:24.356570+00:00"
+   "ultimo_ok": "2026-12-10T00:50:21.305704+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T00:40:23.699583+00:00"
+   "ultimo_ok": "2026-12-10T00:50:20.612916+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T00:40:23.240446+00:00"
+   "ultimo_ok": "2026-12-10T00:50:20.114987+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -42699,7 +42722,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-09T21:40:44-03:00",
+ "ultima_execucao": "2026-12-09T21:50:22-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -42974,7 +42997,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14061",
    "achadosdotb/14062",
    "achadosdotb/14063",
    "achadosdotb/14064",
@@ -43273,7 +43295,8 @@
    "achadosdotb/14362",
    "achadosdotb/14363",
    "achadosdotb/14364",
-   "achadosdotb/14365"
+   "achadosdotb/14365",
+   "achadosdotb/14366"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -43498,10 +43521,12 @@
    "cupons_desconto/85182",
    "cupons_desconto/85183",
    "cupons_desconto/85184",
-   "cupons_desconto/85185"
+   "cupons_desconto/85185",
+   "cupons_desconto/85186",
+   "cupons_desconto/85187",
+   "cupons_desconto/85188"
   ],
   "gurudaspromos": [
-   "gurudaspromos/53991",
    "gurudaspromos/53992",
    "gurudaspromos/53993",
    "gurudaspromos/53994",
@@ -43800,7 +43825,8 @@
    "gurudaspromos/54287",
    "gurudaspromos/54288",
    "gurudaspromos/54289",
-   "gurudaspromos/54290"
+   "gurudaspromos/54290",
+   "gurudaspromos/54291"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -44031,8 +44057,6 @@
    "passageirodeprimeira/30047"
   ],
   "pechinchou": [
-   "pechinchou/244765",
-   "pechinchou/244766",
    "pechinchou/244767",
    "pechinchou/244768",
    "pechinchou/244769",
@@ -44330,10 +44354,11 @@
    "pechinchou/245062",
    "pechinchou/245063",
    "pechinchou/245064",
-   "pechinchou/245065"
+   "pechinchou/245065",
+   "pechinchou/245066",
+   "pechinchou/245067"
   ],
   "pelandobr": [
-   "pelandobr/104651",
    "pelandobr/104652",
    "pelandobr/104653",
    "pelandobr/104654",
@@ -44632,7 +44657,8 @@
    "pelandobr/104947",
    "pelandobr/104948",
    "pelandobr/104949",
-   "pelandobr/104950"
+   "pelandobr/104950",
+   "pelandobr/104951"
   ]
  }
 }
