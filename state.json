@@ -42727,31 +42727,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T02:40:37.936510+00:00"
+   "ultimo_ok": "2026-12-10T02:50:20.114847+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T02:40:37.315773+00:00"
+   "ultimo_ok": "2026-12-10T02:50:19.637095+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T02:40:38.561492+00:00"
+   "ultimo_ok": "2026-12-10T02:50:20.590772+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T02:40:38.862771+00:00"
+   "ultimo_ok": "2026-12-10T02:50:20.808539+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T02:40:39.158066+00:00"
+   "ultimo_ok": "2026-12-10T02:50:21.058631+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T02:40:38.242269+00:00"
+   "ultimo_ok": "2026-12-10T02:50:20.351636+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T02:40:37.617326+00:00"
+   "ultimo_ok": "2026-12-10T02:50:19.865813+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -42762,7 +42762,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-09T23:41:05-03:00",
+ "ultima_execucao": "2026-12-09T23:50:21-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -44399,7 +44399,6 @@
    "pechinchou/245080"
   ],
   "pelandobr": [
-   "pelandobr/104654",
    "pelandobr/104655",
    "pelandobr/104656",
    "pelandobr/104657",
@@ -44698,7 +44697,8 @@
    "pelandobr/104950",
    "pelandobr/104951",
    "pelandobr/104952",
-   "pelandobr/104953"
+   "pelandobr/104953",
+   "pelandobr/104954"
   ]
  }
 }
