@@ -859,7 +859,7 @@
    "OFERTAS": "2026-12-08T15:40:21.124698+00:00",
    "OFERTAS35": "2026-12-04T01:50:18.481251+00:00",
    "OFERTATECHCASA": "2026-12-07T21:50:24.380178+00:00",
-   "OFFHOJE": "2026-12-10T14:00:39.821907+00:00",
+   "OFFHOJE": "2026-12-10T14:50:24.585571+00:00",
    "OFFPRATECHCASA": "2026-12-08T16:50:20.342102+00:00",
    "OFFPRAVC30": "2026-12-04T12:30:28.383680+00:00",
    "PAGUEMENOS": "2026-12-09T16:20:28.839174+00:00",
@@ -2157,10 +2157,10 @@
    "dia": {
     "data": "2026-12-10",
     "min": {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
-     "preco": 4412.53,
-     "quando": "2026-12-10T09:10-03:00"
+     "fonte": "@cupons_desconto",
+     "link": "https://t.me/cupons_desconto/85196",
+     "preco": 4369.0,
+     "quando": "2026-12-10T11:50-03:00"
     }
    },
    "min": {
@@ -2170,12 +2170,6 @@
     "quando": "2026-12-02T17:50-03:00"
    },
    "ultimos": [
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
-     "preco": 4461.03,
-     "quando": "2026-12-10T07:10-03:00"
-    },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-edicao-digital-slim-1-tb-sony-limitada-do-30-aniversario-4k",
@@ -2349,6 +2343,12 @@
      "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-edicao-digital-slim-1-tb-sony-limitada-do-30-aniversario-4k",
      "preco": 8699.9,
      "quando": "2026-12-10T11:40-03:00"
+    },
+    {
+     "fonte": "@cupons_desconto",
+     "link": "https://t.me/cupons_desconto/85196",
+     "preco": 4369.0,
+     "quando": "2026-12-10T11:50-03:00"
     }
    ]
   },
@@ -44862,6 +44862,9 @@
   "4k alexa fire stick streaming tv|380": {
    "achadosdotb": "2026-12-09T15:00:41.159806+00:00"
   },
+  "5 5000pa aspirador k800 kabum laser limpeza mapeia|560": {
+   "pelandobr": "2026-12-10T14:50:26.944460+00:00"
+  },
   "5 7 astro bot gt playstation slim|4500": {
    "cupons_desconto": "2026-12-10T00:50:21.321366+00:00"
   },
@@ -44885,6 +44888,9 @@
   },
   "51 512 air cai gb iphone liquida menor|6120": {
    "achadosdotb": "2026-12-09T19:20:25.136834+00:00"
+  },
+  "530bt 76h bateria ear fone jbl over tune|160": {
+   "achadosdotb": "2026-12-10T14:50:26.946431+00:00"
   },
   "5g a27 atinge galaxy livre menor mercado preco|1160": {
    "achadosdotb": "2026-12-10T14:00:42.439798+00:00"
@@ -45060,31 +45066,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:40:22.240047+00:00"
+   "ultimo_ok": "2026-12-10T14:50:25.837049+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:40:21.752780+00:00"
+   "ultimo_ok": "2026-12-10T14:50:25.258956+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:40:22.746315+00:00"
+   "ultimo_ok": "2026-12-10T14:50:26.401443+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:40:22.963396+00:00"
+   "ultimo_ok": "2026-12-10T14:50:26.655351+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:40:23.200935+00:00"
+   "ultimo_ok": "2026-12-10T14:50:26.921442+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:40:22.478183+00:00"
+   "ultimo_ok": "2026-12-10T14:50:26.112384+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T14:40:21.996112+00:00"
+   "ultimo_ok": "2026-12-10T14:50:25.537420+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -45095,7 +45101,7 @@
  "telegram": {
   "offset": 617969548
  },
- "ultima_execucao": "2026-12-10T11:40:46-03:00",
+ "ultima_execucao": "2026-12-10T11:50:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -45361,6 +45367,11 @@
    "datas": "?",
    "quando": "2026-12-04T11:50:25.710632+00:00"
   },
+  "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencia-pontos-porto-bank/": {
+   "datas": "?",
+   "quando": "2026-12-10T14:50:28.177169+00:00",
+   "texto": ""
+  },
   "https://passageirodeprimeira.com/smiles-oferece-ate-350-bonus-compra-milhas-para-assinantes-clube/": {
    "datas": "?",
    "quando": "2026-12-07T20:40:49.724519+00:00",
@@ -45379,8 +45390,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14129",
-   "achadosdotb/14130",
    "achadosdotb/14131",
    "achadosdotb/14132",
    "achadosdotb/14133",
@@ -45678,7 +45687,9 @@
    "achadosdotb/14429",
    "achadosdotb/14430",
    "achadosdotb/14431",
-   "achadosdotb/14432"
+   "achadosdotb/14432",
+   "achadosdotb/14433",
+   "achadosdotb/14434"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -45912,10 +45923,11 @@
    "cupons_desconto/85191",
    "cupons_desconto/85192",
    "cupons_desconto/85193",
-   "cupons_desconto/85194"
+   "cupons_desconto/85194",
+   "cupons_desconto/85195",
+   "cupons_desconto/85196"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54050",
    "gurudaspromos/54051",
    "gurudaspromos/54052",
    "gurudaspromos/54053",
@@ -46214,7 +46226,8 @@
    "gurudaspromos/54346",
    "gurudaspromos/54347",
    "gurudaspromos/54348",
-   "gurudaspromos/54349"
+   "gurudaspromos/54349",
+   "gurudaspromos/54350"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -46454,7 +46467,8 @@
    "passageirodeprimeira/30050",
    "passageirodeprimeira/30051",
    "passageirodeprimeira/30052",
-   "passageirodeprimeira/30053"
+   "passageirodeprimeira/30053",
+   "passageirodeprimeira/30054"
   ],
   "pechinchou": [
    "pechinchou/244854",
@@ -46759,8 +46773,6 @@
    "pechinchou/245154"
   ],
   "pelandobr": [
-   "pelandobr/104701",
-   "pelandobr/104702",
    "pelandobr/104703",
    "pelandobr/104704",
    "pelandobr/104705",
@@ -47058,7 +47070,9 @@
    "pelandobr/104997",
    "pelandobr/104998",
    "pelandobr/104999",
-   "pelandobr/105000"
+   "pelandobr/105000",
+   "pelandobr/105001",
+   "pelandobr/105002"
   ]
  }
 }
