@@ -751,7 +751,7 @@
    "SMICE20OFF": "2026-12-10T20:50:20.240730+00:00",
    "TAVALENDO20": "2026-12-09T22:40:18.969162+00:00",
    "TERMICOS15": "2026-12-07T17:00:37.305401+00:00",
-   "VENTILAR10": "2026-12-07T22:40:21.579637+00:00",
+   "VENTILAR10": "2026-12-11T22:30:28.713413+00:00",
    "VIVANATAL": "2026-12-07T13:10:28.757972+00:00"
   },
   "centauro": {
@@ -821,7 +821,6 @@
    "PAYDAYCASA100": "2026-12-07T10:50:23.402456+00:00",
    "PAYDAYCASA50": "2026-12-09T00:00:27.590886+00:00",
    "PAYDAYELETRO150": "2026-12-05T14:40:20.788918+00:00",
-   "PAYDAYELETRO300": "2026-12-04T22:30:29.134759+00:00",
    "PRESENTE320": "2026-12-08T19:10:26.862959+00:00",
    "PRESENTE50": "2026-12-06T18:40:22.913884+00:00",
    "PRIMPIROU": "2026-12-10T22:50:21.968682+00:00",
@@ -50866,10 +50865,6 @@
    "dado": null,
    "quando": "2026-12-04T00:41:00.446343+00:00"
   },
-  "adidas camisa flamengo iii masculina vermelho": {
-   "dado": null,
-   "quando": "2026-12-03T22:20:38.239889+00:00"
-  },
   "adidas corrida duramo rc2 tenis": {
    "dado": null,
    "quando": "2026-12-04T22:00:37.997235+00:00"
@@ -55595,31 +55590,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T22:20:36.093540+00:00"
+   "ultimo_ok": "2026-12-11T22:30:30.038162+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T22:20:35.481793+00:00"
+   "ultimo_ok": "2026-12-11T22:30:29.436863+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T22:20:36.709140+00:00"
+   "ultimo_ok": "2026-12-11T22:30:30.631948+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T22:20:37.014455+00:00"
+   "ultimo_ok": "2026-12-11T22:30:30.917279+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T22:20:37.305525+00:00"
+   "ultimo_ok": "2026-12-11T22:30:31.227588+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T22:20:36.401947+00:00"
+   "ultimo_ok": "2026-12-11T22:30:30.335203+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T22:20:35.768576+00:00"
+   "ultimo_ok": "2026-12-11T22:30:29.719164+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -55630,7 +55625,7 @@
  "telegram": {
   "offset": 617969554
  },
- "ultima_execucao": "2026-12-11T19:20:38-03:00",
+ "ultima_execucao": "2026-12-11T19:30:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -55960,7 +55955,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14423",
    "achadosdotb/14424",
    "achadosdotb/14425",
    "achadosdotb/14426",
@@ -56259,7 +56253,8 @@
    "achadosdotb/14724",
    "achadosdotb/14725",
    "achadosdotb/14726",
-   "achadosdotb/14727"
+   "achadosdotb/14727",
+   "achadosdotb/14728"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -57144,7 +57139,6 @@
    "passageirodeprimeira/30083"
   ],
   "pechinchou": [
-   "pechinchou/245211",
    "pechinchou/245212",
    "pechinchou/245213",
    "pechinchou/245214",
@@ -57443,11 +57437,10 @@
    "pechinchou/245507",
    "pechinchou/245508",
    "pechinchou/245509",
-   "pechinchou/245510"
+   "pechinchou/245510",
+   "pechinchou/245511"
   ],
   "pelandobr": [
-   "pelandobr/104914",
-   "pelandobr/104915",
    "pelandobr/104916",
    "pelandobr/104917",
    "pelandobr/104918",
@@ -57745,7 +57738,9 @@
    "pelandobr/105210",
    "pelandobr/105211",
    "pelandobr/105212",
-   "pelandobr/105213"
+   "pelandobr/105213",
+   "pelandobr/105214",
+   "pelandobr/105215"
   ]
  }
 }
