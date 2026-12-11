@@ -679,28 +679,6 @@
    "tipo": "viagem",
    "ultimo": "2026-12-04T15:30:34.027906+00:00"
   },
-  "f40cc35b2b": {
-   "ativo_ate": "2026-12-04T02:41:29+00:00",
-   "chave": "viagem|passageirodeprimeira/29959|europa",
-   "chave_produto": "viagem|europa|1230",
-   "destino": "lista",
-   "enviado": "2026-12-03T20:50:27.935043+00:00",
-   "ids": [
-    20,
-    22,
-    24,
-    26
-   ],
-   "link": "https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/",
-   "msg": "✈️ 💎 <b>EXCEPCIONAL</b> <b>Recife/Nordeste → Europa — R$ 1.230 por pessoa</b> (teto R$ 2.700)\nGatilho: ≤ teto de R$ 2.700\nTotal para 4: ~R$ 4.920\n📉 Recorde conhecido: Nordeste → Europa a partir de R$ 2.733 (2025); Madri R$ 2.663 (2025)\n📅 Conferir se há datas em abril ou agosto de 2027\n👥 Conferir 4 lugares nas datas.\n<i>Azul oferece trecho para Porto a partir de R$ 1.230 ou 87 mil pontos + taxas</i>\nFonte: @passageirodeprimeira · <a href=\"https://t.me/passageirodeprimeira/29959\">post</a> · <a href=\"https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/\">matéria/oferta</a>",
-   "nome": "Recife/Nordeste → Europa",
-   "preco": 1230.0,
-   "rep": 3,
-   "rota": "europa",
-   "status": "pendente",
-   "tipo": "viagem",
-   "ultimo": "2026-12-03T21:50:30.907284+00:00"
-  },
   "fa0bd64318": {
    "ativo_ate": null,
    "chave": "radar|0 03ms 240hz 27 lg monitor oled qhd|3400|mercadolivre",
@@ -893,7 +871,7 @@
    "7KMELIMAIS": "2026-12-11T17:00:28.829964+00:00",
    "ACABA": "2026-12-07T16:10:25.198960+00:00",
    "ACHEIOFF": "2026-12-08T16:50:20.342102+00:00",
-   "APROVEITAHJ": "2026-12-11T19:50:35.075461+00:00",
+   "APROVEITAHJ": "2026-12-11T21:00:31.116547+00:00",
    "AQUINOMELI": "2026-12-09T12:30:30.314365+00:00",
    "AQUITEMPROMO": "2026-12-09T15:10:35.201828+00:00",
    "ATENTU12": "2026-12-10T18:00:30.561761+00:00",
@@ -915,7 +893,7 @@
    "FAVORITO15": "2026-12-11T20:40:33.737034+00:00",
    "FORTUNATAL": "2026-12-10T18:00:30.561761+00:00",
    "FRMELI": "2026-12-11T12:40:25.295783+00:00",
-   "FXMELIMAIS": "2026-12-11T20:50:20.284456+00:00",
+   "FXMELIMAIS": "2026-12-11T21:00:31.116547+00:00",
    "GAMESELLER11": "2026-12-11T18:50:24.591375+00:00",
    "GARAGEMPRO": "2026-12-08T12:30:27.187772+00:00",
    "GBMELI": "2026-12-11T19:00:28.502089+00:00",
@@ -996,7 +974,7 @@
    "SUPERDESCONTO": "2026-12-08T00:40:22.569802+00:00",
    "SUPERPROMO35": "2026-12-09T02:50:25.685763+00:00",
    "TDMELI": "2026-12-10T18:40:25.098169+00:00",
-   "TECHMELIHJ": "2026-12-11T19:20:23.801746+00:00",
+   "TECHMELIHJ": "2026-12-11T21:00:31.116547+00:00",
    "UDMELI": "2026-12-07T13:20:18.743410+00:00",
    "USMELI": "2026-12-08T14:00:40.491205+00:00",
    "VALEAPENANOML": "2026-12-11T11:30:25.288326+00:00",
@@ -28385,6 +28363,10 @@
    "quando": "2026-12-07T13:00:36.614365+00:00",
    "regs": []
   },
+  "44 52 9 despenca galaxy liquida livre mercado mm natal watch": {
+   "quando": "2026-12-11T21:00:33.522264+00:00",
+   "regs": []
+  },
   "46h 500w bateria bluetooth caixa ipx6 som": {
    "quando": "2026-12-11T15:00:36.537204+00:00",
    "regs": []
@@ -49960,19 +49942,6 @@
  },
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-06T23:10:57.166431+00:00",
-   "final": 179.0,
-   "link": "https://meli.la/2x4FB1s",
-   "loja": "mercadolivre",
-   "minimo": 164.0,
-   "motivo": "+9% do menor preço do histórico",
-   "nome": "Tenis Flexfocuslite Modern Bpd Puma",
-   "normal": 184.0,
-   "nota": 65,
-   "post": "https://t.me/gurudaspromos/53826"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-06T23:30:27.337891+00:00",
    "final": 1779.1,
@@ -53606,6 +53575,18 @@
    "normal": 254.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14704"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-11T21:00:33.522295+00:00",
+   "final": 1526.53,
+   "link": "https://tecno.click/d54",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Liquida de Natal Galaxy Watch 9 44 mm despenca 52% no Mercado Livre",
+   "normal": 1526.53,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14709"
   }
  ],
  "radar_vistos": {
@@ -53927,9 +53908,6 @@
   "2 br fisica midia orbitals switch|280": {
    "achadosdotb": "2026-12-11T02:30:32.637503+00:00"
   },
-  "2 capcom fi pragmata sci switch|260": {
-   "achadosdotb": "2026-12-10T21:00:32.657771+00:00"
-  },
   "2 controle fio gamesir iron lite man sem|180": {
    "achadosdotb": "2026-12-10T22:00:36.206384+00:00"
   },
@@ -54152,6 +54130,9 @@
   "435l bivolt free frost geladeira inox inverse mdrb593fga463|2480": {
    "pechinchou": "2026-12-11T10:40:52.712458+00:00"
   },
+  "44 52 9 despenca galaxy liquida livre mercado|1520": {
+   "achadosdotb": "2026-12-11T21:00:32.994427+00:00"
+  },
   "44mm galaxy inteligente relogio samsung watch8|920": {
    "pelandobr": "2026-12-11T10:40:52.708193+00:00"
   },
@@ -54229,9 +54210,6 @@
   },
   "5 brinox carbon ceramic ceramico inducao jogo panelas|360": {
    "pechinchou": "2026-12-11T12:41:01.978072+00:00"
-  },
-  "5 eletrica inox kian litros panela pressao|240": {
-   "pelandobr": "2026-12-10T21:00:32.652960+00:00"
   },
   "5 fundo inox jogo panelas pecas triplo|320": {
    "pelandobr": "2026-12-11T17:41:06.086732+00:00"
@@ -54425,11 +54403,17 @@
   "black controle joystick midnight ps5 sony|280": {
    "pelandobr": "2026-12-11T19:20:26.193245+00:00"
   },
+  "blast liquidificador ninja portatil usb|300": {
+   "pelandobr": "2026-12-11T21:00:32.990827+00:00"
+  },
   "bluetooth cd estereo fx10 philips radio sistema|1760": {
    "achadosdotb": "2026-12-11T03:10:47.783386+00:00"
   },
   "bom celular gosta pra quem|1920": {
    "gurudaspromos": "2026-12-10T22:10:59.173608+00:00"
+  },
+  "buds3 cancelamento fe galaxy ruido samsung som|500": {
+   "achadosdotb": "2026-12-11T21:00:33.523144+00:00"
   },
   "caixa essa festa gosta nao pra quem sem|260": {
    "gurudaspromos": "2026-12-11T13:41:10.146508+00:00"
@@ -54517,31 +54501,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T20:50:21.411155+00:00"
+   "ultimo_ok": "2026-12-11T21:00:32.112683+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T20:50:20.909135+00:00"
+   "ultimo_ok": "2026-12-11T21:00:31.685000+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T20:50:21.910039+00:00"
+   "ultimo_ok": "2026-12-11T21:00:32.545340+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T20:50:22.148887+00:00"
+   "ultimo_ok": "2026-12-11T21:00:32.740743+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T20:50:22.410279+00:00"
+   "ultimo_ok": "2026-12-11T21:00:32.974000+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T20:50:21.673616+00:00"
+   "ultimo_ok": "2026-12-11T21:00:32.341809+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T20:50:21.153162+00:00"
+   "ultimo_ok": "2026-12-11T21:00:31.886137+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -54552,7 +54536,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T17:50:23-03:00",
+ "ultima_execucao": "2026-12-11T18:00:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -54882,9 +54866,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14403",
-   "achadosdotb/14404",
-   "achadosdotb/14405",
    "achadosdotb/14406",
    "achadosdotb/14407",
    "achadosdotb/14408",
@@ -55181,7 +55162,10 @@
    "achadosdotb/14705",
    "achadosdotb/14706",
    "achadosdotb/14707",
-   "achadosdotb/14708"
+   "achadosdotb/14708",
+   "achadosdotb/14709",
+   "achadosdotb/14710",
+   "achadosdotb/14711"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -55462,7 +55446,6 @@
    "cupons_desconto/85238"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54271",
    "gurudaspromos/54272",
    "gurudaspromos/54273",
    "gurudaspromos/54274",
@@ -55761,7 +55744,8 @@
    "gurudaspromos/54567",
    "gurudaspromos/54568",
    "gurudaspromos/54569",
-   "gurudaspromos/54570"
+   "gurudaspromos/54570",
+   "gurudaspromos/54571"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -56063,7 +56047,6 @@
    "passageirodeprimeira/30081"
   ],
   "pechinchou": [
-   "pechinchou/245186",
    "pechinchou/245187",
    "pechinchou/245188",
    "pechinchou/245189",
@@ -56362,11 +56345,10 @@
    "pechinchou/245482",
    "pechinchou/245483",
    "pechinchou/245484",
-   "pechinchou/245485"
+   "pechinchou/245485",
+   "pechinchou/245486"
   ],
   "pelandobr": [
-   "pelandobr/104901",
-   "pelandobr/104902",
    "pelandobr/104903",
    "pelandobr/104904",
    "pelandobr/104905",
@@ -56664,7 +56646,9 @@
    "pelandobr/105197",
    "pelandobr/105198",
    "pelandobr/105199",
-   "pelandobr/105200"
+   "pelandobr/105200",
+   "pelandobr/105201",
+   "pelandobr/105202"
   ]
  }
 }
