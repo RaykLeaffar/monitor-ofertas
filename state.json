@@ -702,7 +702,7 @@
    "TDP2": "2026-12-09T20:10:24.445951+00:00",
    "TDP3": "2026-12-11T16:10:24.169102+00:00",
    "TDP4": "2026-12-11T00:50:28.132199+00:00",
-   "TDP5": "2026-12-10T15:10:23.584820+00:00",
+   "TDP5": "2026-12-11T23:00:31.831782+00:00",
    "TDP6": "2026-12-11T10:10:27.233093+00:00",
    "TDP7": "2026-12-10T12:20:27.263337+00:00",
    "TDP8": "2026-12-11T22:40:24.800556+00:00",
@@ -876,7 +876,7 @@
    "FORTUNATAL": "2026-12-10T18:00:30.561761+00:00",
    "FRMELI": "2026-12-11T12:40:25.295783+00:00",
    "FXMELIMAIS": "2026-12-11T22:20:34.789124+00:00",
-   "GAMESELLER11": "2026-12-11T22:10:24.020047+00:00",
+   "GAMESELLER11": "2026-12-11T23:00:31.831782+00:00",
    "GARAGEMPRO": "2026-12-08T12:30:27.187772+00:00",
    "GBMELI": "2026-12-11T19:00:28.502089+00:00",
    "GMMELI": "2026-12-05T19:20:22.035658+00:00",
@@ -31779,6 +31779,10 @@
     }
    ]
   },
+  "5 5600x b450m imperdivel ryzen": {
+   "quando": "2026-12-11T23:00:34.399547+00:00",
+   "regs": []
+  },
   "5 corrida falcon masculino mizuno tenis wave": {
    "quando": "2026-12-10T16:40:47.659284+00:00",
    "regs": [
@@ -51184,19 +51188,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-07T00:50:30.330407+00:00",
-   "final": 206.08,
-   "link": "https://tecno.click/n8n",
-   "loja": "mercadolivre",
-   "minimo": 165.0,
-   "motivo": "+25% do menor preço do histórico",
-   "nome": "Projetor HY320 Full HD Wi-Fi 6 4K e 13000 Lumens",
-   "normal": 272.04,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/13863"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-07T01:00:38.948448+00:00",
    "final": 1328.97,
    "link": "https://tecno.click/go5",
@@ -54828,6 +54819,18 @@
    "normal": 54.0,
    "nota": 55,
    "post": "https://t.me/pelandobr/105217"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-11T23:00:34.399587+00:00",
+   "final": 732.0,
+   "link": "https://tecno.click/tox",
+   "loja": "aliexpress",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Ryzen 5 5600X + B450M - Oferta Imperdível",
+   "normal": 732.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14734"
   }
  ],
  "radar_vistos": {
@@ -54863,6 +54866,12 @@
   },
   "000 12 ar btu condicionado frio hi inverter|1560": {
    "pechinchou": "2026-12-11T11:30:27.346464+00:00"
+  },
+  "000 220v 9 ai ar btus condicionado dual|1760": {
+   "gurudaspromos": "2026-12-11T23:00:34.401792+00:00"
+  },
+  "000 220v 9 ar btus condicionado electrolux frio|1620": {
+   "pechinchou": "2026-12-11T23:00:34.400750+00:00"
   },
   "000mah 128gb 4gb 6 a08 escuro galaxy ram|760": {
    "pechinchou": "2026-12-11T13:20:24.001436+00:00"
@@ -55440,6 +55449,9 @@
   "4k cinema pra sala telao transformar|2140": {
    "gurudaspromos": "2026-12-11T13:00:39.903473+00:00"
   },
+  "5 5600x b450m imperdivel ryzen|740": {
+   "achadosdotb": "2026-12-11T23:00:33.817866+00:00"
+  },
   "5 brinox carbon ceramic ceramico inducao jogo panelas|320": {
    "pechinchou": "2026-12-11T19:50:37.644497+00:00"
   },
@@ -55457,6 +55469,9 @@
   },
   "50 agora sem sunguinha|2260": {
    "gurudaspromos": "2026-12-11T12:41:01.981145+00:00"
+  },
+  "50 cores fhd qled smart toshiba tv vibrantes|1880": {
+   "achadosdotb": "2026-12-11T23:00:34.400382+00:00"
   },
   "50 full hd roku semp shopee smart tv|1700": {
    "achadosdotb": "2026-12-10T23:40:49.416754+00:00"
@@ -55739,31 +55754,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T22:50:24.113284+00:00"
+   "ultimo_ok": "2026-12-11T23:00:32.880882+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T22:50:23.597874+00:00"
+   "ultimo_ok": "2026-12-11T23:00:32.413542+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T22:50:24.615876+00:00"
+   "ultimo_ok": "2026-12-11T23:00:33.346318+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T22:50:24.850242+00:00"
+   "ultimo_ok": "2026-12-11T23:00:33.568848+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T22:50:25.118336+00:00"
+   "ultimo_ok": "2026-12-11T23:00:33.798285+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T22:50:24.367654+00:00"
+   "ultimo_ok": "2026-12-11T23:00:33.113139+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T22:50:23.849365+00:00"
+   "ultimo_ok": "2026-12-11T23:00:32.639466+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -55774,7 +55789,7 @@
  "telegram": {
   "offset": 617969554
  },
- "ultima_execucao": "2026-12-11T19:50:27-03:00",
+ "ultima_execucao": "2026-12-11T20:00:34-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -56104,9 +56119,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14428",
-   "achadosdotb/14429",
-   "achadosdotb/14430",
    "achadosdotb/14431",
    "achadosdotb/14432",
    "achadosdotb/14433",
@@ -56403,7 +56415,10 @@
    "achadosdotb/14729",
    "achadosdotb/14730",
    "achadosdotb/14731",
-   "achadosdotb/14732"
+   "achadosdotb/14732",
+   "achadosdotb/14733",
+   "achadosdotb/14734",
+   "achadosdotb/14735"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -56688,7 +56703,6 @@
    "cupons_desconto/85242"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54284",
    "gurudaspromos/54285",
    "gurudaspromos/54286",
    "gurudaspromos/54287",
@@ -56987,7 +57001,8 @@
    "gurudaspromos/54580",
    "gurudaspromos/54581",
    "gurudaspromos/54582",
-   "gurudaspromos/54583"
+   "gurudaspromos/54583",
+   "gurudaspromos/54584"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -57293,8 +57308,6 @@
    "passageirodeprimeira/30084"
   ],
   "pechinchou": [
-   "pechinchou/245219",
-   "pechinchou/245220",
    "pechinchou/245221",
    "pechinchou/245222",
    "pechinchou/245223",
@@ -57592,10 +57605,11 @@
    "pechinchou/245515",
    "pechinchou/245516",
    "pechinchou/245517",
-   "pechinchou/245518"
+   "pechinchou/245518",
+   "pechinchou/245519",
+   "pechinchou/245520"
   ],
   "pelandobr": [
-   "pelandobr/104918",
    "pelandobr/104919",
    "pelandobr/104920",
    "pelandobr/104921",
@@ -57894,7 +57908,8 @@
    "pelandobr/105214",
    "pelandobr/105215",
    "pelandobr/105216",
-   "pelandobr/105217"
+   "pelandobr/105217",
+   "pelandobr/105218"
   ]
  }
 }
