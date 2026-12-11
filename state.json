@@ -754,7 +754,7 @@
    "BOMAR30": "2026-12-07T13:40:21.850144+00:00",
    "BOOKS10OFF": "2026-12-05T08:50:22.525064+00:00",
    "CASANATAL40": "2026-12-10T23:20:22.621642+00:00",
-   "CC15": "2026-12-10T10:30:27.238755+00:00",
+   "CC15": "2026-12-11T12:20:23.483882+00:00",
    "COLLECT20": "2026-12-10T22:10:24.021812+00:00",
    "CURTENATAL": "2026-12-10T00:10:22.903833+00:00",
    "ELETRONATAL": "2026-12-10T20:30:33.169406+00:00",
@@ -908,7 +908,7 @@
    "FRMELI": "2026-12-11T12:10:24.761624+00:00",
    "GARAGEMPRO": "2026-12-08T12:30:27.187772+00:00",
    "GMMELI": "2026-12-05T19:20:22.035658+00:00",
-   "HORADABRINCADEIRA": "2026-12-10T20:30:33.169406+00:00",
+   "HORADABRINCADEIRA": "2026-12-11T12:20:23.483882+00:00",
    "HORADAPROMO": "2026-12-11T01:30:26.929024+00:00",
    "ISDIN15": "2026-12-10T02:00:28.375232+00:00",
    "KFMELI": "2026-12-07T22:10:32.557458+00:00",
@@ -986,7 +986,7 @@
    "SUPERDESCONTO": "2026-12-08T00:40:22.569802+00:00",
    "SUPERPROMO35": "2026-12-09T02:50:25.685763+00:00",
    "TDMELI": "2026-12-10T18:40:25.098169+00:00",
-   "TECHMELIHJ": "2026-12-11T12:10:24.761624+00:00",
+   "TECHMELIHJ": "2026-12-11T12:20:23.483882+00:00",
    "UDMELI": "2026-12-07T13:20:18.743410+00:00",
    "USMELI": "2026-12-08T14:00:40.491205+00:00",
    "VALEAPENANOML": "2026-12-11T11:30:25.288326+00:00",
@@ -16216,6 +16216,47 @@
     }
    ]
   },
+  "200ml 70 absorcao alta cuid fps hidrata hidratacao muito nivea pantenol prolongada protecao protect protetor rapida sola": {
+   "quando": "2026-12-11T12:20:29.375329+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-09-30",
+     "id": "pelandobr/95917",
+     "nome": "Protetor Solar NIVEA SUN FPS 70 200ml",
+     "preco": 43.33,
+     "qtd": [
+      200.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/95917"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-03",
+     "id": "pechinchou/243922",
+     "nome": "NIVEA SUN Protetor Solar Protect & Hidrata FPS 70 200ml, Muito Alta Proteção UVA",
+     "preco": 49.99,
+     "qtd": [
+      200.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/243922"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-11",
+     "id": "pechinchou/245346",
+     "nome": "NIVEA SUN Protetor Solar Protect & Hidrata FPS 70 200ml, Muito Alta Proteção UVA",
+     "preco": 43.9,
+     "qtd": [
+      200.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/245346"
+    }
+   ]
+  },
   "200w 300 black caixa dr friday sabala som": {
    "quando": "2026-12-06T17:40:41.742438+00:00",
    "regs": []
@@ -20824,6 +20865,10 @@
      "url": "https://t.me/pechinchou/235347"
     }
    ]
+  },
+  "3 5g amoled cameras smartphone super": {
+   "quando": "2026-12-11T12:20:27.733733+00:00",
+   "regs": []
   },
   "3 8 aparelho barbear carga gillette laminas mach3": {
    "quando": "2026-12-09T10:40:55.991611+00:00",
@@ -47342,30 +47387,6 @@
  "radar_quase": [
   {
    "canal": "gurudaspromos",
-   "data": "2026-12-05T18:40:53.738142+00:00",
-   "final": 188.0,
-   "link": "https://s.shopee.com.br/BVuwxYZVq",
-   "loja": "shopee",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "CAFÉ ONDE VOCÊ ESTIVER",
-   "normal": 188.0,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/53686"
-  },
-  {
-   "canal": "gurudaspromos",
-   "data": "2026-12-05T18:50:22.661551+00:00",
-   "final": 1010.65,
-   "link": "https://meli.la/33KVjrX",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "COZINHA MODERNA COM TECNOLOGIA DE INDUÇÃO",
-   "normal": 1010.65,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/53689"
-  },
-  {
-   "canal": "gurudaspromos",
    "data": "2026-12-05T19:10:53.086698+00:00",
    "final": 353.29,
    "link": "https://meli.la/16E9eXC",
@@ -50988,6 +51009,30 @@
    "normal": 1609.0,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/54469"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-11T12:20:27.733765+00:00",
+   "final": 910.0,
+   "link": "https://tecno.click/wer",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Smartphone 5G com Super AMOLED e 3 Câmeras",
+   "normal": 910.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14589"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-11T12:20:29.375383+00:00",
+   "final": 43.9,
+   "link": "https://pechin.co/11563",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (2 promoções em 2 meses)",
+   "nome": "NIVEA SUN Protetor Solar Protect & Hidrata FPS 70 200ml, Muito Alta Proteção UVA/UVB, Hidratação Prolongada, Rápida Absorção, Pantenol, Cuid",
+   "normal": 46.66,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/245346"
   }
  ],
  "radar_vistos": {
@@ -51042,6 +51087,9 @@
   },
   "04 260w aiwa aws box caixa party pb|1120": {
    "achadosdotb": "2026-12-10T22:30:32.792716+00:00"
+  },
+  "1 11 12 1335u 15 16gb 3 4|4020": {
+   "pechinchou": "2026-12-11T12:20:29.384304+00:00"
   },
   "1 127v 16 16l 5 ar climatizador clin|360": {
    "gurudaspromos": "2026-12-10T23:10:47.287197+00:00"
@@ -51100,6 +51148,9 @@
   },
   "12000 220v ar btus condicionado fi frio hisense|1600": {
    "pechinchou": "2026-12-10T16:30:31.596255+00:00"
+  },
+  "12000 220v ar condicionado eco elgin fr hw|1900": {
+   "pechinchou": "2026-12-11T12:20:29.383260+00:00"
   },
   "120hz 128gb 2k 6gb 7 9 c1 pad|1360": {
    "achadosdotb": "2026-12-10T17:30:29.919600+00:00"
@@ -51311,6 +51362,9 @@
   "20000mah 65w bank display geonav power|160": {
    "achadosdotb": "2026-12-10T15:41:04.390578+00:00"
   },
+  "200ml 70 absorcao alta cuid fps hidrata hidratacao|40": {
+   "pechinchou": "2026-12-11T12:20:27.735287+00:00"
+  },
   "200w 4 5 909 bluetooth caixa dr sabala|1000": {
    "achadosdotb": "2026-12-10T13:40:50.644437+00:00"
   },
@@ -51322,6 +51376,9 @@
   },
   "2026 26 4k 7 75 ai bluetooth fi|4460": {
    "pechinchou": "2026-12-11T02:00:33.936164+00:00"
+  },
+  "2026 32 ai hd lb650 lg smart tv|960": {
+   "pechinchou": "2026-12-11T12:20:29.384916+00:00"
   },
   "2026 43 4k ai lg nano nu850 polegadas|1760": {
    "pechinchou": "2026-12-10T19:10:40.712711+00:00"
@@ -51419,6 +51476,9 @@
   "3 350w 5 bluetooth caixa extreme led luzes|320": {
    "pechinchou": "2026-12-10T15:30:37.006499+00:00"
   },
+  "3 5g amoled cameras smartphone super|920": {
+   "achadosdotb": "2026-12-11T12:20:26.139854+00:00"
+  },
   "3 bluetooth caixa go harman kardon play som|1380": {
    "pechinchou": "2026-12-10T22:50:23.988823+00:00"
   },
@@ -51457,6 +51517,9 @@
   },
   "350w caixa despenca extreme livre mercado philco preco|320": {
    "achadosdotb": "2026-12-10T15:30:34.887393+00:00"
+  },
+  "360 camera colorido e27 im6 intelbras noturno visao|200": {
+   "achadosdotb": "2026-12-11T12:20:26.138756+00:00"
   },
   "360mm argb aura cooler kalkan lcd water|220": {
    "achadosdotb": "2026-12-10T14:00:42.438787+00:00"
@@ -51619,6 +51682,9 @@
   },
   "5g a27 atinge galaxy livre menor mercado preco|1160": {
    "achadosdotb": "2026-12-10T14:00:42.439798+00:00"
+  },
+  "5g a36 galaxy samsung|1240": {
+   "gurudaspromos": "2026-12-11T12:20:29.388210+00:00"
   },
   "6 adidas grafite masculino rosa runfalcon tenis|200": {
    "pechinchou": "2026-12-10T22:50:23.991806+00:00"
@@ -51879,31 +51945,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T12:10:26.118263+00:00"
+   "ultimo_ok": "2026-12-11T12:20:24.886838+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T12:10:25.520219+00:00"
+   "ultimo_ok": "2026-12-11T12:20:24.274092+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T12:10:26.727388+00:00"
+   "ultimo_ok": "2026-12-11T12:20:25.522329+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T12:10:27.005811+00:00"
+   "ultimo_ok": "2026-12-11T12:20:25.812899+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T12:10:27.306858+00:00"
+   "ultimo_ok": "2026-12-11T12:20:26.108112+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T12:10:26.428783+00:00"
+   "ultimo_ok": "2026-12-11T12:20:25.222608+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T12:10:25.801191+00:00"
+   "ultimo_ok": "2026-12-11T12:20:24.557664+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -51914,7 +51980,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T09:10:58-03:00",
+ "ultima_execucao": "2026-12-11T09:20:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -52221,8 +52287,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14282",
-   "achadosdotb/14283",
    "achadosdotb/14284",
    "achadosdotb/14285",
    "achadosdotb/14286",
@@ -52520,7 +52584,9 @@
    "achadosdotb/14584",
    "achadosdotb/14585",
    "achadosdotb/14586",
-   "achadosdotb/14587"
+   "achadosdotb/14587",
+   "achadosdotb/14588",
+   "achadosdotb/14589"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -52779,9 +52845,6 @@
    "cupons_desconto/85216"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54173",
-   "gurudaspromos/54174",
-   "gurudaspromos/54175",
    "gurudaspromos/54176",
    "gurudaspromos/54177",
    "gurudaspromos/54178",
@@ -53078,7 +53141,10 @@
    "gurudaspromos/54469",
    "gurudaspromos/54470",
    "gurudaspromos/54471",
-   "gurudaspromos/54472"
+   "gurudaspromos/54472",
+   "gurudaspromos/54473",
+   "gurudaspromos/54474",
+   "gurudaspromos/54475"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -53343,15 +53409,11 @@
    "passageirodeprimeira/30062",
    "passageirodeprimeira/30063",
    "passageirodeprimeira/30064",
-   "passageirodeprimeira/30065"
+   "passageirodeprimeira/30065",
+   "passageirodeprimeira/30066",
+   "passageirodeprimeira/30067"
   ],
   "pechinchou": [
-   "pechinchou/245046",
-   "pechinchou/245047",
-   "pechinchou/245048",
-   "pechinchou/245049",
-   "pechinchou/245050",
-   "pechinchou/245051",
    "pechinchou/245052",
    "pechinchou/245053",
    "pechinchou/245054",
@@ -53645,11 +53707,15 @@
    "pechinchou/245342",
    "pechinchou/245343",
    "pechinchou/245344",
-   "pechinchou/245345"
+   "pechinchou/245345",
+   "pechinchou/245346",
+   "pechinchou/245347",
+   "pechinchou/245348",
+   "pechinchou/245349",
+   "pechinchou/245350",
+   "pechinchou/245351"
   ],
   "pelandobr": [
-   "pelandobr/104819",
-   "pelandobr/104820",
    "pelandobr/104821",
    "pelandobr/104822",
    "pelandobr/104823",
@@ -53947,7 +54013,9 @@
    "pelandobr/105115",
    "pelandobr/105116",
    "pelandobr/105117",
-   "pelandobr/105118"
+   "pelandobr/105118",
+   "pelandobr/105119",
+   "pelandobr/105120"
   ]
  }
 }
