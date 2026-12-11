@@ -984,13 +984,13 @@
   },
   "netshoes": {
    "25JBL": "2026-12-07T16:40:24.959565+00:00",
-   "ENERGIA": "2026-12-04T01:20:21.172861+00:00",
    "FUT20": "2026-12-07T20:00:30.517523+00:00",
    "PARCEIRONETS": "2026-12-11T00:10:21.098075+00:00",
    "PECHINCHOU": "2026-12-10T22:50:21.968682+00:00",
    "PROMOBIT": "2026-12-10T12:10:21.568408+00:00"
   },
   "outras": {
+   "ACHADOSDETENIS": "2026-12-11T01:20:25.242509+00:00",
    "CASUAL30": "2026-12-11T01:00:30.728759+00:00",
    "ELETRONATAL": "2026-12-07T19:50:28.192201+00:00",
    "INSANO": "2026-12-06T18:50:18.185700+00:00",
@@ -49697,9 +49697,6 @@
   "12000 220v ar btus condicionado fi frio hisense|1600": {
    "pechinchou": "2026-12-10T16:30:31.596255+00:00"
   },
-  "1200w bivolt bluetooth bt305 caixa gcz som|960": {
-   "achadosdotb": "2026-12-10T01:10:52.685057+00:00"
-  },
   "120hz 128gb 2k 6gb 7 9 c1 pad|1360": {
    "achadosdotb": "2026-12-10T17:30:29.919600+00:00"
   },
@@ -49741,9 +49738,6 @@
   },
   "128gb 12mp 5g 6 7 8gb cam fe|3000": {
    "pechinchou": "2026-12-10T22:00:36.883330+00:00"
-  },
-  "128gb 15 8gb asus celeron go notebook vivobook|2200": {
-   "achadosdotb": "2026-12-10T01:20:21.580625+00:00"
   },
   "128gb 5g camera desempenho g47 moto motorola rosa|1160": {
    "achadosdotb": "2026-12-10T15:50:32.281152+00:00"
@@ -50459,31 +50453,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T01:10:20.697386+00:00"
+   "ultimo_ok": "2026-12-11T01:20:26.603439+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T01:10:20.242676+00:00"
+   "ultimo_ok": "2026-12-11T01:20:26.000785+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T01:10:21.168346+00:00"
+   "ultimo_ok": "2026-12-11T01:20:27.220405+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T01:10:21.382955+00:00"
+   "ultimo_ok": "2026-12-11T01:20:27.517369+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T01:10:21.616808+00:00"
+   "ultimo_ok": "2026-12-11T01:20:27.813823+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T01:10:20.929363+00:00"
+   "ultimo_ok": "2026-12-11T01:20:26.900032+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T01:10:20.466014+00:00"
+   "ultimo_ok": "2026-12-11T01:20:26.287570+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -50494,7 +50488,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-10T22:10:48-03:00",
+ "ultima_execucao": "2026-12-10T22:20:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -51353,7 +51347,6 @@
    "cupons_desconto/85215"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54153",
    "gurudaspromos/54154",
    "gurudaspromos/54155",
    "gurudaspromos/54156",
@@ -51652,7 +51645,8 @@
    "gurudaspromos/54449",
    "gurudaspromos/54450",
    "gurudaspromos/54451",
-   "gurudaspromos/54452"
+   "gurudaspromos/54452",
+   "gurudaspromos/54453"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -51916,7 +51910,6 @@
    "passageirodeprimeira/30064"
   ],
   "pechinchou": [
-   "pechinchou/244998",
    "pechinchou/244999",
    "pechinchou/245000",
    "pechinchou/245001",
@@ -52215,7 +52208,8 @@
    "pechinchou/245295",
    "pechinchou/245296",
    "pechinchou/245297",
-   "pechinchou/245298"
+   "pechinchou/245298",
+   "pechinchou/245299"
   ],
   "pelandobr": [
    "pelandobr/104797",
