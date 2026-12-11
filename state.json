@@ -51380,6 +51380,9 @@
   "55 ai alexa hdr10 lg pro smart tv|2240": {
    "achadosdotb": "2026-12-10T15:30:34.884072+00:00"
   },
+  "55 semp smart tv|1800": {
+   "pelandobr": "2026-12-11T10:20:22.786703+00:00"
+  },
   "590l black electrolux geladeira inox inverter|6200": {
    "achadosdotb": "2026-12-10T16:20:23.933779+00:00"
   },
@@ -51639,31 +51642,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T10:10:28.488503+00:00"
+   "ultimo_ok": "2026-12-11T10:20:21.909459+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T10:10:27.895035+00:00"
+   "ultimo_ok": "2026-12-11T10:20:21.470943+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T10:10:29.081136+00:00"
+   "ultimo_ok": "2026-12-11T10:20:22.344127+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T10:10:29.361384+00:00"
+   "ultimo_ok": "2026-12-11T10:20:22.553821+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T10:10:29.626222+00:00"
+   "ultimo_ok": "2026-12-11T10:20:22.759510+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T10:10:28.784350+00:00"
+   "ultimo_ok": "2026-12-11T10:20:22.139188+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T10:10:28.186851+00:00"
+   "ultimo_ok": "2026-12-11T10:20:21.674485+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -51674,7 +51677,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T07:10:53-03:00",
+ "ultima_execucao": "2026-12-11T07:20:22-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -53398,8 +53401,6 @@
    "pechinchou/245312"
   ],
   "pelandobr": [
-   "pelandobr/104801",
-   "pelandobr/104802",
    "pelandobr/104803",
    "pelandobr/104804",
    "pelandobr/104805",
@@ -53697,7 +53698,9 @@
    "pelandobr/105097",
    "pelandobr/105098",
    "pelandobr/105099",
-   "pelandobr/105100"
+   "pelandobr/105100",
+   "pelandobr/105101",
+   "pelandobr/105102"
   ]
  }
 }
