@@ -188,6 +188,26 @@
    "tipo": "radar",
    "ultimo": "2026-12-05T23:30:32.410148+00:00"
   },
+  "489985934d": {
+   "ativo_ate": null,
+   "chave": "radar|0 03ms 240hz 27 lg monitor oled qhd|3140|mercadolivre",
+   "chave_produto": "radar|0 03ms 240hz 27 lg monitor oled qhd|3140|mercadolivre",
+   "destino": "radar",
+   "enviado": "2026-12-11T17:50:26.226641+00:00",
+   "ids": [
+    122
+   ],
+   "link": "https://tecno.click/o30",
+   "loja": "mercadolivre",
+   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>Monitor LG OLED UltraGear 27 240Hz QHD 0.03ms</b>\n<b>R$ 3.134</b> final\n📉 Menor em promoção: R$ 3.999,99 em 25/02/2025 (<a href=\"https://t.me/cupons_desconto/59094\">@cupons_desconto</a>) · típico em promoção: R$ 7.376,84\nHistórico: 11 promoções em 16 meses nos canais\nMercado Livre: R$ 3.134 · cupom MELHORESPRECOS (já no preço do post)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @achadosdotb · <a href=\"https://t.me/achadosdotb/14666\">post</a> · <a href=\"https://tecno.click/o30\">oferta</a>",
+   "nome": "Monitor LG OLED UltraGear 27 240Hz QHD 0.03ms",
+   "preco": 3134.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Monitor LG OLED UltraGear 27 240Hz QHD 0.03ms",
+   "tipo": "radar",
+   "ultimo": "2026-12-11T17:50:26.226658+00:00"
+  },
   "4cf3afe087": {
    "ativo_ate": null,
    "chave": "radar|2 corrida lite puma skyrocket tenis|140|mercadolivre",
@@ -883,7 +903,6 @@
    "CLIENTETOP": "2026-12-10T14:10:28.579850+00:00",
    "CLIENTEVIP": "2026-12-11T11:00:32.614053+00:00",
    "CORREAQUINOML": "2026-12-10T19:00:30.659591+00:00",
-   "CUIDADOESSENCIAL": "2026-12-04T17:50:23.524957+00:00",
    "CUPOMDEOURO": "2026-12-09T22:10:30.945739+00:00",
    "CUPOMRELAMPAGO": "2026-12-07T17:40:24.746018+00:00",
    "DESCONTABF300": "2026-12-08T18:30:25.538666+00:00",
@@ -896,7 +915,7 @@
    "FAVORITO15": "2026-12-09T17:40:20.860765+00:00",
    "FORTUNATAL": "2026-12-10T18:00:30.561761+00:00",
    "FRMELI": "2026-12-11T12:40:25.295783+00:00",
-   "GAMESELLER11": "2026-12-11T17:40:27.337304+00:00",
+   "GAMESELLER11": "2026-12-11T17:50:22.970325+00:00",
    "GARAGEMPRO": "2026-12-08T12:30:27.187772+00:00",
    "GMMELI": "2026-12-05T19:20:22.035658+00:00",
    "HORADABRINCADEIRA": "2026-12-11T12:20:23.483882+00:00",
@@ -913,7 +932,7 @@
    "MAISCUPONS30": "2026-12-05T23:18:57.488638+00:00",
    "MAISDESCONTO": "2026-12-08T15:30:28.341883+00:00",
    "MEGADESCONTO": "2026-12-09T21:50:25.472813+00:00",
-   "MELHORESPRECOS": "2026-12-11T17:20:27.754023+00:00",
+   "MELHORESPRECOS": "2026-12-11T17:50:22.970325+00:00",
    "MELI03": "2026-12-09T13:00:33.584956+00:00",
    "MELI0R": "2026-12-07T16:50:19.549237+00:00",
    "MELI2A": "2026-12-06T17:00:28.828029+00:00",
@@ -2877,6 +2896,10 @@
   }
  ],
  "radar_alertados": {
+  "radar|0 03ms 240hz 27 lg monitor oled qhd|3140|mercadolivre": {
+   "final": 3134.0,
+   "quando": "2026-12-11T17:50:26.226669+00:00"
+  },
   "radar|0 03ms 240hz 27 lg monitor oled qhd|3400|mercadolivre": {
    "final": 3399.0,
    "quando": "2026-12-07T20:50:28.231076+00:00"
@@ -4184,7 +4207,7 @@
  },
  "radar_hist_canais": {
   "0 03ms 240hz 27 lg monitor oled qhd ultragear": {
-   "quando": "2026-12-07T20:50:27.818944+00:00",
+   "quando": "2026-12-11T17:50:25.804363+00:00",
    "regs": [
     {
      "canal": "cupons_desconto",
@@ -51999,6 +52022,9 @@
   }
  ],
  "radar_vistos": {
+  "0 03ms 240hz 27 lg monitor oled qhd|3140": {
+   "achadosdotb": "2026-12-11T17:50:24.930939+00:00"
+  },
   "0 180hz 27 5ms agon aoc gamer monitor|1020": {
    "achadosdotb": "2026-12-11T02:20:24.556757+00:00"
   },
@@ -52228,6 +52254,9 @@
   "16 5060 acer gamer nitro notebook rtx|8600": {
    "achadosdotb": "2026-12-11T03:40:50.262012+00:00"
   },
+  "16 512gb 8gb acer i5 nitro notebook rtx5060|6560": {
+   "pelandobr": "2026-12-11T17:50:24.929126+00:00"
+  },
   "165hz 2k 32 lg monitor ultragear|1180": {
    "achadosdotb": "2026-12-11T03:50:27.290494+00:00"
   },
@@ -52381,6 +52410,9 @@
   "240gb 3 alto desempenho sata ssd|220": {
    "achadosdotb": "2026-12-11T13:41:08.559723+00:00"
   },
+  "240hz 27 hdr lg monitor oled sync ultragear|3140": {
+   "pelandobr": "2026-12-11T17:50:24.929638+00:00"
+  },
   "25 55 7 8 ai ger hdr10 lg|2240": {
    "pechinchou": "2026-12-11T02:30:32.638242+00:00"
   },
@@ -52488,6 +52520,9 @@
   },
   "380l continental duplex free frost geladeira prata refrigerador|2600": {
    "pechinchou": "2026-12-10T22:10:59.170823+00:00"
+  },
+  "394l capacidad con duplex free freezer frost geladeira|2280": {
+   "pechinchou": "2026-12-11T17:50:26.228703+00:00"
   },
   "3a 5 alexa amazon geracao show smart speaker|580": {
    "achadosdotb": "2026-12-11T11:30:27.337045+00:00"
@@ -52887,31 +52922,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T17:40:28.696727+00:00"
+   "ultimo_ok": "2026-12-11T17:50:23.997489+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T17:40:28.086680+00:00"
+   "ultimo_ok": "2026-12-11T17:50:23.508777+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T17:40:29.320612+00:00"
+   "ultimo_ok": "2026-12-11T17:50:24.457949+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T17:40:29.598421+00:00"
+   "ultimo_ok": "2026-12-11T17:50:24.673168+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T17:40:29.893851+00:00"
+   "ultimo_ok": "2026-12-11T17:50:24.902133+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T17:40:29.008247+00:00"
+   "ultimo_ok": "2026-12-11T17:50:24.238788+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T17:40:28.381360+00:00"
+   "ultimo_ok": "2026-12-11T17:50:23.732999+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -52922,7 +52957,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T14:41:06-03:00",
+ "ultima_execucao": "2026-12-11T14:50:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -53247,8 +53282,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14362",
-   "achadosdotb/14363",
    "achadosdotb/14364",
    "achadosdotb/14365",
    "achadosdotb/14366",
@@ -53546,7 +53579,9 @@
    "achadosdotb/14662",
    "achadosdotb/14663",
    "achadosdotb/14664",
-   "achadosdotb/14665"
+   "achadosdotb/14665",
+   "achadosdotb/14666",
+   "achadosdotb/14667"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -53820,7 +53855,6 @@
    "cupons_desconto/85231"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54248",
    "gurudaspromos/54249",
    "gurudaspromos/54250",
    "gurudaspromos/54251",
@@ -54119,7 +54153,8 @@
    "gurudaspromos/54544",
    "gurudaspromos/54545",
    "gurudaspromos/54546",
-   "gurudaspromos/54547"
+   "gurudaspromos/54547",
+   "gurudaspromos/54548"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -54408,9 +54443,6 @@
    "passageirodeprimeira/30076"
   ],
   "pechinchou": [
-   "pechinchou/245133",
-   "pechinchou/245134",
-   "pechinchou/245135",
    "pechinchou/245136",
    "pechinchou/245137",
    "pechinchou/245138",
@@ -54707,11 +54739,12 @@
    "pechinchou/245429",
    "pechinchou/245430",
    "pechinchou/245431",
-   "pechinchou/245432"
+   "pechinchou/245432",
+   "pechinchou/245433",
+   "pechinchou/245434",
+   "pechinchou/245435"
   ],
   "pelandobr": [
-   "pelandobr/104870",
-   "pelandobr/104871",
    "pelandobr/104872",
    "pelandobr/104873",
    "pelandobr/104874",
@@ -55009,7 +55042,9 @@
    "pelandobr/105166",
    "pelandobr/105167",
    "pelandobr/105168",
-   "pelandobr/105169"
+   "pelandobr/105169",
+   "pelandobr/105170",
+   "pelandobr/105171"
   ]
  }
 }
