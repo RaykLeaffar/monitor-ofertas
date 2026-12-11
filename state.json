@@ -741,6 +741,7 @@
    "CURTENATAL": "2026-12-10T00:10:22.903833+00:00",
    "ELETRONATAL": "2026-12-10T20:30:33.169406+00:00",
    "ELO20PRIME": "2026-12-09T19:50:21.445965+00:00",
+   "GAMEAWARDS20": "2026-12-11T00:20:29.532223+00:00",
    "GAMES150FF": "2026-12-07T00:30:24.997456+00:00",
    "GAMES15OFF": "2026-12-06T22:10:21.754809+00:00",
    "IMPERDIVEL25": "2026-12-06T10:20:34.290195+00:00",
@@ -949,7 +950,7 @@
    "PAGUEMENOSJA": "2026-12-04T16:10:35.275330+00:00",
    "PEGUEIJA": "2026-12-10T18:10:33.363139+00:00",
    "PELEILUMINADA": "2026-12-10T20:50:20.240730+00:00",
-   "PLANO": "2026-12-10T19:10:21.208650+00:00",
+   "PLANO": "2026-12-11T00:20:29.532223+00:00",
    "POUPAAGORA35": "2026-12-10T14:20:25.900992+00:00",
    "POUPAMAIS": "2026-12-05T12:40:21.939176+00:00",
    "PRECOESPECIAL": "2026-12-08T12:30:27.187772+00:00",
@@ -49574,9 +49575,6 @@
   "2a backbone controle geracao iphone lightning one|380": {
    "achadosdotb": "2026-12-10T18:50:23.389727+00:00"
   },
-  "2tb 726 gen4 kootion nvme ssd x16plus|720": {
-   "achadosdotb": "2026-12-10T00:20:23.800717+00:00"
-  },
   "2tb black console edition galaxy series xbox|17980": {
    "cupons_desconto": "2026-12-10T12:50:22.816317+00:00"
   },
@@ -49784,9 +49782,6 @@
   "65 lg polegadas smart tv ua75|3440": {
    "achadosdotb": "2026-12-10T18:40:53.322749+00:00"
   },
-  "650w 715 caixa eon jbl potencia som|3600": {
-   "achadosdotb": "2026-12-10T00:20:23.797755+00:00"
-  },
   "8 antiaderentes bege ceramica jogo oikos panelas terrara|260": {
    "pechinchou": "2026-12-10T12:40:53.331496+00:00"
   },
@@ -49897,6 +49892,9 @@
   "berlim canela canto escritorio escrivaninha estudo home industrial|160": {
    "pechinchou": "2026-12-10T15:10:54.298681+00:00"
   },
+  "black controle dualsense midnight mobile pc ps5 sony|280": {
+   "pelandobr": "2026-12-11T00:20:31.963464+00:00"
+  },
   "black controle fio midnight ps5 sem|380": {
    "achadosdotb": "2026-12-10T16:00:41.301815+00:00"
   },
@@ -49935,9 +49933,6 @@
   },
   "controle desse jogar pra que se seja|260": {
    "gurudaspromos": "2026-12-10T16:30:31.596945+00:00"
-  },
-  "controle dualsense edicao ghost limitada of yotei|480": {
-   "achadosdotb": "2026-12-10T00:20:23.799511+00:00"
   },
   "controle dualsense edicao limitada wolverine|480": {
    "achadosdotb": "2026-12-10T23:30:27.225005+00:00"
@@ -49994,31 +49989,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T00:10:22.125924+00:00"
+   "ultimo_ok": "2026-12-11T00:20:30.823233+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T00:10:21.651187+00:00"
+   "ultimo_ok": "2026-12-11T00:20:30.240328+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T00:10:22.587461+00:00"
+   "ultimo_ok": "2026-12-11T00:20:31.401292+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T00:10:22.811865+00:00"
+   "ultimo_ok": "2026-12-11T00:20:31.659612+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T00:10:23.034656+00:00"
+   "ultimo_ok": "2026-12-11T00:20:31.943552+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T00:10:22.367261+00:00"
+   "ultimo_ok": "2026-12-11T00:20:31.106608+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T00:10:21.866111+00:00"
+   "ultimo_ok": "2026-12-11T00:20:30.522422+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -50029,7 +50024,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-10T21:11:23-03:00",
+ "ultima_execucao": "2026-12-10T21:20:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -50331,7 +50326,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14236",
    "achadosdotb/14237",
    "achadosdotb/14239",
    "achadosdotb/14240",
@@ -50630,7 +50624,8 @@
    "achadosdotb/14539",
    "achadosdotb/14540",
    "achadosdotb/14541",
-   "achadosdotb/14542"
+   "achadosdotb/14542",
+   "achadosdotb/14543"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -50881,7 +50876,8 @@
    "cupons_desconto/85208",
    "cupons_desconto/85209",
    "cupons_desconto/85210",
-   "cupons_desconto/85211"
+   "cupons_desconto/85211",
+   "cupons_desconto/85212"
   ],
   "gurudaspromos": [
    "gurudaspromos/54147",
@@ -51447,8 +51443,6 @@
    "passageirodeprimeira/30064"
   ],
   "pechinchou": [
-   "pechinchou/244983",
-   "pechinchou/244984",
    "pechinchou/244985",
    "pechinchou/244986",
    "pechinchou/244987",
@@ -51746,11 +51740,11 @@
    "pechinchou/245280",
    "pechinchou/245281",
    "pechinchou/245282",
-   "pechinchou/245283"
+   "pechinchou/245283",
+   "pechinchou/245284",
+   "pechinchou/245285"
   ],
   "pelandobr": [
-   "pelandobr/104789",
-   "pelandobr/104790",
    "pelandobr/104791",
    "pelandobr/104792",
    "pelandobr/104793",
@@ -52048,7 +52042,9 @@
    "pelandobr/105085",
    "pelandobr/105086",
    "pelandobr/105087",
-   "pelandobr/105088"
+   "pelandobr/105088",
+   "pelandobr/105089",
+   "pelandobr/105090"
   ]
  }
 }
