@@ -988,6 +988,7 @@
   "netshoes": {
    "25JBL": "2026-12-07T16:40:24.959565+00:00",
    "BELEZA": "2026-12-11T14:30:30.374787+00:00",
+   "DATADUPLA": "2026-12-11T14:50:31.859767+00:00",
    "FUT20": "2026-12-07T20:00:30.517523+00:00",
    "PARCEIRONETS": "2026-12-11T00:10:21.098075+00:00",
    "PECHINCHOU": "2026-12-10T22:50:21.968682+00:00",
@@ -47385,17 +47386,6 @@
    "dado": null,
    "quando": "2026-12-04T11:40:36.612864+00:00"
   },
-  "128gb 5g 6gb a27 galaxy ram samsung": {
-   "dado": {
-    "atual": 1299.0,
-    "fonte": "mediana de 40 dias do Buscapé",
-    "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-a27-5g-128gb-8-gb",
-    "min40": 1231.99,
-    "nome": "Celular Samsung Galaxy A27 5G 128GB 8 GB",
-    "normal": 1277.39
-   },
-   "quando": "2026-12-03T14:50:29.347641+00:00"
-  },
   "128gb 8gb bar c14 celeron lumina notebook positivo ram vision": {
    "dado": null,
    "quando": "2026-12-03T19:00:42.127274+00:00"
@@ -47830,10 +47820,6 @@
    "dado": null,
    "quando": "2026-12-04T13:20:30.432466+00:00"
   },
-  "500gb gen3 netac nv3000 nvme rapido ssd": {
-   "dado": null,
-   "quando": "2026-12-03T14:50:28.235066+00:00"
-  },
   "5030 balance new tenis": {
    "dado": null,
    "quando": "2026-12-03T20:41:09.166517+00:00"
@@ -48010,10 +47996,6 @@
   "adidas masculino path plr tenis": {
    "dado": null,
    "quando": "2026-12-04T22:50:27.654688+00:00"
-  },
-  "adidas move tenis vl": {
-   "dado": null,
-   "quando": "2026-12-03T14:50:27.949282+00:00"
   },
   "ainda alem cozinha deixa funcional mais micro moderno ondas que visual": {
    "dado": null,
@@ -52501,9 +52483,6 @@
   "4k cinema pra sala telao transformar|2140": {
    "gurudaspromos": "2026-12-11T13:00:39.903473+00:00"
   },
-  "5 5000pa aspirador k800 kabum laser limpeza mapeia|560": {
-   "pelandobr": "2026-12-10T14:50:26.944460+00:00"
-  },
   "5 brinox carbon ceramic ceramico inducao jogo panelas|360": {
    "pechinchou": "2026-12-11T12:41:01.978072+00:00"
   },
@@ -52542,9 +52521,6 @@
   },
   "512gb 8gb fhd i3 lenovo notebook slim3 ssd|2600": {
    "achadosdotb": "2026-12-11T01:30:30.834275+00:00"
-  },
-  "530bt 76h bateria ear fone jbl over tune|160": {
-   "achadosdotb": "2026-12-10T14:50:26.946431+00:00"
   },
   "55 ai alexa hdr10 lg pro smart tv|2240": {
    "achadosdotb": "2026-12-10T15:30:34.884072+00:00"
@@ -52830,31 +52806,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T14:40:22.603325+00:00"
+   "ultimo_ok": "2026-12-11T14:50:33.182352+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T14:40:22.083296+00:00"
+   "ultimo_ok": "2026-12-11T14:50:32.558649+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T14:40:23.174374+00:00"
+   "ultimo_ok": "2026-12-11T14:50:33.789327+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T14:40:23.424992+00:00"
+   "ultimo_ok": "2026-12-11T14:50:34.091344+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T14:40:23.686558+00:00"
+   "ultimo_ok": "2026-12-11T14:50:34.415142+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T14:40:22.897134+00:00"
+   "ultimo_ok": "2026-12-11T14:50:33.492417+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T14:40:22.345162+00:00"
+   "ultimo_ok": "2026-12-11T14:50:32.869776+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -52865,7 +52841,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T11:40:51-03:00",
+ "ultima_execucao": "2026-12-11T11:50:35-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -53163,6 +53139,11 @@
    "quando": "2026-12-10T14:50:28.177169+00:00",
    "texto": ""
   },
+  "https://passageirodeprimeira.com/latam-pass-oferece-50-de-bonus-na-transferencia-de-pontos-do-premmia-cpm-a-partir-de-r-2567/": {
+   "datas": "?",
+   "quando": "2026-12-11T14:50:35.951235+00:00",
+   "texto": ""
+  },
   "https://passageirodeprimeira.com/smiles-oferece-ate-350-bonus-compra-milhas-para-assinantes-clube/": {
    "datas": "?",
    "quando": "2026-12-07T20:40:49.724519+00:00",
@@ -53181,9 +53162,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14320",
-   "achadosdotb/14321",
-   "achadosdotb/14322",
    "achadosdotb/14323",
    "achadosdotb/14324",
    "achadosdotb/14325",
@@ -53480,7 +53458,10 @@
    "achadosdotb/14622",
    "achadosdotb/14623",
    "achadosdotb/14624",
-   "achadosdotb/14625"
+   "achadosdotb/14625",
+   "achadosdotb/14626",
+   "achadosdotb/14627",
+   "achadosdotb/14628"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -53743,10 +53724,11 @@
    "cupons_desconto/85220",
    "cupons_desconto/85221",
    "cupons_desconto/85222",
-   "cupons_desconto/85223"
+   "cupons_desconto/85223",
+   "cupons_desconto/85224",
+   "cupons_desconto/85225"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54221",
    "gurudaspromos/54222",
    "gurudaspromos/54223",
    "gurudaspromos/54224",
@@ -54045,7 +54027,8 @@
    "gurudaspromos/54517",
    "gurudaspromos/54518",
    "gurudaspromos/54519",
-   "gurudaspromos/54520"
+   "gurudaspromos/54520",
+   "gurudaspromos/54521"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -54176,7 +54159,8 @@
    "melhoresdestinos/20650",
    "melhoresdestinos/20651",
    "melhoresdestinos/20652",
-   "melhoresdestinos/20653"
+   "melhoresdestinos/20653",
+   "melhoresdestinos/20654"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -54323,12 +54307,10 @@
    "passageirodeprimeira/30068",
    "passageirodeprimeira/30069",
    "passageirodeprimeira/30070",
-   "passageirodeprimeira/30071"
+   "passageirodeprimeira/30071",
+   "passageirodeprimeira/30072"
   ],
   "pechinchou": [
-   "pechinchou/245089",
-   "pechinchou/245090",
-   "pechinchou/245091",
    "pechinchou/245092",
    "pechinchou/245093",
    "pechinchou/245094",
@@ -54625,11 +54607,12 @@
    "pechinchou/245385",
    "pechinchou/245386",
    "pechinchou/245387",
-   "pechinchou/245388"
+   "pechinchou/245388",
+   "pechinchou/245389",
+   "pechinchou/245390",
+   "pechinchou/245391"
   ],
   "pelandobr": [
-   "pelandobr/104842",
-   "pelandobr/104843",
    "pelandobr/104844",
    "pelandobr/104845",
    "pelandobr/104846",
@@ -54927,7 +54910,9 @@
    "pelandobr/105138",
    "pelandobr/105139",
    "pelandobr/105140",
-   "pelandobr/105141"
+   "pelandobr/105141",
+   "pelandobr/105142",
+   "pelandobr/105143"
   ]
  }
 }
