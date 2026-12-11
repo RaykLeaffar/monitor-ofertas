@@ -931,7 +931,7 @@
    "MELILX": "2026-12-05T03:50:27.722788+00:00",
    "MELIM1": "2026-12-09T15:30:30.173563+00:00",
    "MELIMAIS": "2026-12-11T20:40:33.737034+00:00",
-   "MELISUPERCLUB": "2026-12-11T16:40:41.905302+00:00",
+   "MELISUPERCLUB": "2026-12-11T21:30:34.021364+00:00",
    "MELIUM": "2026-12-08T19:10:26.862959+00:00",
    "MELIVC": "2026-12-09T12:20:22.769471+00:00",
    "MELIVIP15": "2026-12-06T20:20:22.739677+00:00",
@@ -53893,9 +53893,6 @@
   "2 41 corrida pro puma scendo tenis|160": {
    "pelandobr": "2026-12-11T03:50:26.662401+00:00"
   },
-  "2 4k baterias camera drone dupla gps gt8|600": {
-   "achadosdotb": "2026-12-10T21:30:30.213136+00:00"
-  },
   "2 4k nintendo portatil potencia switch|3600": {
    "achadosdotb": "2026-12-11T14:00:32.588872+00:00"
   },
@@ -54334,9 +54331,6 @@
   "aiwa boombox caixa plus som|1180": {
    "achadosdotb": "2026-12-11T03:00:31.172194+00:00"
   },
-  "aliexpress leitor ps5 slim|4540": {
-   "achadosdotb": "2026-12-10T21:30:30.212305+00:00"
-  },
   "amoled bettdow gps smartwatch tela|320": {
    "achadosdotb": "2026-12-11T20:10:59.583153+00:00"
   },
@@ -54482,9 +54476,6 @@
   "full hd hy300 portatil projetor smart|160": {
    "gurudaspromos": "2026-12-11T17:30:36.525596+00:00"
   },
-  "lifestyle marrom masculino park puma tenis|160": {
-   "pechinchou": "2026-12-10T21:30:30.879509+00:00"
-  },
   "manta masculino nike tenis terra|320": {
    "pechinchou": "2026-12-11T11:50:36.458874+00:00"
   },
@@ -54498,31 +54489,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T21:20:36.595026+00:00"
+   "ultimo_ok": "2026-12-11T21:30:35.358838+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T21:20:35.923738+00:00"
+   "ultimo_ok": "2026-12-11T21:30:34.713092+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T21:20:37.243554+00:00"
+   "ultimo_ok": "2026-12-11T21:30:35.982873+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T21:20:37.550698+00:00"
+   "ultimo_ok": "2026-12-11T21:30:36.279442+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T21:20:37.854031+00:00"
+   "ultimo_ok": "2026-12-11T21:30:36.575801+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T21:20:36.918587+00:00"
+   "ultimo_ok": "2026-12-11T21:30:35.676787+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T21:20:36.234577+00:00"
+   "ultimo_ok": "2026-12-11T21:30:35.022640+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -54533,7 +54524,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T18:20:37-03:00",
+ "ultima_execucao": "2026-12-11T18:30:36-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -55443,7 +55434,6 @@
    "cupons_desconto/85238"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54276",
    "gurudaspromos/54277",
    "gurudaspromos/54278",
    "gurudaspromos/54279",
@@ -55742,7 +55732,8 @@
    "gurudaspromos/54572",
    "gurudaspromos/54573",
    "gurudaspromos/54574",
-   "gurudaspromos/54575"
+   "gurudaspromos/54575",
+   "gurudaspromos/54576"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -56045,7 +56036,6 @@
    "passageirodeprimeira/30082"
   ],
   "pechinchou": [
-   "pechinchou/245193",
    "pechinchou/245194",
    "pechinchou/245195",
    "pechinchou/245196",
@@ -56344,10 +56334,10 @@
    "pechinchou/245489",
    "pechinchou/245490",
    "pechinchou/245491",
-   "pechinchou/245492"
+   "pechinchou/245492",
+   "pechinchou/245493"
   ],
   "pelandobr": [
-   "pelandobr/104904",
    "pelandobr/104905",
    "pelandobr/104906",
    "pelandobr/104907",
@@ -56646,7 +56636,8 @@
    "pelandobr/105200",
    "pelandobr/105201",
    "pelandobr/105202",
-   "pelandobr/105203"
+   "pelandobr/105203",
+   "pelandobr/105204"
   ]
  }
 }
