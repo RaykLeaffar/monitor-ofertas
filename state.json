@@ -804,7 +804,7 @@
    "CUPOMCEBOLA": "2026-12-05T18:20:27.491767+00:00",
    "CUPOMCREME30": "2026-12-11T13:20:20.485656+00:00",
    "CUPOMDIACOCINERO": "2026-12-09T13:10:20.370111+00:00",
-   "CUPOMDIAESCOVA": "2026-12-11T13:20:20.485656+00:00",
+   "CUPOMDIAESCOVA": "2026-12-11T15:20:25.923378+00:00",
    "CUPOMDIANATAL": "2026-12-08T13:40:24.788007+00:00",
    "CUPOMDIAPOTES": "2026-12-10T13:10:22.409485+00:00",
    "CUPOMESCOVA10": "2026-12-11T14:40:21.461780+00:00",
@@ -52359,9 +52359,6 @@
   "360 camera colorido e27 im6 intelbras noturno visao|200": {
    "achadosdotb": "2026-12-11T12:20:26.138756+00:00"
   },
-  "3777 4k 75 atmos dolby hisense qled vision|3780": {
-   "achadosdotb": "2026-12-10T15:20:28.378841+00:00"
-  },
   "380l continental duplex free frost geladeira prata refrigerador|2600": {
    "pechinchou": "2026-12-10T22:10:59.170823+00:00"
   },
@@ -52802,31 +52799,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T15:10:35.234694+00:00"
+   "ultimo_ok": "2026-12-11T15:20:27.317355+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T15:10:34.809087+00:00"
+   "ultimo_ok": "2026-12-11T15:20:26.684313+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T15:10:35.664155+00:00"
+   "ultimo_ok": "2026-12-11T15:20:27.960962+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T15:10:35.844197+00:00"
+   "ultimo_ok": "2026-12-11T15:20:28.247841+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T15:10:36.069883+00:00"
+   "ultimo_ok": "2026-12-11T15:20:28.534939+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T15:10:35.444257+00:00"
+   "ultimo_ok": "2026-12-11T15:20:27.637923+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T15:10:35.015503+00:00"
+   "ultimo_ok": "2026-12-11T15:20:26.996202+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -52837,7 +52834,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T12:10:56-03:00",
+ "ultima_execucao": "2026-12-11T12:20:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -53158,8 +53155,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14327",
-   "achadosdotb/14329",
    "achadosdotb/14330",
    "achadosdotb/14332",
    "achadosdotb/14333",
@@ -53457,7 +53452,9 @@
    "achadosdotb/14629",
    "achadosdotb/14630",
    "achadosdotb/14631",
-   "achadosdotb/14632"
+   "achadosdotb/14632",
+   "achadosdotb/14633",
+   "achadosdotb/14634"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -53725,7 +53722,6 @@
    "cupons_desconto/85225"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54225",
    "gurudaspromos/54226",
    "gurudaspromos/54227",
    "gurudaspromos/54228",
@@ -54024,7 +54020,8 @@
    "gurudaspromos/54521",
    "gurudaspromos/54522",
    "gurudaspromos/54523",
-   "gurudaspromos/54524"
+   "gurudaspromos/54524",
+   "gurudaspromos/54525"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -54156,7 +54153,8 @@
    "melhoresdestinos/20651",
    "melhoresdestinos/20652",
    "melhoresdestinos/20653",
-   "melhoresdestinos/20654"
+   "melhoresdestinos/20654",
+   "melhoresdestinos/20655"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -54304,7 +54302,8 @@
    "passageirodeprimeira/30069",
    "passageirodeprimeira/30070",
    "passageirodeprimeira/30071",
-   "passageirodeprimeira/30072"
+   "passageirodeprimeira/30072",
+   "passageirodeprimeira/30073"
   ],
   "pechinchou": [
    "pechinchou/245095",
@@ -54609,8 +54608,6 @@
    "pechinchou/245394"
   ],
   "pelandobr": [
-   "pelandobr/104847",
-   "pelandobr/104848",
    "pelandobr/104849",
    "pelandobr/104850",
    "pelandobr/104851",
@@ -54908,7 +54905,9 @@
    "pelandobr/105143",
    "pelandobr/105144",
    "pelandobr/105145",
-   "pelandobr/105146"
+   "pelandobr/105146",
+   "pelandobr/105147",
+   "pelandobr/105148"
   ]
  }
 }
