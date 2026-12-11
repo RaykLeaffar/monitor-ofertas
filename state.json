@@ -277,6 +277,26 @@
    "tipo": "radar",
    "ultimo": "2026-12-10T12:10:42.954870+00:00"
   },
+  "53d46f0a46": {
+   "ativo_ate": null,
+   "chave": "radar|281 91 amazon controle dualsense ps5|280|amazon",
+   "chave_produto": "radar|281 91 amazon controle dualsense ps5|280|amazon",
+   "destino": "radar",
+   "enviado": "2026-12-11T01:30:30.833172+00:00",
+   "ids": [
+    120
+   ],
+   "link": "https://tecno.click/4px",
+   "loja": "amazon",
+   "msg": "⚡ <b>RADAR · 2% acima do menor do histórico</b>\n<b>Controle DualSense PS5 na Amazon por R$ 281,91</b>\n<b>R$ 281,91</b> final\n📉 Menor em promoção: R$ 275,40 em 07/06/2024 (<a href=\"https://t.me/pechinchou/93348\">@pechinchou</a>) · típico em promoção: R$ 353\nHistórico: 23 promoções em 37 meses nos canais\nAmazon: R$ 281,91 · cupom GAMEAWARDS20 (já no preço do post)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @achadosdotb · <a href=\"https://t.me/achadosdotb/14554\">post</a> · <a href=\"https://tecno.click/4px\">oferta</a>",
+   "nome": "Controle DualSense PS5 na Amazon por R$ 281,91",
+   "preco": 281.91,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Controle DualSense PS5 na Amazon por R$ 281,91",
+   "tipo": "radar",
+   "ultimo": "2026-12-11T01:30:30.833205+00:00"
+  },
   "57eeb50e89": {
    "ativo_ate": null,
    "chave": "radar|asics gel masculino nagoya st tenis|200|magalu",
@@ -742,7 +762,7 @@
    "ELETRONATAL": "2026-12-10T20:30:33.169406+00:00",
    "ELO20PRIME": "2026-12-09T19:50:21.445965+00:00",
    "GAMEAWARDS10": "2026-12-11T01:10:19.650402+00:00",
-   "GAMEAWARDS20": "2026-12-11T01:10:19.650402+00:00",
+   "GAMEAWARDS20": "2026-12-11T01:30:26.929024+00:00",
    "GAMES150FF": "2026-12-07T00:30:24.997456+00:00",
    "GAMES15OFF": "2026-12-06T22:10:21.754809+00:00",
    "IMPERDIVEL25": "2026-12-06T10:20:34.290195+00:00",
@@ -890,7 +910,7 @@
    "GARAGEMPRO": "2026-12-08T12:30:27.187772+00:00",
    "GMMELI": "2026-12-05T19:20:22.035658+00:00",
    "HORADABRINCADEIRA": "2026-12-10T20:30:33.169406+00:00",
-   "HORADAPROMO": "2026-12-11T00:30:27.864861+00:00",
+   "HORADAPROMO": "2026-12-11T01:30:26.929024+00:00",
    "ISDIN15": "2026-12-10T02:00:28.375232+00:00",
    "KFMELI": "2026-12-07T22:10:32.557458+00:00",
    "LARCONECTADO": "2026-12-06T01:00:27.160049+00:00",
@@ -2911,6 +2931,10 @@
   "radar|200w 909 caixa dr sabala som|1120|mercadolivre": {
    "final": 1119.0,
    "quando": "2026-12-07T00:20:32.522095+00:00"
+  },
+  "radar|281 91 amazon controle dualsense ps5|280|amazon": {
+   "final": 281.91,
+   "quando": "2026-12-11T01:30:30.833213+00:00"
   },
   "radar|4 app aquecimento cooktop fogao inducao mesa suggar|780|magalu": {
    "final": 788.0,
@@ -20067,6 +20091,218 @@
     }
    ]
   },
+  "281 91 amazon controle dualsense ps5": {
+   "quando": "2026-12-11T01:30:30.288140+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-01-16",
+     "id": "cupons_desconto/34528",
+     "nome": "Parcelado Controle Sony DualSense Access PS5 Sem Fio Branco - CFI-ZAC1",
+     "preco": 501.44,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/34528"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-05-24",
+     "id": "cupons_desconto/41545",
+     "nome": "Controle Sony Playstation sem fio DualSense Edge - PS5",
+     "preco": 1099.98,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/41545"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-10-10",
+     "id": "cupons_desconto/71606",
+     "nome": "Controle DualSense Sem Fio PS5 Starlight Blue",
+     "preco": 295.29,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/71606"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-10-31",
+     "id": "cupons_desconto/72588",
+     "nome": "Controle Sony DualSense Access PS5 Sem Fio Branco - CFI-ZAC1",
+     "preco": 353.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/72588"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-10-31",
+     "id": "cupons_desconto/72604",
+     "nome": "Parcelado Controle sem Fio Dualsense Edição Limitada do 30º Aniversário - PS5",
+     "preco": 494.94,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/72604"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-08-09",
+     "id": "cupons_desconto/82131",
+     "nome": "PS5 PlayStation 5 Slim com Controle DualSense para PlayStation 5",
+     "preco": 2817.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/82131"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-10-30",
+     "id": "pelandobr/80845",
+     "nome": "296 - Controle sem fio Sony DualSense Edge para PS5, PC e Mobile",
+     "preco": 995.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/80845"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-11-28",
+     "id": "pelandobr/82019",
+     "nome": "232 - Controle DualSense PS5 Edição 30 Anos Sem Fio",
+     "preco": 549.9,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/82019"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-12-19",
+     "id": "pelandobr/82925",
+     "nome": "209 - App DualSense Gray Camouflage - Controle PS5 e para PC sem Fio DualSense S",
+     "preco": 309.62,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/82925"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-12-30",
+     "id": "pelandobr/83368",
+     "nome": "280 - Controle Sem Fio PS5 DualSense Edição Astro Bot",
+     "preco": 530.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/83368"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-03-10",
+     "id": "pelandobr/86284",
+     "nome": "294 - Controle PS5 DualSense Wireless Chroma Pearl Bluetooth",
+     "preco": 336.79,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/86284"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-03-20",
+     "id": "pelandobr/86687",
+     "nome": "227 - Controle sem fio DualSense Ghost of Yōtei - Preto PS5",
+     "preco": 557.9,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/86687"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-03-27",
+     "id": "pelandobr/86972",
+     "nome": "203 - Controle sem fio DualSense Edição Limitada Ghost of Yotei Preto PS5, PC e ",
+     "preco": 497.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/86972"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-06-02",
+     "id": "pelandobr/89445",
+     "nome": "Sony Controle sem fio PS5 DualSense",
+     "preco": 320.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/89445"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-06-09",
+     "id": "pelandobr/89716",
+     "nome": "Sony Controle DualSense Sem Fio PS5 Preto Noturno",
+     "preco": 310.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/89716"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-06-10",
+     "id": "pelandobr/89758",
+     "nome": "Sony PS5 DualSense Controle Sem Fio Preto",
+     "preco": 319.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/89758"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-08-25",
+     "id": "pelandobr/92703",
+     "nome": "Controle Sony DualSense Edição Limitada Wolverine PS5, PC, Mobile",
+     "preco": 408.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/92703"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-09-19",
+     "id": "pelandobr/95462",
+     "nome": "Controle Sony DualSense Edição Limitada Marvels Wolverine PS5, PC, Mobile",
+     "preco": 497.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/95462"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-11",
+     "id": "pelandobr/105090",
+     "nome": "Controle Sony Dualsense DualSense para PS5, PC, Mobile Midnight Black",
+     "preco": 280.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/105090"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2023-11-17",
+     "id": "pechinchou/71180",
+     "nome": "BAIXOU o preço, Controle PS5",
+     "preco": 348.5,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/71180"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2024-06-07",
+     "id": "pechinchou/93348",
+     "nome": "COORREEEE, Controle de PS5 MENOR PREÇO DO ANO",
+     "preco": 275.4,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/93348"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-04-30",
+     "id": "gurudaspromos/25556",
+     "nome": "Controle Dualsense PS5 Midnight Black",
+     "preco": 322.15,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/25556"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-05-30",
+     "id": "gurudaspromos/28186",
+     "nome": "CONTROLE DUALSENSE PS5 MIDNIGHT BLACK",
+     "preco": 301.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/28186"
+    }
+   ]
+  },
   "2tb 726 gen4 kootion nvme ssd x16plus": {
    "quando": "2026-12-10T00:20:24.368233+00:00",
    "regs": [
@@ -29614,6 +29850,29 @@
   "51 512 air cai gb iphone liquida menor natal preco registrado": {
    "quando": "2026-12-09T19:20:25.840004+00:00",
    "regs": []
+  },
+  "512gb 8gb fhd i3 lenovo notebook slim3 ssd": {
+   "quando": "2026-12-11T01:30:31.547730+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-12",
+     "id": "pechinchou/227243",
+     "nome": "Notebook Lenovo Slim3 I3 100u 8gb 512gb Ssd 15,3 Fhd Linux Cinza",
+     "preco": 2879.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/227243"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-19",
+     "id": "pechinchou/228440",
+     "nome": "Notebook Lenovo Slim3 I3 100u 8gb 512gb Ssd 15,3 Fhd Linux Cinza",
+     "preco": 2879.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/228440"
+    }
+   ]
   },
   "5l 7 diamondtech fritadeira inox oster": {
    "quando": "2026-12-06T13:50:23.624282+00:00",
@@ -49584,6 +49843,18 @@
    "normal": 289.0,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/54448"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-11T01:30:31.547764+00:00",
+   "final": 2609.1,
+   "link": "https://tecno.click/47z",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (2 promoções em 0 meses)",
+   "nome": "Notebook Lenovo Slim3 i3 8GB 512GB SSD FHD",
+   "normal": 2879.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14555"
   }
  ],
  "radar_vistos": {
@@ -49997,6 +50268,9 @@
   "28 alexa amazon desconto dot echo max tem|640": {
    "achadosdotb": "2026-12-10T19:50:22.405793+00:00"
   },
+  "281 91 amazon controle dualsense ps5|280": {
+   "achadosdotb": "2026-12-11T01:30:29.247082+00:00"
+  },
   "289 amazon nintendo pokemon switch violet|280": {
    "achadosdotb": "2026-12-10T20:30:35.204535+00:00"
   },
@@ -50126,9 +50400,6 @@
   "4k 50 50pug7300 atmos bluetooth comando dolby fi|1940": {
    "pechinchou": "2026-12-10T21:20:23.432615+00:00"
   },
-  "4k 50 google neo smart tv vizzion|1800": {
-   "achadosdotb": "2026-12-10T01:27:48.001891+00:00"
-  },
   "4k 50 philco qled roku smart tv|1760": {
    "achadosdotb": "2026-12-10T17:50:28.366864+00:00"
   },
@@ -50197,6 +50468,9 @@
   },
   "50nm black brushless furadeira impacto tools|160": {
    "achadosdotb": "2026-12-10T20:00:31.720692+00:00"
+  },
+  "512gb 8gb fhd i3 lenovo notebook slim3 ssd|2600": {
+   "achadosdotb": "2026-12-11T01:30:30.834275+00:00"
   },
   "530bt 76h bateria ear fone jbl over tune|160": {
    "achadosdotb": "2026-12-10T14:50:26.946431+00:00"
@@ -50453,31 +50727,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T01:20:26.603439+00:00"
+   "ultimo_ok": "2026-12-11T01:30:28.177936+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T01:20:26.000785+00:00"
+   "ultimo_ok": "2026-12-11T01:30:27.622707+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T01:20:27.220405+00:00"
+   "ultimo_ok": "2026-12-11T01:30:28.715312+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T01:20:27.517369+00:00"
+   "ultimo_ok": "2026-12-11T01:30:28.968459+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T01:20:27.813823+00:00"
+   "ultimo_ok": "2026-12-11T01:30:29.226939+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T01:20:26.900032+00:00"
+   "ultimo_ok": "2026-12-11T01:30:28.446789+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T01:20:26.287570+00:00"
+   "ultimo_ok": "2026-12-11T01:30:27.887579+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -50488,7 +50762,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-10T22:20:28-03:00",
+ "ultima_execucao": "2026-12-10T22:30:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -50790,8 +51064,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14248",
-   "achadosdotb/14249",
    "achadosdotb/14250",
    "achadosdotb/14251",
    "achadosdotb/14252",
@@ -51089,7 +51361,9 @@
    "achadosdotb/14550",
    "achadosdotb/14551",
    "achadosdotb/14552",
-   "achadosdotb/14553"
+   "achadosdotb/14553",
+   "achadosdotb/14554",
+   "achadosdotb/14555"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -51347,7 +51621,6 @@
    "cupons_desconto/85215"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54154",
    "gurudaspromos/54155",
    "gurudaspromos/54156",
    "gurudaspromos/54157",
@@ -51646,7 +51919,8 @@
    "gurudaspromos/54450",
    "gurudaspromos/54451",
    "gurudaspromos/54452",
-   "gurudaspromos/54453"
+   "gurudaspromos/54453",
+   "gurudaspromos/54454"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -51910,7 +52184,6 @@
    "passageirodeprimeira/30064"
   ],
   "pechinchou": [
-   "pechinchou/244999",
    "pechinchou/245000",
    "pechinchou/245001",
    "pechinchou/245002",
@@ -52209,7 +52482,8 @@
    "pechinchou/245296",
    "pechinchou/245297",
    "pechinchou/245298",
-   "pechinchou/245299"
+   "pechinchou/245299",
+   "pechinchou/245300"
   ],
   "pelandobr": [
    "pelandobr/104797",
