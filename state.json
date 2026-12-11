@@ -8,7 +8,6 @@
   "milhas|melhoresdestinos/20637": "2026-12-10T16:00:45.452455+00:00",
   "milhas|passageirodeprimeira/30008": "2026-12-07T20:40:50.947683+00:00",
   "product13993160|jbl-boombox-4|1700": "2026-12-08T16:40:55.336446+00:00",
-  "viagem|melhoresdestinos/20568|europa": "2026-12-04T17:20:30.206043+00:00",
   "viagem|melhoresdestinos/20639|montevideu": "2026-12-10T18:30:36.919320+00:00",
   "viagem|passageirodeprimeira/30023|america-sul-campanha": "2026-12-08T17:20:31.270865+00:00"
  },
@@ -914,6 +913,7 @@
    "MAISCUPONS30": "2026-12-05T23:18:57.488638+00:00",
    "MAISDESCONTO": "2026-12-08T15:30:28.341883+00:00",
    "MEGADESCONTO": "2026-12-09T21:50:25.472813+00:00",
+   "MELHORESPRECOS": "2026-12-11T17:20:27.754023+00:00",
    "MELI03": "2026-12-09T13:00:33.584956+00:00",
    "MELI0R": "2026-12-07T16:50:19.549237+00:00",
    "MELI2A": "2026-12-06T17:00:28.828029+00:00",
@@ -47842,10 +47842,6 @@
    "dado": null,
    "quando": "2026-12-04T11:30:33.126246+00:00"
   },
-  "32gb 40mm armazenamento design galaxy watch8": {
-   "dado": null,
-   "quando": "2026-12-03T17:20:28.340536+00:00"
-  },
   "33 amazon barato effect fica gamesir hall lite mais": {
    "dado": null,
    "quando": "2026-12-04T03:10:57.609129+00:00"
@@ -52389,6 +52385,9 @@
   "2a backbone controle geracao iphone lightning one|380": {
    "achadosdotb": "2026-12-10T18:50:23.389727+00:00"
   },
+  "3 596l electrolux free frost geladeira im8b inox|5900": {
+   "pechinchou": "2026-12-11T17:20:30.260846+00:00"
+  },
   "3 5g amoled cameras smartphone super|920": {
    "achadosdotb": "2026-12-11T12:20:26.139854+00:00"
   },
@@ -52488,6 +52487,9 @@
   "41 5g a36 atinge desconto galaxy livre menor|1200": {
    "achadosdotb": "2026-12-11T14:10:47.710424+00:00"
   },
+  "415 brastemp duplex geladeira|2260": {
+   "pelandobr": "2026-12-11T17:20:30.247706+00:00"
+  },
   "42mm 55 cardiaco forerunner garmin gps monitor relogio|1020": {
    "cupons_desconto": "2026-12-11T00:50:29.933038+00:00"
   },
@@ -52514,9 +52516,6 @@
   },
   "46h 500w bateria bluetooth caixa ipx6 som|2080": {
    "achadosdotb": "2026-12-11T15:00:35.827783+00:00"
-  },
-  "473l duplex free frost geladeira inox inverter midea|2900": {
-   "pechinchou": "2026-12-10T17:20:24.859104+00:00"
   },
   "475 amazon bounce caixa lg som xboom|480": {
    "achadosdotb": "2026-12-10T19:00:32.681711+00:00"
@@ -52695,9 +52694,6 @@
   "alexa assistente dot echo inteligente som vibrante|380": {
    "achadosdotb": "2026-12-10T17:50:28.366030+00:00"
   },
-  "alexa dot echo geracao mais recente|540": {
-   "achadosdotb": "2026-12-10T17:20:24.857495+00:00"
-  },
   "aliexpress leitor ps5 slim|4540": {
    "achadosdotb": "2026-12-10T21:30:30.212305+00:00"
   },
@@ -52772,9 +52768,6 @@
   },
   "book eficiente galaxy go leve samsung silencioso|2300": {
    "achadosdotb": "2026-12-10T19:00:32.682396+00:00"
-  },
-  "buds core galaxy samsung|180": {
-   "gurudaspromos": "2026-12-10T17:20:24.859358+00:00"
   },
   "caixa essa festa gosta nao pra quem sem|260": {
    "gurudaspromos": "2026-12-11T13:41:10.146508+00:00"
@@ -52865,31 +52858,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T17:10:34.344133+00:00"
+   "ultimo_ok": "2026-12-11T17:20:29.069241+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T17:10:33.714844+00:00"
+   "ultimo_ok": "2026-12-11T17:20:28.467943+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T17:10:35.012829+00:00"
+   "ultimo_ok": "2026-12-11T17:20:29.667670+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T17:10:35.307436+00:00"
+   "ultimo_ok": "2026-12-11T17:20:29.930575+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T17:10:35.612044+00:00"
+   "ultimo_ok": "2026-12-11T17:20:30.223284+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T17:10:34.676487+00:00"
+   "ultimo_ok": "2026-12-11T17:20:29.366835+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T17:10:34.009196+00:00"
+   "ultimo_ok": "2026-12-11T17:20:28.751259+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -52900,7 +52893,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T14:11:03-03:00",
+ "ultima_execucao": "2026-12-11T14:20:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -53225,8 +53218,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14356",
-   "achadosdotb/14357",
    "achadosdotb/14358",
    "achadosdotb/14359",
    "achadosdotb/14360",
@@ -53524,7 +53515,9 @@
    "achadosdotb/14656",
    "achadosdotb/14657",
    "achadosdotb/14658",
-   "achadosdotb/14659"
+   "achadosdotb/14659",
+   "achadosdotb/14660",
+   "achadosdotb/14661"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -53798,7 +53791,6 @@
    "cupons_desconto/85231"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54243",
    "gurudaspromos/54244",
    "gurudaspromos/54245",
    "gurudaspromos/54246",
@@ -54097,7 +54089,8 @@
    "gurudaspromos/54539",
    "gurudaspromos/54540",
    "gurudaspromos/54541",
-   "gurudaspromos/54542"
+   "gurudaspromos/54542",
+   "gurudaspromos/54543"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -54382,11 +54375,10 @@
    "passageirodeprimeira/30072",
    "passageirodeprimeira/30073",
    "passageirodeprimeira/30074",
-   "passageirodeprimeira/30075"
+   "passageirodeprimeira/30075",
+   "passageirodeprimeira/30076"
   ],
   "pechinchou": [
-   "pechinchou/245127",
-   "pechinchou/245128",
    "pechinchou/245129",
    "pechinchou/245130",
    "pechinchou/245131",
@@ -54684,11 +54676,11 @@
    "pechinchou/245423",
    "pechinchou/245424",
    "pechinchou/245425",
-   "pechinchou/245426"
+   "pechinchou/245426",
+   "pechinchou/245427",
+   "pechinchou/245428"
   ],
   "pelandobr": [
-   "pelandobr/104865",
-   "pelandobr/104866",
    "pelandobr/104867",
    "pelandobr/104868",
    "pelandobr/104869",
@@ -54986,7 +54978,9 @@
    "pelandobr/105161",
    "pelandobr/105162",
    "pelandobr/105163",
-   "pelandobr/105164"
+   "pelandobr/105164",
+   "pelandobr/105165",
+   "pelandobr/105166"
   ]
  }
 }
