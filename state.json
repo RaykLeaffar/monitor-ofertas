@@ -898,7 +898,7 @@
    "DESCONTABF300": "2026-12-08T18:30:25.538666+00:00",
    "DESCONTOJUSTO": "2026-12-04T12:40:24.827473+00:00",
    "ECONOMIZEI22": "2026-12-04T13:50:23.681361+00:00",
-   "ESPORTES": "2026-12-08T17:40:33.638463+00:00",
+   "ESPORTES": "2026-12-11T03:00:29.268142+00:00",
    "ESQUENTA": "2026-12-09T18:00:32.977383+00:00",
    "ETMELI": "2026-12-08T19:30:30.826803+00:00",
    "EXCLUSIVONOMELI": "2026-12-10T20:50:20.240730+00:00",
@@ -34393,7 +34393,7 @@
    ]
   },
   "aiwa boombox caixa plus som": {
-   "quando": "2026-12-06T18:50:22.587076+00:00",
+   "quando": "2026-12-11T03:00:32.283267+00:00",
    "regs": [
     {
      "canal": "cupons_desconto",
@@ -34466,15 +34466,6 @@
      "preco": 999.0,
      "qtd": null,
      "url": "https://t.me/pelandobr/103165"
-    },
-    {
-     "canal": "pechinchou",
-     "data": "2026-10-16",
-     "id": "pechinchou/228056",
-     "nome": "Caixa de Som Boombox Plus AIWA BBS-01-BG 200W Bluetooth 30H IP66 USB Cinza",
-     "preco": 1077.0,
-     "qtd": null,
-     "url": "https://t.me/pechinchou/228056"
     },
     {
      "canal": "pechinchou",
@@ -51210,6 +51201,9 @@
   "air bancada completo essa forno fryer oven quase|380": {
    "gurudaspromos": "2026-12-10T13:40:51.269542+00:00"
   },
+  "aiwa boombox caixa plus som|1180": {
+   "achadosdotb": "2026-12-11T03:00:31.172194+00:00"
+  },
   "alexa assistente dot echo inteligente som vibrante|380": {
    "achadosdotb": "2026-12-10T17:50:28.366030+00:00"
   },
@@ -51403,31 +51397,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T02:50:20.756810+00:00"
+   "ultimo_ok": "2026-12-11T03:00:30.292026+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T02:50:20.321523+00:00"
+   "ultimo_ok": "2026-12-11T03:00:29.844145+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T02:50:21.172675+00:00"
+   "ultimo_ok": "2026-12-11T03:00:30.735230+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T02:50:21.368324+00:00"
+   "ultimo_ok": "2026-12-11T03:00:30.933844+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T02:50:21.589424+00:00"
+   "ultimo_ok": "2026-12-11T03:00:31.148437+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T02:50:20.966076+00:00"
+   "ultimo_ok": "2026-12-11T03:00:30.525308+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T02:50:20.524342+00:00"
+   "ultimo_ok": "2026-12-11T03:00:30.050452+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -51438,7 +51432,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-10T23:50:22-03:00",
+ "ultima_execucao": "2026-12-11T00:00:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -51740,7 +51734,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14259",
    "achadosdotb/14260",
    "achadosdotb/14261",
    "achadosdotb/14262",
@@ -52039,7 +52032,8 @@
    "achadosdotb/14561",
    "achadosdotb/14562",
    "achadosdotb/14563",
-   "achadosdotb/14564"
+   "achadosdotb/14564",
+   "achadosdotb/14565"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -52860,7 +52854,6 @@
    "passageirodeprimeira/30064"
   ],
   "pechinchou": [
-   "pechinchou/245007",
    "pechinchou/245008",
    "pechinchou/245010",
    "pechinchou/245011",
@@ -53159,7 +53152,8 @@
    "pechinchou/245304",
    "pechinchou/245305",
    "pechinchou/245306",
-   "pechinchou/245307"
+   "pechinchou/245307",
+   "pechinchou/245308"
   ],
   "pelandobr": [
    "pelandobr/104798",
