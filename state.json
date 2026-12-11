@@ -961,7 +961,6 @@
    "QUEROOFF": "2026-12-05T19:10:22.763446+00:00",
    "QUEROPROMOS25": "2026-12-06T13:30:30.176672+00:00",
    "RELAMPAGO": "2026-12-04T13:20:26.643987+00:00",
-   "RENO16OPPO": "2026-12-04T00:00:33.075129+00:00",
    "RESGATE": "2026-12-06T16:30:24.632784+00:00",
    "SEMPRECOMSP": "2026-12-07T13:30:25.616084+00:00",
    "SEUFAVORITO30": "2026-12-10T17:20:22.518540+00:00",
@@ -49320,6 +49319,9 @@
   "17 asics gel masculino pulse se tenis verde|300": {
    "pechinchou": "2026-12-10T00:30:30.713644+00:00"
   },
+  "1700 asus ayw b760m ddr4 lga mae placa|720": {
+   "pelandobr": "2026-12-11T00:00:32.898934+00:00"
+  },
   "1700w 5 8 air antiaderente cesto dako digital|200": {
    "pechinchou": "2026-12-10T15:10:54.297226+00:00"
   },
@@ -49926,31 +49928,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T23:50:23.642720+00:00"
+   "ultimo_ok": "2026-12-11T00:00:31.986026+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T23:50:23.183307+00:00"
+   "ultimo_ok": "2026-12-11T00:00:31.520192+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T23:50:24.082330+00:00"
+   "ultimo_ok": "2026-12-11T00:00:32.441250+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T23:50:24.287283+00:00"
+   "ultimo_ok": "2026-12-11T00:00:32.659245+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T23:50:24.494277+00:00"
+   "ultimo_ok": "2026-12-11T00:00:32.876163+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T23:50:23.864780+00:00"
+   "ultimo_ok": "2026-12-11T00:00:32.220725+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-10T23:50:23.394340+00:00"
+   "ultimo_ok": "2026-12-11T00:00:31.749584+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -49961,7 +49963,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-10T20:50:24-03:00",
+ "ultima_execucao": "2026-12-10T21:00:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -50816,7 +50818,6 @@
    "cupons_desconto/85211"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54145",
    "gurudaspromos/54146",
    "gurudaspromos/54147",
    "gurudaspromos/54148",
@@ -51115,7 +51116,8 @@
    "gurudaspromos/54441",
    "gurudaspromos/54442",
    "gurudaspromos/54443",
-   "gurudaspromos/54444"
+   "gurudaspromos/54444",
+   "gurudaspromos/54445"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -51379,8 +51381,6 @@
    "passageirodeprimeira/30064"
   ],
   "pechinchou": [
-   "pechinchou/244979",
-   "pechinchou/244980",
    "pechinchou/244981",
    "pechinchou/244982",
    "pechinchou/244983",
@@ -51678,10 +51678,11 @@
    "pechinchou/245276",
    "pechinchou/245277",
    "pechinchou/245278",
-   "pechinchou/245279"
+   "pechinchou/245279",
+   "pechinchou/245280",
+   "pechinchou/245281"
   ],
   "pelandobr": [
-   "pelandobr/104786",
    "pelandobr/104787",
    "pelandobr/104788",
    "pelandobr/104789",
@@ -51980,7 +51981,8 @@
    "pelandobr/105082",
    "pelandobr/105083",
    "pelandobr/105084",
-   "pelandobr/105085"
+   "pelandobr/105085",
+   "pelandobr/105086"
   ]
  }
 }
