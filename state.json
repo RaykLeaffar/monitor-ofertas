@@ -893,7 +893,7 @@
    "7KMELIMAIS": "2026-12-11T17:00:28.829964+00:00",
    "ACABA": "2026-12-07T16:10:25.198960+00:00",
    "ACHEIOFF": "2026-12-08T16:50:20.342102+00:00",
-   "APROVEITAHJ": "2026-12-11T19:20:23.801746+00:00",
+   "APROVEITAHJ": "2026-12-11T19:30:39.794254+00:00",
    "AQUINOMELI": "2026-12-09T12:30:30.314365+00:00",
    "AQUITEMPROMO": "2026-12-09T15:10:35.201828+00:00",
    "ATENTU12": "2026-12-10T18:00:30.561761+00:00",
@@ -927,7 +927,6 @@
    "LEVEAGORA25": "2026-12-07T14:50:32.530358+00:00",
    "LOOKDODIA": "2026-12-10T17:50:26.048415+00:00",
    "LYMELI": "2026-12-10T18:40:25.098169+00:00",
-   "M4MELI": "2026-12-04T19:30:29.253282+00:00",
    "M9MELI": "2026-12-09T13:00:33.584956+00:00",
    "MAISCUPONS30": "2026-12-05T23:18:57.488638+00:00",
    "MAISDESCONTO": "2026-12-08T15:30:28.341883+00:00",
@@ -958,6 +957,7 @@
    "MELIUM": "2026-12-08T19:10:26.862959+00:00",
    "MELIVC": "2026-12-09T12:20:22.769471+00:00",
    "MELIVIP15": "2026-12-06T20:20:22.739677+00:00",
+   "MELIVIP35": "2026-12-11T19:30:39.794254+00:00",
    "MELIVY": "2026-12-06T18:10:19.715917+00:00",
    "MELIXD": "2026-12-10T12:50:20.883103+00:00",
    "MELIXV": "2026-12-05T15:00:33.122636+00:00",
@@ -48892,17 +48892,6 @@
    "dado": null,
    "quando": "2026-12-05T01:20:24.039125+00:00"
   },
-  "book4 galaxy leve notebook potente samsung": {
-   "dado": {
-    "atual": 3057.84,
-    "fonte": "mediana de 40 dias do Buscapé",
-    "link": "https://www.buscape.com.br/notebook/notebook-samsung-book-np750xgj-kg7br-intel-pentium-u300-15-6-8gb-ssd-256-gb-windows-11",
-    "min40": 1999,
-    "nome": "Notebook Samsung Galaxy Book4 Intel Pentium U300 15,6\" 8GB SSD 256GB Windows 11 NP750XGJ-KG7BR",
-    "normal": 3059.1
-   },
-   "quando": "2026-12-03T19:20:29.928923+00:00"
-  },
   "brown fio husky mecanico nomadic rgb sem teclado": {
    "dado": null,
    "quando": "2026-12-03T21:00:36.743652+00:00"
@@ -53416,9 +53405,6 @@
   "agradece air cozinha forno fryer juntos|1220": {
    "gurudaspromos": "2026-12-11T13:20:24.869711+00:00"
   },
-  "agua bivolt consul purificador refrigerado|420": {
-   "pelandobr": "2026-12-10T19:30:31.581581+00:00"
-  },
   "agua encher fresquinha garrafa precisar sem|520": {
    "gurudaspromos": "2026-12-11T13:41:10.147074+00:00"
   },
@@ -53580,31 +53566,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T19:20:25.076797+00:00"
+   "ultimo_ok": "2026-12-11T19:30:41.158769+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T19:20:24.525030+00:00"
+   "ultimo_ok": "2026-12-11T19:30:40.514837+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T19:20:25.634089+00:00"
+   "ultimo_ok": "2026-12-11T19:30:41.789673+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T19:20:25.896114+00:00"
+   "ultimo_ok": "2026-12-11T19:30:42.071122+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T19:20:26.167550+00:00"
+   "ultimo_ok": "2026-12-11T19:30:42.366625+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T19:20:25.360049+00:00"
+   "ultimo_ok": "2026-12-11T19:30:41.475358+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T19:20:24.784270+00:00"
+   "ultimo_ok": "2026-12-11T19:30:40.816386+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -53615,7 +53601,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T16:20:26-03:00",
+ "ultima_execucao": "2026-12-11T16:30:42-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -53945,8 +53931,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14382",
-   "achadosdotb/14383",
    "achadosdotb/14384",
    "achadosdotb/14385",
    "achadosdotb/14386",
@@ -54244,7 +54228,9 @@
    "achadosdotb/14684",
    "achadosdotb/14685",
    "achadosdotb/14686",
-   "achadosdotb/14687"
+   "achadosdotb/14687",
+   "achadosdotb/14688",
+   "achadosdotb/14689"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -54522,7 +54508,6 @@
    "cupons_desconto/85235"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54262",
    "gurudaspromos/54263",
    "gurudaspromos/54264",
    "gurudaspromos/54265",
@@ -54821,7 +54806,8 @@
    "gurudaspromos/54558",
    "gurudaspromos/54559",
    "gurudaspromos/54560",
-   "gurudaspromos/54561"
+   "gurudaspromos/54561",
+   "gurudaspromos/54562"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -55118,8 +55104,6 @@
    "passageirodeprimeira/30079"
   ],
   "pechinchou": [
-   "pechinchou/245160",
-   "pechinchou/245161",
    "pechinchou/245162",
    "pechinchou/245163",
    "pechinchou/245164",
@@ -55417,10 +55401,11 @@
    "pechinchou/245456",
    "pechinchou/245457",
    "pechinchou/245458",
-   "pechinchou/245459"
+   "pechinchou/245459",
+   "pechinchou/245460",
+   "pechinchou/245461"
   ],
   "pelandobr": [
-   "pelandobr/104887",
    "pelandobr/104888",
    "pelandobr/104889",
    "pelandobr/104890",
@@ -55719,7 +55704,8 @@
    "pelandobr/105183",
    "pelandobr/105184",
    "pelandobr/105185",
-   "pelandobr/105186"
+   "pelandobr/105186",
+   "pelandobr/105187"
   ]
  }
 }
