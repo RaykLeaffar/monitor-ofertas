@@ -55088,9 +55088,6 @@
   "15 256gb 4gb 6 asus core e1504ga fhd|2280": {
    "pechinchou": "2026-12-11T18:00:33.099815+00:00"
   },
-  "15 3 549 acer aspire core go i5|3540": {
-   "achadosdotb": "2026-12-10T23:30:27.226362+00:00"
-  },
   "15 6 aoc fhd monitor portatil usb|460": {
    "achadosdotb": "2026-12-11T00:11:22.024550+00:00"
   },
@@ -55321,6 +55318,9 @@
   },
   "3a 5 alexa amazon geracao show smart speaker|580": {
    "achadosdotb": "2026-12-11T11:30:27.337045+00:00"
+  },
+  "4 45h 5 anc bluetooth fone p30i soundcore|160": {
+   "pelandobr": "2026-12-11T23:30:29.837830+00:00"
   },
   "4 7200w bocas cooktop inducao mcn4bk mueller painel|660": {
    "pechinchou": "2026-12-11T18:00:33.094570+00:00"
@@ -55700,9 +55700,6 @@
   "colecao dark hearts kingdom ps5 seeker|300": {
    "achadosdotb": "2026-12-11T00:40:49.843231+00:00"
   },
-  "controle dualsense edicao limitada wolverine|480": {
-   "achadosdotb": "2026-12-10T23:30:27.225005+00:00"
-  },
   "controle dualsense fio playstation sem|300": {
    "pechinchou": "2026-12-11T01:10:48.444444+00:00",
    "pelandobr": "2026-12-11T02:10:51.543447+00:00"
@@ -55753,31 +55750,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T23:20:23.733311+00:00"
+   "ultimo_ok": "2026-12-11T23:30:28.946786+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T23:20:23.197449+00:00"
+   "ultimo_ok": "2026-12-11T23:30:28.496794+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T23:20:24.267501+00:00"
+   "ultimo_ok": "2026-12-11T23:30:29.386604+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T23:20:24.506528+00:00"
+   "ultimo_ok": "2026-12-11T23:30:29.586262+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T23:20:24.762032+00:00"
+   "ultimo_ok": "2026-12-11T23:30:29.810192+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T23:20:23.994639+00:00"
+   "ultimo_ok": "2026-12-11T23:30:29.181819+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T23:20:23.449286+00:00"
+   "ultimo_ok": "2026-12-11T23:30:28.709134+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -55788,7 +55785,7 @@
  "telegram": {
   "offset": 617969554
  },
- "ultima_execucao": "2026-12-11T20:20:25-03:00",
+ "ultima_execucao": "2026-12-11T20:30:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -56702,7 +56699,6 @@
    "cupons_desconto/85242"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54287",
    "gurudaspromos/54288",
    "gurudaspromos/54289",
    "gurudaspromos/54290",
@@ -57001,7 +56997,8 @@
    "gurudaspromos/54583",
    "gurudaspromos/54584",
    "gurudaspromos/54585",
-   "gurudaspromos/54586"
+   "gurudaspromos/54586",
+   "gurudaspromos/54587"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -57307,7 +57304,6 @@
    "passageirodeprimeira/30084"
   ],
   "pechinchou": [
-   "pechinchou/245225",
    "pechinchou/245226",
    "pechinchou/245227",
    "pechinchou/245228",
@@ -57606,10 +57602,10 @@
    "pechinchou/245521",
    "pechinchou/245522",
    "pechinchou/245523",
-   "pechinchou/245524"
+   "pechinchou/245524",
+   "pechinchou/245525"
   ],
   "pelandobr": [
-   "pelandobr/104922",
    "pelandobr/104923",
    "pelandobr/104924",
    "pelandobr/104925",
@@ -57908,7 +57904,8 @@
    "pelandobr/105218",
    "pelandobr/105219",
    "pelandobr/105220",
-   "pelandobr/105221"
+   "pelandobr/105221",
+   "pelandobr/105222"
   ]
  }
 }
