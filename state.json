@@ -825,8 +825,10 @@
    "BUDS30": "2026-12-06T21:30:25.767313+00:00",
    "CUPOMAPPNATALINO": "2026-12-04T15:50:21.946286+00:00",
    "CUPOMCEBOLA": "2026-12-05T18:20:27.491767+00:00",
+   "CUPOMCREME30": "2026-12-11T13:20:20.485656+00:00",
    "CUPOMDIACARRINHO": "2026-12-04T13:20:26.643987+00:00",
    "CUPOMDIACOCINERO": "2026-12-09T13:10:20.370111+00:00",
+   "CUPOMDIAESCOVA": "2026-12-11T13:20:20.485656+00:00",
    "CUPOMDIANATAL": "2026-12-08T13:40:24.788007+00:00",
    "CUPOMDIAPOTES": "2026-12-10T13:10:22.409485+00:00",
    "CUPOMESCOVA10": "2026-12-08T18:40:25.185711+00:00",
@@ -899,7 +901,7 @@
    "AQUINOMELI": "2026-12-09T12:30:30.314365+00:00",
    "AQUITEMPROMO": "2026-12-09T15:10:35.201828+00:00",
    "ATENTU12": "2026-12-10T18:00:30.561761+00:00",
-   "BASEFORTE": "2026-12-11T01:00:30.728759+00:00",
+   "BASEFORTE": "2026-12-11T13:20:20.485656+00:00",
    "BOAESCOLHAMELI": "2026-12-04T17:00:34.038848+00:00",
    "BUMELI": "2026-12-08T17:10:25.385369+00:00",
    "CANTONOVO": "2026-12-09T17:40:20.860765+00:00",
@@ -958,7 +960,7 @@
    "MELILCMAIS": "2026-12-11T11:10:33.653953+00:00",
    "MELILX": "2026-12-05T03:50:27.722788+00:00",
    "MELIM1": "2026-12-09T15:30:30.173563+00:00",
-   "MELIMAIS": "2026-12-11T13:10:23.941037+00:00",
+   "MELIMAIS": "2026-12-11T13:20:20.485656+00:00",
    "MELIQJ": "2026-12-04T14:10:23.227168+00:00",
    "MELISUPERCLUB": "2026-12-10T20:10:26.265025+00:00",
    "MELIUM": "2026-12-08T19:10:26.862959+00:00",
@@ -1002,7 +1004,7 @@
    "SUPERDESCONTO": "2026-12-08T00:40:22.569802+00:00",
    "SUPERPROMO35": "2026-12-09T02:50:25.685763+00:00",
    "TDMELI": "2026-12-10T18:40:25.098169+00:00",
-   "TECHMELIHJ": "2026-12-11T13:10:23.941037+00:00",
+   "TECHMELIHJ": "2026-12-11T13:20:20.485656+00:00",
    "UDMELI": "2026-12-07T13:20:18.743410+00:00",
    "USMELI": "2026-12-08T14:00:40.491205+00:00",
    "VALEAPENANOML": "2026-12-11T11:30:25.288326+00:00",
@@ -4412,6 +4414,131 @@
      "preco": 634.9,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/44534"
+    }
+   ]
+  },
+  "0 1l 2 adventure black garrafa matte stanley termica": {
+   "quando": "2026-12-11T13:20:24.867885+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2024-12-12",
+     "id": "pechinchou/118485",
+     "nome": "Garrafa Térmica Adventure 2.0 Stanley Matte Black 1L",
+     "preco": 198.07,
+     "qtd": [
+      1000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/118485"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-07-31",
+     "id": "gurudaspromos/34885",
+     "nome": "Garrafa Térmica Stanley Adventure 2.0 1L",
+     "preco": 175.0,
+     "qtd": [
+      1000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/34885"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-08-29",
+     "id": "gurudaspromos/38457",
+     "nome": "Garrafa Térmica Stanley Adventure 2.0 1L",
+     "preco": 183.0,
+     "qtd": [
+      1000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/38457"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-08-31",
+     "id": "gurudaspromos/38768",
+     "nome": "Garrafa Térmica Stanley Adventure 2.0 1L",
+     "preco": 175.1,
+     "qtd": [
+      1000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/38768"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-09-02",
+     "id": "gurudaspromos/38928",
+     "nome": "Garrafa Térmica Stanley Adventure 2.0 1L",
+     "preco": 168.75,
+     "qtd": [
+      1000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/38928"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-09-04",
+     "id": "gurudaspromos/39198",
+     "nome": "Garrafa Térmica Stanley Adventure 2.0 Matte Black 1L",
+     "preco": 172.3,
+     "qtd": [
+      1000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/39198"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-09-05",
+     "id": "gurudaspromos/39352",
+     "nome": "Garrafa Térmica Stanley Adventure 2.0 Matte Black 1L",
+     "preco": 172.3,
+     "qtd": [
+      1000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/39352"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-09-08",
+     "id": "gurudaspromos/39753",
+     "nome": "Garrafa Térmica Stanley Adventure 2.0 Matte Black 1L",
+     "preco": 172.3,
+     "qtd": [
+      1000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/39753"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-09-09",
+     "id": "gurudaspromos/39986",
+     "nome": "Garrafa Térmica Stanley Adventure 2.0 Matte Black 1L",
+     "preco": 152.03,
+     "qtd": [
+      1000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/39986"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-11",
+     "id": "gurudaspromos/54495",
+     "nome": "Garrafa Térmica Stanley Adventure 2.0 Matte Black 1L",
+     "preco": 179.0,
+     "qtd": [
+      1000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/54495"
     }
    ]
   },
@@ -28242,6 +28369,47 @@
     }
    ]
   },
+  "4k 50 crystal hdr10 samsung smart tv uhd": {
+   "quando": "2026-12-11T13:20:23.999188+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-18",
+     "id": "pechinchou/238565",
+     "nome": "Smart Tv Samsung 50 Crystal Uhd 4k, Crystal Processor 4k, Hdr10+, Bluetooth, Wi-",
+     "preco": 2159.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/238565"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-26",
+     "id": "pechinchou/241310",
+     "nome": "Smart Tv Samsung 50 Crystal Uhd 4k, Crystal Processor 4k, Hdr10+, Bluetooth, Wi-",
+     "preco": 2149.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/241310"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-07",
+     "id": "pechinchou/244551",
+     "nome": "Smart TV Samsung 50 Crystal UHD 4K, Crystal Processor 4K, HDR10+, Bluetooth, Wi-",
+     "preco": 2199.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/244551"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-27",
+     "id": "gurudaspromos/52459",
+     "nome": "Smart TV Samsung 50 Crystal UHD 4K",
+     "preco": 1889.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/52459"
+    }
+   ]
+  },
   "4k 50 crystal samsung smart tv uhd": {
    "quando": "2026-12-09T17:30:33.012586+00:00",
    "regs": [
@@ -47841,31 +48009,6 @@
  },
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-05T23:40:56.863238+00:00",
-   "final": 649.9,
-   "link": "https://www.magazineluiza.com.br/microondas-28-litros-philco-pmo30ep-preto-com-porta-espelhada-1400w-menu-fit/p/aecfake718/ed/mond?promoterid=5078059&utmsource=divulgador&utmmedium=magalu&utmcampaign=5078059",
-   "loja": "magalu",
-   "minimo": 549.9,
-   "motivo": "+18% do menor preço do histórico",
-   "nome": "Microondas 28 Litros Philco PMO30EP",
-   "normal": 589.9,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/53727"
-  },
-  {
-   "canal": "gurudaspromos",
-   "data": "2026-12-06T00:40:52.894506+00:00",
-   "final": 132.0,
-   "link": "https://meli.la/2a3FtnV",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "Bone Tommy Hilfiger Classic",
-   "normal": 80.99,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/53735"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-06T00:50:23.577937+00:00",
    "final": 577.99,
@@ -51487,11 +51630,39 @@
    "normal": 279.99,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/54494"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-11T13:20:23.999235+00:00",
+   "final": 2259.0,
+   "link": "https://tecno.click/41y",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (4 promoções em 1 meses)",
+   "nome": "Smart TV Samsung 50 Crystal UHD 4K com HDR10+",
+   "normal": 2154.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14605"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-11T13:20:24.867927+00:00",
+   "final": 179.0,
+   "link": "https://meli.la/183up89",
+   "loja": "mercadolivre",
+   "minimo": 152.03,
+   "motivo": "+18% do menor preço do histórico",
+   "nome": "Garrafa Térmica Stanley Adventure 2.0 Matte Black 1L",
+   "normal": 172.3,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54495"
   }
  ],
  "radar_vistos": {
   "0 180hz 27 5ms agon aoc gamer monitor|1020": {
    "achadosdotb": "2026-12-11T02:20:24.556757+00:00"
+  },
+  "0 1l 2 adventure black garrafa matte stanley|180": {
+   "gurudaspromos": "2026-12-11T13:20:24.002168+00:00"
   },
   "0 1tb 2 2280 3 disco lexar nm610|660": {
    "cupons_desconto": "2026-12-10T22:50:23.980480+00:00"
@@ -51514,6 +51685,9 @@
   "000 220v 9 ar btus condicionado electrolux frio|1540": {
    "gurudaspromos": "2026-12-10T13:40:50.645597+00:00",
    "pechinchou": "2026-12-10T20:30:35.207131+00:00"
+  },
+  "000mah 128gb 4gb 6 a08 escuro galaxy ram|760": {
+   "pechinchou": "2026-12-11T13:20:24.001436+00:00"
   },
   "007 colecionador edicao first light ps5|860": {
    "achadosdotb": "2026-12-11T02:50:21.609478+00:00"
@@ -51571,6 +51745,9 @@
   },
   "11 512gb 8gb pad poco ram tablet x1|2320": {
    "achadosdotb": "2026-12-10T20:30:35.205709+00:00"
+  },
+  "110v 12kg consul dosagem economica lavar maquina|1240": {
+   "pechinchou": "2026-12-11T13:20:24.001729+00:00"
   },
   "110v 8 blf08bs brastemp lava loucas servicos|1560": {
    "achadosdotb": "2026-12-10T13:30:31.173613+00:00",
@@ -52011,6 +52188,9 @@
   "4k 50 50pug7300 atmos bluetooth comando dolby fi|1940": {
    "pechinchou": "2026-12-10T21:20:23.432615+00:00"
   },
+  "4k 50 crystal hdr10 samsung smart tv uhd|2260": {
+   "achadosdotb": "2026-12-11T13:20:22.502748+00:00"
+  },
   "4k 50 led mini samsung smart soundbar tv|2700": {
    "achadosdotb": "2026-12-11T01:50:29.385950+00:00"
   },
@@ -52179,6 +52359,9 @@
   "agradaveis ate dessa dia ficam mais tarefas tela|440": {
    "gurudaspromos": "2026-12-10T16:50:23.669626+00:00"
   },
+  "agradece air cozinha forno fryer juntos|1220": {
+   "gurudaspromos": "2026-12-11T13:20:24.869711+00:00"
+  },
   "agua ainda aspira funcao po sopro tem|200": {
    "gurudaspromos": "2026-12-10T16:00:44.063344+00:00"
   },
@@ -52228,6 +52411,9 @@
   },
   "aparece chega cupom natal nintendo oled pro switch|1760": {
    "achadosdotb": "2026-12-11T12:50:25.977511+00:00"
+  },
+  "apertar aqueles casa furar pra reparos resolver|160": {
+   "gurudaspromos": "2026-12-11T13:20:24.868557+00:00"
   },
   "aquela cozinha inventar novas panelas receita renovada vontade|160": {
    "gurudaspromos": "2026-12-10T18:40:55.585551+00:00"
@@ -52313,6 +52499,9 @@
   "cancelamento fone imersivo ldac p31i ruido soundcore|280": {
    "achadosdotb": "2026-12-10T15:41:04.391907+00:00"
   },
+  "celular fio fone ki mesmo sem|1260": {
+   "gurudaspromos": "2026-12-11T13:20:24.869436+00:00"
+  },
   "codigo digital gta livre mercado ps5 vi|440": {
    "achadosdotb": "2026-12-11T03:40:49.750982+00:00"
   },
@@ -52393,31 +52582,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T13:10:24.967706+00:00"
+   "ultimo_ok": "2026-12-11T13:20:21.554318+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T13:10:24.497641+00:00"
+   "ultimo_ok": "2026-12-11T13:20:21.072403+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T13:10:25.442137+00:00"
+   "ultimo_ok": "2026-12-11T13:20:22.028553+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T13:10:25.656913+00:00"
+   "ultimo_ok": "2026-12-11T13:20:22.250447+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T13:10:25.876583+00:00"
+   "ultimo_ok": "2026-12-11T13:20:22.483155+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T13:10:25.204642+00:00"
+   "ultimo_ok": "2026-12-11T13:20:21.796031+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T13:10:24.723720+00:00"
+   "ultimo_ok": "2026-12-11T13:20:21.299767+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -52428,7 +52617,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T10:10:45-03:00",
+ "ultima_execucao": "2026-12-11T10:20:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -52698,6 +52887,11 @@
    "quando": "2026-12-10T13:20:28.399740+00:00",
    "texto": ""
   },
+  "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-uau-caixa-para-azul-fidelidade/": {
+   "datas": "?",
+   "quando": "2026-12-11T13:20:25.807965+00:00",
+   "texto": ""
+  },
   "https://passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1547-transferindo-pontos-livelo-dinheiro/": {
    "datas": "?",
    "quando": "2026-12-10T16:20:24.157672+00:00",
@@ -52735,9 +52929,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14297",
-   "achadosdotb/14298",
-   "achadosdotb/14299",
    "achadosdotb/14300",
    "achadosdotb/14301",
    "achadosdotb/14302",
@@ -53034,7 +53225,10 @@
    "achadosdotb/14599",
    "achadosdotb/14600",
    "achadosdotb/14601",
-   "achadosdotb/14602"
+   "achadosdotb/14602",
+   "achadosdotb/14603",
+   "achadosdotb/14604",
+   "achadosdotb/14605"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -53297,12 +53491,6 @@
    "cupons_desconto/85220"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54195",
-   "gurudaspromos/54196",
-   "gurudaspromos/54197",
-   "gurudaspromos/54198",
-   "gurudaspromos/54199",
-   "gurudaspromos/54200",
    "gurudaspromos/54201",
    "gurudaspromos/54202",
    "gurudaspromos/54203",
@@ -53596,7 +53784,13 @@
    "gurudaspromos/54491",
    "gurudaspromos/54492",
    "gurudaspromos/54493",
-   "gurudaspromos/54494"
+   "gurudaspromos/54494",
+   "gurudaspromos/54495",
+   "gurudaspromos/54496",
+   "gurudaspromos/54497",
+   "gurudaspromos/54498",
+   "gurudaspromos/54499",
+   "gurudaspromos/54500"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -53866,13 +54060,10 @@
    "passageirodeprimeira/30065",
    "passageirodeprimeira/30066",
    "passageirodeprimeira/30067",
-   "passageirodeprimeira/30068"
+   "passageirodeprimeira/30068",
+   "passageirodeprimeira/30069"
   ],
   "pechinchou": [
-   "pechinchou/245068",
-   "pechinchou/245069",
-   "pechinchou/245070",
-   "pechinchou/245071",
    "pechinchou/245072",
    "pechinchou/245073",
    "pechinchou/245074",
@@ -54168,10 +54359,13 @@
    "pechinchou/245364",
    "pechinchou/245365",
    "pechinchou/245366",
-   "pechinchou/245367"
+   "pechinchou/245367",
+   "pechinchou/245368",
+   "pechinchou/245369",
+   "pechinchou/245370",
+   "pechinchou/245371"
   ],
   "pelandobr": [
-   "pelandobr/104829",
    "pelandobr/104830",
    "pelandobr/104831",
    "pelandobr/104832",
@@ -54470,7 +54664,8 @@
    "pelandobr/105125",
    "pelandobr/105126",
    "pelandobr/105127",
-   "pelandobr/105128"
+   "pelandobr/105128",
+   "pelandobr/105129"
   ]
  }
 }
