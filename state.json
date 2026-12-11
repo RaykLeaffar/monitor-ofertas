@@ -972,7 +972,7 @@
    "SUPERDESCONTO": "2026-12-08T00:40:22.569802+00:00",
    "SUPERPROMO35": "2026-12-09T02:50:25.685763+00:00",
    "TDMELI": "2026-12-10T18:40:25.098169+00:00",
-   "TECHMELIHJ": "2026-12-11T14:00:30.579474+00:00",
+   "TECHMELIHJ": "2026-12-11T15:00:33.363295+00:00",
    "UDMELI": "2026-12-07T13:20:18.743410+00:00",
    "USMELI": "2026-12-08T14:00:40.491205+00:00",
    "VALEAPENANOML": "2026-12-11T11:30:25.288326+00:00",
@@ -27573,6 +27573,10 @@
    "quando": "2026-12-07T13:00:36.614365+00:00",
    "regs": []
   },
+  "46h 500w bateria bluetooth caixa ipx6 som": {
+   "quando": "2026-12-11T15:00:36.537204+00:00",
+   "regs": []
+  },
   "46mm ai classic galaxy lte samsung watch8": {
    "quando": "2026-12-08T11:00:42.772623+00:00",
    "regs": [
@@ -48246,18 +48250,6 @@
  },
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-06T14:10:47.922775+00:00",
-   "final": 4967.08,
-   "link": "https://s.shopee.com.br/9KkBCDLiap",
-   "loja": "shopee",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "TELÃO DE CINEMA PRA SUA SALA",
-   "normal": 4967.08,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/53765"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-06T14:50:25.305963+00:00",
    "final": 4599.0,
@@ -51891,6 +51883,18 @@
    "normal": 87.9,
    "nota": 55,
    "post": "https://t.me/pelandobr/105141"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-11T15:00:36.537232+00:00",
+   "final": 2087.0,
+   "link": "https://tecno.click/odb",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Caixa de Som Bluetooth 500W 46h Bateria IPX6",
+   "normal": 2087.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14629"
   }
  ],
  "radar_vistos": {
@@ -52411,6 +52415,9 @@
   "45h anc bluetooth fone ip54 p30i soundcore|160": {
    "pelandobr": "2026-12-11T11:11:09.428468+00:00"
   },
+  "46h 500w bateria bluetooth caixa ipx6 som|2080": {
+   "achadosdotb": "2026-12-11T15:00:35.827783+00:00"
+  },
   "47 fe galaxy livre mercado off plus produtividade|2780": {
    "achadosdotb": "2026-12-10T15:41:04.393059+00:00"
   },
@@ -52806,31 +52813,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T14:50:33.182352+00:00"
+   "ultimo_ok": "2026-12-11T15:00:34.646084+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T14:50:32.558649+00:00"
+   "ultimo_ok": "2026-12-11T15:00:34.059193+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T14:50:33.789327+00:00"
+   "ultimo_ok": "2026-12-11T15:00:35.235057+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T14:50:34.091344+00:00"
+   "ultimo_ok": "2026-12-11T15:00:35.504269+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T14:50:34.415142+00:00"
+   "ultimo_ok": "2026-12-11T15:00:35.792889+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T14:50:33.492417+00:00"
+   "ultimo_ok": "2026-12-11T15:00:34.946730+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T14:50:32.869776+00:00"
+   "ultimo_ok": "2026-12-11T15:00:34.332284+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -52841,7 +52848,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T11:50:35-03:00",
+ "ultima_execucao": "2026-12-11T12:00:36-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -53162,8 +53169,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14323",
-   "achadosdotb/14324",
    "achadosdotb/14325",
    "achadosdotb/14326",
    "achadosdotb/14327",
@@ -53461,7 +53466,9 @@
    "achadosdotb/14625",
    "achadosdotb/14626",
    "achadosdotb/14627",
-   "achadosdotb/14628"
+   "achadosdotb/14628",
+   "achadosdotb/14629",
+   "achadosdotb/14630"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -54311,7 +54318,6 @@
    "passageirodeprimeira/30072"
   ],
   "pechinchou": [
-   "pechinchou/245092",
    "pechinchou/245093",
    "pechinchou/245094",
    "pechinchou/245095",
@@ -54610,10 +54616,10 @@
    "pechinchou/245388",
    "pechinchou/245389",
    "pechinchou/245390",
-   "pechinchou/245391"
+   "pechinchou/245391",
+   "pechinchou/245392"
   ],
   "pelandobr": [
-   "pelandobr/104844",
    "pelandobr/104845",
    "pelandobr/104846",
    "pelandobr/104847",
@@ -54912,7 +54918,8 @@
    "pelandobr/105140",
    "pelandobr/105141",
    "pelandobr/105142",
-   "pelandobr/105143"
+   "pelandobr/105143",
+   "pelandobr/105144"
   ]
  }
 }
