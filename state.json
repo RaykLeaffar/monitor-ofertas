@@ -892,7 +892,7 @@
    "7KMELIMAIS": "2026-12-11T17:00:28.829964+00:00",
    "ACABA": "2026-12-07T16:10:25.198960+00:00",
    "ACHEIOFF": "2026-12-08T16:50:20.342102+00:00",
-   "APROVEITAHJ": "2026-12-11T16:10:24.169102+00:00",
+   "APROVEITAHJ": "2026-12-11T18:50:24.591375+00:00",
    "AQUINOMELI": "2026-12-09T12:30:30.314365+00:00",
    "AQUITEMPROMO": "2026-12-09T15:10:35.201828+00:00",
    "ATENTU12": "2026-12-10T18:00:30.561761+00:00",
@@ -914,7 +914,7 @@
    "FAVORITO15": "2026-12-09T17:40:20.860765+00:00",
    "FORTUNATAL": "2026-12-10T18:00:30.561761+00:00",
    "FRMELI": "2026-12-11T12:40:25.295783+00:00",
-   "GAMESELLER11": "2026-12-11T18:40:24.700670+00:00",
+   "GAMESELLER11": "2026-12-11T18:50:24.591375+00:00",
    "GARAGEMPRO": "2026-12-08T12:30:27.187772+00:00",
    "GBMELI": "2026-12-11T18:30:25.831756+00:00",
    "GMMELI": "2026-12-05T19:20:22.035658+00:00",
@@ -994,11 +994,12 @@
    "SUPERDESCONTO": "2026-12-08T00:40:22.569802+00:00",
    "SUPERPROMO35": "2026-12-09T02:50:25.685763+00:00",
    "TDMELI": "2026-12-10T18:40:25.098169+00:00",
-   "TECHMELIHJ": "2026-12-11T18:20:31.544867+00:00",
+   "TECHMELIHJ": "2026-12-11T18:50:24.591375+00:00",
    "UDMELI": "2026-12-07T13:20:18.743410+00:00",
    "USMELI": "2026-12-08T14:00:40.491205+00:00",
    "VALEAPENANOML": "2026-12-11T11:30:25.288326+00:00",
    "VEMHOJE": "2026-12-06T18:00:30.230023+00:00",
+   "VERAO20": "2026-12-11T18:50:24.591375+00:00",
    "VIDASAUDAVEL": "2026-12-11T12:40:25.295783+00:00",
    "VOLTAAQUI25": "2026-12-05T19:20:22.035658+00:00",
    "X0MELI": "2026-12-11T13:10:23.941037+00:00",
@@ -1013,7 +1014,7 @@
    "FUT20": "2026-12-07T20:00:30.517523+00:00",
    "PARCEIRONETS": "2026-12-11T00:10:21.098075+00:00",
    "PECHINCHOU": "2026-12-11T15:10:34.350531+00:00",
-   "PROMOBIT": "2026-12-10T12:10:21.568408+00:00"
+   "PROMOBIT": "2026-12-11T18:50:24.591375+00:00"
   },
   "outras": {
    "ACHADOSDETENIS": "2026-12-11T01:20:25.242509+00:00",
@@ -31398,6 +31399,47 @@
     }
    ]
   },
+  "50ml app azzaro edt perfume wanted": {
+   "quando": "2026-12-11T18:50:28.347637+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-12-11",
+     "id": "cupons_desconto/85233",
+     "nome": "APP Perfume Azzaro Wanted EDT 50ml",
+     "preco": 283.0,
+     "qtd": [
+      50.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/85233"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-03-26",
+     "id": "gurudaspromos/22150",
+     "nome": "Perfume Azzaro Wanted Edt 50ml",
+     "preco": 324.0,
+     "qtd": [
+      50.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/22150"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-04-04",
+     "id": "gurudaspromos/22963",
+     "nome": "Perfume Azzaro Wanted EDT 50ml",
+     "preco": 310.05,
+     "qtd": [
+      50.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/22963"
+    }
+   ]
+  },
   "50mp camera extrema g86 moto motorola poled resistencia": {
    "quando": "2026-12-07T12:00:43.420231+00:00",
    "regs": [
@@ -47384,6 +47426,20 @@
     }
    ]
   },
+  "masculino mizuno skyrun tenis": {
+   "quando": "2026-12-11T18:50:29.120160+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-12-11",
+     "id": "cupons_desconto/85235",
+     "nome": "Tênis Mizuno Skyrun Masculino",
+     "preco": 299.24,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/85235"
+    }
+   ]
+  },
   "mizuno neo pryzma tenis": {
    "quando": "2026-12-07T17:00:39.917762+00:00",
    "regs": [
@@ -48765,30 +48821,6 @@
   }
  },
  "radar_quase": [
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-06T20:00:33.560347+00:00",
-   "final": 178.99,
-   "link": "https://tecno.click/2aw",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Caixa de Som Bluetooth Monster 30W Subwoofer Portátil",
-   "normal": 178.99,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/13839"
-  },
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-06T20:10:38.499477+00:00",
-   "final": 297.46,
-   "link": "https://tecno.click/k08",
-   "loja": "aliexpress",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Óculos Inteligente Econômico na AliExpress",
-   "normal": 297.46,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/13840"
-  },
   {
    "canal": "pechinchou",
    "data": "2026-12-06T20:20:26.555692+00:00",
@@ -52411,6 +52443,30 @@
    "normal": 372.0,
    "nota": 55,
    "post": "https://t.me/pechinchou/245444"
+  },
+  {
+   "canal": "cupons_desconto",
+   "data": "2026-12-11T18:50:28.347686+00:00",
+   "final": 283.0,
+   "link": "https://promoby.me/iwwnv3ufad",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (2 promoções em 0 meses)",
+   "nome": "APP Perfume Azzaro Wanted EDT 50ml",
+   "normal": 317.02,
+   "nota": 55,
+   "post": "https://t.me/cupons_desconto/85233"
+  },
+  {
+   "canal": "cupons_desconto",
+   "data": "2026-12-11T18:50:29.120192+00:00",
+   "final": 299.24,
+   "link": "https://promoby.me/ewwo5ce53p",
+   "loja": "netshoes",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Tênis Mizuno Skyrun Masculino",
+   "normal": 299.24,
+   "nota": 55,
+   "post": "https://t.me/cupons_desconto/85235"
   }
  ],
  "radar_vistos": {
@@ -52595,6 +52651,9 @@
   "12gb 256gb 5g galaxy prata ram s25|3400": {
    "achadosdotb": "2026-12-10T20:40:51.603321+00:00"
   },
+  "12k 220v ar classic condicionado frio gree hw|1900": {
+   "pechinchou": "2026-12-11T18:50:29.132382+00:00"
+  },
   "12l 1700w 2 air bella cuccina fryer grelhas|280": {
    "gurudaspromos": "2026-12-11T00:40:49.845205+00:00"
   },
@@ -52681,6 +52740,9 @@
   },
   "180 aster jantar sala|1800": {
    "gurudaspromos": "2026-12-10T20:30:37.335036+00:00"
+  },
+  "180hz 1ms 24 gamer ips lg monitor ultragear|540": {
+   "achadosdotb": "2026-12-11T18:50:29.130354+00:00"
   },
   "199 2 256gb 5g 60 8gb edge fusion|2200": {
    "achadosdotb": "2026-12-11T13:30:29.806569+00:00"
@@ -52787,9 +52849,6 @@
   "220v 24000 ar btus condicionado eco elgin fi|2780": {
    "pelandobr": "2026-12-10T19:20:24.786888+00:00"
   },
-  "220v air bcfr05 bella britania cuccina fritadeira fryer|280": {
-   "pechinchou": "2026-12-10T18:50:23.392887+00:00"
-  },
   "220v express moedor prata tramontina|1400": {
    "cupons_desconto": "2026-12-10T20:30:35.200820+00:00"
   },
@@ -52843,9 +52902,6 @@
   },
   "294l duplex geladeira md midea rt411|1680": {
    "pelandobr": "2026-12-10T23:00:37.992204+00:00"
-  },
-  "2a backbone controle geracao iphone lightning one|380": {
-   "achadosdotb": "2026-12-10T18:50:23.389727+00:00"
   },
   "2x 300g creatina max titanium|60": {
    "pelandobr": "2026-12-11T18:10:56.339108+00:00"
@@ -52915,6 +52971,9 @@
   },
   "350 350w box caixa mondial party pbx som|340": {
    "achadosdotb": "2026-12-11T14:30:32.815054+00:00"
+  },
+  "360 360mm argb chione cooler e4 gamdias v2|340": {
+   "achadosdotb": "2026-12-11T18:50:29.128941+00:00"
   },
   "360 camera colorido e27 im6 intelbras noturno visao|200": {
    "achadosdotb": "2026-12-11T12:20:26.138756+00:00"
@@ -53036,9 +53095,6 @@
   "4k 65 led mini pro q7d smart tcl|5120": {
    "achadosdotb": "2026-12-11T11:30:27.337600+00:00"
   },
-  "4k 75 75q6qv aipq atmos bivolt dolby hi|3780": {
-   "cupons_desconto": "2026-12-10T18:50:23.388139+00:00"
-  },
   "4k 85 led lg mini qned70 smart tv|6100": {
    "achadosdotb": "2026-12-10T23:40:48.838757+00:00"
   },
@@ -53057,6 +53113,9 @@
   "5 fundo inox jogo panelas pecas triplo|320": {
    "pelandobr": "2026-12-11T17:41:06.086732+00:00"
   },
+  "50 8 electrolux lava louca lp08e min seca|1760": {
+   "pechinchou": "2026-12-11T18:50:29.131969+00:00"
+  },
   "50 agora sem sunguinha|2260": {
    "gurudaspromos": "2026-12-11T12:41:01.981145+00:00"
   },
@@ -53074,6 +53133,9 @@
   },
   "5070 aero gamer gigabyte notebook rtx x16|9760": {
    "achadosdotb": "2026-12-11T18:00:32.539786+00:00"
+  },
+  "50ml app azzaro edt perfume wanted|280": {
+   "cupons_desconto": "2026-12-11T18:50:27.255769+00:00"
   },
   "50nm black brushless furadeira impacto tools|160": {
    "achadosdotb": "2026-12-10T20:00:31.720692+00:00"
@@ -53101,6 +53163,9 @@
   },
   "6 adidas grafite masculino rosa runfalcon tenis|200": {
    "pechinchou": "2026-12-10T22:50:23.991806+00:00"
+  },
+  "60 fps pele principia protetor rotina sensivel skincare|80": {
+   "pechinchou": "2026-12-11T18:50:29.133638+00:00"
   },
   "6e b550m gaming mae msi placa plus wifi|500": {
    "pelandobr": "2026-12-11T15:50:25.415100+00:00"
@@ -53164,9 +53229,6 @@
   },
   "aliexpress leitor ps5 slim|4540": {
    "achadosdotb": "2026-12-10T21:30:30.212305+00:00"
-  },
-  "amazon control edition ps5 ultimate|240": {
-   "achadosdotb": "2026-12-10T18:50:23.392519+00:00"
   },
   "aparece chega cupom natal nintendo oled pro switch|1760": {
    "achadosdotb": "2026-12-11T12:50:25.977511+00:00"
@@ -53304,6 +53366,9 @@
   "manta masculino nike tenis terra|320": {
    "pechinchou": "2026-12-11T11:50:36.458874+00:00"
   },
+  "masculino mizuno skyrun tenis|300": {
+   "cupons_desconto": "2026-12-11T18:50:28.348737+00:00"
+  },
   "ultima|2460": {
    "gurudaspromos": "2026-12-11T13:30:31.799203+00:00"
   }
@@ -53311,31 +53376,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T18:40:26.081963+00:00"
+   "ultimo_ok": "2026-12-11T18:50:25.923156+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T18:40:25.436202+00:00"
+   "ultimo_ok": "2026-12-11T18:50:25.317252+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T18:40:26.753936+00:00"
+   "ultimo_ok": "2026-12-11T18:50:26.659625+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T18:40:27.068817+00:00"
+   "ultimo_ok": "2026-12-11T18:50:26.930275+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T18:40:27.359247+00:00"
+   "ultimo_ok": "2026-12-11T18:50:27.238440+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T18:40:26.432242+00:00"
+   "ultimo_ok": "2026-12-11T18:50:26.361222+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T18:40:25.745053+00:00"
+   "ultimo_ok": "2026-12-11T18:50:25.606740+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -53346,7 +53411,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T15:40:59-03:00",
+ "ultima_execucao": "2026-12-11T15:50:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -53572,6 +53637,11 @@
    "datas": "sim",
    "quando": "2026-12-10T18:30:35.876182+00:00"
   },
+  "https://melhores.la/iDCOJS": {
+   "datas": "?",
+   "quando": "2026-12-11T18:50:30.643109+00:00",
+   "texto": ""
+  },
   "https://melhores.la/icZTKU": {
    "datas": "?",
    "quando": "2026-12-09T22:40:39.955332+00:00",
@@ -53671,9 +53741,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14373",
-   "achadosdotb/14374",
-   "achadosdotb/14375",
    "achadosdotb/14376",
    "achadosdotb/14377",
    "achadosdotb/14378",
@@ -53970,7 +54037,10 @@
    "achadosdotb/14673",
    "achadosdotb/14674",
    "achadosdotb/14675",
-   "achadosdotb/14676"
+   "achadosdotb/14676",
+   "achadosdotb/14677",
+   "achadosdotb/14678",
+   "achadosdotb/14679"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -54241,7 +54311,11 @@
    "cupons_desconto/85228",
    "cupons_desconto/85229",
    "cupons_desconto/85230",
-   "cupons_desconto/85231"
+   "cupons_desconto/85231",
+   "cupons_desconto/85232",
+   "cupons_desconto/85233",
+   "cupons_desconto/85234",
+   "cupons_desconto/85235"
   ],
   "gurudaspromos": [
    "gurudaspromos/54259",
@@ -54679,7 +54753,8 @@
    "melhoresdestinos/20655",
    "melhoresdestinos/20656",
    "melhoresdestinos/20657",
-   "melhoresdestinos/20658"
+   "melhoresdestinos/20658",
+   "melhoresdestinos/20659"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -54836,10 +54911,6 @@
    "passageirodeprimeira/30078"
   ],
   "pechinchou": [
-   "pechinchou/245148",
-   "pechinchou/245149",
-   "pechinchou/245150",
-   "pechinchou/245151",
    "pechinchou/245152",
    "pechinchou/245153",
    "pechinchou/245154",
@@ -55135,11 +55206,13 @@
    "pechinchou/245444",
    "pechinchou/245445",
    "pechinchou/245446",
-   "pechinchou/245447"
+   "pechinchou/245447",
+   "pechinchou/245448",
+   "pechinchou/245449",
+   "pechinchou/245450",
+   "pechinchou/245451"
   ],
   "pelandobr": [
-   "pelandobr/104880",
-   "pelandobr/104881",
    "pelandobr/104882",
    "pelandobr/104883",
    "pelandobr/104884",
@@ -55437,7 +55510,9 @@
    "pelandobr/105176",
    "pelandobr/105177",
    "pelandobr/105178",
-   "pelandobr/105179"
+   "pelandobr/105179",
+   "pelandobr/105180",
+   "pelandobr/105181"
   ]
  }
 }
