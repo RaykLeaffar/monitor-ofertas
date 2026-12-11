@@ -790,7 +790,7 @@
    "PRIMENATAL25": "2026-12-08T15:20:25.328473+00:00",
    "SAMSUNG": "2026-12-05T13:50:23.113774+00:00",
    "SAMSUNG100": "2026-12-04T21:00:40.806341+00:00",
-   "SEUNATAL": "2026-12-11T19:50:35.075461+00:00",
+   "SEUNATAL": "2026-12-11T20:00:39.058513+00:00",
    "SMICE20OFF": "2026-12-10T20:50:20.240730+00:00",
    "TAVALENDO20": "2026-12-09T22:40:18.969162+00:00",
    "TERMICOS15": "2026-12-07T17:00:37.305401+00:00",
@@ -910,13 +910,13 @@
    "ESPORTES": "2026-12-11T03:00:29.268142+00:00",
    "ESQUENTA": "2026-12-09T18:00:32.977383+00:00",
    "ETMELI": "2026-12-08T19:30:30.826803+00:00",
-   "EXCLUSIVONOMELI": "2026-12-10T20:50:20.240730+00:00",
+   "EXCLUSIVONOMELI": "2026-12-11T20:00:39.058513+00:00",
    "F8MELI": "2026-12-11T14:10:22.414379+00:00",
    "FASHION": "2026-12-10T20:10:26.265025+00:00",
    "FAVORITO15": "2026-12-09T17:40:20.860765+00:00",
    "FORTUNATAL": "2026-12-10T18:00:30.561761+00:00",
    "FRMELI": "2026-12-11T12:40:25.295783+00:00",
-   "FXMELIMAIS": "2026-12-11T19:50:35.075461+00:00",
+   "FXMELIMAIS": "2026-12-11T20:00:39.058513+00:00",
    "GAMESELLER11": "2026-12-11T18:50:24.591375+00:00",
    "GARAGEMPRO": "2026-12-08T12:30:27.187772+00:00",
    "GBMELI": "2026-12-11T19:00:28.502089+00:00",
@@ -966,6 +966,7 @@
    "MELIYR": "2026-12-09T19:00:33.329149+00:00",
    "MELIZA": "2026-12-05T20:10:24.548171+00:00",
    "MERCADO": "2026-12-11T15:10:34.350531+00:00",
+   "MEUDESCONTO": "2026-12-11T20:00:39.058513+00:00",
    "MUITOBARATO": "2026-12-11T16:10:24.169102+00:00",
    "MUNDOINFANTIL": "2026-12-05T22:00:27.941236+00:00",
    "NOVO": "2026-12-10T15:10:23.584820+00:00",
@@ -30392,6 +30393,20 @@
    "quando": "2026-12-07T00:00:32.857821+00:00",
    "regs": []
   },
+  "4k 65 poderoso qled smart som toshiba tv": {
+   "quando": "2026-12-11T20:00:43.329679+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-02-21",
+     "id": "gurudaspromos/18723",
+     "nome": "Smart TV QLED 65 4K Toshiba",
+     "preco": 2789.1,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/18723"
+    }
+   ]
+  },
   "4k 75 ai cast google lg nanocell smart tv": {
    "quando": "2026-12-06T14:50:25.305927+00:00",
    "regs": []
@@ -48571,17 +48586,6 @@
    "dado": null,
    "quando": "2026-12-03T23:50:26.492571+00:00"
   },
-  "00s adidas campus originals tenis": {
-   "dado": {
-    "atual": 388.05,
-    "fonte": "mediana de 40 dias do Buscapé",
-    "link": "https://www.buscape.com.br/tenis/adidas-campus-00s-tenis-masculino-wonder-clay-cinza-one-core-black-38",
-    "min40": 365.19,
-    "nome": "adidas Campus 00s Tênis masculino, Wonder Clay/Cinza One/Core Black, 38",
-    "normal": 388.05
-   },
-   "quando": "2026-12-03T19:50:41.114004+00:00"
-  },
   "1 100 16 arzopa fhd monitor portatil srgb z1c": {
    "dado": null,
    "quando": "2026-12-04T20:20:29.486815+00:00"
@@ -48955,10 +48959,6 @@
    "dado": null,
    "quando": "2026-12-05T15:10:52.466879+00:00"
   },
-  "483 ark gabinete mesh the": {
-   "dado": null,
-   "quando": "2026-12-03T19:50:41.883076+00:00"
-  },
   "4g 693 a17 boa camera eficiente galaxy samsung tela": {
    "dado": null,
    "quando": "2026-12-04T21:00:43.074586+00:00"
@@ -49280,10 +49280,6 @@
    "dado": null,
    "quando": "2026-12-04T16:50:25.025187+00:00"
   },
-  "corrida mizuno oracle tenis": {
-   "dado": null,
-   "quando": "2026-12-03T19:50:42.745244+00:00"
-  },
   "cozinha mais moderno pratica visual": {
    "dado": null,
    "quando": "2026-12-04T13:50:27.019329+00:00"
@@ -49349,30 +49345,6 @@
   }
  },
  "radar_quase": [
-  {
-   "canal": "pechinchou",
-   "data": "2026-12-06T20:20:26.555692+00:00",
-   "final": 129.0,
-   "link": "https://pechin.co/161834",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (2 promoções em 0 meses)",
-   "nome": "Camiseta Tommy Hilfiger Masculina Branca Algodão Manga Curta",
-   "normal": 89.77,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/244320"
-  },
-  {
-   "canal": "gurudaspromos",
-   "data": "2026-12-06T20:50:23.997432+00:00",
-   "final": 662.31,
-   "link": "https://meli.la/2RVCe6f",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Monitor Gamer Samsung Essential S3 FHD 120Hz 5ms VA",
-   "normal": 662.31,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/53813"
-  },
   {
    "canal": "pechinchou",
    "data": "2026-12-06T21:00:29.705479+00:00",
@@ -52995,6 +52967,31 @@
    "normal": 299.24,
    "nota": 55,
    "post": "https://t.me/cupons_desconto/85235"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-11T20:00:41.618704+00:00",
+   "final": 302.0,
+   "link": "https://tecno.click/3py",
+   "loja": "amazon",
+   "minimo": 259.0,
+   "motivo": "+17% do menor preço do histórico",
+   "nome": "Placa-Mãe MSI A520M-A PRO Ryzen + DDR4",
+   "normal": 322.99,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14694"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-11T20:00:43.329715+00:00",
+   "final": 2751.0,
+   "link": "https://tecno.click/qig",
+   "loja": "shopee",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Smart TV Toshiba QLED 4K 65 C/ Som Poderoso",
+   "normal": 2789.1,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14695"
   }
  ],
  "radar_vistos": {
@@ -53193,6 +53190,9 @@
   },
   "12l 1700w 2 air bella cuccina fryer grelhas|280": {
    "gurudaspromos": "2026-12-11T00:40:49.845205+00:00"
+  },
+  "12l 1700w air digital electrolux fryer vermelha|300": {
+   "pelandobr": "2026-12-11T20:00:41.617813+00:00"
   },
   "13 automatica electrolux kg lavar let13 maquina superior|1360": {
    "pechinchou": "2026-12-11T14:00:32.597336+00:00"
@@ -53623,6 +53623,9 @@
   "4k 65 led mini pro q7d smart tcl|5120": {
    "achadosdotb": "2026-12-11T11:30:27.337600+00:00"
   },
+  "4k 65 poderoso qled smart som toshiba tv|2760": {
+   "achadosdotb": "2026-12-11T20:00:41.619468+00:00"
+  },
   "4k 85 led lg mini qned70 smart tv|6100": {
    "achadosdotb": "2026-12-10T23:40:48.838757+00:00"
   },
@@ -53664,9 +53667,6 @@
   },
   "50ml app azzaro edt perfume wanted|280": {
    "cupons_desconto": "2026-12-11T18:50:27.255769+00:00"
-  },
-  "50nm black brushless furadeira impacto tools|160": {
-   "achadosdotb": "2026-12-10T20:00:31.720692+00:00"
   },
   "512 brastemp brm62ak free frost geladeira inox inteligente|3380": {
    "pechinchou": "2026-12-11T11:50:36.458092+00:00"
@@ -53719,11 +53719,17 @@
   "8gb intel ips n100 n15m notebook positivo vision|1860": {
    "achadosdotb": "2026-12-11T16:50:31.798674+00:00"
   },
+  "8k cool68 dareu magnetico rapid teclado trigger|240": {
+   "achadosdotb": "2026-12-11T20:00:43.330960+00:00"
+  },
   "90 ar condicionado electrolux full inverter maxcomfort split|1460": {
    "pechinchou": "2026-12-11T11:30:27.343564+00:00"
   },
   "9kg care efficient electrolux lavar led09 maquina|1100": {
    "pechinchou": "2026-12-11T19:20:26.197267+00:00"
+  },
+  "a520m ddr4 mae msi placa pro ryzen|300": {
+   "achadosdotb": "2026-12-11T20:00:41.618662+00:00"
   },
   "a57 celular disputa entrar esse galaxy merece pensando|2060": {
    "gurudaspromos": "2026-12-11T12:10:55.244849+00:00"
@@ -53916,31 +53922,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T19:50:36.394701+00:00"
+   "ultimo_ok": "2026-12-11T20:00:40.394106+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T19:50:35.782764+00:00"
+   "ultimo_ok": "2026-12-11T20:00:39.768240+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T19:50:37.028657+00:00"
+   "ultimo_ok": "2026-12-11T20:00:41.026423+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T19:50:37.311629+00:00"
+   "ultimo_ok": "2026-12-11T20:00:41.308802+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T19:50:37.621576+00:00"
+   "ultimo_ok": "2026-12-11T20:00:41.598494+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T19:50:36.713136+00:00"
+   "ultimo_ok": "2026-12-11T20:00:40.709531+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T19:50:36.069738+00:00"
+   "ultimo_ok": "2026-12-11T20:00:40.077770+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -53951,7 +53957,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T16:50:37-03:00",
+ "ultima_execucao": "2026-12-11T17:00:43-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -54281,9 +54287,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14388",
-   "achadosdotb/14389",
-   "achadosdotb/14390",
    "achadosdotb/14391",
    "achadosdotb/14392",
    "achadosdotb/14393",
@@ -54580,7 +54583,10 @@
    "achadosdotb/14690",
    "achadosdotb/14691",
    "achadosdotb/14692",
-   "achadosdotb/14693"
+   "achadosdotb/14693",
+   "achadosdotb/14694",
+   "achadosdotb/14695",
+   "achadosdotb/14696"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -54858,7 +54864,6 @@
    "cupons_desconto/85235"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54265",
    "gurudaspromos/54266",
    "gurudaspromos/54267",
    "gurudaspromos/54268",
@@ -55157,7 +55162,8 @@
    "gurudaspromos/54561",
    "gurudaspromos/54562",
    "gurudaspromos/54563",
-   "gurudaspromos/54564"
+   "gurudaspromos/54564",
+   "gurudaspromos/54565"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -55452,13 +55458,10 @@
    "passageirodeprimeira/30076",
    "passageirodeprimeira/30077",
    "passageirodeprimeira/30078",
-   "passageirodeprimeira/30079"
+   "passageirodeprimeira/30079",
+   "passageirodeprimeira/30080"
   ],
   "pechinchou": [
-   "pechinchou/245174",
-   "pechinchou/245175",
-   "pechinchou/245176",
-   "pechinchou/245177",
    "pechinchou/245178",
    "pechinchou/245179",
    "pechinchou/245180",
@@ -55754,11 +55757,13 @@
    "pechinchou/245470",
    "pechinchou/245471",
    "pechinchou/245472",
-   "pechinchou/245473"
+   "pechinchou/245473",
+   "pechinchou/245474",
+   "pechinchou/245475",
+   "pechinchou/245476",
+   "pechinchou/245477"
   ],
   "pelandobr": [
-   "pelandobr/104891",
-   "pelandobr/104892",
    "pelandobr/104893",
    "pelandobr/104894",
    "pelandobr/104895",
@@ -56056,7 +56061,9 @@
    "pelandobr/105187",
    "pelandobr/105188",
    "pelandobr/105189",
-   "pelandobr/105190"
+   "pelandobr/105190",
+   "pelandobr/105191",
+   "pelandobr/105192"
   ]
  }
 }
