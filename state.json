@@ -875,7 +875,6 @@
    "TEL500": "2026-12-10T22:00:32.661397+00:00",
    "UD10OFF": "2026-12-04T23:00:38.887803+00:00",
    "UD12": "2026-12-11T14:30:30.374787+00:00",
-   "UD20": "2026-12-04T18:20:23.587438+00:00",
    "UD5OFF": "2026-12-07T17:40:24.746018+00:00",
    "VOLI5OFF": "2026-12-07T18:40:23.951055+00:00",
    "WATCH8": "2026-12-11T16:10:24.169102+00:00"
@@ -918,6 +917,7 @@
    "FRMELI": "2026-12-11T12:40:25.295783+00:00",
    "GAMESELLER11": "2026-12-11T18:10:22.974132+00:00",
    "GARAGEMPRO": "2026-12-08T12:30:27.187772+00:00",
+   "GBMELI": "2026-12-11T18:20:31.544867+00:00",
    "GMMELI": "2026-12-05T19:20:22.035658+00:00",
    "HORADABRINCADEIRA": "2026-12-11T12:20:23.483882+00:00",
    "HORADAPROMO": "2026-12-11T01:30:26.929024+00:00",
@@ -995,7 +995,7 @@
    "SUPERDESCONTO": "2026-12-08T00:40:22.569802+00:00",
    "SUPERPROMO35": "2026-12-09T02:50:25.685763+00:00",
    "TDMELI": "2026-12-10T18:40:25.098169+00:00",
-   "TECHMELIHJ": "2026-12-11T18:10:22.974132+00:00",
+   "TECHMELIHJ": "2026-12-11T18:20:31.544867+00:00",
    "UDMELI": "2026-12-07T13:20:18.743410+00:00",
    "USMELI": "2026-12-08T14:00:40.491205+00:00",
    "VALEAPENANOML": "2026-12-11T11:30:25.288326+00:00",
@@ -28612,6 +28612,29 @@
     }
    ]
   },
+  "47mm galaxy lte titanio ultra2 watch": {
+   "quando": "2026-12-11T18:20:33.971364+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-08-15",
+     "id": "pelandobr/91889",
+     "nome": "Smartwatch Samsung Galaxy Watch Ultra2 47mm LTE",
+     "preco": 3229.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/91889"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-27",
+     "id": "pelandobr/103212",
+     "nome": "Galaxy S26+ 256GB - Preto + Watch Ultra2 47mm LTE - Titânio Preto Combo",
+     "preco": 5779.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/103212"
+    }
+   ]
+  },
   "480 balance bege claro low new tenis unissex": {
    "quando": "2026-12-09T18:10:56.733959+00:00",
    "regs": [
@@ -48592,18 +48615,6 @@
  },
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-06T19:10:51.746844+00:00",
-   "final": 599.0,
-   "link": "https://meli.la/2WXMzDV",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (12 promoções em 1 meses)",
-   "nome": "Motorola Moto G06 64GB",
-   "normal": 582.1,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/53804"
-  },
-  {
    "canal": "pelandobr",
    "data": "2026-12-06T19:40:43.307138+00:00",
    "final": 129.0,
@@ -52237,6 +52248,18 @@
    "normal": 71.84,
    "nota": 65,
    "post": "https://t.me/pelandobr/105174"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-11T18:20:33.971411+00:00",
+   "final": 2140.0,
+   "link": "https://tecno.click/oud",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (2 promoções em 3 meses)",
+   "nome": "Galaxy Watch Ultra2 47mm LTE Titânio",
+   "normal": 4504.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14671"
   }
  ],
  "radar_vistos": {
@@ -52421,9 +52444,6 @@
   "12gb 256gb 5g galaxy prata ram s25|3400": {
    "achadosdotb": "2026-12-10T20:40:51.603321+00:00"
   },
-  "12l 1700w 2 air bcfr05 bella cuccina fryer|280": {
-   "pechinchou": "2026-12-10T18:20:26.602902+00:00"
-  },
   "12l 1700w 2 air bella cuccina fryer grelhas|280": {
    "gurudaspromos": "2026-12-11T00:40:49.845205+00:00"
   },
@@ -52444,6 +52464,9 @@
   },
   "1400w 2 4 air eletrica elgin fritadeira fry|200": {
    "pechinchou": "2026-12-11T15:40:56.353286+00:00"
+  },
+  "140m2 1500 6 cobertura fi intelbras roteador w6|200": {
+   "achadosdotb": "2026-12-11T18:20:33.972981+00:00"
   },
   "144hz 1ms 24 5 gamer gigabyte ips monitor|500": {
    "achadosdotb": "2026-12-11T12:41:01.379959+00:00"
@@ -52607,6 +52630,9 @@
   "2026 85 ai led lg mini qned smart|6000": {
    "gurudaspromos": "2026-12-11T16:41:11.568737+00:00"
   },
+  "220 9000 ar btu condicionado frio hi inverter|1320": {
+   "pechinchou": "2026-12-11T18:20:33.973362+00:00"
+  },
   "2200 ar ate casa cobertura filtro hepa monitor|460": {
    "pechinchou": "2026-12-11T03:30:32.398311+00:00"
   },
@@ -52715,9 +52741,6 @@
   "32 40 off pena philco roku smart tv|840": {
    "achadosdotb": "2026-12-11T16:00:36.223008+00:00"
   },
-  "32 75hz freesync full hd monitor samsung|880": {
-   "achadosdotb": "2026-12-10T18:20:26.601593+00:00"
-  },
   "32 983 fi hd ia smart tv wi|980": {
    "achadosdotb": "2026-12-11T16:20:23.979385+00:00"
   },
@@ -52808,9 +52831,6 @@
   "44mm galaxy inteligente relogio samsung watch8|920": {
    "pelandobr": "2026-12-11T10:40:52.708193+00:00"
   },
-  "451l free frost geladeira inverter lg smart|3640": {
-   "pelandobr": "2026-12-10T18:20:26.591147+00:00"
-  },
   "45h anc bluetooth fone ip54 p30i soundcore|160": {
    "pelandobr": "2026-12-11T11:11:09.428468+00:00"
   },
@@ -52819,6 +52839,9 @@
   },
   "475 amazon bounce caixa lg som xboom|480": {
    "achadosdotb": "2026-12-10T19:00:32.681711+00:00"
+  },
+  "47mm galaxy lte titanio ultra2 watch|2140": {
+   "achadosdotb": "2026-12-11T18:20:33.455670+00:00"
   },
   "481l duplex efficient electrolux free frost geladeira refrigerador|2880": {
    "pechinchou": "2026-12-11T16:50:33.530161+00:00"
@@ -52837,6 +52860,9 @@
   },
   "4k 50 led mini samsung smart soundbar tv|2700": {
    "achadosdotb": "2026-12-11T01:50:29.385950+00:00"
+  },
+  "4k 55 55pug7300 bluetooth comando philips smart tv|2120": {
+   "pechinchou": "2026-12-11T18:20:33.973934+00:00"
   },
   "4k 55 55un85c ai hd lg pro smart|2400": {
    "pechinchou": "2026-12-11T11:40:49.434615+00:00"
@@ -53039,9 +53065,6 @@
   "ate gosto mostrar que tipo upgrade|8000": {
    "gurudaspromos": "2026-12-11T17:11:02.475135+00:00"
   },
-  "audio elite headset imersivo playstation ps5 pulse|800": {
-   "achadosdotb": "2026-12-10T18:10:59.997378+00:00"
-  },
   "b650m ice mae maxsun placa v2 wifi|800": {
    "achadosdotb": "2026-12-11T16:00:37.801341+00:00"
   },
@@ -53115,9 +53138,6 @@
   "driving force g29 logitech pedais volante|1480": {
    "achadosdotb": "2026-12-10T23:50:24.530573+00:00"
   },
-  "dual fuxi gamer h7se havit headset wireless|200": {
-   "achadosdotb": "2026-12-10T18:10:59.998469+00:00"
-  },
   "electrolux free frost geladeira inverter|3100": {
    "pelandobr": "2026-12-11T00:50:29.935241+00:00"
   },
@@ -53149,31 +53169,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T18:10:24.218654+00:00"
+   "ultimo_ok": "2026-12-11T18:20:32.561669+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T18:10:23.659897+00:00"
+   "ultimo_ok": "2026-12-11T18:20:31.981561+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T18:10:24.770245+00:00"
+   "ultimo_ok": "2026-12-11T18:20:33.028737+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T18:10:25.035023+00:00"
+   "ultimo_ok": "2026-12-11T18:20:33.219380+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T18:10:25.287146+00:00"
+   "ultimo_ok": "2026-12-11T18:20:33.433741+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T18:10:24.499488+00:00"
+   "ultimo_ok": "2026-12-11T18:20:32.817718+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T18:10:23.935649+00:00"
+   "ultimo_ok": "2026-12-11T18:20:32.325632+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -53184,7 +53204,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T15:10:57-03:00",
+ "ultima_execucao": "2026-12-11T15:20:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -53509,9 +53529,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14367",
-   "achadosdotb/14368",
-   "achadosdotb/14369",
    "achadosdotb/14370",
    "achadosdotb/14371",
    "achadosdotb/14372",
@@ -53808,7 +53825,10 @@
    "achadosdotb/14667",
    "achadosdotb/14668",
    "achadosdotb/14669",
-   "achadosdotb/14670"
+   "achadosdotb/14670",
+   "achadosdotb/14671",
+   "achadosdotb/14672",
+   "achadosdotb/14673"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -54082,7 +54102,6 @@
    "cupons_desconto/85231"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54255",
    "gurudaspromos/54256",
    "gurudaspromos/54257",
    "gurudaspromos/54258",
@@ -54381,7 +54400,8 @@
    "gurudaspromos/54551",
    "gurudaspromos/54552",
    "gurudaspromos/54553",
-   "gurudaspromos/54554"
+   "gurudaspromos/54554",
+   "gurudaspromos/54555"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -54516,7 +54536,8 @@
    "melhoresdestinos/20654",
    "melhoresdestinos/20655",
    "melhoresdestinos/20656",
-   "melhoresdestinos/20657"
+   "melhoresdestinos/20657",
+   "melhoresdestinos/20658"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -54669,11 +54690,10 @@
    "passageirodeprimeira/30074",
    "passageirodeprimeira/30075",
    "passageirodeprimeira/30076",
-   "passageirodeprimeira/30077"
+   "passageirodeprimeira/30077",
+   "passageirodeprimeira/30078"
   ],
   "pechinchou": [
-   "pechinchou/245142",
-   "pechinchou/245143",
    "pechinchou/245144",
    "pechinchou/245145",
    "pechinchou/245146",
@@ -54971,11 +54991,11 @@
    "pechinchou/245438",
    "pechinchou/245439",
    "pechinchou/245440",
-   "pechinchou/245441"
+   "pechinchou/245441",
+   "pechinchou/245442",
+   "pechinchou/245443"
   ],
   "pelandobr": [
-   "pelandobr/104875",
-   "pelandobr/104876",
    "pelandobr/104877",
    "pelandobr/104878",
    "pelandobr/104879",
@@ -55273,7 +55293,9 @@
    "pelandobr/105171",
    "pelandobr/105172",
    "pelandobr/105173",
-   "pelandobr/105174"
+   "pelandobr/105174",
+   "pelandobr/105175",
+   "pelandobr/105176"
   ]
  }
 }
