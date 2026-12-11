@@ -746,7 +746,7 @@
    "APROVEITA50": "2026-12-08T22:40:32.693161+00:00",
    "BOMAR30": "2026-12-07T13:40:21.850144+00:00",
    "BOOKS10OFF": "2026-12-05T08:50:22.525064+00:00",
-   "CASANATAL40": "2026-12-11T16:20:21.854745+00:00",
+   "CASANATAL40": "2026-12-11T16:30:36.112923+00:00",
    "CC15": "2026-12-11T14:30:30.374787+00:00",
    "COLLECT20": "2026-12-10T22:10:24.021812+00:00",
    "CURTENATAL": "2026-12-10T00:10:22.903833+00:00",
@@ -1002,12 +1002,12 @@
    "LIQUIDA": "2026-12-07T17:40:24.746018+00:00",
    "MELHORESDESTINOS8": "2026-12-07T17:00:37.305401+00:00",
    "MERCADO": "2026-12-09T16:50:21.968786+00:00",
-   "NOT300": "2026-12-04T16:30:25.309101+00:00",
    "PRESENTES20": "2026-12-06T01:00:27.160049+00:00"
   },
   "shopee": {
    "APLIC": "2026-12-08T13:40:24.788007+00:00",
    "APROVEIT4AF": "2026-12-05T14:10:19.233891+00:00",
+   "CH3G4ND01212": "2026-12-11T16:30:36.112923+00:00",
    "CLASSICO50": "2026-12-08T21:00:31.444580+00:00",
    "CUP0M1212SH0PEE": "2026-12-10T19:40:22.647339+00:00",
    "DEZEMBROSH0AF": "2026-12-08T13:00:38.003415+00:00",
@@ -52069,9 +52069,6 @@
   "12000 220v ar btus condicionado d6dna3e frio gree|1120": {
    "pechinchou": "2026-12-11T16:00:38.668662+00:00"
   },
-  "12000 220v ar btus condicionado fi frio hisense|1600": {
-   "pechinchou": "2026-12-10T16:30:31.596255+00:00"
-  },
   "12000 220v ar condicionado eco elgin fr hw|1900": {
    "pechinchou": "2026-12-11T12:20:29.383260+00:00"
   },
@@ -52083,6 +52080,9 @@
   },
   "120hz 22 fhd lg monitor va|380": {
    "achadosdotb": "2026-12-10T18:40:53.321852+00:00"
+  },
+  "120hz 27 gamer monitor s3 samsung|500": {
+   "achadosdotb": "2026-12-11T16:30:37.763420+00:00"
   },
   "127v 20l app espelhado facil limpa micro ondas|380": {
    "pechinchou": "2026-12-10T19:10:40.713112+00:00"
@@ -52768,12 +52768,6 @@
   "colecao dark hearts kingdom ps5 seeker|300": {
    "achadosdotb": "2026-12-11T00:40:49.843231+00:00"
   },
-  "confortavel g335 gamer headset leve logitech|360": {
-   "achadosdotb": "2026-12-10T16:30:31.593442+00:00"
-  },
-  "controle desse jogar pra que se seja|260": {
-   "gurudaspromos": "2026-12-10T16:30:31.596945+00:00"
-  },
   "controle dualsense edicao limitada wolverine|480": {
    "achadosdotb": "2026-12-10T23:30:27.225005+00:00"
   },
@@ -52833,31 +52827,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T16:20:23.067034+00:00"
+   "ultimo_ok": "2026-12-11T16:30:36.938773+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T16:20:22.620037+00:00"
+   "ultimo_ok": "2026-12-11T16:30:36.548258+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T16:20:23.518756+00:00"
+   "ultimo_ok": "2026-12-11T16:30:37.341987+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T16:20:23.725442+00:00"
+   "ultimo_ok": "2026-12-11T16:30:37.530959+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T16:20:23.945845+00:00"
+   "ultimo_ok": "2026-12-11T16:30:37.741237+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T16:20:23.294070+00:00"
+   "ultimo_ok": "2026-12-11T16:30:37.143589+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T16:20:22.834571+00:00"
+   "ultimo_ok": "2026-12-11T16:30:36.734597+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -52868,7 +52862,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T13:20:24-03:00",
+ "ultima_execucao": "2026-12-11T13:30:37-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -53193,9 +53187,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14344",
-   "achadosdotb/14345",
-   "achadosdotb/14346",
    "achadosdotb/14347",
    "achadosdotb/14348",
    "achadosdotb/14349",
@@ -53492,7 +53483,10 @@
    "achadosdotb/14644",
    "achadosdotb/14645",
    "achadosdotb/14646",
-   "achadosdotb/14647"
+   "achadosdotb/14647",
+   "achadosdotb/14648",
+   "achadosdotb/14649",
+   "achadosdotb/14650"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -53762,8 +53756,6 @@
    "cupons_desconto/85227"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54235",
-   "gurudaspromos/54236",
    "gurudaspromos/54237",
    "gurudaspromos/54238",
    "gurudaspromos/54239",
@@ -54061,7 +54053,9 @@
    "gurudaspromos/54531",
    "gurudaspromos/54532",
    "gurudaspromos/54533",
-   "gurudaspromos/54534"
+   "gurudaspromos/54534",
+   "gurudaspromos/54535",
+   "gurudaspromos/54536"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -54349,7 +54343,6 @@
    "passageirodeprimeira/30075"
   ],
   "pechinchou": [
-   "pechinchou/245108",
    "pechinchou/245109",
    "pechinchou/245110",
    "pechinchou/245111",
@@ -54648,11 +54641,10 @@
    "pechinchou/245404",
    "pechinchou/245405",
    "pechinchou/245406",
-   "pechinchou/245407"
+   "pechinchou/245407",
+   "pechinchou/245408"
   ],
   "pelandobr": [
-   "pelandobr/104858",
-   "pelandobr/104859",
    "pelandobr/104860",
    "pelandobr/104861",
    "pelandobr/104862",
@@ -54950,7 +54942,9 @@
    "pelandobr/105154",
    "pelandobr/105155",
    "pelandobr/105156",
-   "pelandobr/105157"
+   "pelandobr/105157",
+   "pelandobr/105158",
+   "pelandobr/105159"
   ]
  }
 }
