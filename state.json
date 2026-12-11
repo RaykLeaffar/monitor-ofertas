@@ -799,6 +799,7 @@
    "ACABA": "2026-12-07T20:40:24.879079+00:00",
    "BELEZA30": "2026-12-07T21:50:24.380178+00:00",
    "BUDS30": "2026-12-06T21:30:25.767313+00:00",
+   "CARTEIRA320": "2026-12-11T15:30:29.180957+00:00",
    "CUPOM10": "2026-12-11T14:00:30.579474+00:00",
    "CUPOMAPPNATALINO": "2026-12-04T15:50:21.946286+00:00",
    "CUPOMCEBOLA": "2026-12-05T18:20:27.491767+00:00",
@@ -826,6 +827,7 @@
    "LU100": "2026-12-10T22:10:24.021812+00:00",
    "LU200": "2026-12-10T19:00:30.659591+00:00",
    "LU350": "2026-12-11T10:40:23.487318+00:00",
+   "LU50": "2026-12-11T15:30:29.180957+00:00",
    "MAGALU": "2026-12-10T22:30:30.992750+00:00",
    "MAGALU300": "2026-12-07T19:50:28.192201+00:00",
    "MERCADO15": "2026-12-08T17:10:25.385369+00:00",
@@ -851,7 +853,6 @@
    "SEULAR100": "2026-12-04T22:50:24.034322+00:00",
    "SEULAR50": "2026-12-04T22:20:21.817620+00:00",
    "TDP4": "2026-12-07T14:30:24.093184+00:00",
-   "TEL300": "2026-12-04T15:30:27.796156+00:00",
    "TEL500": "2026-12-10T22:00:32.661397+00:00",
    "UD10": "2026-12-04T15:50:21.946286+00:00",
    "UD10OFF": "2026-12-04T23:00:38.887803+00:00",
@@ -869,7 +870,7 @@
    "4UMELI": "2026-12-07T02:20:20.522352+00:00",
    "53MELI": "2026-12-10T20:50:20.240730+00:00",
    "5YMELI": "2026-12-08T17:00:29.996112+00:00",
-   "7KMELIMAIS": "2026-12-11T15:10:34.350531+00:00",
+   "7KMELIMAIS": "2026-12-11T15:30:29.180957+00:00",
    "ACABA": "2026-12-07T16:10:25.198960+00:00",
    "ACHEIOFF": "2026-12-08T16:50:20.342102+00:00",
    "APROVEITAHJ": "2026-12-11T14:20:25.358306+00:00",
@@ -7072,6 +7073,20 @@
      "preco": 6546.0,
      "qtd": null,
      "url": "https://t.me/cupons_desconto/83928"
+    }
+   ]
+  },
+  "12 3 7 atinge desconto esquenta galaxy magalu mil s12 tab ultra": {
+   "quando": "2026-12-11T15:30:31.675261+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-15",
+     "id": "pelandobr/101513",
+     "nome": "Samsung Galaxy Tab S12 Ultra 512GB 12GB RAM",
+     "preco": 8279.31,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/101513"
     }
    ]
   },
@@ -47320,17 +47335,6 @@
    "dado": null,
    "quando": "2026-12-03T21:50:29.035703+00:00"
   },
-  "1 512gb 80 camera huawei polegada pro pura": {
-   "dado": {
-    "atual": 8099.1,
-    "fonte": "mediana de 40 dias do Buscapé",
-    "link": "https://www.buscape.com.br/celular/celular-huawei-pura-80-pro-512gb-12-gb",
-    "min40": 8099.1,
-    "nome": "Celular Huawei Pura 80 Pro 512GB 12 GB",
-    "normal": 8099.1
-   },
-   "quando": "2026-12-03T15:20:30.351803+00:00"
-  },
   "10 acido ferulico serum vitamina": {
    "dado": null,
    "quando": "2026-12-05T00:29:55.567120+00:00"
@@ -47485,10 +47489,6 @@
     "normal": 940.0
    },
    "quando": "2026-12-05T14:40:37.641221+00:00"
-  },
-  "179 97 elite fisica midia ps5 resistance sniper": {
-   "dado": null,
-   "quando": "2026-12-03T15:20:30.912381+00:00"
   },
   "180hz 24 37 lg monitor off ultragear": {
    "dado": null,
@@ -47745,17 +47745,6 @@
     "normal": 501.27
    },
    "quando": "2026-12-04T02:30:28.083607+00:00"
-  },
-  "4 4k 50 50u7066 60 78g aoc dled fi hdmi hdr10 hz roku smart tv uhd usb wi": {
-   "dado": {
-    "atual": 1952.25,
-    "fonte": "mediana de 40 dias do Buscapé",
-    "link": "https://www.buscape.com.br/tv/smart-tv-dled-50-aoc-4k-hdr-50u6125-78g-4-hdmi",
-    "min40": 1192,
-    "nome": "Smart TV DLED 50\" AOC 4K HDR 50U6125/78G",
-    "normal": 1889.1
-   },
-   "quando": "2026-12-03T15:20:32.086093+00:00"
   },
   "4 5 af01 airfryer interna litros luz prosdocimo visor wap": {
    "dado": null,
@@ -48106,10 +48095,6 @@
    },
    "quando": "2026-12-03T19:20:29.928923+00:00"
   },
-  "botafogo camisa ii masculina mizuno": {
-   "dado": null,
-   "quando": "2026-12-03T15:20:29.459551+00:00"
-  },
   "brown fio husky mecanico nomadic rgb sem teclado": {
    "dado": null,
    "quando": "2026-12-03T21:00:36.743652+00:00"
@@ -48250,18 +48235,6 @@
   }
  },
  "radar_quase": [
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-06T14:50:25.305963+00:00",
-   "final": 4599.0,
-   "link": "https://tecno.click/rew",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "LG 75 4K NanoCell AI - Smart TV com Google Cast",
-   "normal": 4599.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/13798"
-  },
   {
    "canal": "achadosdotb",
    "data": "2026-12-06T15:40:41.307343+00:00",
@@ -51896,6 +51869,18 @@
    "normal": 2087.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14629"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-11T15:30:31.675291+00:00",
+   "final": 8229.1,
+   "link": "https://tecno.click/3l5",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Galaxy Tab S12 Ultra atinge R$ 3,7 mil de desconto no esquenta 12.12 do Magalu",
+   "normal": 8279.31,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14637"
   }
  ],
  "radar_vistos": {
@@ -51992,6 +51977,9 @@
   },
   "110v 12kg consul dosagem economica lavar maquina|1240": {
    "pechinchou": "2026-12-11T13:20:24.001729+00:00"
+  },
+  "12 3 7 atinge desconto esquenta galaxy magalu|8220": {
+   "achadosdotb": "2026-12-11T15:30:31.139336+00:00"
   },
   "12 absurdo btus hisense mil preco sao|1600": {
    "gurudaspromos": "2026-12-10T17:30:30.440288+00:00"
@@ -52112,9 +52100,6 @@
   },
   "1700w 5l 6 8 air baf65a britania digital|240": {
    "pechinchou": "2026-12-10T16:10:50.675999+00:00"
-  },
-  "179 97 diablo fisico iv ps5|180": {
-   "achadosdotb": "2026-12-10T15:20:29.543207+00:00"
   },
   "17e 256 apple gb iphone|4240": {
    "pechinchou": "2026-12-11T14:40:51.279819+00:00"
@@ -52277,6 +52262,9 @@
   },
   "26 4k 75 75nu855 ai bluetooth cast fi|4520": {
    "pechinchou": "2026-12-11T13:00:39.899678+00:00"
+  },
+  "27 27p1ad bivolt full gamer hd monitor tcl|760": {
+   "achadosdotb": "2026-12-11T15:30:31.138102+00:00"
   },
   "27 4k 65 crystal cupom livre mercado off|3600": {
    "achadosdotb": "2026-12-10T19:40:58.386654+00:00"
@@ -52545,9 +52533,6 @@
   "8 antiaderentes ceramica jogo panelas terrara|280": {
    "pelandobr": "2026-12-11T11:20:25.654898+00:00"
   },
-  "800g gourmet growth protein supplements tiramisu whey|120": {
-   "gurudaspromos": "2026-12-10T15:20:30.392142+00:00"
-  },
   "90 ar condicionado electrolux full inverter maxcomfort split|1460": {
    "pechinchou": "2026-12-11T11:30:27.343564+00:00"
   },
@@ -52799,31 +52784,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T15:20:27.317355+00:00"
+   "ultimo_ok": "2026-12-11T15:30:30.182781+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T15:20:26.684313+00:00"
+   "ultimo_ok": "2026-12-11T15:30:29.729644+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T15:20:27.960962+00:00"
+   "ultimo_ok": "2026-12-11T15:30:30.648391+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T15:20:28.247841+00:00"
+   "ultimo_ok": "2026-12-11T15:30:30.883006+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T15:20:28.534939+00:00"
+   "ultimo_ok": "2026-12-11T15:30:31.108409+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T15:20:27.637923+00:00"
+   "ultimo_ok": "2026-12-11T15:30:30.422769+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T15:20:26.996202+00:00"
+   "ultimo_ok": "2026-12-11T15:30:29.937341+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -52834,7 +52819,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T12:20:28-03:00",
+ "ultima_execucao": "2026-12-11T12:30:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -53155,10 +53140,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14330",
-   "achadosdotb/14332",
-   "achadosdotb/14333",
-   "achadosdotb/14334",
    "achadosdotb/14335",
    "achadosdotb/14336",
    "achadosdotb/14337",
@@ -53454,7 +53435,11 @@
    "achadosdotb/14631",
    "achadosdotb/14632",
    "achadosdotb/14633",
-   "achadosdotb/14634"
+   "achadosdotb/14634",
+   "achadosdotb/14635",
+   "achadosdotb/14636",
+   "achadosdotb/14637",
+   "achadosdotb/14638"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -53722,7 +53707,6 @@
    "cupons_desconto/85225"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54226",
    "gurudaspromos/54227",
    "gurudaspromos/54228",
    "gurudaspromos/54229",
@@ -54021,7 +54005,8 @@
    "gurudaspromos/54522",
    "gurudaspromos/54523",
    "gurudaspromos/54524",
-   "gurudaspromos/54525"
+   "gurudaspromos/54525",
+   "gurudaspromos/54526"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
