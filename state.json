@@ -826,7 +826,6 @@
    "CUPOMAPPNATALINO": "2026-12-04T15:50:21.946286+00:00",
    "CUPOMCEBOLA": "2026-12-05T18:20:27.491767+00:00",
    "CUPOMCREME30": "2026-12-11T13:20:20.485656+00:00",
-   "CUPOMDIACARRINHO": "2026-12-04T13:20:26.643987+00:00",
    "CUPOMDIACOCINERO": "2026-12-09T13:10:20.370111+00:00",
    "CUPOMDIAESCOVA": "2026-12-11T13:20:20.485656+00:00",
    "CUPOMDIANATAL": "2026-12-08T13:40:24.788007+00:00",
@@ -921,7 +920,6 @@
    "F8MELI": "2026-12-11T12:30:28.611049+00:00",
    "FASHION": "2026-12-10T20:10:26.265025+00:00",
    "FAVORITO15": "2026-12-09T17:40:20.860765+00:00",
-   "FORTUNADEZEMBRO": "2026-12-04T13:20:26.643987+00:00",
    "FORTUNATAL": "2026-12-10T18:00:30.561761+00:00",
    "FRMELI": "2026-12-11T12:40:25.295783+00:00",
    "GARAGEMPRO": "2026-12-08T12:30:27.187772+00:00",
@@ -995,7 +993,6 @@
    "PROMOTECHCASA": "2026-12-04T16:20:22.399538+00:00",
    "QUEROOFF": "2026-12-05T19:10:22.763446+00:00",
    "QUEROPROMOS25": "2026-12-06T13:30:30.176672+00:00",
-   "RELAMPAGO": "2026-12-04T13:20:26.643987+00:00",
    "RESGATE": "2026-12-06T16:30:24.632784+00:00",
    "SEMPRECOMSP": "2026-12-07T13:30:25.616084+00:00",
    "SEUFAVORITO30": "2026-12-10T17:20:22.518540+00:00",
@@ -1004,7 +1001,7 @@
    "SUPERDESCONTO": "2026-12-08T00:40:22.569802+00:00",
    "SUPERPROMO35": "2026-12-09T02:50:25.685763+00:00",
    "TDMELI": "2026-12-10T18:40:25.098169+00:00",
-   "TECHMELIHJ": "2026-12-11T13:20:20.485656+00:00",
+   "TECHMELIHJ": "2026-12-11T13:30:27.871601+00:00",
    "UDMELI": "2026-12-07T13:20:18.743410+00:00",
    "USMELI": "2026-12-08T14:00:40.491205+00:00",
    "VALEAPENANOML": "2026-12-11T11:30:25.288326+00:00",
@@ -1027,6 +1024,7 @@
   "outras": {
    "ACHADOSDETENIS": "2026-12-11T01:20:25.242509+00:00",
    "CASUAL30": "2026-12-11T01:00:30.728759+00:00",
+   "DUPLO14": "2026-12-11T13:30:27.871601+00:00",
    "ELETRONATAL": "2026-12-07T19:50:28.192201+00:00",
    "INSANO": "2026-12-06T18:50:18.185700+00:00",
    "LIQUIDA": "2026-12-07T17:40:24.746018+00:00",
@@ -13908,6 +13906,10 @@
   },
   "191 3650mb 80 cusu m2 nvme ssd": {
    "quando": "2026-12-10T00:50:21.930518+00:00",
+   "regs": []
+  },
+  "199 2 256gb 5g 60 8gb edge fusion motorola": {
+   "quando": "2026-12-11T13:30:31.252472+00:00",
    "regs": []
   },
   "1k curvado gigante menos samsung": {
@@ -38075,6 +38077,20 @@
     }
    ]
   },
+  "batata crocante mais mesa muito": {
+   "quando": "2026-12-11T13:30:31.795739+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-11",
+     "id": "gurudaspromos/54501",
+     "nome": "BATATA CROCANTE E MUITO MAIS NA MESA",
+     "preco": 258.39,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54501"
+    }
+   ]
+  },
   "bdp flyer mesh puma runner tenis": {
    "quando": "2026-12-05T20:00:39.971925+00:00",
    "regs": [
@@ -47228,10 +47244,6 @@
    "dado": null,
    "quando": "2026-12-04T02:50:31.553478+00:00"
   },
-  "2 basica camisetas reserva": {
-   "dado": null,
-   "quando": "2026-12-03T13:20:31.598146+00:00"
-  },
   "2 bluetooth caixa encore essential jbl partybox som": {
    "dado": null,
    "quando": "2026-12-05T12:40:40.530312+00:00"
@@ -48008,30 +48020,6 @@
   }
  },
  "radar_quase": [
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-06T00:50:23.577937+00:00",
-   "final": 577.99,
-   "link": "https://tecno.click/0lf",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Projetor GCZ PT06 Android 4K HD",
-   "normal": 577.99,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/13771"
-  },
-  {
-   "canal": "gurudaspromos",
-   "data": "2026-12-06T01:10:41.485019+00:00",
-   "final": 315.0,
-   "link": "https://meli.la/1wcPrHa",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (5 promoções em 1 meses)",
-   "nome": "Tenis Adidas Rapidmove Go",
-   "normal": 307.0,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/53738"
-  },
   {
    "canal": "achadosdotb",
    "data": "2026-12-06T03:11:34.191041+00:00",
@@ -51655,6 +51643,30 @@
    "normal": 172.3,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/54495"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-11T13:30:31.252509+00:00",
+   "final": 2199.0,
+   "link": "https://tecno.click/4kk",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Motorola Edge 60 Fusion 5G 256GB + 8GB por R$2.199",
+   "normal": 2199.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14607"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-11T13:30:31.795766+00:00",
+   "final": 258.39,
+   "link": "https://meli.la/1tnG41R",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "BATATA CROCANTE E MUITO MAIS NA MESA",
+   "normal": 258.39,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54501"
   }
  ],
  "radar_vistos": {
@@ -51669,9 +51681,6 @@
   },
   "0 1tb 2 2280 3 lexar nm610 pcie|660": {
    "pelandobr": "2026-12-10T17:10:49.194819+00:00"
-  },
-  "0 255hz 27 3ms asus gamer hdr ips|1060": {
-   "pelandobr": "2026-12-10T13:30:31.171964+00:00"
   },
   "0 4k android13 bluetooth casa cinema fi full|160": {
    "pechinchou": "2026-12-10T14:40:44.971711+00:00"
@@ -51749,10 +51758,6 @@
   "110v 12kg consul dosagem economica lavar maquina|1240": {
    "pechinchou": "2026-12-11T13:20:24.001729+00:00"
   },
-  "110v 8 blf08bs brastemp lava loucas servicos|1560": {
-   "achadosdotb": "2026-12-10T13:30:31.173613+00:00",
-   "pechinchou": "2026-12-10T12:30:29.789677+00:00"
-  },
   "12 absurdo btus hisense mil preco sao|1600": {
    "gurudaspromos": "2026-12-10T17:30:30.440288+00:00"
   },
@@ -51771,9 +51776,6 @@
   "120hz 128gb 2k 6gb 7 9 c1 pad|1360": {
    "achadosdotb": "2026-12-10T17:30:29.919600+00:00"
   },
-  "120hz 17c 8gb ram redmi tela xiaomi|1080": {
-   "achadosdotb": "2026-12-10T13:30:31.173247+00:00"
-  },
   "120hz 22 fhd lg monitor va|380": {
    "achadosdotb": "2026-12-10T18:40:53.321852+00:00"
   },
@@ -51786,14 +51788,14 @@
   "127v 446l black bt58 bt58pv3ba free frost geladeira|2900": {
    "pechinchou": "2026-12-10T23:20:24.611566+00:00"
   },
-  "128gb 12mp 5000 50mp 5g 6 6gb 7|1160": {
-   "pechinchou": "2026-12-10T13:20:26.758190+00:00"
-  },
   "128gb 12mp 50mp 5g 6 6gb 7 a36|1240": {
    "pechinchou": "2026-12-11T12:10:55.243442+00:00"
   },
   "128gb 12mp 5g 6 7 8gb cam fe|3000": {
    "pechinchou": "2026-12-10T22:00:36.883330+00:00"
+  },
+  "128gb 50mp 5200 5g bateria g37 mah moto|900": {
+   "achadosdotb": "2026-12-11T13:30:29.805299+00:00"
   },
   "128gb 50mp 5g 6 6gb 7 a37 ai|1400": {
    "pechinchou": "2026-12-11T01:50:29.387831+00:00"
@@ -51887,6 +51889,9 @@
   },
   "180 aster jantar sala|1800": {
    "gurudaspromos": "2026-12-10T20:30:37.335036+00:00"
+  },
+  "199 2 256gb 5g 60 8gb edge fusion|2200": {
+   "achadosdotb": "2026-12-11T13:30:29.806569+00:00"
   },
   "1kg baunilha concentrado max po pro proteina sabor|80": {
    "pechinchou": "2026-12-10T20:30:36.474384+00:00"
@@ -52013,9 +52018,6 @@
   },
   "24000 ar btus condicionado easm24000fi eos frio regional|2640": {
    "pechinchou": "2026-12-11T11:20:25.655618+00:00"
-  },
-  "240hz 27 asrock dp full gamer hd hdmi|740": {
-   "pelandobr": "2026-12-10T13:30:31.172415+00:00"
   },
   "25 55 7 8 ai ger hdr10 lg|2240": {
    "pechinchou": "2026-12-11T02:30:32.638242+00:00"
@@ -52439,6 +52441,9 @@
   "ate cara essa familia heranca panela tem|340": {
    "gurudaspromos": "2026-12-10T17:00:36.023183+00:00"
   },
+  "ate casa dias fresquinha mais nos quentes|1460": {
+   "gurudaspromos": "2026-12-11T13:30:31.796417+00:00"
+  },
   "audio elite headset imersivo playstation ps5 pulse|800": {
    "achadosdotb": "2026-12-10T18:10:59.997378+00:00"
   },
@@ -52447,6 +52452,9 @@
   },
   "base king m999 mode mouse redragon tri ultra|160": {
    "achadosdotb": "2026-12-10T16:10:50.674370+00:00"
+  },
+  "batata crocante mais mesa muito|260": {
+   "gurudaspromos": "2026-12-11T13:30:31.253177+00:00"
   },
   "bem equipado esse galaxy ta|1160": {
    "gurudaspromos": "2026-12-10T16:10:50.677670+00:00"
@@ -52498,6 +52506,9 @@
   },
   "cancelamento fone imersivo ldac p31i ruido soundcore|280": {
    "achadosdotb": "2026-12-10T15:41:04.391907+00:00"
+  },
+  "cantinho colecao especial pra sua vinhos|880": {
+   "gurudaspromos": "2026-12-11T13:30:31.798718+00:00"
   },
   "celular fio fone ki mesmo sem|1260": {
    "gurudaspromos": "2026-12-11T13:20:24.869436+00:00"
@@ -52572,41 +52583,41 @@
   "lifestyle masculino park puma tenis|180": {
    "cupons_desconto": "2026-12-10T20:50:22.309976+00:00"
   },
-  "makita|200": {
-   "gurudaspromos": "2026-12-10T13:20:26.758828+00:00"
-  },
   "manta masculino nike tenis terra|320": {
    "pechinchou": "2026-12-11T11:50:36.458874+00:00"
+  },
+  "ultima|2460": {
+   "gurudaspromos": "2026-12-11T13:30:31.799203+00:00"
   }
  },
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T13:20:21.554318+00:00"
+   "ultimo_ok": "2026-12-11T13:30:28.876843+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T13:20:21.072403+00:00"
+   "ultimo_ok": "2026-12-11T13:30:28.422794+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T13:20:22.028553+00:00"
+   "ultimo_ok": "2026-12-11T13:30:29.339111+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T13:20:22.250447+00:00"
+   "ultimo_ok": "2026-12-11T13:30:29.546695+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T13:20:22.483155+00:00"
+   "ultimo_ok": "2026-12-11T13:30:29.772316+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T13:20:21.796031+00:00"
+   "ultimo_ok": "2026-12-11T13:30:29.114423+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-11T13:20:21.299767+00:00"
+   "ultimo_ok": "2026-12-11T13:30:28.645457+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -52617,7 +52628,7 @@
  "telegram": {
   "offset": 617969553
  },
- "ultima_execucao": "2026-12-11T10:20:25-03:00",
+ "ultima_execucao": "2026-12-11T10:30:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -52929,8 +52940,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14300",
-   "achadosdotb/14301",
    "achadosdotb/14302",
    "achadosdotb/14303",
    "achadosdotb/14304",
@@ -53228,7 +53237,9 @@
    "achadosdotb/14602",
    "achadosdotb/14603",
    "achadosdotb/14604",
-   "achadosdotb/14605"
+   "achadosdotb/14605",
+   "achadosdotb/14606",
+   "achadosdotb/14607"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -53488,14 +53499,10 @@
    "cupons_desconto/85217",
    "cupons_desconto/85218",
    "cupons_desconto/85219",
-   "cupons_desconto/85220"
+   "cupons_desconto/85220",
+   "cupons_desconto/85221"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54201",
-   "gurudaspromos/54202",
-   "gurudaspromos/54203",
-   "gurudaspromos/54204",
-   "gurudaspromos/54205",
    "gurudaspromos/54206",
    "gurudaspromos/54207",
    "gurudaspromos/54208",
@@ -53790,7 +53797,12 @@
    "gurudaspromos/54497",
    "gurudaspromos/54498",
    "gurudaspromos/54499",
-   "gurudaspromos/54500"
+   "gurudaspromos/54500",
+   "gurudaspromos/54501",
+   "gurudaspromos/54502",
+   "gurudaspromos/54503",
+   "gurudaspromos/54504",
+   "gurudaspromos/54505"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -53916,7 +53928,8 @@
    "melhoresdestinos/20645",
    "melhoresdestinos/20646",
    "melhoresdestinos/20647",
-   "melhoresdestinos/20648"
+   "melhoresdestinos/20648",
+   "melhoresdestinos/20649"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -54366,7 +54379,6 @@
    "pechinchou/245371"
   ],
   "pelandobr": [
-   "pelandobr/104830",
    "pelandobr/104831",
    "pelandobr/104832",
    "pelandobr/104833",
@@ -54665,7 +54677,8 @@
    "pelandobr/105126",
    "pelandobr/105127",
    "pelandobr/105128",
-   "pelandobr/105129"
+   "pelandobr/105129",
+   "pelandobr/105130"
   ]
  }
 }
