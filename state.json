@@ -992,7 +992,7 @@
    "MELIXV": "2026-12-05T15:00:33.122636+00:00",
    "MELIYR": "2026-12-09T19:00:33.329149+00:00",
    "MELIZA": "2026-12-05T20:10:24.548171+00:00",
-   "MERCADO": "2026-12-11T15:10:34.350531+00:00",
+   "MERCADO": "2026-12-12T11:20:32.547069+00:00",
    "MEUDESCONTO": "2026-12-11T20:00:39.058513+00:00",
    "MUITOBARATO": "2026-12-11T16:10:24.169102+00:00",
    "MUNDOINFANTIL": "2026-12-05T22:00:27.941236+00:00",
@@ -1020,6 +1020,7 @@
    "QUEROPROMOS25": "2026-12-06T13:30:30.176672+00:00",
    "RESGATE": "2026-12-06T16:30:24.632784+00:00",
    "SEMPRECOMSP": "2026-12-07T13:30:25.616084+00:00",
+   "SEMPREOFF": "2026-12-12T11:20:32.547069+00:00",
    "SEUFAVORITO30": "2026-12-10T17:20:22.518540+00:00",
    "SONOMELI": "2026-12-06T21:10:20.230552+00:00",
    "SUPERDESCONTO": "2026-12-08T00:40:22.569802+00:00",
@@ -54228,10 +54229,6 @@
    "dado": null,
    "quando": "2026-12-05T01:00:33.162109+00:00"
   },
-  "43 full hd samsung smart tv": {
-   "dado": null,
-   "quando": "2026-12-04T11:20:27.419819+00:00"
-  },
   "46h 500w bateria bluetooth caixa ipx6 som": {
    "dado": null,
    "quando": "2026-12-05T15:10:52.466879+00:00"
@@ -58201,6 +58198,9 @@
   "007 amazon edicao especial first light ps5|200": {
    "achadosdotb": "2026-12-12T01:30:27.624118+00:00"
   },
+  "01 200w 30h aiwa bbs bg bluetooth boombox|1060": {
+   "pechinchou": "2026-12-12T11:20:35.202589+00:00"
+  },
   "01 8l afd air bi cesto duplo fryer|560": {
    "pechinchou": "2026-12-11T21:41:08.050404+00:00"
   },
@@ -58570,9 +58570,6 @@
   "2025 32 h5000f hd samsung smart tv|880": {
    "pechinchou": "2026-12-12T04:20:23.310230+00:00"
   },
-  "2026 26 43 43nu850bpsa 4k 7 ai bluetooth|1660": {
-   "pechinchou": "2026-12-11T11:20:25.656606+00:00"
-  },
   "2026 32 ai hd lb650 lg smart tv|960": {
    "pechinchou": "2026-12-11T12:20:29.384916+00:00"
   },
@@ -58605,9 +58602,6 @@
   },
   "24 24g54 bivolt full gamer hd monitor tcl|480": {
    "pelandobr": "2026-12-11T14:00:32.586787+00:00"
-  },
-  "24000 ar btus condicionado easm24000fi eos frio regional|2640": {
-   "pechinchou": "2026-12-11T11:20:25.655618+00:00"
   },
   "24000 ar btus condicionado easm24000fi eos frio split|2540": {
    "pechinchou": "2026-12-11T22:00:35.829883+00:00"
@@ -58950,9 +58944,6 @@
   "720p android hy300 mini pro projetor tv|260": {
    "achadosdotb": "2026-12-11T19:50:37.644012+00:00"
   },
-  "8 antiaderentes ceramica jogo panelas terrara|280": {
-   "pelandobr": "2026-12-11T11:20:25.654898+00:00"
-  },
   "8 blf08bs brastemp inox lava loucas servicos|1440": {
    "pechinchou": "2026-12-11T21:41:08.049026+00:00"
   },
@@ -59091,6 +59082,9 @@
   "bar c14 led link lumina notebook positivo tecla|1280": {
    "achadosdotb": "2026-12-12T03:30:27.208478+00:00"
   },
+  "base gamer montar pc pra respeito|560": {
+   "gurudaspromos": "2026-12-12T11:20:35.207977+00:00"
+  },
   "basike mecanico mode rgb teclado tri|320": {
    "achadosdotb": "2026-12-11T22:41:33.713915+00:00"
   },
@@ -59207,31 +59201,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:10:24.093560+00:00"
+   "ultimo_ok": "2026-12-12T11:20:33.895103+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:10:23.507000+00:00"
+   "ultimo_ok": "2026-12-12T11:20:33.248120+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:10:24.722937+00:00"
+   "ultimo_ok": "2026-12-12T11:20:34.532722+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:10:24.988959+00:00"
+   "ultimo_ok": "2026-12-12T11:20:34.867861+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:10:25.313972+00:00"
+   "ultimo_ok": "2026-12-12T11:20:35.184603+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:10:24.425505+00:00"
+   "ultimo_ok": "2026-12-12T11:20:34.211848+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:10:23.780260+00:00"
+   "ultimo_ok": "2026-12-12T11:20:33.558017+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -59242,7 +59236,7 @@
  "telegram": {
   "offset": 617969558
  },
- "ultima_execucao": "2026-12-12T08:11:56-03:00",
+ "ultima_execucao": "2026-12-12T08:20:35-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -60161,8 +60155,6 @@
    "cupons_desconto/85247"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54302",
-   "gurudaspromos/54303",
    "gurudaspromos/54304",
    "gurudaspromos/54305",
    "gurudaspromos/54306",
@@ -60460,7 +60452,9 @@
    "gurudaspromos/54598",
    "gurudaspromos/54599",
    "gurudaspromos/54600",
-   "gurudaspromos/54601"
+   "gurudaspromos/54601",
+   "gurudaspromos/54602",
+   "gurudaspromos/54603"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -60766,9 +60760,6 @@
    "passageirodeprimeira/30084"
   ],
   "pechinchou": [
-   "pechinchou/245285",
-   "pechinchou/245286",
-   "pechinchou/245287",
    "pechinchou/245288",
    "pechinchou/245289",
    "pechinchou/245290",
@@ -61065,10 +61056,12 @@
    "pechinchou/245583",
    "pechinchou/245584",
    "pechinchou/245585",
-   "pechinchou/245586"
+   "pechinchou/245586",
+   "pechinchou/245587",
+   "pechinchou/245588",
+   "pechinchou/245589"
   ],
   "pelandobr": [
-   "pelandobr/104953",
    "pelandobr/104954",
    "pelandobr/104955",
    "pelandobr/104956",
@@ -61367,7 +61360,8 @@
    "pelandobr/105249",
    "pelandobr/105250",
    "pelandobr/105251",
-   "pelandobr/105252"
+   "pelandobr/105252",
+   "pelandobr/105253"
   ]
  }
 }
