@@ -1135,7 +1135,7 @@
    "MAISOFERTAS30": "2026-12-11T23:40:19.181636+00:00",
    "MAISOFERTAS35": "2026-12-12T21:00:33.613219+00:00",
    "MEGADESCONTO": "2026-12-09T21:50:25.472813+00:00",
-   "MELHORESOFERTAS": "2026-12-12T21:10:27.019500+00:00",
+   "MELHORESOFERTAS": "2026-12-12T21:20:21.028357+00:00",
    "MELHORESPRECOS": "2026-12-11T22:40:24.800556+00:00",
    "MELI03": "2026-12-09T13:00:33.584956+00:00",
    "MELI0R": "2026-12-07T16:50:19.549237+00:00",
@@ -24337,6 +24337,29 @@
      "preco": 854.15,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/54091"
+    }
+   ]
+  },
+  "250w autonomia caixa lg potencia som xboom xl7t": {
+   "quando": "2026-12-12T21:20:24.256683+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-11",
+     "id": "pelandobr/105122",
+     "nome": "Caixa Som LG XBOOM XL7T Bluetooth 5.1 250W",
+     "preco": 1214.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/105122"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2025-12-07",
+     "id": "gurudaspromos/13651",
+     "nome": "Caixa de som LG XBOOM XL7T 250W",
+     "preco": 1927.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/13651"
     }
    ]
   },
@@ -63369,18 +63392,6 @@
  "radar_quase": [
   {
    "canal": "gurudaspromos",
-   "data": "2026-12-07T22:10:57.946108+00:00",
-   "final": 2696.61,
-   "link": "https://s.shopee.com.br/3VmQNLf6BW",
-   "loja": "shopee",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "LAVA, SECA E AINDA AJUDA A ECONOMIZAR ENERGIA",
-   "normal": 2696.61,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/53964"
-  },
-  {
-   "canal": "gurudaspromos",
    "data": "2026-12-07T22:40:39.345504+00:00",
    "final": 1356.91,
    "link": "https://s.shopee.com.br/AUwAkGyHoQ",
@@ -67008,6 +67019,18 @@
    "normal": 78.0,
    "nota": 55,
    "post": "https://t.me/pechinchou/245801"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-12T21:20:24.256716+00:00",
+   "final": 1299.0,
+   "link": "https://tecno.click/bog",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (2 promoções em 12 meses)",
+   "nome": "Caixa de Som LG XBOOM XL7T 250W - Potência e Autonomia",
+   "normal": 1570.5,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14924"
   }
  ],
  "radar_vistos": {
@@ -67305,6 +67328,9 @@
   "14 capacidade ciclo kg manchas tira|1540": {
    "gurudaspromos": "2026-12-12T17:11:40.918924+00:00"
   },
+  "1400w 1650psi alta easywash electrolux lavadora pressao qws1650|280": {
+   "pechinchou": "2026-12-12T21:20:24.260469+00:00"
+  },
   "140w basike bateria boombox caixa gigante som|420": {
    "achadosdotb": "2026-12-12T20:10:57.370222+00:00"
   },
@@ -67555,6 +67581,9 @@
   "25 55 7 8 ai ger hdr10 lg|2240": {
    "pechinchou": "2026-12-12T19:11:01.972199+00:00"
   },
+  "250w autonomia caixa lg potencia som xboom xl7t|1300": {
+   "achadosdotb": "2026-12-12T21:20:23.031269+00:00"
+  },
   "256 49 air desconto gb iphone livre mercado|5220": {
    "achadosdotb": "2026-12-12T17:40:52.079049+00:00"
   },
@@ -67569,6 +67598,9 @@
   },
   "256gb 5g bateria jovi monstro t1|800": {
    "achadosdotb": "2026-12-12T16:50:28.894166+00:00"
+  },
+  "256gb 5g celular galaxy prata s25 samsung|3300": {
+   "pelandobr": "2026-12-12T21:20:23.025730+00:00"
   },
   "256gb mais memoria smartphone|660": {
    "achadosdotb": "2026-12-12T18:30:26.799440+00:00"
@@ -68238,31 +68270,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T21:10:28.397283+00:00"
+   "ultimo_ok": "2026-12-12T21:20:22.047783+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T21:10:27.745839+00:00"
+   "ultimo_ok": "2026-12-12T21:20:21.619819+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T21:10:29.107431+00:00"
+   "ultimo_ok": "2026-12-12T21:20:22.485300+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T21:10:29.393980+00:00"
+   "ultimo_ok": "2026-12-12T21:20:22.792516+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T21:10:29.685146+00:00"
+   "ultimo_ok": "2026-12-12T21:20:23.008227+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T21:10:28.758061+00:00"
+   "ultimo_ok": "2026-12-12T21:20:22.276508+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T21:10:28.047080+00:00"
+   "ultimo_ok": "2026-12-12T21:20:21.818050+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -68273,7 +68305,7 @@
  "telegram": {
   "offset": 617969562
  },
- "ultima_execucao": "2026-12-12T18:10:55-03:00",
+ "ultima_execucao": "2026-12-12T18:20:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -68607,9 +68639,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14622",
-   "achadosdotb/14623",
-   "achadosdotb/14624",
    "achadosdotb/14625",
    "achadosdotb/14626",
    "achadosdotb/14627",
@@ -68906,7 +68935,10 @@
    "achadosdotb/14920",
    "achadosdotb/14921",
    "achadosdotb/14922",
-   "achadosdotb/14923"
+   "achadosdotb/14923",
+   "achadosdotb/14924",
+   "achadosdotb/14925",
+   "achadosdotb/14926"
   ],
   "cupons_desconto": [
    "cupons_desconto/84967",
@@ -69211,8 +69243,6 @@
    "cupons_desconto/85266"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54469",
-   "gurudaspromos/54470",
    "gurudaspromos/54471",
    "gurudaspromos/54472",
    "gurudaspromos/54473",
@@ -69510,7 +69540,9 @@
    "gurudaspromos/54765",
    "gurudaspromos/54766",
    "gurudaspromos/54767",
-   "gurudaspromos/54768"
+   "gurudaspromos/54768",
+   "gurudaspromos/54769",
+   "gurudaspromos/54770"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -69838,8 +69870,6 @@
    "passageirodeprimeira/30097"
   ],
   "pechinchou": [
-   "pechinchou/245505",
-   "pechinchou/245506",
    "pechinchou/245507",
    "pechinchou/245508",
    "pechinchou/245509",
@@ -70137,11 +70167,11 @@
    "pechinchou/245803",
    "pechinchou/245804",
    "pechinchou/245805",
-   "pechinchou/245806"
+   "pechinchou/245806",
+   "pechinchou/245807",
+   "pechinchou/245808"
   ],
   "pelandobr": [
-   "pelandobr/105035",
-   "pelandobr/105036",
    "pelandobr/105037",
    "pelandobr/105038",
    "pelandobr/105039",
@@ -70439,7 +70469,9 @@
    "pelandobr/105331",
    "pelandobr/105332",
    "pelandobr/105333",
-   "pelandobr/105334"
+   "pelandobr/105334",
+   "pelandobr/105335",
+   "pelandobr/105336"
   ]
  }
 }
