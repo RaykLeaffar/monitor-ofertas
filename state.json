@@ -1134,7 +1134,6 @@
    "LOOKDODIA": "2026-12-10T17:50:26.048415+00:00",
    "LYMELI": "2026-12-10T18:40:25.098169+00:00",
    "M9MELI": "2026-12-09T13:00:33.584956+00:00",
-   "MAISCUPONS30": "2026-12-05T23:18:57.488638+00:00",
    "MAISDESCONTO": "2026-12-08T15:30:28.341883+00:00",
    "MAISOFERTAS30": "2026-12-11T23:40:19.181636+00:00",
    "MAISOFERTAS35": "2026-12-12T21:00:33.613219+00:00",
@@ -45750,6 +45749,29 @@
     }
    ]
   },
+  "alexa aspirador google mapeamento robo robot w1000 wap": {
+   "quando": "2026-12-12T23:20:26.122395+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-03-30",
+     "id": "cupons_desconto/60813",
+     "nome": "Parcelado Amazon Prime Robô Aspirador de Pó WAP ROBOT W1000 Mapeamento de Tempo ",
+     "preco": 1199.4,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/60813"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-09",
+     "id": "pechinchou/220334",
+     "nome": "Robô Aspirador Com Mapeamento Wap Robot W1000 Alexa Google",
+     "preco": 985.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/220334"
+    }
+   ]
+  },
   "alexa bettdow fb041 gps ip68 smartwatch": {
    "quando": "2026-12-12T23:11:49.371523+00:00",
    "regs": [
@@ -64194,19 +64216,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-08T11:00:41.814068+00:00",
-   "final": 904.0,
-   "link": "https://tecno.click/0n1",
-   "loja": "aliexpress",
-   "minimo": 746.0,
-   "motivo": "+21% do menor preço do histórico",
-   "nome": "Samsung Galaxy Watch8 40mm Branco 32GB Bluetooth",
-   "normal": 989.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14040"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-08T11:00:42.772673+00:00",
    "final": 1352.8,
    "link": "https://tecno.click/m1u",
@@ -67833,6 +67842,18 @@
    "normal": 171.15,
    "nota": 65,
    "post": "https://t.me/achadosdotb/14949"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-12T23:20:26.122430+00:00",
+   "final": 999.0,
+   "link": "https://tecno.click/qdq",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (2 promoções em 18 meses)",
+   "nome": "Robô Aspirador Com Mapeamento Wap Robot W1000 Alexa Google",
+   "normal": 1092.2,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14952"
   }
  ],
  "radar_vistos": {
@@ -68335,9 +68356,6 @@
   "200w bluetooth caixa dagua prova som|500": {
    "achadosdotb": "2026-12-12T11:30:33.977833+00:00"
   },
-  "200x237x47cm 8 cinamomo guarda off paris portas roupa|700": {
-   "pechinchou": "2026-12-11T23:20:24.791046+00:00"
-  },
   "2025 32 h5000f hd samsung smart tv|880": {
    "pechinchou": "2026-12-12T04:20:23.310230+00:00"
   },
@@ -68448,9 +68466,6 @@
   },
   "32 32s5155 78g aoc core dled fi quad|760": {
    "pechinchou": "2026-12-12T04:40:45.571179+00:00"
-  },
-  "32 4k lg monitor tela uhd ultrafine|1640": {
-   "gurudaspromos": "2026-12-11T23:20:24.791778+00:00"
   },
   "32 bluetooth efl fi hd smart tv wi|760": {
    "achadosdotb": "2026-12-11T23:50:22.071979+00:00",
@@ -68756,7 +68771,8 @@
    "pechinchou": "2026-12-12T03:40:47.299719+00:00"
   },
   "60 fps pele principia protetor rotina sensivel skincare|80": {
-   "pechinchou": "2026-12-12T21:30:30.025823+00:00"
+   "pechinchou": "2026-12-12T21:30:30.025823+00:00",
+   "pelandobr": "2026-12-12T23:20:25.432399+00:00"
   },
   "601 b550m gaming msi plus wifi6e|600": {
    "achadosdotb": "2026-12-12T17:00:38.416678+00:00"
@@ -68832,6 +68848,9 @@
   },
   "air aparelho forno fryer mesmo|1380": {
    "gurudaspromos": "2026-12-12T12:40:42.999616+00:00"
+  },
+  "alexa aspirador google mapeamento robo robot w1000 wap|1000": {
+   "achadosdotb": "2026-12-12T23:20:25.434780+00:00"
   },
   "alexa bettdow fb041 gps ip68 smartwatch|160": {
    "achadosdotb": "2026-12-12T23:11:48.218538+00:00"
@@ -69078,31 +69097,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:10:32.057748+00:00"
+   "ultimo_ok": "2026-12-12T23:20:24.488625+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:10:31.410688+00:00"
+   "ultimo_ok": "2026-12-12T23:20:23.934141+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:10:32.684410+00:00"
+   "ultimo_ok": "2026-12-12T23:20:24.971894+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:10:32.975376+00:00"
+   "ultimo_ok": "2026-12-12T23:20:25.189248+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:10:33.356133+00:00"
+   "ultimo_ok": "2026-12-12T23:20:25.415882+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:10:32.371851+00:00"
+   "ultimo_ok": "2026-12-12T23:20:24.736397+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:10:31.712839+00:00"
+   "ultimo_ok": "2026-12-12T23:20:24.220420+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -69113,7 +69132,7 @@
  "telegram": {
   "offset": 617969562
  },
- "ultima_execucao": "2026-12-12T20:11:49-03:00",
+ "ultima_execucao": "2026-12-12T20:20:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -69447,8 +69466,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14650",
-   "achadosdotb/14651",
    "achadosdotb/14652",
    "achadosdotb/14653",
    "achadosdotb/14654",
@@ -69746,7 +69763,9 @@
    "achadosdotb/14948",
    "achadosdotb/14949",
    "achadosdotb/14950",
-   "achadosdotb/14951"
+   "achadosdotb/14951",
+   "achadosdotb/14952",
+   "achadosdotb/14953"
   ],
   "cupons_desconto": [
    "cupons_desconto/84970",
@@ -70051,7 +70070,6 @@
    "cupons_desconto/85269"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54485",
    "gurudaspromos/54486",
    "gurudaspromos/54487",
    "gurudaspromos/54488",
@@ -70350,7 +70368,8 @@
    "gurudaspromos/54781",
    "gurudaspromos/54782",
    "gurudaspromos/54783",
-   "gurudaspromos/54784"
+   "gurudaspromos/54784",
+   "gurudaspromos/54785"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -70678,13 +70697,6 @@
    "passageirodeprimeira/30097"
   ],
   "pechinchou": [
-   "pechinchou/245550",
-   "pechinchou/245551",
-   "pechinchou/245552",
-   "pechinchou/245553",
-   "pechinchou/245554",
-   "pechinchou/245555",
-   "pechinchou/245556",
    "pechinchou/245557",
    "pechinchou/245558",
    "pechinchou/245559",
@@ -70977,11 +70989,16 @@
    "pechinchou/245846",
    "pechinchou/245847",
    "pechinchou/245848",
-   "pechinchou/245849"
+   "pechinchou/245849",
+   "pechinchou/245850",
+   "pechinchou/245851",
+   "pechinchou/245852",
+   "pechinchou/245853",
+   "pechinchou/245854",
+   "pechinchou/245855",
+   "pechinchou/245856"
   ],
   "pelandobr": [
-   "pelandobr/105052",
-   "pelandobr/105053",
    "pelandobr/105054",
    "pelandobr/105055",
    "pelandobr/105056",
@@ -71279,7 +71296,9 @@
    "pelandobr/105348",
    "pelandobr/105349",
    "pelandobr/105350",
-   "pelandobr/105351"
+   "pelandobr/105351",
+   "pelandobr/105352",
+   "pelandobr/105353"
   ]
  }
 }
