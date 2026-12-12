@@ -1093,7 +1093,7 @@
    "BTMELI": "2026-12-12T21:50:20.586451+00:00",
    "BUMELI": "2026-12-08T17:10:25.385369+00:00",
    "CANTONOVO": "2026-12-09T17:40:20.860765+00:00",
-   "CCMELI": "2026-12-12T23:10:30.702600+00:00",
+   "CCMELI": "2026-12-12T23:30:27.130649+00:00",
    "CLIENTETOP": "2026-12-10T14:10:28.579850+00:00",
    "CLIENTEVIP": "2026-12-11T11:00:32.614053+00:00",
    "CORREAGORA": "2026-12-12T23:10:30.702600+00:00",
@@ -41724,6 +41724,20 @@
     }
    ]
   },
+  "6 controle forza horizon imperdivel xbox": {
+   "quando": "2026-12-12T23:30:29.349262+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-08",
+     "id": "pelandobr/100460",
+     "nome": "Controle Sem Fio Xbox Forza Horizon 6",
+     "preco": 569.76,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/100460"
+    }
+   ]
+  },
   "60 fps pele principia protetor rotina sensivel skincare solar": {
    "quando": "2026-12-12T21:30:31.023327+00:00",
    "regs": [
@@ -64216,19 +64230,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-08T11:00:42.772673+00:00",
-   "final": 1352.8,
-   "link": "https://tecno.click/m1u",
-   "loja": "amazon",
-   "minimo": 1165.0,
-   "motivo": "+16% do menor preço do histórico",
-   "nome": "Samsung Galaxy Watch8 Classic 46mm LTE Galaxy AI",
-   "normal": 1924.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14042"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-08T12:30:31.189264+00:00",
    "final": 251.92,
    "link": "https://tecno.click/y03",
@@ -67854,6 +67855,18 @@
    "normal": 1092.2,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14952"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-12T23:30:29.349296+00:00",
+   "final": 477.82,
+   "link": "https://tecno.click/p0z",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Controle Xbox Forza Horizon 6 - Oferta Imperdível",
+   "normal": 569.76,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14955"
   }
  ],
  "radar_vistos": {
@@ -68770,6 +68783,9 @@
   "6 antiaderente brinox carbono ceramic easy jogo life|180": {
    "pechinchou": "2026-12-12T03:40:47.299719+00:00"
   },
+  "6 controle forza horizon imperdivel xbox|480": {
+   "achadosdotb": "2026-12-12T23:30:28.772279+00:00"
+  },
   "60 fps pele principia protetor rotina sensivel skincare|80": {
    "pechinchou": "2026-12-12T21:30:30.025823+00:00",
    "pelandobr": "2026-12-12T23:20:25.432399+00:00"
@@ -69097,31 +69113,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:20:24.488625+00:00"
+   "ultimo_ok": "2026-12-12T23:30:27.973835+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:20:23.934141+00:00"
+   "ultimo_ok": "2026-12-12T23:30:27.560648+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:20:24.971894+00:00"
+   "ultimo_ok": "2026-12-12T23:30:28.377296+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:20:25.189248+00:00"
+   "ultimo_ok": "2026-12-12T23:30:28.563629+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:20:25.415882+00:00"
+   "ultimo_ok": "2026-12-12T23:30:28.748841+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:20:24.736397+00:00"
+   "ultimo_ok": "2026-12-12T23:30:28.175839+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:20:24.220420+00:00"
+   "ultimo_ok": "2026-12-12T23:30:27.754235+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -69132,7 +69148,7 @@
  "telegram": {
   "offset": 617969562
  },
- "ultima_execucao": "2026-12-12T20:20:26-03:00",
+ "ultima_execucao": "2026-12-12T20:30:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -69466,8 +69482,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14652",
-   "achadosdotb/14653",
    "achadosdotb/14654",
    "achadosdotb/14655",
    "achadosdotb/14656",
@@ -69765,7 +69779,9 @@
    "achadosdotb/14950",
    "achadosdotb/14951",
    "achadosdotb/14952",
-   "achadosdotb/14953"
+   "achadosdotb/14953",
+   "achadosdotb/14954",
+   "achadosdotb/14955"
   ],
   "cupons_desconto": [
    "cupons_desconto/84970",
@@ -70070,7 +70086,6 @@
    "cupons_desconto/85269"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54486",
    "gurudaspromos/54487",
    "gurudaspromos/54488",
    "gurudaspromos/54489",
@@ -70369,7 +70384,8 @@
    "gurudaspromos/54782",
    "gurudaspromos/54783",
    "gurudaspromos/54784",
-   "gurudaspromos/54785"
+   "gurudaspromos/54785",
+   "gurudaspromos/54786"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -70697,7 +70713,6 @@
    "passageirodeprimeira/30097"
   ],
   "pechinchou": [
-   "pechinchou/245557",
    "pechinchou/245558",
    "pechinchou/245559",
    "pechinchou/245560",
@@ -70996,10 +71011,10 @@
    "pechinchou/245853",
    "pechinchou/245854",
    "pechinchou/245855",
-   "pechinchou/245856"
+   "pechinchou/245856",
+   "pechinchou/245857"
   ],
   "pelandobr": [
-   "pelandobr/105054",
    "pelandobr/105055",
    "pelandobr/105056",
    "pelandobr/105057",
@@ -71298,7 +71313,8 @@
    "pelandobr/105350",
    "pelandobr/105351",
    "pelandobr/105352",
-   "pelandobr/105353"
+   "pelandobr/105353",
+   "pelandobr/105354"
   ]
  }
 }
