@@ -902,7 +902,7 @@
    "BELEZA30": "2026-12-07T21:50:24.380178+00:00",
    "BUDS30": "2026-12-06T21:30:25.767313+00:00",
    "CARTEIRA320": "2026-12-11T15:30:29.180957+00:00",
-   "CEL100": "2026-12-12T02:00:36.497297+00:00",
+   "CEL100": "2026-12-12T15:40:19.304066+00:00",
    "CUPOM10": "2026-12-11T19:20:23.801746+00:00",
    "CUPOMCEBOLA": "2026-12-05T18:20:27.491767+00:00",
    "CUPOMCREME30": "2026-12-11T13:20:20.485656+00:00",
@@ -1007,7 +1007,7 @@
    "FXMELIMAIS": "2026-12-11T22:20:34.789124+00:00",
    "GAMESELLER11": "2026-12-11T23:00:31.831782+00:00",
    "GARAGEMPRO": "2026-12-08T12:30:27.187772+00:00",
-   "GARANTENOML": "2026-12-12T15:30:27.704530+00:00",
+   "GARANTENOML": "2026-12-12T15:40:19.304066+00:00",
    "GARANTIDO": "2026-12-12T11:40:24.656262+00:00",
    "GBMELI": "2026-12-11T19:00:28.502089+00:00",
    "GMMELI": "2026-12-05T19:20:22.035658+00:00",
@@ -1040,6 +1040,7 @@
    "MELIGO": "2026-12-10T17:40:23.818842+00:00",
    "MELIIS": "2026-12-08T14:40:32.805261+00:00",
    "MELIIY": "2026-12-08T13:20:20.632005+00:00",
+   "MELIJO": "2026-12-12T15:40:19.304066+00:00",
    "MELILCMAIS": "2026-12-11T11:10:33.653953+00:00",
    "MELIM1": "2026-12-09T15:30:30.173563+00:00",
    "MELIMAIS": "2026-12-11T23:50:19.965704+00:00",
@@ -1053,10 +1054,10 @@
    "MELIXD": "2026-12-10T12:50:20.883103+00:00",
    "MELIYR": "2026-12-09T19:00:33.329149+00:00",
    "MELIZA": "2026-12-05T20:10:24.548171+00:00",
-   "MERCADO": "2026-12-12T13:10:22.333281+00:00",
+   "MERCADO": "2026-12-12T15:40:19.304066+00:00",
    "MEUDESCONTO": "2026-12-11T20:00:39.058513+00:00",
    "MODA1212": "2026-12-12T14:40:24.956565+00:00",
-   "MODANOMELI": "2026-12-12T14:20:24.093728+00:00",
+   "MODANOMELI": "2026-12-12T15:40:19.304066+00:00",
    "MUITOBARATO": "2026-12-11T16:10:24.169102+00:00",
    "MUNDOINFANTIL": "2026-12-05T22:00:27.941236+00:00",
    "NOVO": "2026-12-10T15:10:23.584820+00:00",
@@ -1168,15 +1169,15 @@
   }
  },
  "paginas": {
-  "buscape:gree g-side 12000": "2026-12-12T15:10:55.588068+00:00",
-  "buscape:jbl boombox 3": "2026-12-12T15:10:51.839035+00:00",
-  "buscape:jbl boombox 4": "2026-12-12T15:10:50.919222+00:00",
-  "buscape:lava louças 10 serviços": "2026-12-12T15:10:25.913699+00:00",
-  "buscape:lava louças 14 serviços": "2026-12-12T15:10:34.561501+00:00",
-  "buscape:midea ai ecomaster 12000": "2026-12-12T15:10:52.306892+00:00",
-  "buscape:playstation 5 digital": "2026-12-12T15:10:23.102574+00:00",
-  "buscape:xiaomi robot vacuum s40": "2026-12-12T15:10:24.985768+00:00",
-  "buscape:xiaomi robot vacuum x20 pro": "2026-12-12T15:10:24.471630+00:00"
+  "buscape:gree g-side 12000": "2026-12-12T15:40:41.511298+00:00",
+  "buscape:jbl boombox 3": "2026-12-12T15:40:38.416017+00:00",
+  "buscape:jbl boombox 4": "2026-12-12T15:40:37.697322+00:00",
+  "buscape:lava louças 10 serviços": "2026-12-12T15:40:23.433958+00:00",
+  "buscape:lava louças 14 serviços": "2026-12-12T15:40:29.087566+00:00",
+  "buscape:midea ai ecomaster 12000": "2026-12-12T15:40:38.945158+00:00",
+  "buscape:playstation 5 digital": "2026-12-12T15:40:21.227291+00:00",
+  "buscape:xiaomi robot vacuum s40": "2026-12-12T15:40:22.795756+00:00",
+  "buscape:xiaomi robot vacuum x20 pro": "2026-12-12T15:40:21.981058+00:00"
  },
  "prazos_enviados": [],
  "precos": {
@@ -1201,36 +1202,6 @@
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1564173157",
      "preco": 2727.9,
-     "quando": "2026-12-12T09:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1564172661",
-     "preco": 2448.0,
-     "quando": "2026-12-12T09:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582981172",
-     "preco": 2518.2,
-     "quando": "2026-12-12T09:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1584375073",
-     "preco": 2699.0,
-     "quando": "2026-12-12T09:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1565233029",
-     "preco": 2350.32,
-     "quando": "2026-12-12T09:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1564173157",
-     "preco": 2727.9,
      "quando": "2026-12-12T10:11-03:00"
     },
     {
@@ -1376,6 +1347,36 @@
      "link": "https://www.buscape.com.br/lead?oid=1565233029",
      "preco": 2350.32,
      "quando": "2026-12-12T12:10-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1564173157",
+     "preco": 2727.9,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1564172661",
+     "preco": 2448.0,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1582981172",
+     "preco": 2518.2,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1584375073",
+     "preco": 2699.0,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1565233029",
+     "preco": 2350.32,
+     "quando": "2026-12-12T12:40-03:00"
     }
    ]
   },
@@ -1400,66 +1401,6 @@
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvcc12m5-38ezvcc12m5",
      "preco": 2457.88,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvca12m5-38ezvca12m5",
-     "preco": 2348.1,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-quente-frio-inverter-42emvqa12m5-38emvqa12m5",
-     "preco": 3169.0,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-quente-frio-inverter-42ezvca12m5-38ezvca12m5",
-     "preco": 2793.28,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1563139466",
-     "preco": 2755.0,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1563092753",
-     "preco": 3118.53,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1563185104",
-     "preco": 2849.91,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1561905675",
-     "preco": 2639.91,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1543935859",
-     "preco": 3221.11,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1562671089",
-     "preco": 3060.05,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvcc12m5-38ezvcc12m5",
-     "preco": 2457.88,
      "quando": "2026-12-12T11:40-03:00"
     },
     {
@@ -1575,6 +1516,66 @@
      "link": "https://www.buscape.com.br/lead?oid=1543935859",
      "preco": 3221.11,
      "quando": "2026-12-12T12:10-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvcc12m5-38ezvcc12m5",
+     "preco": 2457.88,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvca12m5-38ezvca12m5",
+     "preco": 2348.1,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-quente-frio-inverter-42emvqa12m5-38emvqa12m5",
+     "preco": 3169.0,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-quente-frio-inverter-42ezvca12m5-38ezvca12m5",
+     "preco": 2793.28,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1563139466",
+     "preco": 2755.0,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1563092753",
+     "preco": 3118.53,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1563185104",
+     "preco": 2849.91,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1561905675",
+     "preco": 2639.91,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1543935859",
+     "preco": 3221.11,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1562671089",
+     "preco": 3060.05,
+     "quando": "2026-12-12T12:40-03:00"
     }
    ]
   },
@@ -1599,24 +1600,6 @@
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/caixa-de-som-bluetooth/caixa-de-som-bluetooth-jbl-boombox-3",
      "preco": 1939.0,
-     "quando": "2026-12-12T07:41-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1578624511",
-     "preco": 2402.55,
-     "quando": "2026-12-12T07:41-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1580288852",
-     "preco": 1834.48,
-     "quando": "2026-12-12T07:41-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/caixa-de-som-bluetooth/caixa-de-som-bluetooth-jbl-boombox-3",
-     "preco": 1939.0,
      "quando": "2026-12-12T08:11-03:00"
     },
     {
@@ -1774,6 +1757,24 @@
      "link": "https://www.buscape.com.br/lead?oid=1580288852",
      "preco": 1834.48,
      "quando": "2026-12-12T12:10-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/caixa-de-som-bluetooth/caixa-de-som-bluetooth-jbl-boombox-3",
+     "preco": 1794.6,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1578624511",
+     "preco": 2402.55,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1580288852",
+     "preco": 1834.48,
+     "quando": "2026-12-12T12:40-03:00"
     }
    ]
   },
@@ -1798,78 +1799,6 @@
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1582700932",
      "preco": 2659.05,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1581455032",
-     "preco": 2879.1,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1578884273",
-     "preco": 2879.1,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1578989747",
-     "preco": 2439.22,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1580105194",
-     "preco": 2619.9,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1579736855",
-     "preco": 2899.9,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/caixa-de-som-bluetooth/caixa-de-som-bluetooth-jbl-boombox-4",
-     "preco": 2099.0,
-     "quando": "2026-12-12T11:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1578284159",
-     "preco": 3073.25,
-     "quando": "2026-12-12T11:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1580218845",
-     "preco": 2579.91,
-     "quando": "2026-12-12T11:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582347544",
-     "preco": 2462.24,
-     "quando": "2026-12-12T11:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582070281",
-     "preco": 3149.0,
-     "quando": "2026-12-12T11:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1583051197",
-     "preco": 2158.2,
-     "quando": "2026-12-12T11:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582700932",
-     "preco": 2659.05,
      "quando": "2026-12-12T11:40-03:00"
     },
     {
@@ -1973,6 +1902,78 @@
      "link": "https://www.buscape.com.br/lead?oid=1579736855",
      "preco": 2899.9,
      "quando": "2026-12-12T12:10-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/caixa-de-som-bluetooth/caixa-de-som-bluetooth-jbl-boombox-4",
+     "preco": 2099.0,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1578284159",
+     "preco": 3073.25,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1580218845",
+     "preco": 2579.91,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1582347544",
+     "preco": 2462.24,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1582070281",
+     "preco": 3149.0,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1583051197",
+     "preco": 2158.2,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1582700932",
+     "preco": 2659.05,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1581455032",
+     "preco": 2879.1,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1578884273",
+     "preco": 2879.1,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1578989747",
+     "preco": 2439.22,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1580105194",
+     "preco": 2619.9,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1579736855",
+     "preco": 2899.9,
+     "quando": "2026-12-12T12:40-03:00"
     }
    ]
   },
@@ -1995,66 +1996,6 @@
    "ultimos": [
     {
      "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-electrolux-lp10e",
-     "preco": 3040.17,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-inox-electrolux",
-     "preco": 2936.11,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-electrolux-ll10x-inox",
-     "preco": 3299.0,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-brastemp-blf10br-inox",
-     "preco": 3360.72,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-samsung-dw50c6070fs-inox",
-     "preco": 4699.0,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-samsung-dw50c6070fg-black-inox",
-     "preco": 5763.15,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-electrolux-ls10e-inox-cor-inox",
-     "preco": 2936.11,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1555877372",
-     "preco": 3499.0,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1583672260",
-     "preco": 2554.55,
-     "quando": "2026-12-12T11:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-brastemp-blf10bb",
-     "preco": 2619.79,
-     "quando": "2026-12-12T11:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-electrolux-lb10e",
      "preco": 2913.06,
      "quando": "2026-12-12T11:40-03:00"
@@ -2172,6 +2113,66 @@
      "link": "https://www.buscape.com.br/lead?oid=1555877372",
      "preco": 3499.0,
      "quando": "2026-12-12T12:10-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-brastemp-blf10bb",
+     "preco": 2619.79,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-electrolux-lb10e",
+     "preco": 2913.06,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-electrolux-lp10e",
+     "preco": 3040.17,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-inox-electrolux",
+     "preco": 2936.11,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-brastemp-blf10br-inox",
+     "preco": 3360.72,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-samsung-dw50c6070fs-inox",
+     "preco": 4699.0,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-electrolux-ll10x-inox",
+     "preco": 3299.0,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-samsung-dw50c6070fg-black-inox",
+     "preco": 5763.15,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-10-servicos-electrolux-ls10e-inox-cor-inox",
+     "preco": 2936.11,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1555877372",
+     "preco": 3499.0,
+     "quando": "2026-12-12T12:40-03:00"
     }
    ]
   },
@@ -2196,181 +2197,181 @@
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-midea-14-servicos",
      "preco": 2779.0,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-electrolux-14-servicos-com-funcao-higienizar-compras-ll14b",
      "preco": 4004.11,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-midea-dwa14",
      "preco": 4331.9,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-brastemp-blf60ab",
      "preco": 2943.08,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-electrolux-lp14e",
      "preco": 3203.11,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-electrolux-pro-series-painel-dig-lp14v",
      "preco": 7564.11,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-electrolux-ls14e-cor-inox",
      "preco": 3299.0,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-electrolux-ll14x-inox",
      "preco": 4720.63,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-brastemp-blf60ar-cor-inox",
      "preco": 3127.08,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-piso-midea-dwa14s1-6-programas",
      "preco": 2899.0,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-samsung-dw60c7050fg-black-inox",
      "preco": 4999.0,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1545064158",
      "preco": 3299.0,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-electrolux-home-pro-ls14x-cor-inox",
      "preco": 8599.0,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-cuisinart-de-embutir-14-servicos-220v-4093040027",
      "preco": 10531.5,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-electrolux-14-servicos-experience-com-funcao-de-higienizar",
      "preco": 4999.0,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-midea-14-servicos",
      "preco": 2779.0,
-     "quando": "2026-12-12T12:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-electrolux-14-servicos-com-funcao-higienizar-compras-ll14b",
-     "preco": 4004.11,
-     "quando": "2026-12-12T12:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-midea-dwa14",
-     "preco": 4331.9,
-     "quando": "2026-12-12T12:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-brastemp-blf60ab",
-     "preco": 2943.08,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-electrolux-lp14e",
      "preco": 3203.11,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-electrolux-14-servicos-com-funcao-higienizar-compras-ll14b",
+     "preco": 4004.11,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-midea-dwa14",
+     "preco": 4331.9,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-brastemp-blf60ab",
+     "preco": 2943.08,
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-electrolux-pro-series-painel-dig-lp14v",
      "preco": 7564.11,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-electrolux-ls14e-cor-inox",
      "preco": 3299.0,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-brastemp-blf60ar-cor-inox",
+     "preco": 3827.71,
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-electrolux-ll14x-inox",
      "preco": 4720.63,
-     "quando": "2026-12-12T12:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-brastemp-blf60ar-cor-inox",
-     "preco": 3127.08,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-piso-midea-dwa14s1-6-programas",
      "preco": 2899.0,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-samsung-dw60c7050fg-black-inox",
      "preco": 4999.0,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1545064158",
      "preco": 3299.0,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-14-servicos-electrolux-home-pro-ls14x-cor-inox",
      "preco": 8599.0,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-cuisinart-de-embutir-14-servicos-220v-4093040027",
      "preco": 10531.5,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lava-loucas/lava-loucas-electrolux-14-servicos-experience-com-funcao-de-higienizar",
      "preco": 4999.0,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     }
    ]
   },
@@ -2393,24 +2394,6 @@
    "ultimos": [
     {
      "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-edicao-digital-slim-1-tb-sony-limitada-do-30-aniversario-4k",
-     "preco": 8699.9,
-     "quando": "2026-12-12T07:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k",
-     "preco": 4599.0,
-     "quando": "2026-12-12T08:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/console-de-video-game/pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k",
-     "preco": 5099.0,
-     "quando": "2026-12-12T08:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
      "preco": 4461.03,
      "quando": "2026-12-12T08:10-03:00"
@@ -2570,6 +2553,24 @@
      "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-edicao-digital-slim-1-tb-sony-limitada-do-30-aniversario-4k",
      "preco": 8699.9,
      "quando": "2026-12-12T12:10-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/console-de-video-game/pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k",
+     "preco": 5099.0,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
+     "preco": 4461.03,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-edicao-digital-slim-1-tb-sony-limitada-do-30-aniversario-4k",
+     "preco": 8699.9,
+     "quando": "2026-12-12T12:40-03:00"
     }
    ]
   },
@@ -2578,9 +2579,9 @@
     "data": "2026-12-12",
     "min": {
      "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1579772836",
-     "preco": 1604.55,
-     "quando": "2026-12-12T00:10-03:00"
+     "link": "https://www.buscape.com.br/lead?oid=1561735100",
+     "preco": 1434.31,
+     "quando": "2026-12-12T12:40-03:00"
     }
    },
    "min": {
@@ -2594,36 +2595,6 @@
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1579772836",
      "preco": 1604.55,
-     "quando": "2026-12-12T03:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582911645",
-     "preco": 1614.05,
-     "quando": "2026-12-12T03:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1579772836",
-     "preco": 1604.55,
-     "quando": "2026-12-12T04:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1579772836",
-     "preco": 1604.55,
-     "quando": "2026-12-12T04:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582911645",
-     "preco": 1614.05,
-     "quando": "2026-12-12T04:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1579772836",
-     "preco": 1604.55,
      "quando": "2026-12-12T05:10-03:00"
     },
     {
@@ -2769,6 +2740,36 @@
      "link": "https://www.buscape.com.br/lead?oid=1582911645",
      "preco": 1614.05,
      "quando": "2026-12-12T12:10-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1561735100",
+     "preco": 1434.31,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1561747981",
+     "preco": 1434.31,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1579772836",
+     "preco": 1604.55,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1578185337",
+     "preco": 1434.31,
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1582911645",
+     "preco": 1614.05,
+     "quando": "2026-12-12T12:40-03:00"
     }
    ]
   },
@@ -2793,83 +2794,77 @@
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1572614085",
      "preco": 4117.96,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1572607664",
      "preco": 4117.96,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1583312060",
      "preco": 5279.99,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1565607257",
      "preco": 4117.96,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1572607733",
      "preco": 4117.96,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1578220330",
      "preco": 4299.91,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1572607651",
      "preco": 4117.96,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1564116610",
      "preco": 6499.0,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1578219665",
      "preco": 3856.41,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1578220333",
      "preco": 4299.91,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1572607663",
      "preco": 4117.96,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1578220495",
      "preco": 4299.91,
-     "quando": "2026-12-12T11:40-03:00"
+     "quando": "2026-12-12T12:10-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1578220318",
-     "preco": 3856.41,
-     "quando": "2026-12-12T11:40-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1578220360",
      "preco": 3856.41,
      "quando": "2026-12-12T12:10-03:00"
     },
@@ -2877,97 +2872,103 @@
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1578220326",
      "preco": 3856.41,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1578220409",
+     "link": "https://www.buscape.com.br/lead?oid=1578220360",
      "preco": 3856.41,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1578220320",
      "preco": 4299.91,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1572614085",
      "preco": 4117.96,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1578220409",
+     "preco": 3856.41,
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1572607664",
      "preco": 4117.96,
-     "quando": "2026-12-12T12:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1583312060",
-     "preco": 5279.99,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1565607257",
      "preco": 4117.96,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1583312060",
+     "preco": 5279.99,
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1572607733",
      "preco": 4117.96,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1578220330",
      "preco": 4299.91,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1572607651",
      "preco": 4117.96,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1564116610",
      "preco": 6499.0,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1578219665",
      "preco": 3856.41,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1578220333",
      "preco": 4299.91,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1572607663",
      "preco": 4117.96,
-     "quando": "2026-12-12T12:10-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1578220495",
-     "preco": 4299.91,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
     },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1578220318",
      "preco": 3856.41,
-     "quando": "2026-12-12T12:10-03:00"
+     "quando": "2026-12-12T12:40-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1578220495",
+     "preco": 4299.91,
+     "quando": "2026-12-12T12:40-03:00"
     }
    ]
   }
@@ -25956,6 +25957,38 @@
   "3 32gb mario meses online super switch wonder": {
    "quando": "2026-12-10T09:40:58.590991+00:00",
    "regs": []
+  },
+  "3 350w 5 bluetooth caixa extreme pcx4500 philco som": {
+   "quando": "2026-12-12T15:40:43.100443+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-11-22",
+     "id": "cupons_desconto/84724",
+     "nome": "Caixa De Som Philco Extreme 350w Bluetooth 5.3 Luzes Led Pcx4500",
+     "preco": 369.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/84724"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-10",
+     "id": "pechinchou/226757",
+     "nome": "Caixa de Som Philco Extreme 350W Bluetooth 5.3 Luzes LED PCX4500",
+     "preco": 302.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/226757"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-10",
+     "id": "pechinchou/245160",
+     "nome": "Caixa De Som Philco Extreme 350w Bluetooth 5.3 Luzes Led Pcx4500",
+     "preco": 313.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245160"
+    }
+   ]
   },
   "3 5 600w bluetooth caixa partybox portatil rms som": {
    "quando": "2026-12-07T18:30:37.004095+00:00",
@@ -59662,18 +59695,6 @@
  },
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-07T16:10:52.032084+00:00",
-   "final": 223.79,
-   "link": "https://meli.la/2qDJ6Mo",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "SEU ESPAÇO DE TRABALHO MERECE ESSE CONFORTO",
-   "normal": 223.79,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/53897"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-07T16:20:25.423994+00:00",
    "final": 1399.76,
@@ -63304,6 +63325,18 @@
    "normal": 123.0,
    "nota": 55,
    "post": "https://t.me/pechinchou/245694"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-12T15:40:43.100496+00:00",
+   "final": 314.0,
+   "link": "https://tecno.click/6iw",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (3 promoções em 2 meses)",
+   "nome": "Caixa de Som Philco Extreme 350W Bluetooth 5.3 PCX4500",
+   "normal": 313.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14853"
   }
  ],
  "radar_vistos": {
@@ -63439,6 +63472,9 @@
   "100hz 23 8 aoc full hd jogos monitor|500": {
    "achadosdotb": "2026-12-12T05:00:31.554811+00:00"
   },
+  "100l bivolt flexbeer freezer horizontal inverter midea|1300": {
+   "pechinchou": "2026-12-12T15:40:43.101799+00:00"
+  },
   "1080p 14 android fi full hd projetor smart|460": {
    "achadosdotb": "2026-12-11T19:20:26.195373+00:00"
   },
@@ -63456,6 +63492,9 @@
   },
   "11 128gb bateria huawei matepad monstra se tablet|640": {
    "achadosdotb": "2026-12-12T14:40:54.862230+00:00"
+  },
+  "11 16 16gb 210h 5 5060 512gb acer|7100": {
+   "pelandobr": "2026-12-12T15:40:41.998527+00:00"
   },
   "110v 14 lava loucas midea plus servicos touch|2700": {
    "gurudaspromos": "2026-12-12T00:20:37.519409+00:00"
@@ -63531,6 +63570,9 @@
   },
   "128gb 15 4gb 6 gold multi notebook pentium|1480": {
    "achadosdotb": "2026-12-12T01:50:23.803454+00:00"
+  },
+  "128gb 4gb 6 7 8mp a07 cam dupla|700": {
+   "pechinchou": "2026-12-12T15:40:43.101217+00:00"
   },
   "128gb 5g a27 camera galaxy samsung smartphone tripla|1140": {
    "pelandobr": "2026-12-11T20:50:22.425902+00:00"
@@ -63828,6 +63870,9 @@
   },
   "2x 300g creatina max titanium|60": {
    "pelandobr": "2026-12-11T18:10:56.339108+00:00"
+  },
+  "3 350w 5 bluetooth caixa extreme pcx4500 philco|320": {
+   "achadosdotb": "2026-12-12T15:40:42.006649+00:00"
   },
   "3 40mm digital fit galaxy grafite r390 relogio|160": {
    "pechinchou": "2026-12-12T12:20:26.438815+00:00"
@@ -64442,42 +64487,42 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T15:30:28.752930+00:00"
+   "ultimo_ok": "2026-12-12T15:40:20.317729+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T15:30:28.305443+00:00"
+   "ultimo_ok": "2026-12-12T15:40:19.857902+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T15:30:29.295328+00:00"
+   "ultimo_ok": "2026-12-12T15:40:20.790251+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T15:30:29.513521+00:00"
+   "ultimo_ok": "2026-12-12T15:40:21.005872+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T15:30:29.727075+00:00"
+   "ultimo_ok": "2026-12-12T15:40:21.227238+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T15:30:28.990610+00:00"
+   "ultimo_ok": "2026-12-12T15:40:20.549889+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T15:30:28.521191+00:00"
+   "ultimo_ok": "2026-12-12T15:40:20.075768+00:00"
   },
   "Buscapé": {
    "falhas": 0,
    "ultimo_erro": "'playstation 5 digital': 403 Client Error: Forbidden for url: https://www.buscape.com.br/search?q=playstation+5+digital; 'xiaomi robot vacuum x20 pro': 403 Client Error: Forbidden for url: https://www",
-   "ultimo_ok": "2026-12-12T15:10:56.340607+00:00"
+   "ultimo_ok": "2026-12-12T15:40:41.976941+00:00"
   }
  },
  "telegram": {
   "offset": 617969558
  },
- "ultima_execucao": "2026-12-12T12:30:37-03:00",
+ "ultima_execucao": "2026-12-12T12:40:43-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -64807,8 +64852,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14550",
-   "achadosdotb/14551",
    "achadosdotb/14552",
    "achadosdotb/14553",
    "achadosdotb/14554",
@@ -65106,7 +65149,9 @@
    "achadosdotb/14848",
    "achadosdotb/14849",
    "achadosdotb/14850",
-   "achadosdotb/14851"
+   "achadosdotb/14851",
+   "achadosdotb/14852",
+   "achadosdotb/14853"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -65402,10 +65447,6 @@
    "cupons_desconto/85253"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54385",
-   "gurudaspromos/54386",
-   "gurudaspromos/54387",
-   "gurudaspromos/54388",
    "gurudaspromos/54389",
    "gurudaspromos/54390",
    "gurudaspromos/54391",
@@ -65701,7 +65742,11 @@
    "gurudaspromos/54681",
    "gurudaspromos/54682",
    "gurudaspromos/54683",
-   "gurudaspromos/54684"
+   "gurudaspromos/54684",
+   "gurudaspromos/54685",
+   "gurudaspromos/54686",
+   "gurudaspromos/54687",
+   "gurudaspromos/54688"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -65851,7 +65896,8 @@
    "melhoresdestinos/20669",
    "melhoresdestinos/20670",
    "melhoresdestinos/20671",
-   "melhoresdestinos/20672"
+   "melhoresdestinos/20672",
+   "melhoresdestinos/20673"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -66019,9 +66065,6 @@
    "passageirodeprimeira/30089"
   ],
   "pechinchou": [
-   "pechinchou/245399",
-   "pechinchou/245400",
-   "pechinchou/245401",
    "pechinchou/245402",
    "pechinchou/245403",
    "pechinchou/245404",
@@ -66318,11 +66361,12 @@
    "pechinchou/245697",
    "pechinchou/245698",
    "pechinchou/245699",
-   "pechinchou/245700"
+   "pechinchou/245700",
+   "pechinchou/245701",
+   "pechinchou/245702",
+   "pechinchou/245703"
   ],
   "pelandobr": [
-   "pelandobr/104987",
-   "pelandobr/104988",
    "pelandobr/104989",
    "pelandobr/104990",
    "pelandobr/104991",
@@ -66620,7 +66664,9 @@
    "pelandobr/105283",
    "pelandobr/105284",
    "pelandobr/105285",
-   "pelandobr/105286"
+   "pelandobr/105286",
+   "pelandobr/105287",
+   "pelandobr/105288"
   ]
  }
 }
