@@ -211,6 +211,26 @@
    "tipo": "radar",
    "ultimo": "2026-12-05T23:30:32.410148+00:00"
   },
+  "37bde5f8aa": {
+   "ativo_ate": null,
+   "chave": "radar|1 5 aparador barbeador eletrico oneblade philips|80|mercadolivre",
+   "chave_produto": "radar|1 5 aparador barbeador eletrico oneblade philips|80|mercadolivre",
+   "destino": "radar",
+   "enviado": "2026-12-12T19:20:30.590569+00:00",
+   "ids": [
+    153
+   ],
+   "link": "https://tecno.click/qst",
+   "loja": "mercadolivre",
+   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>Philips OneBlade 5 em 1 - Aparador e Barbeador Elétrico</b>\n<b>R$ 83</b> final\n📉 Menor em promoção: R$ 90,24 em 27/11/2026 (<a href=\"https://t.me/pechinchou/242199\">@pechinchou</a>) · típico em promoção: R$ 108,50\nHistórico: 12 promoções em 4 meses nos canais\nMercado Livre: R$ 83 · cupom CSMELI (já no preço do post)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @achadosdotb · <a href=\"https://t.me/achadosdotb/14899\">post</a> · <a href=\"https://tecno.click/qst\">oferta</a>",
+   "nome": "Philips OneBlade 5 em 1 - Aparador e Barbeador Elétrico",
+   "preco": 83.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Philips OneBlade 5 em 1 - Aparador e Barbeador Elétrico",
+   "tipo": "radar",
+   "ultimo": "2026-12-12T19:20:30.590585+00:00"
+  },
   "3c8efdc644": {
    "ativo_ate": null,
    "chave": "radar|lite masculino puma skyrocket tenis|100|mercadolivre",
@@ -1075,6 +1095,7 @@
    "CLIENTETOP": "2026-12-10T14:10:28.579850+00:00",
    "CLIENTEVIP": "2026-12-11T11:00:32.614053+00:00",
    "CORREAQUINOML": "2026-12-10T19:00:30.659591+00:00",
+   "CSMELI": "2026-12-12T19:20:26.381147+00:00",
    "CUPOM": "2026-12-12T03:30:25.231607+00:00",
    "CUPOMDEOURO": "2026-12-09T22:10:30.945739+00:00",
    "CUPOMRELAMPAGO": "2026-12-07T17:40:24.746018+00:00",
@@ -1098,7 +1119,6 @@
    "GARANTENOML": "2026-12-12T19:00:29.049339+00:00",
    "GARANTIDO": "2026-12-12T11:40:24.656262+00:00",
    "GBMELI": "2026-12-11T19:00:28.502089+00:00",
-   "GMMELI": "2026-12-05T19:20:22.035658+00:00",
    "HORADABRINCADEIRA": "2026-12-11T12:20:23.483882+00:00",
    "HORADAPROMO": "2026-12-11T01:30:26.929024+00:00",
    "ISDIN15": "2026-12-10T02:00:28.375232+00:00",
@@ -1194,7 +1214,6 @@
    "VEMHOJE": "2026-12-06T18:00:30.230023+00:00",
    "VERAO20": "2026-12-11T21:20:35.210943+00:00",
    "VIDASAUDAVEL": "2026-12-11T12:40:25.295783+00:00",
-   "VOLTAAQUI25": "2026-12-05T19:20:22.035658+00:00",
    "X0MELI": "2026-12-11T13:10:23.941037+00:00",
    "XQMELIMAIS": "2026-12-12T17:40:22.641936+00:00",
    "Y5MELI": "2026-12-07T20:50:24.735543+00:00",
@@ -3143,6 +3162,10 @@
   "radar|0 03ms 240hz 27 lg monitor oled qhd|3400|mercadolivre": {
    "final": 3399.0,
    "quando": "2026-12-07T20:50:28.231076+00:00"
+  },
+  "radar|1 5 aparador barbeador eletrico oneblade philips|80|mercadolivre": {
+   "final": 83.0,
+   "quando": "2026-12-12T19:20:30.590593+00:00"
   },
   "radar|1 50 694 full google hd hdr10 semp|1700|shopee": {
    "final": 1694.0,
@@ -5894,6 +5917,119 @@
      "preco": 151.0,
      "qtd": null,
      "url": "https://t.me/pelandobr/104600"
+    }
+   ]
+  },
+  "1 5 aparador barbeador eletrico oneblade philips": {
+   "quando": "2026-12-12T19:20:30.086583+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-08-29",
+     "id": "cupons_desconto/82623",
+     "nome": "Barbeador e Aparador Elétrico Philips OneBlade com Pente 5 em 1",
+     "preco": 95.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/82623"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-10-10",
+     "id": "pelandobr/97143",
+     "nome": "Barbeador Aparador Philips OneBlade",
+     "preco": 104.3,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/97143"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-10-31",
+     "id": "pelandobr/99383",
+     "nome": "Philips OneBlade Aparador e Barbeador Elétrico",
+     "preco": 106.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/99383"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-09",
+     "id": "pechinchou/220377",
+     "nome": "Barbeador e Aparador Elétrico Philips OneBlade com Pente 5 em 1, Sem Fio e À Pro",
+     "preco": 94.9,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/220377"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-20",
+     "id": "pechinchou/228826",
+     "nome": "Barbeador E Aparador Elétrico Philips Oneblade Com Pente 5 Em 1, Sem Fio E À Pro",
+     "preco": 111.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/228826"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-22",
+     "id": "pechinchou/229428",
+     "nome": "Barbeador e Aparador Elétrico Philips OneBlade com Pente 5 em 1, Sem Fio e À Pro",
+     "preco": 106.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/229428"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-27",
+     "id": "pechinchou/242199",
+     "nome": "Philips Oneblade Aparador E Barbeador Elétrico Com Pente Ajustável 5 Em 1 Raspa,",
+     "preco": 90.24,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/242199"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-07-23",
+     "id": "gurudaspromos/33798",
+     "nome": "Barbeador e Aparador Elétrico Philips OneBlade",
+     "preco": 114.48,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/33798"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-08-08",
+     "id": "gurudaspromos/35997",
+     "nome": "Barbeador e Aparador Elétrico Philips OneBlade",
+     "preco": 117.54,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/35997"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-09-12",
+     "id": "gurudaspromos/40494",
+     "nome": "Barbeador e Aparador Elétrico Philips OneBlade com Pente 5 em 1 e À Prova DÁgua",
+     "preco": 119.61,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/40494"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-17",
+     "id": "gurudaspromos/50791",
+     "nome": "Philips OneBlade Aparador e Barbeador Elétrico",
+     "preco": 124.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/50791"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-22",
+     "id": "gurudaspromos/51438",
+     "nome": "Philips OneBlade Barbeador e Aparador Elétrico",
+     "preco": 131.49,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/51438"
     }
    ]
   },
@@ -44475,6 +44611,29 @@
     }
    ]
   },
+  "anotacoes assistir aulas caneta capa estudar fazer ja otimo pra vem": {
+   "quando": "2026-12-12T19:20:31.313143+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-09",
+     "id": "gurudaspromos/49489",
+     "nome": "JÁ VEM COM CAPA E CANETA",
+     "preco": 2648.68,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/49489"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-12",
+     "id": "gurudaspromos/54755",
+     "nome": "JÁ VEM COM CANETA E CAPA ÓTIMO PRA ESTUDAR, FAZER ANOTAÇÕES E ASSISTIR AULAS",
+     "preco": 1302.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54755"
+    }
+   ]
+  },
   "antena internet mini portatil satelite starlink via": {
    "quando": "2026-12-05T16:40:54.978428+00:00",
    "regs": [
@@ -62506,10 +62665,6 @@
    "dado": null,
    "quando": "2026-12-05T10:30:28.205714+00:00"
   },
-  "lifestyle masculino park puma tenis": {
-   "dado": null,
-   "quando": "2026-12-04T19:20:25.167249+00:00"
-  },
   "monitorzao parceladinho": {
    "dado": null,
    "quando": "2026-12-04T21:40:38.510937+00:00"
@@ -62520,19 +62675,6 @@
   }
  },
  "radar_quase": [
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-07T21:00:35.911275+00:00",
-   "final": 2344.05,
-   "link": "https://tecno.click/k4g",
-   "loja": "magalu",
-   "minimo": 1957.0,
-   "motivo": "+20% do menor preço do histórico",
-   "nome": "Smart TV TCL 55 QLED 4K Google TV 2026",
-   "normal": 2179.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14022"
-  },
   {
    "canal": "achadosdotb",
    "data": "2026-12-07T21:30:27.805723+00:00",
@@ -66160,6 +66302,18 @@
    "normal": 230.0,
    "nota": 65,
    "post": "https://t.me/cupons_desconto/85263"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-12T19:20:31.313180+00:00",
+   "final": 1302.0,
+   "link": "https://meli.la/1jiNNoK",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "JÁ VEM COM CANETA E CAPA ÓTIMO PRA ESTUDAR, FAZER ANOTAÇÕES E ASSISTIR AULAS",
+   "normal": 2648.68,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54755"
   }
  ],
  "radar_vistos": {
@@ -66271,6 +66425,9 @@
   "1 3 90w aspirador bateria fio oasp630 oster|240": {
    "cupons_desconto": "2026-12-12T14:40:53.469060+00:00"
   },
+  "1 5 aparador barbeador eletrico oneblade philips|80": {
+   "achadosdotb": "2026-12-12T19:20:28.802448+00:00"
+  },
   "1 512gb 80 camera huawei polegada pro pura|3440": {
    "achadosdotb": "2026-12-11T22:41:32.126869+00:00"
   },
@@ -66300,9 +66457,6 @@
   },
   "100l bivolt flexbeer freezer horizontal inverter midea|1300": {
    "pechinchou": "2026-12-12T15:40:43.101799+00:00"
-  },
-  "1080p 14 android fi full hd projetor smart|460": {
-   "achadosdotb": "2026-12-11T19:20:26.195373+00:00"
   },
   "10x6 8192 deco digitalizador fun niveis tablet xppen|260": {
    "achadosdotb": "2026-12-11T20:50:23.692196+00:00"
@@ -66590,9 +66744,6 @@
   "2 antitranspirantes desodorantes principia|60": {
    "pelandobr": "2026-12-11T22:50:25.144810+00:00"
   },
-  "2 bluetooth caixa encore essential jbl partybox som|1020": {
-   "pechinchou": "2026-12-11T19:20:26.196808+00:00"
-  },
   "2 bluetooth caixa encore essential jbl partybox som|960": {
    "pechinchou": "2026-12-12T14:40:57.016660+00:00"
   },
@@ -66694,9 +66845,6 @@
   },
   "256gb 3 8gb core ideapad lenovo notebook slim|2760": {
    "achadosdotb": "2026-12-12T12:20:25.055372+00:00"
-  },
-  "256gb 4gb asus go i3 linux n305 ram|2280": {
-   "achadosdotb": "2026-12-11T19:20:26.194361+00:00"
   },
   "256gb 50mp 5g 8gb c75 camera ip69 realme|1360": {
    "achadosdotb": "2026-12-12T05:10:38.866782+00:00"
@@ -67046,9 +67194,6 @@
   "680v9 balance corrida foam fresh new tenis|260": {
    "pelandobr": "2026-12-12T16:50:28.889181+00:00"
   },
-  "6a alexa amazon b0gmkbr3qh dot echo geracao grafite|500": {
-   "pechinchou": "2026-12-11T19:20:26.197972+00:00"
-  },
   "7 astro bot disk gran pacote playstation5 slim|4640": {
    "pechinchou": "2026-12-12T04:50:27.327316+00:00"
   },
@@ -67078,9 +67223,6 @@
   },
   "8l air baf80a britania fryer glass redstone visor|260": {
    "pechinchou": "2026-12-12T00:30:25.413018+00:00"
-  },
-  "9kg care efficient electrolux lavar led09 maquina|1100": {
-   "pechinchou": "2026-12-11T19:20:26.197267+00:00"
   },
   "9kg care efficient electrolux lavar maquina|1140": {
    "gurudaspromos": "2026-12-12T12:50:27.139404+00:00"
@@ -67148,6 +67290,9 @@
   "ano nano|2180": {
    "gurudaspromos": "2026-12-12T11:41:52.000079+00:00"
   },
+  "anotacoes assistir aulas caneta capa estudar fazer ja|1300": {
+   "gurudaspromos": "2026-12-12T19:20:30.594667+00:00"
+  },
   "antena internet mini roteador satelite starlink via|400": {
    "achadosdotb": "2026-12-11T20:50:22.427452+00:00"
   },
@@ -67213,9 +67358,6 @@
   },
   "black controle dualsense fio midnight sem sony|280": {
    "pelandobr": "2026-12-12T16:20:26.291807+00:00"
-  },
-  "black controle joystick midnight ps5 sony|280": {
-   "pelandobr": "2026-12-11T19:20:26.193245+00:00"
   },
   "black controle joystick midnight ps5 sony|300": {
    "pelandobr": "2026-12-12T10:20:35.977338+00:00"
@@ -67369,31 +67511,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T19:10:24.846873+00:00"
+   "ultimo_ok": "2026-12-12T19:20:27.678730+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T19:10:24.096331+00:00"
+   "ultimo_ok": "2026-12-12T19:20:27.084010+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T19:10:25.619291+00:00"
+   "ultimo_ok": "2026-12-12T19:20:28.264929+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T19:10:25.950196+00:00"
+   "ultimo_ok": "2026-12-12T19:20:28.516767+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T19:10:26.285601+00:00"
+   "ultimo_ok": "2026-12-12T19:20:28.771555+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T19:10:25.193682+00:00"
+   "ultimo_ok": "2026-12-12T19:20:27.989822+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T19:10:24.494433+00:00"
+   "ultimo_ok": "2026-12-12T19:20:27.349772+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -67404,7 +67546,7 @@
  "telegram": {
   "offset": 617969562
  },
- "ultima_execucao": "2026-12-12T16:11:01-03:00",
+ "ultima_execucao": "2026-12-12T16:20:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -67738,8 +67880,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14596",
-   "achadosdotb/14597",
    "achadosdotb/14598",
    "achadosdotb/14599",
    "achadosdotb/14600",
@@ -68037,7 +68177,9 @@
    "achadosdotb/14894",
    "achadosdotb/14895",
    "achadosdotb/14896",
-   "achadosdotb/14897"
+   "achadosdotb/14897",
+   "achadosdotb/14898",
+   "achadosdotb/14899"
   ],
   "cupons_desconto": [
    "cupons_desconto/84964",
@@ -68342,9 +68484,6 @@
    "cupons_desconto/85263"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54453",
-   "gurudaspromos/54454",
-   "gurudaspromos/54455",
    "gurudaspromos/54456",
    "gurudaspromos/54457",
    "gurudaspromos/54458",
@@ -68641,7 +68780,10 @@
    "gurudaspromos/54749",
    "gurudaspromos/54750",
    "gurudaspromos/54751",
-   "gurudaspromos/54752"
+   "gurudaspromos/54752",
+   "gurudaspromos/54753",
+   "gurudaspromos/54754",
+   "gurudaspromos/54755"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -68967,8 +69109,6 @@
    "passageirodeprimeira/30095"
   ],
   "pechinchou": [
-   "pechinchou/245474",
-   "pechinchou/245475",
    "pechinchou/245476",
    "pechinchou/245477",
    "pechinchou/245478",
@@ -69266,10 +69406,11 @@
    "pechinchou/245772",
    "pechinchou/245773",
    "pechinchou/245774",
-   "pechinchou/245775"
+   "pechinchou/245775",
+   "pechinchou/245776",
+   "pechinchou/245777"
   ],
   "pelandobr": [
-   "pelandobr/105019",
    "pelandobr/105020",
    "pelandobr/105021",
    "pelandobr/105022",
@@ -69568,7 +69709,8 @@
    "pelandobr/105315",
    "pelandobr/105316",
    "pelandobr/105317",
-   "pelandobr/105318"
+   "pelandobr/105318",
+   "pelandobr/105319"
   ]
  }
 }
