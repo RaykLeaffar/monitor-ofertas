@@ -647,7 +647,8 @@
    "fonte": "@pelandobr",
    "ids": [
     124,
-    126
+    126,
+    128
    ],
    "item_id": "lava-loucas-14",
    "link": "https://pelando.promo/XzX2R",
@@ -655,10 +656,10 @@
    "msg": "🔥 <b>Lava-louças 14 serviços — R$ 2.324,25 final</b> (alvo R$ 2.400)\nMagalu: R$ 2.324,25\nFrete: não informado (confira no carrinho)\n📉 Menor do último ano: R$ 1.799, 14/11/2026, Buscapé, Midea 14 serviços. Esta oferta está R$ 525,25 acima\n<i>Lava Louças 14 Serviços Touch Plus Preta Midea</i>\nFonte: @pelandobr · 21:36 · <a href=\"https://t.me/pelandobr/105234\">post</a> · <a href=\"https://pelando.promo/XzX2R\">oferta</a>",
    "nome": "Lava-louças 14 serviços",
    "preco": 2324.25,
-   "rep": 1,
+   "rep": 2,
    "status": "pendente",
    "tipo": "lista",
-   "ultimo": "2026-12-12T01:00:34.147237+00:00"
+   "ultimo": "2026-12-12T01:20:25.258919+00:00"
   },
   "d8436ac05a": {
    "ativo_ate": "2026-12-04T20:23:42+00:00",
@@ -57328,6 +57329,9 @@
   "3 fe16 notebook ryzen vaio|2460": {
    "achadosdotb": "2026-12-11T12:30:30.736349+00:00"
   },
+  "3 mario meses nintendo oled online switch wonder|1680": {
+   "gurudaspromos": "2026-12-12T01:20:24.295517+00:00"
+  },
   "30 amazon baixa bateria duracao longa tablet tl10|1400": {
    "achadosdotb": "2026-12-11T13:50:25.124432+00:00"
   },
@@ -57409,6 +57413,9 @@
   },
   "415 brastemp duplex geladeira|2260": {
    "pelandobr": "2026-12-11T17:20:30.247706+00:00"
+  },
+  "42 amazon barato edicao fica mais ps5 saros|160": {
+   "achadosdotb": "2026-12-12T01:20:24.295095+00:00"
   },
   "43 amazon ano barata fim mais sai samsung|1260": {
    "achadosdotb": "2026-12-11T14:20:27.239136+00:00"
@@ -57790,31 +57797,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T01:10:18.944573+00:00"
+   "ultimo_ok": "2026-12-12T01:20:23.348385+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T01:10:18.538255+00:00"
+   "ultimo_ok": "2026-12-12T01:20:22.868497+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T01:10:19.386603+00:00"
+   "ultimo_ok": "2026-12-12T01:20:23.834304+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T01:10:19.577694+00:00"
+   "ultimo_ok": "2026-12-12T01:20:24.049562+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T01:10:19.779409+00:00"
+   "ultimo_ok": "2026-12-12T01:20:24.272952+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T01:10:19.177326+00:00"
+   "ultimo_ok": "2026-12-12T01:20:23.595578+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T01:10:18.730795+00:00"
+   "ultimo_ok": "2026-12-12T01:20:23.089657+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -57825,7 +57832,7 @@
  "telegram": {
   "offset": 617969556
  },
- "ultima_execucao": "2026-12-11T22:11:21-03:00",
+ "ultima_execucao": "2026-12-11T22:20:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -58155,7 +58162,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14447",
    "achadosdotb/14448",
    "achadosdotb/14449",
    "achadosdotb/14450",
@@ -58454,7 +58460,8 @@
    "achadosdotb/14748",
    "achadosdotb/14749",
    "achadosdotb/14750",
-   "achadosdotb/14751"
+   "achadosdotb/14751",
+   "achadosdotb/14752"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -58742,7 +58749,6 @@
    "cupons_desconto/85245"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54296",
    "gurudaspromos/54297",
    "gurudaspromos/54298",
    "gurudaspromos/54299",
@@ -59041,7 +59047,8 @@
    "gurudaspromos/54592",
    "gurudaspromos/54593",
    "gurudaspromos/54594",
-   "gurudaspromos/54595"
+   "gurudaspromos/54595",
+   "gurudaspromos/54596"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
