@@ -990,7 +990,6 @@
    "MELI03": "2026-12-09T13:00:33.584956+00:00",
    "MELI0R": "2026-12-07T16:50:19.549237+00:00",
    "MELI2A": "2026-12-06T17:00:28.828029+00:00",
-   "MELI2E": "2026-12-05T14:30:23.533543+00:00",
    "MELI2Z": "2026-12-10T12:40:24.869328+00:00",
    "MELI4A": "2026-12-10T12:30:27.028351+00:00",
    "MELI4J": "2026-12-07T19:00:47.223367+00:00",
@@ -1018,7 +1017,7 @@
    "MELIZA": "2026-12-05T20:10:24.548171+00:00",
    "MERCADO": "2026-12-12T13:10:22.333281+00:00",
    "MEUDESCONTO": "2026-12-11T20:00:39.058513+00:00",
-   "MODA1212": "2026-12-12T14:20:24.093728+00:00",
+   "MODA1212": "2026-12-12T14:30:23.962060+00:00",
    "MODANOMELI": "2026-12-12T14:20:24.093728+00:00",
    "MUITOBARATO": "2026-12-11T16:10:24.169102+00:00",
    "MUNDOINFANTIL": "2026-12-05T22:00:27.941236+00:00",
@@ -1103,7 +1102,7 @@
    "FADA1ZAF": "2026-12-12T13:20:23.671465+00:00",
    "L1NDTPANETT0N310OFF": "2026-12-12T11:10:22.712741+00:00",
    "LOVI1212": "2026-12-11T18:40:24.700670+00:00",
-   "NASH0COMPENSAF": "2026-12-12T14:20:24.093728+00:00",
+   "NASH0COMPENSAF": "2026-12-12T14:30:23.962060+00:00",
    "PR3SENT31212SH0": "2026-12-12T12:50:23.773660+00:00",
    "SHOPEE": "2026-12-12T14:20:24.093728+00:00"
   }
@@ -25651,7 +25650,7 @@
    "regs": []
   },
   "3 8 aparelho barbear carga gillette laminas mach3": {
-   "quando": "2026-12-09T10:40:55.991611+00:00",
+   "quando": "2026-12-12T14:30:27.780081+00:00",
    "regs": [
     {
      "canal": "cupons_desconto",
@@ -25853,15 +25852,6 @@
     },
     {
      "canal": "pelandobr",
-     "data": "2024-12-08",
-     "id": "pelandobr/65234",
-     "nome": "R$ 78,21 Gillette Mach3 Carga para Aparelho de Barbear Recarregável com 3 Lâmina",
-     "preco": 78.21,
-     "qtd": null,
-     "url": "https://t.me/pelandobr/65234"
-    },
-    {
-     "canal": "pelandobr",
      "data": "2024-12-30",
      "id": "pelandobr/66374",
      "nome": "R$ 71,00 Gillette Mach3 Carga Para Aparelho 16 Uds",
@@ -26053,28 +26043,13 @@
      "url": "https://t.me/pelandobr/101894"
     },
     {
-     "canal": "pechinchou",
-     "data": "2026-11-17",
-     "id": "pechinchou/237971",
-     "nome": "Gillette Mach3 Carga para Aparelho de Barbear 16 Unidades",
-     "preco": 76.09,
-     "qtd": [
-      256.0,
-      "un"
-     ],
-     "url": "https://t.me/pechinchou/237971"
-    },
-    {
-     "canal": "pechinchou",
-     "data": "2026-11-17",
-     "id": "pechinchou/238012",
-     "nome": "Carga Para Aparelho De Barbear Gillette Mach3 Sensitive 16 Unidades",
-     "preco": 80.88,
-     "qtd": [
-      256.0,
-      "un"
-     ],
-     "url": "https://t.me/pechinchou/238012"
+     "canal": "pelandobr",
+     "data": "2026-12-10",
+     "id": "pelandobr/105002",
+     "nome": "Gillette Mach3 Sensitive Aparelho + 9 Cargas",
+     "preco": 72.51,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/105002"
     },
     {
      "canal": "pechinchou",
@@ -26290,16 +26265,28 @@
      "url": "https://t.me/pechinchou/244921"
     },
     {
-     "canal": "gurudaspromos",
-     "data": "2026-02-10",
-     "id": "gurudaspromos/17931",
-     "nome": "Gillette Carga Para Aparelho De Barbear Mach3 Sensitive 4 Unidades",
-     "preco": 29.69,
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245609",
+     "nome": "Gillette Mach3 Carbono Carga Para Aparelho De Barbear Com Carvão 8 Unidades",
+     "preco": 39.99,
      "qtd": [
-      16.0,
+      64.0,
       "un"
      ],
-     "url": "https://t.me/gurudaspromos/17931"
+     "url": "https://t.me/pechinchou/245609"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245670",
+     "nome": "Gillette Mach3, Carga Para Aparelho De Barbear Com 3 Lâminas 8 Unidades",
+     "preco": 43.99,
+     "qtd": [
+      64.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/245670"
     },
     {
      "canal": "gurudaspromos",
@@ -26414,6 +26401,15 @@
      "preco": 79.99,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/40579"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-12",
+     "id": "gurudaspromos/54669",
+     "nome": "REFIL DE MACH3",
+     "preco": 41.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54669"
     }
    ]
   },
@@ -62550,6 +62546,9 @@
   "14kg agitator lavar maquina midea roupas wave|1300": {
    "pechinchou": "2026-12-11T18:10:57.242150+00:00"
   },
+  "15 16gb 512gb 6 book4 galaxy i5 notebook|3820": {
+   "pelandobr": "2026-12-12T14:30:25.899924+00:00"
+  },
   "15 16gb 512gb 6 i5 notebook samsung ssd|3780": {
    "pelandobr": "2026-12-11T21:50:23.916229+00:00"
   },
@@ -62670,6 +62669,9 @@
   "2026 4k 55 crystal one samsung smart tizen|2120": {
    "pechinchou": "2026-12-12T04:20:23.306351+00:00"
   },
+  "2026 4k 55 crystal samsung smart tv uhd|1940": {
+   "achadosdotb": "2026-12-12T14:30:25.902120+00:00"
+  },
   "2026 85 ai led lg mini qned smart|6000": {
    "gurudaspromos": "2026-12-11T16:41:11.568737+00:00"
   },
@@ -62741,6 +62743,9 @@
   },
   "3 596l electrolux free frost geladeira im8b inox|5900": {
    "pechinchou": "2026-12-11T17:20:30.260846+00:00"
+  },
+  "3 8 aparelho barbear carga gillette laminas mach3|40": {
+   "pechinchou": "2026-12-12T14:30:25.902992+00:00"
   },
   "3 8 carga gillette laminas mach3|40": {
    "pelandobr": "2026-12-11T14:40:49.327235+00:00"
@@ -62881,6 +62886,9 @@
   "484 autosense door electrolux free french frost im7s|4500": {
    "pechinchou": "2026-12-12T14:00:34.305449+00:00"
   },
+  "492 electrolux free frost geladeira inverter|3820": {
+   "gurudaspromos": "2026-12-12T14:30:27.785719+00:00"
+  },
   "4k 50 50pqg7811 78 atmos bordas comando dolby|1980": {
    "pechinchou": "2026-12-12T11:50:30.012573+00:00"
   },
@@ -62947,6 +62955,9 @@
   },
   "4k 70 cloud crystal gaming plus samsung tv|4100": {
    "achadosdotb": "2026-12-11T22:41:32.128183+00:00"
+  },
+  "4k alexa fire stick streaming tv|380": {
+   "achadosdotb": "2026-12-12T14:30:25.901515+00:00"
   },
   "4k atmos dolby google smart tv vision|3280": {
    "achadosdotb": "2026-12-12T00:20:37.513003+00:00"
@@ -63304,31 +63315,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T14:20:25.379358+00:00"
+   "ultimo_ok": "2026-12-12T14:30:24.965028+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T14:20:24.782530+00:00"
+   "ultimo_ok": "2026-12-12T14:30:24.481085+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T14:20:26.076515+00:00"
+   "ultimo_ok": "2026-12-12T14:30:25.442028+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T14:20:26.342949+00:00"
+   "ultimo_ok": "2026-12-12T14:30:25.657378+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T14:20:26.647601+00:00"
+   "ultimo_ok": "2026-12-12T14:30:25.882008+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T14:20:25.755486+00:00"
+   "ultimo_ok": "2026-12-12T14:30:25.203334+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T14:20:25.061266+00:00"
+   "ultimo_ok": "2026-12-12T14:30:24.682305+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -63339,7 +63350,7 @@
  "telegram": {
   "offset": 617969558
  },
- "ultima_execucao": "2026-12-12T11:20:30-03:00",
+ "ultima_execucao": "2026-12-12T11:30:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -63669,8 +63680,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14535",
-   "achadosdotb/14536",
    "achadosdotb/14537",
    "achadosdotb/14538",
    "achadosdotb/14539",
@@ -63968,7 +63977,9 @@
    "achadosdotb/14833",
    "achadosdotb/14834",
    "achadosdotb/14835",
-   "achadosdotb/14836"
+   "achadosdotb/14836",
+   "achadosdotb/14837",
+   "achadosdotb/14838"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -64261,7 +64272,6 @@
    "cupons_desconto/85250"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54372",
    "gurudaspromos/54373",
    "gurudaspromos/54374",
    "gurudaspromos/54375",
@@ -64560,7 +64570,8 @@
    "gurudaspromos/54668",
    "gurudaspromos/54669",
    "gurudaspromos/54670",
-   "gurudaspromos/54671"
+   "gurudaspromos/54671",
+   "gurudaspromos/54672"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -64708,7 +64719,8 @@
    "melhoresdestinos/20667",
    "melhoresdestinos/20668",
    "melhoresdestinos/20669",
-   "melhoresdestinos/20670"
+   "melhoresdestinos/20670",
+   "melhoresdestinos/20671"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -64875,9 +64887,6 @@
    "passageirodeprimeira/30088"
   ],
   "pechinchou": [
-   "pechinchou/245368",
-   "pechinchou/245369",
-   "pechinchou/245370",
    "pechinchou/245371",
    "pechinchou/245372",
    "pechinchou/245373",
@@ -65174,10 +65183,12 @@
    "pechinchou/245666",
    "pechinchou/245667",
    "pechinchou/245668",
-   "pechinchou/245669"
+   "pechinchou/245669",
+   "pechinchou/245670",
+   "pechinchou/245671",
+   "pechinchou/245672"
   ],
   "pelandobr": [
-   "pelandobr/104979",
    "pelandobr/104980",
    "pelandobr/104981",
    "pelandobr/104982",
@@ -65476,7 +65487,8 @@
    "pelandobr/105275",
    "pelandobr/105276",
    "pelandobr/105277",
-   "pelandobr/105278"
+   "pelandobr/105278",
+   "pelandobr/105279"
   ]
  }
 }
