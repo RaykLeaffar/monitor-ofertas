@@ -765,7 +765,7 @@
    "20OFFAPP": "2026-12-12T01:40:22.541385+00:00",
    "25IMPERDIVEL": "2026-12-06T23:50:22.011478+00:00",
    "ACELERA45": "2026-12-07T15:50:25.753871+00:00",
-   "ACESSORIOS10": "2026-12-12T04:30:25.879012+00:00",
+   "ACESSORIOS10": "2026-12-12T10:30:23.059268+00:00",
    "AMAZON": "2026-12-10T19:40:22.647339+00:00",
    "APROVEITA50": "2026-12-08T22:40:32.693161+00:00",
    "BOMAR30": "2026-12-07T13:40:21.850144+00:00",
@@ -58886,6 +58886,9 @@
   "black controle joystick midnight ps5 sony|300": {
    "pelandobr": "2026-12-12T10:20:35.977338+00:00"
   },
+  "black dualsense edge maxima midnight personalizacao|1040": {
+   "achadosdotb": "2026-12-12T10:30:24.981277+00:00"
+  },
   "black elite fio headset midnight pulse sem sony|660": {
    "cupons_desconto": "2026-12-12T02:00:38.137714+00:00"
   },
@@ -58978,31 +58981,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T10:20:34.734023+00:00"
+   "ultimo_ok": "2026-12-12T10:30:24.110116+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T10:20:34.052176+00:00"
+   "ultimo_ok": "2026-12-12T10:30:23.662127+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T10:20:35.339499+00:00"
+   "ultimo_ok": "2026-12-12T10:30:24.546018+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T10:20:35.641035+00:00"
+   "ultimo_ok": "2026-12-12T10:30:24.744941+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T10:20:35.959521+00:00"
+   "ultimo_ok": "2026-12-12T10:30:24.960170+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T10:20:35.050218+00:00"
+   "ultimo_ok": "2026-12-12T10:30:24.327923+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T10:20:34.374301+00:00"
+   "ultimo_ok": "2026-12-12T10:30:23.868114+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -59013,7 +59016,7 @@
  "telegram": {
   "offset": 617969558
  },
- "ultima_execucao": "2026-12-12T07:20:35-03:00",
+ "ultima_execucao": "2026-12-12T07:30:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -59343,7 +59346,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14495",
    "achadosdotb/14496",
    "achadosdotb/14497",
    "achadosdotb/14498",
@@ -59642,7 +59644,8 @@
    "achadosdotb/14793",
    "achadosdotb/14794",
    "achadosdotb/14795",
-   "achadosdotb/14796"
+   "achadosdotb/14796",
+   "achadosdotb/14797"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -60839,7 +60842,6 @@
    "pechinchou/245582"
   ],
   "pelandobr": [
-   "pelandobr/104945",
    "pelandobr/104946",
    "pelandobr/104947",
    "pelandobr/104948",
@@ -61138,7 +61140,8 @@
    "pelandobr/105241",
    "pelandobr/105242",
    "pelandobr/105243",
-   "pelandobr/105244"
+   "pelandobr/105244",
+   "pelandobr/105245"
   ]
  }
 }
