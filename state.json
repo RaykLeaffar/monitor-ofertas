@@ -659,6 +659,26 @@
    "tipo": "viagem",
    "ultimo": "2026-12-04T15:30:34.027906+00:00"
   },
+  "ebdba9353f": {
+   "ativo_ate": null,
+   "chave": "radar|25 26 adidas camisa home madrid masculina real|160|netshoes",
+   "chave_produto": "radar|25 26 adidas camisa home madrid masculina real|160|netshoes",
+   "destino": "radar",
+   "enviado": "2026-12-12T00:30:26.687220+00:00",
+   "ids": [
+    123
+   ],
+   "link": "https://pechin.co/146112",
+   "loja": "netshoes",
+   "msg": "⚡ <b>RADAR · no menor preço do histórico</b>\n<b>Camisa Real Madrid Home 25/26 s/n Torcedor Adidas Masculina - Branco</b>\n<b>R$ 161</b> final\n📉 Menor em promoção: R$ 161 em 11/12/2026 (<a href=\"https://t.me/pelandobr/105227\">@pelandobr</a>) · típico em promoção: R$ 169\nHistórico: 4 promoções em 7 meses nos canais\nNetshoes: R$ 161 · cupom DATADUPLA (já no preço do post) · pix (já no preço do post)\n⚠️ conferir tamanho (camiseta G, calça 42/44, tênis 41)\nFonte: @pechinchou · <a href=\"https://t.me/pechinchou/245533\">post</a> · <a href=\"https://pechin.co/146112\">oferta</a>",
+   "nome": "Camisa Real Madrid Home 25/26 s/n Torcedor Adidas Masculina - Branco",
+   "preco": 161.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Camisa Real Madrid Home 25/26 s/n Torcedor Adidas Masculina - Branco",
+   "tipo": "radar",
+   "ultimo": "2026-12-12T00:30:26.687234+00:00"
+  },
   "fa0bd64318": {
    "ativo_ate": null,
    "chave": "radar|0 03ms 240hz 27 lg monitor oled qhd|3400|mercadolivre",
@@ -973,7 +993,7 @@
   "netshoes": {
    "25JBL": "2026-12-07T16:40:24.959565+00:00",
    "BELEZA": "2026-12-11T14:30:30.374787+00:00",
-   "DATADUPLA": "2026-12-11T16:00:33.584335+00:00",
+   "DATADUPLA": "2026-12-12T00:30:23.302622+00:00",
    "FUT20": "2026-12-07T20:00:30.517523+00:00",
    "LIVE": "2026-12-11T21:50:21.699969+00:00",
    "PARCEIRONETS": "2026-12-11T00:10:21.098075+00:00",
@@ -2909,6 +2929,10 @@
   "radar|200w 909 caixa dr sabala som|1120|mercadolivre": {
    "final": 1119.0,
    "quando": "2026-12-07T00:20:32.522095+00:00"
+  },
+  "radar|25 26 adidas camisa home madrid masculina real|160|netshoes": {
+   "final": 161.0,
+   "quando": "2026-12-12T00:30:26.687241+00:00"
   },
   "radar|281 91 amazon controle dualsense ps5|280|amazon": {
    "final": 281.91,
@@ -19474,6 +19498,56 @@
       "kg"
      ],
      "url": "https://t.me/gurudaspromos/53385"
+    }
+   ]
+  },
+  "25 26 adidas camisa home madrid masculina real torcedor": {
+   "quando": "2026-12-12T00:30:26.172366+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-11",
+     "id": "pelandobr/105227",
+     "nome": "Camisa Real Madrid Home Adidas Masculina",
+     "preco": 161.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/105227"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-05-18",
+     "id": "pechinchou/196078",
+     "nome": "Camisa Real Madrid Home 25/26 s/n Torcedor Adidas Masculina - Branco",
+     "preco": 226.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/196078"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-06-03",
+     "id": "pechinchou/199221",
+     "nome": "Camisa Real Madrid Home 25/26 S/n Torcedor Adidas Masculina - Branco",
+     "preco": 177.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/199221"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-02",
+     "id": "pechinchou/243608",
+     "nome": "Camisa Real Madrid Home 25/26 s/n Torcedor Adidas Masculina - Branco",
+     "preco": 161.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/243608"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245533",
+     "nome": "Camisa Real Madrid Home 25/26 s/n Torcedor Adidas Masculina - Branco",
+     "preco": 161.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245533"
     }
    ]
   },
@@ -56065,6 +56139,9 @@
   "24w ativos edifier monitores r980t rms|520": {
    "achadosdotb": "2026-12-11T19:41:10.765304+00:00"
   },
+  "25 26 adidas camisa home madrid masculina real|160": {
+   "pechinchou": "2026-12-12T00:30:25.413409+00:00"
+  },
   "25 55 7 8 ai ger hdr10 lg|2240": {
    "pechinchou": "2026-12-11T02:30:32.638242+00:00"
   },
@@ -56387,6 +56464,9 @@
   "8k cool68 dareu magnetico rapid teclado trigger|240": {
    "achadosdotb": "2026-12-11T20:00:43.330960+00:00"
   },
+  "8l air baf80a britania fryer glass redstone visor|260": {
+   "pechinchou": "2026-12-12T00:30:25.413018+00:00"
+  },
   "90 ar condicionado electrolux full inverter maxcomfort split|1460": {
    "pechinchou": "2026-12-11T11:30:27.343564+00:00"
   },
@@ -56590,31 +56670,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T00:20:34.867793+00:00"
+   "ultimo_ok": "2026-12-12T00:30:24.406794+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T00:20:34.232557+00:00"
+   "ultimo_ok": "2026-12-12T00:30:23.918461+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T00:20:35.496555+00:00"
+   "ultimo_ok": "2026-12-12T00:30:24.915725+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T00:20:35.802471+00:00"
+   "ultimo_ok": "2026-12-12T00:30:25.154743+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T00:20:36.101442+00:00"
+   "ultimo_ok": "2026-12-12T00:30:25.398236+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T00:20:35.193195+00:00"
+   "ultimo_ok": "2026-12-12T00:30:24.673686+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T00:20:34.550166+00:00"
+   "ultimo_ok": "2026-12-12T00:30:24.147150+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -56625,7 +56705,7 @@
  "telegram": {
   "offset": 617969554
  },
- "ultima_execucao": "2026-12-11T21:20:38-03:00",
+ "ultima_execucao": "2026-12-11T21:30:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -57539,7 +57619,6 @@
    "cupons_desconto/85242"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54291",
    "gurudaspromos/54292",
    "gurudaspromos/54293",
    "gurudaspromos/54294",
@@ -57838,7 +57917,8 @@
    "gurudaspromos/54587",
    "gurudaspromos/54588",
    "gurudaspromos/54589",
-   "gurudaspromos/54590"
+   "gurudaspromos/54590",
+   "gurudaspromos/54591"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -58144,9 +58224,6 @@
    "passageirodeprimeira/30084"
   ],
   "pechinchou": [
-   "pechinchou/245231",
-   "pechinchou/245232",
-   "pechinchou/245233",
    "pechinchou/245234",
    "pechinchou/245235",
    "pechinchou/245236",
@@ -58443,10 +58520,12 @@
    "pechinchou/245527",
    "pechinchou/245528",
    "pechinchou/245529",
-   "pechinchou/245530"
+   "pechinchou/245530",
+   "pechinchou/245531",
+   "pechinchou/245532",
+   "pechinchou/245533"
   ],
   "pelandobr": [
-   "pelandobr/104932",
    "pelandobr/104933",
    "pelandobr/104934",
    "pelandobr/104935",
@@ -58745,7 +58824,8 @@
    "pelandobr/105228",
    "pelandobr/105229",
    "pelandobr/105230",
-   "pelandobr/105231"
+   "pelandobr/105231",
+   "pelandobr/105232"
   ]
  }
 }
