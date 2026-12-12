@@ -722,6 +722,26 @@
    "tipo": "radar",
    "ultimo": "2026-12-12T00:30:26.687234+00:00"
   },
+  "f8eb0b4de3": {
+   "ativo_ate": null,
+   "chave": "radar|12gb 16 256gb 5g dual ram realme sim|1840|mercadolivre",
+   "chave_produto": "radar|12gb 16 256gb 5g dual ram realme sim|1840|mercadolivre",
+   "destino": "radar",
+   "enviado": "2026-12-12T12:00:30.314149+00:00",
+   "ids": [
+    134
+   ],
+   "link": "https://tecno.click/nxt",
+   "loja": "mercadolivre",
+   "msg": "⚡ <b>RADAR · 3% acima do menor do histórico</b>\n<b>Realme 16 5G 12GB RAM 256GB Dual SIM</b>\n<b>R$ 1.844,10</b> final\n📉 Menor em promoção: R$ 1.799 em 25/11/2026 (<a href=\"https://t.me/pechinchou/240576\">@pechinchou</a>) · típico em promoção: R$ 2.055,50\nHistórico: 10 promoções em 6 meses nos canais\nPreço por kg: R$ 368.820\nMercado Livre: R$ 1.844,10 · cupom SEMPREOFF (já no preço do post)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @achadosdotb · <a href=\"https://t.me/achadosdotb/14804\">post</a> · <a href=\"https://tecno.click/nxt\">oferta</a>",
+   "nome": "Realme 16 5G 12GB RAM 256GB Dual SIM",
+   "preco": 1844.1,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Realme 16 5G 12GB RAM 256GB Dual SIM",
+   "tipo": "radar",
+   "ultimo": "2026-12-12T12:00:30.314165+00:00"
+  },
   "fa0bd64318": {
    "ativo_ate": null,
    "chave": "radar|0 03ms 240hz 27 lg monitor oled qhd|3400|mercadolivre",
@@ -994,7 +1014,7 @@
    "MELIZA": "2026-12-05T20:10:24.548171+00:00",
    "MERCADO": "2026-12-12T11:40:24.656262+00:00",
    "MEUDESCONTO": "2026-12-11T20:00:39.058513+00:00",
-   "MODANOMELI": "2026-12-12T11:40:24.656262+00:00",
+   "MODANOMELI": "2026-12-12T12:00:27.162458+00:00",
    "MUITOBARATO": "2026-12-11T16:10:24.169102+00:00",
    "MUNDOINFANTIL": "2026-12-05T22:00:27.941236+00:00",
    "NOVO": "2026-12-10T15:10:23.584820+00:00",
@@ -1022,7 +1042,7 @@
    "RBMELI": "2026-12-12T11:30:31.740098+00:00",
    "RESGATE": "2026-12-06T16:30:24.632784+00:00",
    "SEMPRECOMSP": "2026-12-07T13:30:25.616084+00:00",
-   "SEMPREOFF": "2026-12-12T11:50:27.314078+00:00",
+   "SEMPREOFF": "2026-12-12T12:00:27.162458+00:00",
    "SEUFAVORITO30": "2026-12-10T17:20:22.518540+00:00",
    "SONOMELI": "2026-12-06T21:10:20.230552+00:00",
    "SUPERDESCONTO": "2026-12-08T00:40:22.569802+00:00",
@@ -1116,27 +1136,21 @@
    "dia": {
     "data": "2026-12-12",
     "min": {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1565233029",
-     "preco": 2350.32,
-     "quando": "2026-12-12T00:10-03:00"
+     "fonte": "@pechinchou",
+     "link": "https://t.me/pechinchou/245600",
+     "preco": 1842.0,
+     "quando": "2026-12-12T09:00-03:00"
     }
    },
    "min": {
-    "fonte": "@gurudaspromos",
-    "link": "https://t.me/gurudaspromos/54493",
-    "preco": 2023.08,
-    "quando": "2026-12-11T10:10-03:00"
+    "fonte": "@pechinchou",
+    "link": "https://t.me/pechinchou/245600",
+    "preco": 1842.0,
+    "quando": "2026-12-12T09:00-03:00"
    },
    "ultimos": [
     {
      "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1565233029",
-     "preco": 2350.32,
-     "quando": "2026-12-12T05:41-03:00"
-    },
-    {
-     "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1564173157",
      "preco": 2727.9,
      "quando": "2026-12-12T06:10-03:00"
@@ -1308,6 +1322,12 @@
      "link": "https://www.buscape.com.br/lead?oid=1565233029",
      "preco": 2350.32,
      "quando": "2026-12-12T08:41-03:00"
+    },
+    {
+     "fonte": "@pechinchou",
+     "link": "https://t.me/pechinchou/245600",
+     "preco": 1842.0,
+     "quando": "2026-12-12T09:00-03:00"
     }
    ]
   },
@@ -2944,6 +2964,16 @@
    "teto": 2400.0,
    "tipo": "item",
    "valor": 2540.65
+  },
+  {
+   "data": "2026-12-12",
+   "fonte": "@pechinchou",
+   "link": "https://s.shopee.com.br/30mzRxdWQj",
+   "nome": "Ar-condicionado Gree G-Side Auto Inverter 12.000 BTUs",
+   "nota": null,
+   "teto": 1800.0,
+   "tipo": "item",
+   "valor": 1842.0
   }
  ],
  "radar_alertados": {
@@ -2966,6 +2996,10 @@
   "radar|100ml azzaro masculino perfume wanted|280|amazon": {
    "final": 283.99,
    "quando": "2026-12-07T13:30:29.331901+00:00"
+  },
+  "radar|12gb 16 256gb 5g dual ram realme sim|1840|mercadolivre": {
+   "final": 1844.1,
+   "quando": "2026-12-12T12:00:30.314173+00:00"
   },
   "radar|144hz 1ms 24 5 gamer gigabyte ips monitor|480|mercadolivre": {
    "final": 474.0,
@@ -9529,6 +9563,131 @@
      "preco": 3064.0,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/54328"
+    }
+   ]
+  },
+  "12gb 16 256gb 5g dual ram realme sim": {
+   "quando": "2026-12-12T12:00:29.902887+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-05-20",
+     "id": "pechinchou/196568",
+     "nome": "Smartphone Smartphone Realme 16 5g 256gb 12gb Ram Dual Sim Câmera De 50mp Lumaco",
+     "preco": 2499.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/196568"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-06-03",
+     "id": "pechinchou/199190",
+     "nome": "Smartphone Smartphone Realme 16 5g 256gb 12gb Ram Dual Sim Câmera De 50mp Lumaco",
+     "preco": 2499.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/199190"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-06-12",
+     "id": "pechinchou/200851",
+     "nome": "Smartphone Smartphone Realme 16 5g 256gb 12gb Ram Dual Sim Câmera De 50mp Lumaco",
+     "preco": 2249.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/200851"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-08-09",
+     "id": "pechinchou/213566",
+     "nome": "Smartphone Smartphone Realme 16 5g 256gb 12gb Ram Dual Sim Câmera De 50mp Lumaco",
+     "preco": 2199.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/213566"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-04",
+     "id": "pechinchou/219686",
+     "nome": "Smartphone Smartphone Realme 16 5g 256gb 12gb Ram Dual Sim Câmera De 50mp Lumaco",
+     "preco": 2042.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/219686"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-09",
+     "id": "pechinchou/220597",
+     "nome": "Smartphone Smartphone Realme 16 5g 256gb 12gb Ram Dual Sim Câmera De 50mp Lumaco",
+     "preco": 1820.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/220597"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-18",
+     "id": "pechinchou/222511",
+     "nome": "Smartphone Smartphone Realme 16 5g 256gb 12gb Ram Dual Sim Câmera De 50mp Lumaco",
+     "preco": 2069.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/222511"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-18",
+     "id": "pechinchou/222621",
+     "nome": "Smartphone Smartphone Realme 16 5g 256gb 12gb Ram Dual Sim Câmera De 50mp Lumaco",
+     "preco": 1889.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/222621"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-17",
+     "id": "pechinchou/238170",
+     "nome": "Smartphone Smartphone Realme 16 5g 256gb 12gb Ram Dual Sim Câmera De 50mp Lumaco",
+     "preco": 1844.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/238170"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-25",
+     "id": "pechinchou/240576",
+     "nome": "Smartphone Smartphone Realme 16 5g 256gb 12gb Ram Dual Sim Câmera De 50mp Lumaco",
+     "preco": 1799.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/240576"
     }
    ]
   },
@@ -32519,6 +32678,65 @@
     }
    ]
   },
+  "4k 50 atmos dolby hdr10 philips qled smart tv": {
+   "quando": "2026-12-12T12:00:31.046898+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-12",
+     "id": "pelandobr/105255",
+     "nome": "TV Philips QLED 4K 50 Bordas HDR10+ Dolby Atmos",
+     "preco": 1979.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/105255"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-01",
+     "id": "pechinchou/243420",
+     "nome": "Smart TV Philips, 50, QLED 4K, 50PQG7811/78, sem bordas, HDR10+, Dolby Atmos e C",
+     "preco": 1999.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/243420"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-03",
+     "id": "pechinchou/243770",
+     "nome": "Smart TV Philips, 50, QLED 4K, 50PQG7811/78, sem bordas, HDR10+, Dolby Atmos e C",
+     "preco": 1999.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/243770"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-03",
+     "id": "pechinchou/243844",
+     "nome": "PHILIPS, Smart TV QLED 50 4K UHD, 50PQG7811, Titan OS, HDR10+, Dolby Atmos e DTS",
+     "preco": 1999.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/243844"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-08",
+     "id": "pechinchou/244806",
+     "nome": "Smart TV Philips, 50, QLED 4K, 50PQG7811/78, sem bordas, HDR10+, Dolby Atmos e C",
+     "preco": 1999.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/244806"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245596",
+     "nome": "Smart Tv Philips, 50, Qled 4k, 50pqg7811/78, Sem Bordas, Hdr10+, Dolby Atmos E C",
+     "preco": 1979.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245596"
+    }
+   ]
+  },
   "4k 50 crystal hdr10 samsung smart tv uhd": {
    "quando": "2026-12-11T13:20:23.999188+00:00",
    "regs": [
@@ -54641,18 +54859,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-07T12:40:48.836802+00:00",
-   "final": 1944.57,
-   "link": "https://tecno.click/8i6",
-   "loja": "shopee",
-   "motivo": "sem histórico suficiente (10 promoções em 1 meses)",
-   "nome": "Smart TV Toshiba 50 QLED Full HD Vidaa Wi-Fi Bluetooth",
-   "normal": 1697.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/13916"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-07T12:40:49.319054+00:00",
    "final": 219.99,
    "link": "https://tecno.click/42b",
@@ -58281,6 +58487,18 @@
    "normal": 1746.25,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/54604"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-12T12:00:31.046936+00:00",
+   "final": 1979.0,
+   "link": "https://tecno.click/zv7",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (6 promoções em 0 meses)",
+   "nome": "Smart TV Philips 50 QLED 4K HDR10+ Dolby Atmos",
+   "normal": 1999.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14805"
   }
  ],
  "radar_vistos": {
@@ -58529,6 +58747,9 @@
   },
   "128gb 8gb intel n100 n15m notebook positivo ssd|1920": {
    "achadosdotb": "2026-12-11T17:30:36.023229+00:00"
+  },
+  "12gb 16 256gb 5g dual ram realme sim|1840": {
+   "achadosdotb": "2026-12-12T12:00:29.202814+00:00"
   },
   "12gb 256gb 4 50mp 5g 70 cameras edge|2800": {
    "pelandobr": "2026-12-11T23:40:48.020462+00:00"
@@ -58954,6 +59175,9 @@
   "4k 50 atmos bordas dolby hdr10 philips qled|1980": {
    "pelandobr": "2026-12-12T11:30:33.976404+00:00"
   },
+  "4k 50 atmos dolby hdr10 philips qled smart|1980": {
+   "achadosdotb": "2026-12-12T12:00:30.314943+00:00"
+  },
   "4k 50 audio dolby philco smart tv|1780": {
    "achadosdotb": "2026-12-11T22:20:38.140080+00:00"
   },
@@ -59015,6 +59239,9 @@
   "5 7600x3d 96mb amd cache jogos performance ryzen|1460": {
    "achadosdotb": "2026-12-12T04:40:45.569869+00:00"
   },
+  "5 bivolt bocas cooktop efficient electrolux gas mesa|460": {
+   "gurudaspromos": "2026-12-12T12:00:31.050312+00:00"
+  },
   "5 bivolt bocas cooktop gas pct05a philco|380": {
    "pechinchou": "2026-12-12T00:20:37.513366+00:00"
   },
@@ -59032,6 +59259,9 @@
   },
   "50 50v45ss ai audio fhd hg inteligencia multicanal|1800": {
    "pechinchou": "2026-12-11T22:50:26.978353+00:00"
+  },
+  "50 5g acompanhar camera grande mp pra tela|900": {
+   "gurudaspromos": "2026-12-12T12:00:31.051935+00:00"
   },
   "50 8 electrolux lava louca lp08e min seca|1760": {
    "pechinchou": "2026-12-11T18:50:29.131969+00:00"
@@ -59059,9 +59289,6 @@
   },
   "50ml app azzaro edt perfume wanted|280": {
    "cupons_desconto": "2026-12-11T18:50:27.255769+00:00"
-  },
-  "512 brastemp brm62ak free frost geladeira inox inteligente|3380": {
-   "pechinchou": "2026-12-11T11:50:36.458092+00:00"
   },
   "550 card digital gift playstation sony store|360": {
    "pechinchou": "2026-12-11T22:11:50.785223+00:00"
@@ -59261,6 +59488,9 @@
   "blast liquidificador ninja portatil usb|300": {
    "pelandobr": "2026-12-11T21:00:32.990827+00:00"
   },
+  "bonito dia estudos levar notebook pra tarefas|1660": {
+   "gurudaspromos": "2026-12-12T12:00:31.051487+00:00"
+  },
   "book galaxy go notebook samsung snapdragon|1920": {
    "achadosdotb": "2026-12-11T22:50:25.772274+00:00"
   },
@@ -59310,6 +59540,9 @@
    "pechinchou": "2026-12-12T02:10:43.008188+00:00",
    "pelandobr": "2026-12-12T00:41:47.900751+00:00"
   },
+  "corsair gamer mecanico opx rgb switch teclado|220": {
+   "pelandobr": "2026-12-12T12:00:29.198126+00:00"
+  },
   "court low nature next nike tenis vision|320": {
    "gurudaspromos": "2026-12-12T02:00:38.646292+00:00"
   },
@@ -59328,6 +59561,9 @@
   "diversao lado mario oled pra tela todo wonder|1820": {
    "gurudaspromos": "2026-12-11T13:00:39.902817+00:00"
   },
+  "facilitar mas pequeno pra pronto refeicoes tamanho|360": {
+   "gurudaspromos": "2026-12-12T12:00:31.049978+00:00"
+  },
   "fallen gamer mouse pantera pro wireless|200": {
    "achadosdotb": "2026-12-11T16:50:32.701996+00:00"
   },
@@ -59336,9 +59572,6 @@
   },
   "full hd hy300 portatil projetor smart|160": {
    "gurudaspromos": "2026-12-11T17:30:36.525596+00:00"
-  },
-  "manta masculino nike tenis terra|320": {
-   "pechinchou": "2026-12-11T11:50:36.458874+00:00"
   },
   "mario nintendo oled online switch wonder|1660": {
    "achadosdotb": "2026-12-12T04:00:29.719460+00:00"
@@ -59353,31 +59586,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:50:28.677883+00:00"
+   "ultimo_ok": "2026-12-12T12:00:28.274170+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:50:28.027845+00:00"
+   "ultimo_ok": "2026-12-12T12:00:27.756612+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:50:29.378957+00:00"
+   "ultimo_ok": "2026-12-12T12:00:28.758806+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:50:29.678245+00:00"
+   "ultimo_ok": "2026-12-12T12:00:28.957798+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:50:29.987628+00:00"
+   "ultimo_ok": "2026-12-12T12:00:29.179121+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:50:28.993522+00:00"
+   "ultimo_ok": "2026-12-12T12:00:28.528900+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:50:28.336694+00:00"
+   "ultimo_ok": "2026-12-12T12:00:28.038282+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -59388,7 +59621,7 @@
  "telegram": {
   "offset": 617969558
  },
- "ultima_execucao": "2026-12-12T08:50:30-03:00",
+ "ultima_execucao": "2026-12-12T09:00:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -59718,9 +59951,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14502",
-   "achadosdotb/14503",
-   "achadosdotb/14504",
    "achadosdotb/14505",
    "achadosdotb/14506",
    "achadosdotb/14507",
@@ -60017,7 +60247,10 @@
    "achadosdotb/14800",
    "achadosdotb/14801",
    "achadosdotb/14802",
-   "achadosdotb/14803"
+   "achadosdotb/14803",
+   "achadosdotb/14804",
+   "achadosdotb/14805",
+   "achadosdotb/14806"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -60307,11 +60540,6 @@
    "cupons_desconto/85247"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54310",
-   "gurudaspromos/54311",
-   "gurudaspromos/54312",
-   "gurudaspromos/54313",
-   "gurudaspromos/54314",
    "gurudaspromos/54315",
    "gurudaspromos/54316",
    "gurudaspromos/54317",
@@ -60606,7 +60834,12 @@
    "gurudaspromos/54606",
    "gurudaspromos/54607",
    "gurudaspromos/54608",
-   "gurudaspromos/54609"
+   "gurudaspromos/54609",
+   "gurudaspromos/54610",
+   "gurudaspromos/54611",
+   "gurudaspromos/54612",
+   "gurudaspromos/54613",
+   "gurudaspromos/54614"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -60912,15 +61145,6 @@
    "passageirodeprimeira/30084"
   ],
   "pechinchou": [
-   "pechinchou/245296",
-   "pechinchou/245297",
-   "pechinchou/245298",
-   "pechinchou/245299",
-   "pechinchou/245300",
-   "pechinchou/245301",
-   "pechinchou/245302",
-   "pechinchou/245303",
-   "pechinchou/245304",
    "pechinchou/245305",
    "pechinchou/245306",
    "pechinchou/245307",
@@ -61211,11 +61435,18 @@
    "pechinchou/245594",
    "pechinchou/245595",
    "pechinchou/245596",
-   "pechinchou/245597"
+   "pechinchou/245597",
+   "pechinchou/245598",
+   "pechinchou/245599",
+   "pechinchou/245600",
+   "pechinchou/245601",
+   "pechinchou/245602",
+   "pechinchou/245603",
+   "pechinchou/245604",
+   "pechinchou/245605",
+   "pechinchou/245606"
   ],
   "pelandobr": [
-   "pelandobr/104959",
-   "pelandobr/104960",
    "pelandobr/104961",
    "pelandobr/104962",
    "pelandobr/104963",
@@ -61513,7 +61744,9 @@
    "pelandobr/105255",
    "pelandobr/105256",
    "pelandobr/105257",
-   "pelandobr/105258"
+   "pelandobr/105258",
+   "pelandobr/105259",
+   "pelandobr/105260"
   ]
  }
 }
