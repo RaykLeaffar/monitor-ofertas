@@ -836,6 +836,7 @@
    "15MARVEL": "2026-12-12T15:10:20.601926+00:00",
    "15OFF": "2026-12-07T15:10:22.991702+00:00",
    "15OFF12DO12": "2026-12-11T13:00:34.481061+00:00",
+   "15OFFBEBIDAS": "2026-12-12T15:50:22.425142+00:00",
    "15OFFELETRO": "2026-12-08T16:30:25.442194+00:00",
    "20OFFAPP": "2026-12-12T01:40:22.541385+00:00",
    "25IMPERDIVEL": "2026-12-06T23:50:22.011478+00:00",
@@ -1007,7 +1008,7 @@
    "FXMELIMAIS": "2026-12-11T22:20:34.789124+00:00",
    "GAMESELLER11": "2026-12-11T23:00:31.831782+00:00",
    "GARAGEMPRO": "2026-12-08T12:30:27.187772+00:00",
-   "GARANTENOML": "2026-12-12T15:40:19.304066+00:00",
+   "GARANTENOML": "2026-12-12T15:50:22.425142+00:00",
    "GARANTIDO": "2026-12-12T11:40:24.656262+00:00",
    "GBMELI": "2026-12-11T19:00:28.502089+00:00",
    "GMMELI": "2026-12-05T19:20:22.035658+00:00",
@@ -1056,7 +1057,7 @@
    "MELIZA": "2026-12-05T20:10:24.548171+00:00",
    "MERCADO": "2026-12-12T15:40:19.304066+00:00",
    "MEUDESCONTO": "2026-12-11T20:00:39.058513+00:00",
-   "MODA1212": "2026-12-12T14:40:24.956565+00:00",
+   "MODA1212": "2026-12-12T15:50:22.425142+00:00",
    "MODANOMELI": "2026-12-12T15:40:19.304066+00:00",
    "MUITOBARATO": "2026-12-11T16:10:24.169102+00:00",
    "MUNDOINFANTIL": "2026-12-05T22:00:27.941236+00:00",
@@ -1143,7 +1144,7 @@
    "LOVI1212": "2026-12-11T18:40:24.700670+00:00",
    "NASH0COMPENSAF": "2026-12-12T14:40:24.956565+00:00",
    "PR3SENT31212SH0": "2026-12-12T12:50:23.773660+00:00",
-   "SHOPEE": "2026-12-12T15:00:33.770260+00:00"
+   "SHOPEE": "2026-12-12T15:50:22.425142+00:00"
   }
  },
  "ignorados": {
@@ -29604,6 +29605,29 @@
     }
    ]
   },
+  "34 bdp carina jr puma somente tenis": {
+   "quando": "2026-12-12T15:50:25.630117+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245694",
+     "nome": "Tênis Carina Jr Bdp Puma",
+     "preco": 123.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245694"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-12",
+     "id": "gurudaspromos/54694",
+     "nome": "Tênis Carina Jr Bdp Puma Somente 34",
+     "preco": 123.75,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54694"
+    }
+   ]
+  },
   "350w caixa despenca extreme livre mercado philco preco som": {
    "quando": "2026-12-10T15:30:36.183062+00:00",
    "regs": []
@@ -49315,6 +49339,20 @@
     }
    ]
   },
+  "calvin camiseta cm6pc01tc333 klein masculino": {
+   "quando": "2026-12-12T15:50:25.035593+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245705",
+     "nome": "Camiseta Calvin Klein Masculino Cm6pc01tc333",
+     "preco": 104.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245705"
+    }
+   ]
+  },
   "calvin elite": {
    "quando": "2026-12-07T16:40:54.499381+00:00",
    "regs": [
@@ -59296,10 +59334,6 @@
    "dado": null,
    "quando": "2026-12-04T16:30:28.964659+00:00"
   },
-  "128gb 1640 a57 fit3 galaxy prata smartband": {
-   "dado": null,
-   "quando": "2026-12-04T15:50:24.759315+00:00"
-  },
   "13000 4k 6 fi full hd hy320 lumens projetor wi": {
    "dado": null,
    "quando": "2026-12-05T00:40:52.135603+00:00"
@@ -59429,10 +59463,6 @@
    },
    "quando": "2026-12-05T02:20:22.655394+00:00"
   },
-  "256gb camera galaxy potencia s25 samsung top ultra": {
-   "dado": null,
-   "quando": "2026-12-04T15:50:24.357493+00:00"
-  },
   "26h bateria bluetooth fone fuxi gamenote h6 havit": {
    "dado": null,
    "quando": "2026-12-05T11:50:29.989606+00:00"
@@ -59491,17 +59521,6 @@
   "4k 75 led philips pug7231 smart tv uhd ultra": {
    "dado": null,
    "quando": "2026-12-05T01:41:02.996060+00:00"
-  },
-  "512 a17 apple fi gb ipad mini pro wi": {
-   "dado": {
-    "atual": 10499.0,
-    "fonte": "mediana de 40 dias do Buscapé",
-    "link": "https://www.buscape.com.br/tablet-ipad/tablet-apple-ipad-mini-512gb-5g-mini-a17-pro-8-3-12-mp",
-    "min40": 10349.1,
-    "nome": "Tablet Apple mini A17 Pro 512 GB 8.3\" iOS 5G",
-    "normal": 10499.0
-   },
-   "quando": "2026-12-04T15:41:02.164804+00:00"
   },
   "512gb 5g 8 desbloqueado fold galaxy samsung": {
    "dado": {
@@ -59694,30 +59713,6 @@
   }
  },
  "radar_quase": [
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-07T16:20:25.423994+00:00",
-   "final": 1399.76,
-   "link": "https://tecno.click/a8x",
-   "loja": "aliexpress",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Amplificador Bluetooth LOXJIE A30 35W",
-   "normal": 1399.76,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/13963"
-  },
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-07T16:20:26.143640+00:00",
-   "final": 350.0,
-   "link": "https://tecno.click/asq",
-   "loja": "magalu",
-   "motivo": "sem histórico suficiente (7 promoções em 2 meses)",
-   "nome": "GTA VI PS5 - Lançamento 19/11/26",
-   "normal": 358.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/13964"
-  },
   {
    "canal": "gurudaspromos",
    "data": "2026-12-07T16:40:54.499410+00:00",
@@ -63337,6 +63332,30 @@
    "normal": 313.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14853"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-12T15:50:25.035628+00:00",
+   "final": 104.0,
+   "link": "https://pechin.co/162622",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Camiseta Calvin Klein Masculino Cm6pc01tc333",
+   "normal": 104.0,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/245705"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-12T15:50:25.630148+00:00",
+   "final": 123.75,
+   "link": "https://meli.la/2HfCSjc",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Tênis Carina Jr Bdp Puma Somente 34",
+   "normal": 123.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54694"
   }
  ],
  "radar_vistos": {
@@ -63625,17 +63644,11 @@
   "13kg 16 colormaq lavagem lavar lca13 maquina programas|1100": {
    "pechinchou": "2026-12-12T12:20:26.437857+00:00"
   },
-  "1400w 2 4 air eletrica elgin fritadeira fry|200": {
-   "pechinchou": "2026-12-11T15:40:56.353286+00:00"
-  },
   "140m2 1500 6 cobertura fi intelbras roteador w6|200": {
    "achadosdotb": "2026-12-11T18:20:33.972981+00:00"
   },
   "144hz 1ms 23 8 acer gamer ips monitor|420": {
    "achadosdotb": "2026-12-11T20:40:52.027176+00:00"
-  },
-  "144hz 1ms 27 27g411b lg monitor ultragear|560": {
-   "pelandobr": "2026-12-11T15:40:56.352415+00:00"
   },
   "144hz 1ms 27 fhd ips lg mbr monitor|640": {
    "gurudaspromos": "2026-12-12T01:00:31.806713+00:00"
@@ -63651,9 +63664,6 @@
   },
   "144hz 27 escritorio ips jogos lg monitor|680": {
    "achadosdotb": "2026-12-12T00:50:21.706158+00:00"
-  },
-  "144hz 27 fhd g4 ips lg monitor ultragear|560": {
-   "achadosdotb": "2026-12-11T15:50:25.422732+00:00"
   },
   "144hz 2k 34 curvo lg monitor ultrawide|1680": {
    "gurudaspromos": "2026-12-11T21:20:37.881310+00:00"
@@ -63947,6 +63957,9 @@
   "333 black controle dualsense midnight ps5|340": {
    "achadosdotb": "2026-12-11T16:10:47.658142+00:00"
   },
+  "34 bdp carina jr puma somente tenis|120": {
+   "gurudaspromos": "2026-12-12T15:50:25.039004+00:00"
+  },
   "360 360mm argb chione cooler e4 gamdias v2|340": {
    "achadosdotb": "2026-12-11T18:50:29.128941+00:00"
   },
@@ -64173,6 +64186,9 @@
   "50ml app azzaro edt perfume wanted|280": {
    "cupons_desconto": "2026-12-11T18:50:27.255769+00:00"
   },
+  "530bt 76h bateria ear fone jbl over tune|160": {
+   "achadosdotb": "2026-12-12T15:50:24.468611+00:00"
+  },
   "550 card digital gift playstation sony store|360": {
    "pechinchou": "2026-12-11T22:11:50.785223+00:00"
   },
@@ -64202,9 +64218,6 @@
   },
   "6a alexa amazon b0gmkbr3qh dot echo geracao grafite|500": {
    "pechinchou": "2026-12-11T19:20:26.197972+00:00"
-  },
-  "6e b550m gaming mae msi placa plus wifi|500": {
-   "pelandobr": "2026-12-11T15:50:25.415100+00:00"
   },
   "7 astro bot disk gran pacote playstation5 slim|4640": {
    "pechinchou": "2026-12-12T04:50:27.327316+00:00"
@@ -64395,6 +64408,9 @@
   "bros mario nintendo oled super switch wonder|1480": {
    "achadosdotb": "2026-12-12T03:20:29.493093+00:00"
   },
+  "brown fio husky mecanico nomadic rgb sem teclado|240": {
+   "achadosdotb": "2026-12-12T15:50:24.469527+00:00"
+  },
   "buds core galaxy samsung|160": {
    "pechinchou": "2026-12-12T03:40:47.298716+00:00"
   },
@@ -64403,6 +64419,9 @@
   },
   "c214 cadeira conforto hela redragon suporte|400": {
    "achadosdotb": "2026-12-12T15:20:24.781666+00:00"
+  },
+  "calvin camiseta cm6pc01tc333 klein masculino|100": {
+   "pechinchou": "2026-12-12T15:50:24.472419+00:00"
   },
   "canela computador escritorio escrivaninha home mesa notebook office|160": {
    "pechinchou": "2026-12-11T17:11:02.473140+00:00"
@@ -64487,31 +64506,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T15:40:20.317729+00:00"
+   "ultimo_ok": "2026-12-12T15:50:23.476861+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T15:40:19.857902+00:00"
+   "ultimo_ok": "2026-12-12T15:50:22.991597+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T15:40:20.790251+00:00"
+   "ultimo_ok": "2026-12-12T15:50:23.997383+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T15:40:21.005872+00:00"
+   "ultimo_ok": "2026-12-12T15:50:24.222356+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T15:40:21.227238+00:00"
+   "ultimo_ok": "2026-12-12T15:50:24.432184+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T15:40:20.549889+00:00"
+   "ultimo_ok": "2026-12-12T15:50:23.734577+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T15:40:20.075768+00:00"
+   "ultimo_ok": "2026-12-12T15:50:23.211721+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -64522,7 +64541,7 @@
  "telegram": {
   "offset": 617969558
  },
- "ultima_execucao": "2026-12-12T12:40:43-03:00",
+ "ultima_execucao": "2026-12-12T12:50:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -64563,6 +64582,10 @@
     [
      "2026-12-07",
      1322.0
+    ],
+    [
+     "2026-12-12",
+     4590.0
     ]
    ],
    "melhor": {
@@ -64572,10 +64595,10 @@
     "valor": 718.0
    },
    "ultimo": {
-    "link": "https://t.me/melhoresdestinos/20584",
+    "link": "https://t.me/melhoresdestinos/20674",
     "nome": "Recife → Buenos Aires",
-    "quando": "2026-12-07T11:10+00:00",
-    "valor": 1322.0
+    "quando": "2026-12-12T15:50+00:00",
+    "valor": 4590.0
    }
   },
   "europa": {
@@ -64852,8 +64875,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14552",
-   "achadosdotb/14553",
    "achadosdotb/14554",
    "achadosdotb/14555",
    "achadosdotb/14556",
@@ -65151,7 +65172,9 @@
    "achadosdotb/14850",
    "achadosdotb/14851",
    "achadosdotb/14852",
-   "achadosdotb/14853"
+   "achadosdotb/14853",
+   "achadosdotb/14854",
+   "achadosdotb/14855"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -65447,13 +65470,6 @@
    "cupons_desconto/85253"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54389",
-   "gurudaspromos/54390",
-   "gurudaspromos/54391",
-   "gurudaspromos/54392",
-   "gurudaspromos/54393",
-   "gurudaspromos/54394",
-   "gurudaspromos/54395",
    "gurudaspromos/54396",
    "gurudaspromos/54397",
    "gurudaspromos/54398",
@@ -65746,7 +65762,14 @@
    "gurudaspromos/54685",
    "gurudaspromos/54686",
    "gurudaspromos/54687",
-   "gurudaspromos/54688"
+   "gurudaspromos/54688",
+   "gurudaspromos/54689",
+   "gurudaspromos/54690",
+   "gurudaspromos/54691",
+   "gurudaspromos/54692",
+   "gurudaspromos/54693",
+   "gurudaspromos/54694",
+   "gurudaspromos/54695"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -65897,7 +65920,8 @@
    "melhoresdestinos/20670",
    "melhoresdestinos/20671",
    "melhoresdestinos/20672",
-   "melhoresdestinos/20673"
+   "melhoresdestinos/20673",
+   "melhoresdestinos/20674"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -66062,11 +66086,10 @@
    "passageirodeprimeira/30086",
    "passageirodeprimeira/30087",
    "passageirodeprimeira/30088",
-   "passageirodeprimeira/30089"
+   "passageirodeprimeira/30089",
+   "passageirodeprimeira/30090"
   ],
   "pechinchou": [
-   "pechinchou/245402",
-   "pechinchou/245403",
    "pechinchou/245404",
    "pechinchou/245405",
    "pechinchou/245406",
@@ -66364,10 +66387,11 @@
    "pechinchou/245700",
    "pechinchou/245701",
    "pechinchou/245702",
-   "pechinchou/245703"
+   "pechinchou/245703",
+   "pechinchou/245704",
+   "pechinchou/245705"
   ],
   "pelandobr": [
-   "pelandobr/104989",
    "pelandobr/104990",
    "pelandobr/104991",
    "pelandobr/104992",
@@ -66666,7 +66690,8 @@
    "pelandobr/105285",
    "pelandobr/105286",
    "pelandobr/105287",
-   "pelandobr/105288"
+   "pelandobr/105288",
+   "pelandobr/105289"
   ]
  }
 }
