@@ -930,7 +930,7 @@
    "TOMA10": "2026-12-11T11:50:33.860551+00:00"
   },
   "epoca": {
-   "12DO12": "2026-12-12T17:40:22.641936+00:00",
+   "12DO12": "2026-12-12T17:50:20.968295+00:00",
    "NATAL30": "2026-12-08T21:50:23.425427+00:00"
   },
   "kabum": {
@@ -1147,7 +1147,7 @@
    "TDMELI": "2026-12-10T18:40:25.098169+00:00",
    "TECHMELI": "2026-12-12T00:10:22.495764+00:00",
    "TECHMELIHJ": "2026-12-12T14:10:22.126800+00:00",
-   "TECHPRACASA": "2026-12-12T17:40:22.641936+00:00",
+   "TECHPRACASA": "2026-12-12T17:50:20.968295+00:00",
    "TTMELI": "2026-12-12T05:40:23.588621+00:00",
    "UDMELI": "2026-12-07T13:20:18.743410+00:00",
    "USMELI": "2026-12-08T14:00:40.491205+00:00",
@@ -1186,7 +1186,7 @@
   "shopee": {
    "1212D4SH0": "2026-12-12T12:40:20.831000+00:00",
    "5D3D3SC0NT0": "2026-12-12T14:20:24.093728+00:00",
-   "70OFFN01212": "2026-12-12T17:20:22.124492+00:00",
+   "70OFFN01212": "2026-12-12T17:50:20.968295+00:00",
    "APLIC": "2026-12-08T13:40:24.788007+00:00",
    "C0M3C0U01212": "2026-12-12T12:50:23.773660+00:00",
    "CH3G0U01212": "2026-12-12T13:10:22.333281+00:00",
@@ -15098,6 +15098,10 @@
   },
   "15 3 549 acer aspire core go i5 intel potencia": {
    "quando": "2026-12-10T23:30:28.471319+00:00",
+   "regs": []
+  },
+  "15 48 acer aspire barato core fica go i5 livre mais mercado": {
+   "quando": "2026-12-12T17:50:24.139551+00:00",
    "regs": []
   },
   "15 6 aoc fhd monitor portatil usb": {
@@ -60759,18 +60763,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-07T18:40:45.753689+00:00",
-   "final": 3334.0,
-   "link": "https://tecno.click/78k",
-   "loja": "magalu",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "ASUS Vivobook 15 Core 5, 16GB RAM, SSD 512GB",
-   "normal": 3484.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/13991"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-07T18:50:26.968211+00:00",
    "final": 2998.8,
    "link": "https://www.mercadolivre.com.br/p/MLB1046217031?matt_word=tbtelegram&matt_tool=88130552&forceInApp=true",
@@ -64397,6 +64389,18 @@
    "normal": 6569.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14877"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-12T17:50:24.139606+00:00",
+   "final": 2929.0,
+   "link": "https://tecno.click/rsc",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Acer Aspire Go 15 com Core i5 fica 48% mais barato no Mercado Livre",
+   "normal": 2929.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14879"
   }
  ],
  "radar_vistos": {
@@ -64414,9 +64418,6 @@
   },
   "0 260hz 27 3ms asus full gamer hd|740": {
    "achadosdotb": "2026-12-12T03:50:19.802567+00:00"
-  },
-  "0 2tb 5000mb crucial gen4 nvme p3 plus|1800": {
-   "pelandobr": "2026-12-11T17:41:06.087170+00:00"
   },
   "0 3 36 adidas amarelo br corrida laranja|280": {
    "pechinchou": "2026-12-12T13:42:08.091423+00:00"
@@ -64468,9 +64469,6 @@
   },
   "02535308 5 501 antena fi internet mini roteador|400": {
    "pechinchou": "2026-12-11T18:30:27.949756+00:00"
-  },
-  "09cr2sl 9000 ar btu condicionado frio hi split|1340": {
-   "pechinchou": "2026-12-11T17:41:06.088396+00:00"
   },
   "1 11 12 1335u 15 16gb 3 4|3820": {
    "pechinchou": "2026-12-12T14:10:53.347782+00:00"
@@ -64529,9 +64527,6 @@
   "100 12000 ar btus condicionado kabum portatil smart|1440": {
    "achadosdotb": "2026-12-12T04:40:45.570547+00:00"
   },
-  "100 bluetooth caixa infinite som torre waaw|700": {
-   "achadosdotb": "2026-12-11T17:41:06.087976+00:00"
-  },
   "1000 2l 6 airfryer fritadeira philips serie walita|260": {
    "pelandobr": "2026-12-11T22:11:50.144079+00:00"
   },
@@ -64549,9 +64544,6 @@
   },
   "10x6 8192 deco digitalizador fun niveis tablet xppen|260": {
    "achadosdotb": "2026-12-11T20:50:23.692196+00:00"
-  },
-  "11 128gb 15 4gb 6 abnt2 bluetooth fi|1480": {
-   "pechinchou": "2026-12-11T17:41:06.089115+00:00"
   },
   "11 128gb 156 8gb asus br1375ws celeron go|1760": {
    "cupons_desconto": "2026-12-11T22:41:32.125290+00:00"
@@ -64732,6 +64724,9 @@
   },
   "15 256gb 4gb 6 asus core e1504ga fhd|2280": {
    "pechinchou": "2026-12-11T18:00:33.099815+00:00"
+  },
+  "15 48 acer aspire barato core fica go|2920": {
+   "achadosdotb": "2026-12-12T17:50:23.130427+00:00"
   },
   "15 blf61ab brastemp lava loucas sensor servicos smart|2800": {
    "cupons_desconto": "2026-12-12T16:50:28.161014+00:00",
@@ -65213,9 +65208,6 @@
   "5 design electrolux fundo inox jogo panelas pecas|380": {
    "pechinchou": "2026-12-12T03:40:47.300850+00:00"
   },
-  "5 fundo inox jogo panelas pecas triplo|320": {
-   "pelandobr": "2026-12-11T17:41:06.086732+00:00"
-  },
   "50 50v45ss 60hz band bivolt bluetooth dual fi|1580": {
    "pechinchou": "2026-12-12T12:40:41.210211+00:00"
   },
@@ -65287,6 +65279,9 @@
   },
   "601 b550m gaming msi plus wifi6e|600": {
    "achadosdotb": "2026-12-12T17:00:38.416678+00:00"
+  },
+  "60cm coifa parede philco|680": {
+   "gurudaspromos": "2026-12-12T17:50:24.141388+00:00"
   },
   "650w caixa karaoke led pcx6700 philco som|480": {
    "achadosdotb": "2026-12-11T19:41:10.764083+00:00"
@@ -65614,31 +65609,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T17:40:23.882126+00:00"
+   "ultimo_ok": "2026-12-12T17:50:22.130630+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T17:40:23.314280+00:00"
+   "ultimo_ok": "2026-12-12T17:50:21.545768+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T17:40:24.459493+00:00"
+   "ultimo_ok": "2026-12-12T17:50:22.639519+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T17:40:24.724533+00:00"
+   "ultimo_ok": "2026-12-12T17:50:22.869287+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T17:40:25.011994+00:00"
+   "ultimo_ok": "2026-12-12T17:50:23.110049+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T17:40:24.180667+00:00"
+   "ultimo_ok": "2026-12-12T17:50:22.392137+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T17:40:23.588992+00:00"
+   "ultimo_ok": "2026-12-12T17:50:21.815297+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -65647,9 +65642,9 @@
   }
  },
  "telegram": {
-  "offset": 617969559
+  "offset": 617969560
  },
- "ultima_execucao": "2026-12-12T14:40:54-03:00",
+ "ultima_execucao": "2026-12-12T14:50:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -65983,9 +65978,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14577",
-   "achadosdotb/14578",
-   "achadosdotb/14579",
    "achadosdotb/14580",
    "achadosdotb/14581",
    "achadosdotb/14582",
@@ -66282,7 +66274,10 @@
    "achadosdotb/14875",
    "achadosdotb/14876",
    "achadosdotb/14877",
-   "achadosdotb/14878"
+   "achadosdotb/14878",
+   "achadosdotb/14879",
+   "achadosdotb/14880",
+   "achadosdotb/14881"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -66579,10 +66574,10 @@
    "cupons_desconto/85254",
    "cupons_desconto/85255",
    "cupons_desconto/85256",
-   "cupons_desconto/85257"
+   "cupons_desconto/85257",
+   "cupons_desconto/85258"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54432",
    "gurudaspromos/54433",
    "gurudaspromos/54434",
    "gurudaspromos/54435",
@@ -66881,7 +66876,8 @@
    "gurudaspromos/54728",
    "gurudaspromos/54729",
    "gurudaspromos/54730",
-   "gurudaspromos/54731"
+   "gurudaspromos/54731",
+   "gurudaspromos/54732"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -67205,10 +67201,6 @@
    "passageirodeprimeira/30093"
   ],
   "pechinchou": [
-   "pechinchou/245447",
-   "pechinchou/245448",
-   "pechinchou/245449",
-   "pechinchou/245450",
    "pechinchou/245451",
    "pechinchou/245452",
    "pechinchou/245453",
@@ -67504,10 +67496,13 @@
    "pechinchou/245745",
    "pechinchou/245746",
    "pechinchou/245747",
-   "pechinchou/245748"
+   "pechinchou/245748",
+   "pechinchou/245749",
+   "pechinchou/245750",
+   "pechinchou/245751",
+   "pechinchou/245752"
   ],
   "pelandobr": [
-   "pelandobr/105006",
    "pelandobr/105007",
    "pelandobr/105008",
    "pelandobr/105009",
@@ -67806,7 +67801,8 @@
    "pelandobr/105302",
    "pelandobr/105303",
    "pelandobr/105304",
-   "pelandobr/105305"
+   "pelandobr/105305",
+   "pelandobr/105306"
   ]
  }
 }
