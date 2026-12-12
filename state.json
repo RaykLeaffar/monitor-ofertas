@@ -1103,17 +1103,17 @@
    "MELIZA": "2026-12-05T20:10:24.548171+00:00",
    "MERCADO": "2026-12-12T16:20:23.511495+00:00",
    "MEUDESCONTO": "2026-12-11T20:00:39.058513+00:00",
-   "MODA1212": "2026-12-12T16:50:24.211481+00:00",
-   "MODANOMELI": "2026-12-12T16:50:24.211481+00:00",
+   "MODA1212": "2026-12-12T17:00:35.684875+00:00",
+   "MODANOMELI": "2026-12-12T17:00:35.684875+00:00",
    "MUITOBARATO": "2026-12-11T16:10:24.169102+00:00",
    "MUNDOINFANTIL": "2026-12-05T22:00:27.941236+00:00",
    "NATALCETAPHIL": "2026-12-12T16:50:24.211481+00:00",
    "NOVO": "2026-12-10T15:10:23.584820+00:00",
-   "OFERTAHOJE": "2026-12-12T16:10:20.568527+00:00",
+   "OFERTAHOJE": "2026-12-12T17:00:35.684875+00:00",
    "OFERTAS": "2026-12-08T15:40:21.124698+00:00",
    "OFERTATECHCASA": "2026-12-07T21:50:24.380178+00:00",
    "OFERTAVIPML": "2026-12-11T01:50:27.051634+00:00",
-   "OFFAQUIHOJE": "2026-12-12T16:20:23.511495+00:00",
+   "OFFAQUIHOJE": "2026-12-12T17:00:35.684875+00:00",
    "OFFHOJE": "2026-12-10T18:10:33.363139+00:00",
    "OFFPRATECHCASA": "2026-12-08T16:50:20.342102+00:00",
    "OQMELI": "2026-12-12T05:50:32.564380+00:00",
@@ -1181,7 +1181,7 @@
   "shopee": {
    "1212D4SH0": "2026-12-12T12:40:20.831000+00:00",
    "5D3D3SC0NT0": "2026-12-12T14:20:24.093728+00:00",
-   "70OFFN01212": "2026-12-12T16:40:27.926143+00:00",
+   "70OFFN01212": "2026-12-12T17:00:35.684875+00:00",
    "APLIC": "2026-12-08T13:40:24.788007+00:00",
    "C0M3C0U01212": "2026-12-12T12:50:23.773660+00:00",
    "CH3G0U01212": "2026-12-12T13:10:22.333281+00:00",
@@ -1192,6 +1192,7 @@
    "F1MD34NOSH0P33": "2026-12-12T16:20:23.511495+00:00",
    "FADA1ZAF": "2026-12-12T13:20:23.671465+00:00",
    "L1NDTPANETT0N310OFF": "2026-12-12T11:10:22.712741+00:00",
+   "LOV1T010OFF": "2026-12-12T17:00:35.684875+00:00",
    "LOVI1212": "2026-12-11T18:40:24.700670+00:00",
    "NASH0COMPENSAF": "2026-12-12T14:40:24.956565+00:00",
    "PR3SENT31212SH0": "2026-12-12T12:50:23.773660+00:00",
@@ -40223,6 +40224,20 @@
    "quando": "2026-12-09T17:10:52.635380+00:00",
    "regs": []
   },
+  "abre bom corrida mao nao pra quem tenis": {
+   "quando": "2026-12-12T17:00:39.562993+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-12",
+     "id": "gurudaspromos/54718",
+     "nome": "PRA QUEM NÃO ABRE MÃO DE UM BOM TÊNIS DE CORRIDA",
+     "preco": 158.94,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54718"
+    }
+   ]
+  },
   "abrir casa chegou relaxar so sofa": {
    "quando": "2026-12-11T13:41:10.145662+00:00",
    "regs": [
@@ -60678,18 +60693,6 @@
  },
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-07T17:50:27.084367+00:00",
-   "final": 89.91,
-   "link": "https://meli.la/2Gencxc",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "VISUAL ESPORTIVO E VERSATILIDADE PARA A ROTINA",
-   "normal": 89.91,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/53929"
-  },
-  {
    "canal": "pelandobr",
    "data": "2026-12-07T18:00:39.216107+00:00",
    "final": 151.0,
@@ -64318,6 +64321,18 @@
    "normal": 2999.0,
    "nota": 55,
    "post": "https://t.me/cupons_desconto/85255"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-12T17:00:39.563029+00:00",
+   "final": 158.94,
+   "link": "https://meli.la/2ZtTcbz",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "PRA QUEM NÃO ABRE MÃO DE UM BOM TÊNIS DE CORRIDA",
+   "normal": 158.94,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54718"
   }
  ],
  "radar_vistos": {
@@ -64438,9 +64453,6 @@
   "1 512gb 80 camera huawei polegada pro pura|3440": {
    "achadosdotb": "2026-12-11T22:41:32.126869+00:00"
   },
-  "10 18cm anos colchao coluna espuma firme garantia|1280": {
-   "pechinchou": "2026-12-11T16:50:33.534112+00:00"
-  },
   "10 antiaderente black ceramic ceramico decker inducao jogo|240": {
    "pechinchou": "2026-12-11T20:10:59.584615+00:00"
   },
@@ -64477,9 +64489,6 @@
   "11 128gb 15 4gb 6 abnt2 bluetooth fi|1480": {
    "pechinchou": "2026-12-11T17:41:06.089115+00:00"
   },
-  "11 128gb 15 6 8gb antirreflexo full hd|1920": {
-   "pechinchou": "2026-12-11T17:00:30.949298+00:00"
-  },
   "11 128gb 156 8gb asus br1375ws celeron go|1760": {
    "cupons_desconto": "2026-12-11T22:41:32.125290+00:00"
   },
@@ -64507,14 +64516,14 @@
   "12000 220v ai ar btus condicionado frio hw|1960": {
    "pechinchou": "2026-12-11T21:20:37.879906+00:00"
   },
+  "12000 220v ar btu classic condicionado frio gree|1880": {
+   "pechinchou": "2026-12-12T17:00:38.420075+00:00"
+  },
   "12000 ar btus condicionado dual frio inverter lg|1760": {
    "achadosdotb": "2026-12-12T03:40:45.812673+00:00"
   },
   "12000 ar btus condicionado fi portatil smart wi|1520": {
    "pelandobr": "2026-12-11T23:50:22.070574+00:00"
-  },
-  "12000 ar btus condicionado frio gree inverter split|1120": {
-   "cupons_desconto": "2026-12-11T16:50:31.786834+00:00"
   },
   "120hz 24 ajustavel fhd gamer monitor samsung|540": {
    "achadosdotb": "2026-12-11T21:10:45.508662+00:00"
@@ -64530,9 +64539,6 @@
   },
   "1215u 15 256gb 8gb acer aspire core go|2740": {
    "achadosdotb": "2026-12-12T00:11:28.231003+00:00"
-  },
-  "1258 a17 buds core galaxy samsung|1260": {
-   "achadosdotb": "2026-12-11T16:50:32.700517+00:00"
   },
   "127 2 220v black bluetooth caixa encore essential|960": {
    "pechinchou": "2026-12-12T11:50:30.011204+00:00"
@@ -64757,6 +64763,9 @@
   "2 cameras colorida full hd noturna ptz visao|180": {
    "achadosdotb": "2026-12-11T22:11:50.154349+00:00"
   },
+  "2 con controles joy switch vermelho|460": {
+   "pelandobr": "2026-12-12T17:00:38.414448+00:00"
+  },
   "2 console geracao nintendo proxima switch|3380": {
    "achadosdotb": "2026-12-12T13:30:34.953641+00:00"
   },
@@ -64783,6 +64792,9 @@
   },
   "2025 32 h5000f hd samsung smart tv|880": {
    "pechinchou": "2026-12-12T04:20:23.310230+00:00"
+  },
+  "2025 amazon hd ofertao roku stick streaming|180": {
+   "achadosdotb": "2026-12-12T17:00:38.415868+00:00"
   },
   "2026 4k 55 crystal one samsung smart tizen|2120": {
    "pechinchou": "2026-12-12T04:20:23.306351+00:00"
@@ -64914,9 +64926,6 @@
   "320l duplex electrolux free frost geladeira regional tf38|1980": {
    "pechinchou": "2026-12-12T13:50:23.513142+00:00"
   },
-  "32gb 40mm galaxy grafite samsung smartwatch watch8|820": {
-   "pelandobr": "2026-12-11T16:50:31.789527+00:00"
-  },
   "32gb 44mm bluetooth galaxy samsung watch8|920": {
    "pelandobr": "2026-12-12T00:11:28.228997+00:00"
   },
@@ -65003,9 +65012,6 @@
   },
   "480l autosense duplex efficient electrolux free frost geladeira|3300": {
    "pechinchou": "2026-12-12T13:00:33.930434+00:00"
-  },
-  "481l duplex efficient electrolux free frost geladeira refrigerador|2880": {
-   "pechinchou": "2026-12-11T16:50:33.530161+00:00"
   },
   "484 autosense door electrolux free french frost im7s|4500": {
    "pechinchou": "2026-12-12T14:00:34.305449+00:00"
@@ -65107,11 +65113,17 @@
   "5 5600x b450m imperdivel ryzen|740": {
    "achadosdotb": "2026-12-11T23:00:33.817866+00:00"
   },
+  "5 7500f alto amd beneficio custo desempenho ryzen|740": {
+   "achadosdotb": "2026-12-12T17:00:38.415244+00:00"
+  },
   "5 7600x3d 96mb amd cache jogos performance ryzen|1460": {
    "achadosdotb": "2026-12-12T04:40:45.569869+00:00"
   },
   "5 acendimento bocas esmaltada fogao mesa mfi5bc mueller|680": {
    "pechinchou": "2026-12-12T15:00:38.764580+00:00"
+  },
+  "5 antiaderente ceramico jogo legacy panelas pecas revestimento|240": {
+   "pechinchou": "2026-12-12T17:00:38.419297+00:00"
   },
   "5 bivolt bocas cooktop efficient electrolux gas mesa|460": {
    "gurudaspromos": "2026-12-12T12:00:31.050312+00:00"
@@ -65200,6 +65212,9 @@
   "60 fps pele principia protetor rotina sensivel skincare|80": {
    "pechinchou": "2026-12-11T18:50:29.133638+00:00"
   },
+  "601 b550m gaming msi plus wifi6e|600": {
+   "achadosdotb": "2026-12-12T17:00:38.416678+00:00"
+  },
   "650w caixa karaoke led pcx6700 philco som|480": {
    "achadosdotb": "2026-12-11T19:41:10.764083+00:00"
   },
@@ -65233,9 +65248,6 @@
   "825 digital gb imperdivel ps5 slim|4300": {
    "achadosdotb": "2026-12-11T18:30:27.948626+00:00"
   },
-  "8gb intel ips n100 n15m notebook positivo vision|1860": {
-   "achadosdotb": "2026-12-11T16:50:31.798674+00:00"
-  },
   "8k cool68 dareu magnetico rapid teclado trigger|240": {
    "achadosdotb": "2026-12-11T20:00:43.330960+00:00"
   },
@@ -65253,6 +65265,9 @@
   },
   "a520m ddr4 mae msi placa pro ryzen|300": {
    "achadosdotb": "2026-12-11T20:00:41.618662+00:00"
+  },
+  "abre bom corrida mao nao pra quem tenis|160": {
+   "gurudaspromos": "2026-12-12T17:00:38.423267+00:00"
   },
   "acendimento automatico classico cozinha fogao visual|860": {
    "gurudaspromos": "2026-12-12T12:50:25.594631+00:00"
@@ -65274,9 +65289,6 @@
   },
   "adventures elliot fisica midia of ps5 the|160": {
    "achadosdotb": "2026-12-12T02:20:25.077562+00:00"
-  },
-  "adventures elliot millennium of ps5 tales the|160": {
-   "cupons_desconto": "2026-12-11T17:00:30.943583+00:00"
   },
   "air aparelho forno fryer mesmo|1380": {
    "gurudaspromos": "2026-12-12T12:40:42.999616+00:00"
@@ -65307,9 +65319,6 @@
   },
   "apenas membros preco prime|1800": {
    "gurudaspromos": "2026-12-12T13:00:33.939990+00:00"
-  },
-  "apoio combo logitech mk345 mouse teclado wireless|160": {
-   "achadosdotb": "2026-12-11T17:00:30.945175+00:00"
   },
   "app aspirador bivolt pano passa robo smart100|280": {
    "achadosdotb": "2026-12-12T05:40:47.502784+00:00"
@@ -65443,6 +65452,9 @@
   "controle dualsense edicao limitada playstation wolverine|400": {
    "pelandobr": "2026-12-12T11:11:54.070854+00:00"
   },
+  "controle nintendo oficial pro switch|260": {
+   "pelandobr": "2026-12-12T17:00:38.413944+00:00"
+  },
   "corrida goya masculino mizuno tenis|160": {
    "pechinchou": "2026-12-12T02:10:43.008188+00:00",
    "pelandobr": "2026-12-12T00:41:47.900751+00:00"
@@ -65467,9 +65479,6 @@
   },
   "facilitar mas pequeno pra pronto refeicoes tamanho|360": {
    "gurudaspromos": "2026-12-12T12:00:31.049978+00:00"
-  },
-  "fallen gamer mouse pantera pro wireless|200": {
-   "achadosdotb": "2026-12-11T16:50:32.701996+00:00"
   },
   "feedback force g29 logitech pc ps4 ps5 volante|1240": {
    "achadosdotb": "2026-12-12T14:20:28.322044+00:00"
@@ -65520,31 +65529,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T16:50:25.451258+00:00"
+   "ultimo_ok": "2026-12-12T17:00:37.092318+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T16:50:24.885999+00:00"
+   "ultimo_ok": "2026-12-12T17:00:36.455274+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T16:50:26.005185+00:00"
+   "ultimo_ok": "2026-12-12T17:00:37.770508+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T16:50:26.271958+00:00"
+   "ultimo_ok": "2026-12-12T17:00:38.070011+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T16:50:26.558607+00:00"
+   "ultimo_ok": "2026-12-12T17:00:38.396195+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T16:50:25.725896+00:00"
+   "ultimo_ok": "2026-12-12T17:00:37.462993+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T16:50:25.163973+00:00"
+   "ultimo_ok": "2026-12-12T17:00:36.760080+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -65555,7 +65564,7 @@
  "telegram": {
   "offset": 617969558
  },
- "ultima_execucao": "2026-12-12T13:50:28-03:00",
+ "ultima_execucao": "2026-12-12T14:00:39-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -65889,9 +65898,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14566",
-   "achadosdotb/14567",
-   "achadosdotb/14568",
    "achadosdotb/14569",
    "achadosdotb/14570",
    "achadosdotb/14571",
@@ -66188,7 +66194,10 @@
    "achadosdotb/14864",
    "achadosdotb/14865",
    "achadosdotb/14866",
-   "achadosdotb/14867"
+   "achadosdotb/14867",
+   "achadosdotb/14868",
+   "achadosdotb/14869",
+   "achadosdotb/14870"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -66487,11 +66496,6 @@
    "cupons_desconto/85256"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54414",
-   "gurudaspromos/54415",
-   "gurudaspromos/54416",
-   "gurudaspromos/54417",
-   "gurudaspromos/54418",
    "gurudaspromos/54419",
    "gurudaspromos/54420",
    "gurudaspromos/54421",
@@ -66786,7 +66790,12 @@
    "gurudaspromos/54710",
    "gurudaspromos/54711",
    "gurudaspromos/54712",
-   "gurudaspromos/54713"
+   "gurudaspromos/54713",
+   "gurudaspromos/54714",
+   "gurudaspromos/54715",
+   "gurudaspromos/54716",
+   "gurudaspromos/54717",
+   "gurudaspromos/54718"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -67108,11 +67117,6 @@
    "passageirodeprimeira/30091"
   ],
   "pechinchou": [
-   "pechinchou/245427",
-   "pechinchou/245428",
-   "pechinchou/245429",
-   "pechinchou/245430",
-   "pechinchou/245431",
    "pechinchou/245432",
    "pechinchou/245433",
    "pechinchou/245434",
@@ -67407,11 +67411,14 @@
    "pechinchou/245725",
    "pechinchou/245726",
    "pechinchou/245727",
-   "pechinchou/245728"
+   "pechinchou/245728",
+   "pechinchou/245729",
+   "pechinchou/245730",
+   "pechinchou/245731",
+   "pechinchou/245732",
+   "pechinchou/245733"
   ],
   "pelandobr": [
-   "pelandobr/104998",
-   "pelandobr/104999",
    "pelandobr/105000",
    "pelandobr/105001",
    "pelandobr/105002",
@@ -67709,7 +67716,9 @@
    "pelandobr/105294",
    "pelandobr/105295",
    "pelandobr/105296",
-   "pelandobr/105297"
+   "pelandobr/105297",
+   "pelandobr/105298",
+   "pelandobr/105299"
   ]
  }
 }
