@@ -490,6 +490,26 @@
    "tipo": "viagem",
    "ultimo": "2026-12-07T20:40:50.947675+00:00"
   },
+  "7c4c2542d6": {
+   "ativo_ate": null,
+   "chave": "radar|50l dupla eletrico forno pfe52b philco resistencia|300|shopee",
+   "chave_produto": "radar|50l dupla eletrico forno pfe52b philco resistencia|300|shopee",
+   "destino": "radar",
+   "enviado": "2026-12-12T16:30:29.883668+00:00",
+   "ids": [
+    140
+   ],
+   "link": "https://s.shopee.com.br/9pgbVtoBvW",
+   "loja": "shopee",
+   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>Forno Elétrico Philco 50L Branco Dupla Resistência PFE52B</b>\n<b>R$ 294</b> final\n📉 Menor em promoção: R$ 318 em 10/03/2026 (<a href=\"https://t.me/pechinchou/182984\">@pechinchou</a>) · típico em promoção: R$ 363,60\nHistórico: 20 promoções em 28 meses nos canais\nPreço por 100 ml: R$ 0,59\nShopee: R$ 294 · cupom 70OFFN01212 (já no preço do post) · pix (já no preço do post)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @pechinchou · <a href=\"https://t.me/pechinchou/245719\">post</a> · <a href=\"https://s.shopee.com.br/9pgbVtoBvW\">oferta</a>",
+   "nome": "Forno Elétrico Philco 50L Branco Dupla Resistência PFE52B",
+   "preco": 294.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Forno Elétrico Philco 50L Branco Dupla Resistência PFE52B",
+   "tipo": "radar",
+   "ultimo": "2026-12-12T16:30:29.883676+00:00"
+  },
   "806343ce75": {
    "ativo_ate": null,
    "chave": "radar|1ms 24 fhd ips lg monitor tela|460|mercadolivre",
@@ -874,7 +894,7 @@
    "PRIMEELETRO": "2026-12-10T12:40:24.869328+00:00",
    "PRIMEGAME5": "2026-12-10T17:30:27.967273+00:00",
    "PRIMENATAL25": "2026-12-08T15:20:25.328473+00:00",
-   "SEUNATAL": "2026-12-11T20:10:34.548112+00:00",
+   "SEUNATAL": "2026-12-12T16:30:26.162116+00:00",
    "SMICE20OFF": "2026-12-10T20:50:20.240730+00:00",
    "SONYGAMES20": "2026-12-12T04:20:21.190363+00:00",
    "TAVALENDO20": "2026-12-09T22:40:18.969162+00:00",
@@ -1063,7 +1083,7 @@
    "MELIZA": "2026-12-05T20:10:24.548171+00:00",
    "MERCADO": "2026-12-12T16:20:23.511495+00:00",
    "MEUDESCONTO": "2026-12-11T20:00:39.058513+00:00",
-   "MODA1212": "2026-12-12T15:50:22.425142+00:00",
+   "MODA1212": "2026-12-12T16:30:26.162116+00:00",
    "MODANOMELI": "2026-12-12T15:40:19.304066+00:00",
    "MUITOBARATO": "2026-12-11T16:10:24.169102+00:00",
    "MUNDOINFANTIL": "2026-12-05T22:00:27.941236+00:00",
@@ -1140,7 +1160,7 @@
   "shopee": {
    "1212D4SH0": "2026-12-12T12:40:20.831000+00:00",
    "5D3D3SC0NT0": "2026-12-12T14:20:24.093728+00:00",
-   "70OFFN01212": "2026-12-12T16:20:23.511495+00:00",
+   "70OFFN01212": "2026-12-12T16:30:26.162116+00:00",
    "APLIC": "2026-12-08T13:40:24.788007+00:00",
    "C0M3C0U01212": "2026-12-12T12:50:23.773660+00:00",
    "CH3G0U01212": "2026-12-12T13:10:22.333281+00:00",
@@ -3138,6 +3158,10 @@
   "radar|4k 65 ambilight philips polegadas smart tv|2680|magalu": {
    "final": 2678.0,
    "quando": "2026-12-08T19:11:00.438974+00:00"
+  },
+  "radar|50l dupla eletrico forno pfe52b philco resistencia|300|shopee": {
+   "final": 294.0,
+   "quando": "2026-12-12T16:30:29.883683+00:00"
   },
   "radar|adidas base court grand masculino tenis|180|netshoes": {
    "final": 170.91,
@@ -36983,6 +37007,263 @@
    "quando": "2026-12-11T18:00:33.093792+00:00",
    "regs": []
   },
+  "50l dupla eletrico forno pfe52b philco resistencia": {
+   "quando": "2026-12-12T16:30:29.406603+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-08-08",
+     "id": "cupons_desconto/46233",
+     "nome": "Parcelado Forno Elétrico 50L Philco PFE52B Dupla resistência 127V",
+     "preco": 377.1,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/46233"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-06-20",
+     "id": "cupons_desconto/66794",
+     "nome": "Forno Elétrico Pfe52b Dupla Resistência 50l Branco Philco",
+     "preco": 367.2,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/66794"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-07-09",
+     "id": "cupons_desconto/67745",
+     "nome": "Parcelado Prime Day Forno Elétrico 50L Philco PFE52B Dupla resistência 127V",
+     "preco": 356.92,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/67745"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-10-04",
+     "id": "pelandobr/96349",
+     "nome": "Forno Elétrico 50l Philco Dupla Resistência 127v",
+     "preco": 405.03,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/96349"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-11-04",
+     "id": "pechinchou/157503",
+     "nome": "Forno Elétrico 50L Philco PFE52B Dupla resistência 220V",
+     "preco": 378.0,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/157503"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-01-02",
+     "id": "pechinchou/169759",
+     "nome": "Forno Elétrico 50L Philco PFE52B Dupla resistência 220V",
+     "preco": 377.0,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/169759"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-01-13",
+     "id": "pechinchou/171686",
+     "nome": "Forno Elétrico 50L Philco PFE52B Dupla resistência 220V",
+     "preco": 360.0,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/171686"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-02-23",
+     "id": "pechinchou/179049",
+     "nome": "Forno Elétrico Pfe52b Dupla Resistência 50l Philco Cor Branco 220V",
+     "preco": 379.0,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/179049"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-02-24",
+     "id": "pechinchou/179294",
+     "nome": "Forno Elétrico Pfe52b Dupla Resistência 50l Philco Cor Branco 220V",
+     "preco": 334.0,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/179294"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-03-02",
+     "id": "pechinchou/180528",
+     "nome": "Forno Elétrico 50L Philco PFE52B Dupla resistência 220V",
+     "preco": 358.0,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/180528"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-03-10",
+     "id": "pechinchou/182984",
+     "nome": "Forno Elétrico 50L Philco PFE52B Dupla resistência 220V",
+     "preco": 318.0,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/182984"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-03-27",
+     "id": "pechinchou/186201",
+     "nome": "Forno Elétrico 50L Philco PFE52B Dupla resistência 220V",
+     "preco": 343.0,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/186201"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-03-29",
+     "id": "pechinchou/186604",
+     "nome": "Forno Elétrico 50L Philco PFE52B Dupla resistência 220V",
+     "preco": 378.0,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/186604"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-04-28",
+     "id": "pechinchou/192301",
+     "nome": "Forno Elétrico 50L Philco PFE52B Dupla resistência 220V",
+     "preco": 321.0,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/192301"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-05-02",
+     "id": "pechinchou/192964",
+     "nome": "Forno Elétrico Pfe52b Dupla Resistência 50l Philco Cor Branco 220V",
+     "preco": 329.0,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/192964"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-20",
+     "id": "pechinchou/228724",
+     "nome": "Forno Elétrico Philco 50l Branco Dupla Resistência Pfe52b",
+     "preco": 341.0,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/228724"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-25",
+     "id": "pechinchou/240697",
+     "nome": "Forno Elétrico Philco 50l Branco Dupla Resistência Pfe52b",
+     "preco": 379.0,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/240697"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245719",
+     "nome": "Forno Elétrico Philco 50L Branco Dupla Resistência PFE52B",
+     "preco": 294.0,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/245719"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-01-02",
+     "id": "gurudaspromos/14910",
+     "nome": "Forno Elétrico 50L Philco Dupla resistência 220V",
+     "preco": 377.1,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/14910"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-03-11",
+     "id": "gurudaspromos/20633",
+     "nome": "Forno Elétrico 50L Philco PFE52B Dupla resistência 220V",
+     "preco": 318.15,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/20633"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-25",
+     "id": "gurudaspromos/52047",
+     "nome": "Forno Eletrico 50L Philco Dupla resistencia 220V",
+     "preco": 379.0,
+     "qtd": [
+      50000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/52047"
+    }
+   ]
+  },
   "50ml 60 face facial fps nivea protetor solar sun uv": {
    "quando": "2026-12-05T18:00:31.187955+00:00",
    "regs": [
@@ -59753,10 +60034,6 @@
    "dado": null,
    "quando": "2026-12-05T15:10:52.989353+00:00"
   },
-  "128 15 a16 apple bionic gb iphone": {
-   "dado": null,
-   "quando": "2026-12-04T16:30:28.964659+00:00"
-  },
   "13000 4k 6 fi full hd hy320 lumens projetor wi": {
    "dado": null,
    "quando": "2026-12-05T00:40:52.135603+00:00"
@@ -59790,17 +60067,6 @@
   "15 5 agil asus go leve notebook ryzen vivobook": {
    "dado": null,
    "quando": "2026-12-05T00:00:35.981073+00:00"
-  },
-  "15 512 5825u 7 8 amd asus gb m1502ya nj611 notebook ram ryzen ssd vivobook": {
-   "dado": {
-    "atual": 3399.15,
-    "fonte": "mediana de 40 dias do Buscapé",
-    "link": "https://www.buscape.com.br/notebook/notebook-asus-vivobook-15-m1502ya-nj611-amd-ryzen-7-5825u-15-8gb-ssd-512-gb-linux",
-    "min40": 2999,
-    "nome": "Notebook Asus VivoBook 15 AMD Ryzen 7 5825U 15,6\" 8GB SSD 512GB Linux M1502YA-NJ611",
-    "normal": 3399.15
-   },
-   "quando": "2026-12-04T16:30:28.582033+00:00"
   },
   "15 asus eficiente go leve vivobook": {
    "dado": null,
@@ -63864,6 +64130,9 @@
   "1 160hz 34 507 curvo gamer monitor ultrawide|1500": {
    "achadosdotb": "2026-12-12T12:30:30.148081+00:00"
   },
+  "1 17 app apple cosmico iphone laranja max|11000": {
+   "pechinchou": "2026-12-12T16:30:29.890669+00:00"
+  },
   "1 1tb 5 controle disk playstation slim sony|4180": {
    "pechinchou": "2026-12-12T16:11:49.963460+00:00"
   },
@@ -64251,6 +64520,9 @@
   "2129 4k 55 crystal samsung smart tv uhd|2120": {
    "achadosdotb": "2026-12-12T05:00:31.551796+00:00"
   },
+  "220 9000 ai ar btu compact condicionado dual|1580": {
+   "pechinchou": "2026-12-12T16:30:29.891440+00:00"
+  },
   "220 9000 ar btu condicionado frio hi inverter|1320": {
    "pechinchou": "2026-12-11T18:20:33.973362+00:00"
   },
@@ -64595,6 +64867,9 @@
   "5070 aero gamer gigabyte notebook rtx x16|9760": {
    "achadosdotb": "2026-12-11T18:00:32.539786+00:00"
   },
+  "50l dupla eletrico forno pfe52b philco resistencia|300": {
+   "pechinchou": "2026-12-12T16:30:28.342143+00:00"
+  },
   "50ml app azzaro edt perfume wanted|280": {
    "cupons_desconto": "2026-12-11T18:50:27.255769+00:00"
   },
@@ -64603,6 +64878,9 @@
   },
   "550 card digital gift playstation sony store|360": {
    "pechinchou": "2026-12-11T22:11:50.785223+00:00"
+  },
+  "5700x 7 8 am4 amd core processador ryzen|540": {
+   "pelandobr": "2026-12-12T16:30:28.337898+00:00"
   },
   "584 hp impressora multifuncional smart tank tinta|580": {
    "pechinchou": "2026-12-12T14:10:53.349159+00:00"
@@ -64784,6 +65062,9 @@
   "bivolt colorida ecotank epson fi impressora l1250 tanque|680": {
    "pechinchou": "2026-12-12T04:10:47.896253+00:00"
   },
+  "black carbon controle fio sem series xbox xs|280": {
+   "achadosdotb": "2026-12-12T16:30:28.341562+00:00"
+  },
   "black cfi controle dualsense midnight ps5 zct2w|260": {
    "pelandobr": "2026-12-12T13:11:00.724308+00:00"
   },
@@ -64807,6 +65088,9 @@
   },
   "blast liquidificador ninja portatil usb|300": {
    "pelandobr": "2026-12-11T21:00:32.990827+00:00"
+  },
+  "blue controle fio sem shock xbox|280": {
+   "pelandobr": "2026-12-12T16:30:28.339594+00:00"
   },
   "bocas cozinha moderno pra quatro sua transformar visual|260": {
    "gurudaspromos": "2026-12-12T13:30:35.783439+00:00"
@@ -64846,6 +65130,9 @@
   },
   "canela computador escritorio escrivaninha home mesa notebook office|160": {
    "pechinchou": "2026-12-11T17:11:02.473140+00:00"
+  },
+  "conexao fotos incriveis mao palma rapida|980": {
+   "gurudaspromos": "2026-12-12T16:30:29.892178+00:00"
   },
   "console disco geracao ps5 slim|4100": {
    "achadosdotb": "2026-12-12T04:00:29.721428+00:00"
@@ -64927,31 +65214,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T16:20:24.914133+00:00"
+   "ultimo_ok": "2026-12-12T16:30:27.350703+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T16:20:24.259660+00:00"
+   "ultimo_ok": "2026-12-12T16:30:26.760181+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T16:20:25.650458+00:00"
+   "ultimo_ok": "2026-12-12T16:30:27.859177+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T16:20:25.960831+00:00"
+   "ultimo_ok": "2026-12-12T16:30:28.079989+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T16:20:26.261985+00:00"
+   "ultimo_ok": "2026-12-12T16:30:28.309191+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T16:20:25.265307+00:00"
+   "ultimo_ok": "2026-12-12T16:30:27.607966+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T16:20:24.569361+00:00"
+   "ultimo_ok": "2026-12-12T16:30:27.000101+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -64962,7 +65249,7 @@
  "telegram": {
   "offset": 617969558
  },
- "ultima_execucao": "2026-12-12T13:20:30-03:00",
+ "ultima_execucao": "2026-12-12T13:30:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -65296,8 +65583,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14560",
-   "achadosdotb/14561",
    "achadosdotb/14562",
    "achadosdotb/14563",
    "achadosdotb/14564",
@@ -65595,7 +65880,9 @@
    "achadosdotb/14858",
    "achadosdotb/14859",
    "achadosdotb/14860",
-   "achadosdotb/14861"
+   "achadosdotb/14861",
+   "achadosdotb/14862",
+   "achadosdotb/14863"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -65891,7 +66178,6 @@
    "cupons_desconto/85253"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54406",
    "gurudaspromos/54407",
    "gurudaspromos/54408",
    "gurudaspromos/54409",
@@ -66190,7 +66476,8 @@
    "gurudaspromos/54702",
    "gurudaspromos/54703",
    "gurudaspromos/54704",
-   "gurudaspromos/54705"
+   "gurudaspromos/54705",
+   "gurudaspromos/54706"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -66511,10 +66798,6 @@
    "passageirodeprimeira/30090"
   ],
   "pechinchou": [
-   "pechinchou/245417",
-   "pechinchou/245418",
-   "pechinchou/245419",
-   "pechinchou/245420",
    "pechinchou/245421",
    "pechinchou/245422",
    "pechinchou/245423",
@@ -66810,11 +67093,13 @@
    "pechinchou/245715",
    "pechinchou/245716",
    "pechinchou/245717",
-   "pechinchou/245718"
+   "pechinchou/245718",
+   "pechinchou/245719",
+   "pechinchou/245720",
+   "pechinchou/245721",
+   "pechinchou/245722"
   ],
   "pelandobr": [
-   "pelandobr/104994",
-   "pelandobr/104995",
    "pelandobr/104996",
    "pelandobr/104997",
    "pelandobr/104998",
@@ -67112,7 +67397,9 @@
    "pelandobr/105290",
    "pelandobr/105291",
    "pelandobr/105292",
-   "pelandobr/105293"
+   "pelandobr/105293",
+   "pelandobr/105294",
+   "pelandobr/105295"
   ]
  }
 }
