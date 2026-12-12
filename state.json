@@ -907,6 +907,7 @@
    "CLIENTETOP": "2026-12-10T14:10:28.579850+00:00",
    "CLIENTEVIP": "2026-12-11T11:00:32.614053+00:00",
    "CORREAQUINOML": "2026-12-10T19:00:30.659591+00:00",
+   "CUPOM": "2026-12-12T01:30:25.344633+00:00",
    "CUPOMDEOURO": "2026-12-09T22:10:30.945739+00:00",
    "CUPOMRELAMPAGO": "2026-12-07T17:40:24.746018+00:00",
    "DESCONTABF300": "2026-12-08T18:30:25.538666+00:00",
@@ -56900,6 +56901,9 @@
   "000mah 128gb 4gb 6 a08 escuro galaxy ram|760": {
    "pechinchou": "2026-12-11T13:20:24.001436+00:00"
   },
+  "007 amazon edicao especial first light ps5|200": {
+   "achadosdotb": "2026-12-12T01:30:27.624118+00:00"
+  },
   "007 colecionador edicao first light ps5|860": {
    "achadosdotb": "2026-12-11T02:50:21.609478+00:00"
   },
@@ -57046,6 +57050,9 @@
   },
   "128gb 12mp 50mp 5g 6 6gb 7 a36|1240": {
    "pechinchou": "2026-12-11T12:10:55.243442+00:00"
+  },
+  "128gb 14 4gb bar c14 celeron emmc hd|1280": {
+   "cupons_desconto": "2026-12-12T01:30:27.619717+00:00"
   },
   "128gb 50mp 5200 5g bateria g37 mah moto|900": {
    "achadosdotb": "2026-12-11T13:30:29.805299+00:00"
@@ -57797,31 +57804,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T01:20:23.348385+00:00"
+   "ultimo_ok": "2026-12-12T01:30:26.529910+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T01:20:22.868497+00:00"
+   "ultimo_ok": "2026-12-12T01:30:25.990392+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T01:20:23.834304+00:00"
+   "ultimo_ok": "2026-12-12T01:30:27.091014+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T01:20:24.049562+00:00"
+   "ultimo_ok": "2026-12-12T01:30:27.327041+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T01:20:24.272952+00:00"
+   "ultimo_ok": "2026-12-12T01:30:27.590583+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T01:20:23.595578+00:00"
+   "ultimo_ok": "2026-12-12T01:30:26.803447+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T01:20:23.089657+00:00"
+   "ultimo_ok": "2026-12-12T01:30:26.249886+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -57830,9 +57837,9 @@
   }
  },
  "telegram": {
-  "offset": 617969556
+  "offset": 617969557
  },
- "ultima_execucao": "2026-12-11T22:20:25-03:00",
+ "ultima_execucao": "2026-12-11T22:30:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -58162,8 +58169,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14448",
-   "achadosdotb/14449",
    "achadosdotb/14450",
    "achadosdotb/14451",
    "achadosdotb/14452",
@@ -58461,7 +58466,9 @@
    "achadosdotb/14749",
    "achadosdotb/14750",
    "achadosdotb/14751",
-   "achadosdotb/14752"
+   "achadosdotb/14752",
+   "achadosdotb/14753",
+   "achadosdotb/14754"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -58746,10 +58753,10 @@
    "cupons_desconto/85242",
    "cupons_desconto/85243",
    "cupons_desconto/85244",
-   "cupons_desconto/85245"
+   "cupons_desconto/85245",
+   "cupons_desconto/85246"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54297",
    "gurudaspromos/54298",
    "gurudaspromos/54299",
    "gurudaspromos/54300",
@@ -59048,7 +59055,8 @@
    "gurudaspromos/54593",
    "gurudaspromos/54594",
    "gurudaspromos/54595",
-   "gurudaspromos/54596"
+   "gurudaspromos/54596",
+   "gurudaspromos/54597"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
