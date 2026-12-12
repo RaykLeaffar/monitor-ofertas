@@ -1090,7 +1090,7 @@
    "BASEFORTE": "2026-12-11T13:20:20.485656+00:00",
    "BOAESCOLHAMELI": "2026-12-11T21:40:27.011221+00:00",
    "BOASFESTAS": "2026-12-12T13:50:21.426197+00:00",
-   "BTMELI": "2026-12-12T21:30:27.451768+00:00",
+   "BTMELI": "2026-12-12T21:50:20.586451+00:00",
    "BUMELI": "2026-12-08T17:10:25.385369+00:00",
    "CANTONOVO": "2026-12-09T17:40:20.860765+00:00",
    "CCMELI": "2026-12-12T12:50:23.773660+00:00",
@@ -1199,7 +1199,7 @@
    "RBMELI": "2026-12-12T12:40:20.831000+00:00",
    "RESGATE": "2026-12-06T16:30:24.632784+00:00",
    "SEMPRECOMSP": "2026-12-07T13:30:25.616084+00:00",
-   "SEMPREOFF": "2026-12-12T18:40:23.140004+00:00",
+   "SEMPREOFF": "2026-12-12T21:50:20.586451+00:00",
    "SEUFAVORITO30": "2026-12-10T17:20:22.518540+00:00",
    "SONOMELI": "2026-12-06T21:10:20.230552+00:00",
    "SUPERDESCONTO": "2026-12-12T13:00:29.965593+00:00",
@@ -31820,6 +31820,10 @@
    "quando": "2026-12-07T16:20:25.423958+00:00",
    "regs": []
   },
+  "360 4k basike fi portatil projetor som wi": {
+   "quando": "2026-12-12T21:50:23.020760+00:00",
+   "regs": []
+  },
   "37 8 alexa antes aparece barato echo mais natal show": {
    "quando": "2026-12-08T13:50:26.574816+00:00",
    "regs": []
@@ -54799,7 +54803,7 @@
    ]
   },
   "corrida mizuno neo pryzma tenis": {
-   "quando": "2026-12-09T03:20:25.561674+00:00",
+   "quando": "2026-12-12T21:50:23.728824+00:00",
    "regs": [
     {
      "canal": "pelandobr",
@@ -54845,6 +54849,15 @@
      "preco": 249.99,
      "qtd": null,
      "url": "https://t.me/pelandobr/104808"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-10",
+     "id": "pelandobr/104961",
+     "nome": "Tênis Mizuno Neo Pryzma, Chumbo, Tamanho 41",
+     "preco": 259.99,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/104961"
     },
     {
      "canal": "pechinchou",
@@ -54962,6 +54975,15 @@
      "preco": 269.0,
      "qtd": null,
      "url": "https://t.me/pechinchou/243439"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245822",
+     "nome": "Tênis De Corrida Mizuno Neo Pryzma",
+     "preco": 254.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245822"
     },
     {
      "canal": "gurudaspromos",
@@ -63610,19 +63632,6 @@
  },
  "radar_quase": [
   {
-   "canal": "cupons_desconto",
-   "data": "2026-12-07T22:50:38.013220+00:00",
-   "final": 593.49,
-   "link": "https://promoby.me/b14hvjyunsmq",
-   "loja": "mercadolivre",
-   "minimo": 499.84,
-   "motivo": "+19% do menor preço do histórico",
-   "nome": "Micro-ondas De Bancada Electrolux Prata 27l Com 55 Receitas Pré-programadas No Menu Online Ms37r",
-   "normal": 593.0,
-   "nota": 55,
-   "post": "https://t.me/cupons_desconto/85130"
-  },
-  {
    "canal": "pelandobr",
    "data": "2026-12-07T22:50:39.644946+00:00",
    "final": 73.05,
@@ -67251,6 +67260,18 @@
    "normal": 1869.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14931"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-12T21:50:23.020790+00:00",
+   "final": 355.99,
+   "link": "https://tecno.click/qxp",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Projetor Basike Wi-Fi Portátil com 4K e Som 360",
+   "normal": 355.99,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14933"
   }
  ],
  "radar_vistos": {
@@ -67307,9 +67328,6 @@
   },
   "01 200w 30h aiwa bbs bg bluetooth boombox|1060": {
    "pechinchou": "2026-12-12T11:20:35.202589+00:00"
-  },
-  "01 8l afd air bi cesto duplo fryer|560": {
-   "pechinchou": "2026-12-11T21:41:08.050404+00:00"
   },
   "02 43 aiwa android audio aws bl borda|1160": {
    "pechinchou": "2026-12-12T16:20:27.622471+00:00"
@@ -67660,6 +67678,9 @@
   "180w 220v 3 50cm 8 app economica flow|160": {
    "pechinchou": "2026-12-12T16:50:28.905550+00:00"
   },
+  "185 despenca fit3 galaxy samsung smartwatch|180": {
+   "achadosdotb": "2026-12-12T21:50:22.517790+00:00"
+  },
   "199 astro aventura bot galactica ps5|200": {
    "achadosdotb": "2026-12-12T01:40:42.948677+00:00"
   },
@@ -67846,6 +67867,9 @@
   "3 barsa gralha joly lugares reclinavel retratil sofa|1560": {
    "pechinchou": "2026-12-12T00:41:47.910488+00:00"
   },
+  "3 ideapad lenovo notebook slim|4220": {
+   "gurudaspromos": "2026-12-12T21:50:23.732262+00:00"
+  },
   "3 mario meses nintendo oled online switch wonder|1680": {
    "gurudaspromos": "2026-12-12T01:20:24.295517+00:00"
   },
@@ -67891,6 +67915,9 @@
   },
   "34 bdp carina jr puma somente tenis|120": {
    "gurudaspromos": "2026-12-12T15:50:25.039004+00:00"
+  },
+  "360 4k basike fi portatil projetor som wi|360": {
+   "achadosdotb": "2026-12-12T21:50:22.519058+00:00"
   },
   "360 6a alexa dot echo geracao grafite som|460": {
    "achadosdotb": "2026-12-12T11:41:48.863461+00:00"
@@ -68137,6 +68164,9 @@
   "530bt 76h bateria ear fone jbl over tune|160": {
    "achadosdotb": "2026-12-12T15:50:24.468611+00:00"
   },
+  "53mm cragblade drivers gamer h541 headset redragon|160": {
+   "achadosdotb": "2026-12-12T21:50:23.022105+00:00"
+  },
   "55 ai alexa hdr10 lg pro smart tv|2240": {
    "achadosdotb": "2026-12-12T19:30:31.870270+00:00"
   },
@@ -68190,9 +68220,6 @@
   },
   "8 aparelho barbear carbono carga carvao gillette mach3|40": {
    "pechinchou": "2026-12-12T12:10:42.702269+00:00"
-  },
-  "8 blf08bs brastemp inox lava loucas servicos|1440": {
-   "pechinchou": "2026-12-11T21:41:08.049026+00:00"
   },
   "8 blf08bs brastemp lava loucas servicos|1500": {
    "pechinchou": "2026-12-12T12:10:42.701315+00:00"
@@ -68383,6 +68410,9 @@
   "caixa encore essential partybox som|1900": {
    "gurudaspromos": "2026-12-12T21:00:37.420855+00:00"
   },
+  "calor chega passar|1580": {
+   "gurudaspromos": "2026-12-12T21:50:23.731756+00:00"
+  },
   "calvin camiseta cm6pc01tc333 klein masculino|100": {
    "pechinchou": "2026-12-12T15:50:24.472419+00:00"
   },
@@ -68413,6 +68443,9 @@
   },
   "corrida goya masculino mizuno tenis|180": {
    "pechinchou": "2026-12-12T17:30:23.240180+00:00"
+  },
+  "corrida mizuno neo pryzma tenis|260": {
+   "pechinchou": "2026-12-12T21:50:23.026736+00:00"
   },
   "corsair gamer mecanico opx rgb switch teclado|220": {
    "pelandobr": "2026-12-12T12:00:29.198126+00:00"
@@ -68493,31 +68526,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T21:40:25.605800+00:00"
+   "ultimo_ok": "2026-12-12T21:50:21.586198+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T21:40:25.028334+00:00"
+   "ultimo_ok": "2026-12-12T21:50:21.129914+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T21:40:26.184580+00:00"
+   "ultimo_ok": "2026-12-12T21:50:22.076094+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T21:40:26.453705+00:00"
+   "ultimo_ok": "2026-12-12T21:50:22.268266+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T21:40:26.750801+00:00"
+   "ultimo_ok": "2026-12-12T21:50:22.481606+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T21:40:25.894616+00:00"
+   "ultimo_ok": "2026-12-12T21:50:21.838350+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T21:40:25.296377+00:00"
+   "ultimo_ok": "2026-12-12T21:50:21.340857+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -68528,7 +68561,7 @@
  "telegram": {
   "offset": 617969562
  },
- "ultima_execucao": "2026-12-12T18:40:50-03:00",
+ "ultima_execucao": "2026-12-12T18:50:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -68862,9 +68895,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14630",
-   "achadosdotb/14631",
-   "achadosdotb/14632",
    "achadosdotb/14633",
    "achadosdotb/14634",
    "achadosdotb/14635",
@@ -69161,7 +69191,10 @@
    "achadosdotb/14928",
    "achadosdotb/14929",
    "achadosdotb/14930",
-   "achadosdotb/14931"
+   "achadosdotb/14931",
+   "achadosdotb/14932",
+   "achadosdotb/14933",
+   "achadosdotb/14934"
   ],
   "cupons_desconto": [
    "cupons_desconto/84967",
@@ -69466,8 +69499,6 @@
    "cupons_desconto/85266"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54473",
-   "gurudaspromos/54474",
    "gurudaspromos/54475",
    "gurudaspromos/54476",
    "gurudaspromos/54477",
@@ -69765,7 +69796,9 @@
    "gurudaspromos/54769",
    "gurudaspromos/54770",
    "gurudaspromos/54771",
-   "gurudaspromos/54772"
+   "gurudaspromos/54772",
+   "gurudaspromos/54773",
+   "gurudaspromos/54774"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -70093,11 +70126,6 @@
    "passageirodeprimeira/30097"
   ],
   "pechinchou": [
-   "pechinchou/245517",
-   "pechinchou/245518",
-   "pechinchou/245519",
-   "pechinchou/245520",
-   "pechinchou/245521",
    "pechinchou/245522",
    "pechinchou/245523",
    "pechinchou/245524",
@@ -70392,11 +70420,14 @@
    "pechinchou/245815",
    "pechinchou/245816",
    "pechinchou/245817",
-   "pechinchou/245818"
+   "pechinchou/245818",
+   "pechinchou/245819",
+   "pechinchou/245820",
+   "pechinchou/245821",
+   "pechinchou/245822",
+   "pechinchou/245823"
   ],
   "pelandobr": [
-   "pelandobr/105039",
-   "pelandobr/105040",
    "pelandobr/105041",
    "pelandobr/105042",
    "pelandobr/105043",
@@ -70694,7 +70725,9 @@
    "pelandobr/105335",
    "pelandobr/105336",
    "pelandobr/105337",
-   "pelandobr/105338"
+   "pelandobr/105338",
+   "pelandobr/105339",
+   "pelandobr/105340"
   ]
  }
 }
