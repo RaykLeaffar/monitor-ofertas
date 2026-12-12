@@ -925,7 +925,7 @@
    "IFPWYXQR": "2026-12-10T02:10:23.044024+00:00",
    "L32AH328VM0M": "2026-12-06T15:40:21.078690+00:00",
    "SUPER1212": "2026-12-12T17:10:22.095455+00:00",
-   "TDP1": "2026-12-11T00:30:27.864861+00:00",
+   "TDP1": "2026-12-12T20:20:23.944017+00:00",
    "TDP2": "2026-12-09T20:10:24.445951+00:00",
    "TDP3": "2026-12-11T16:10:24.169102+00:00",
    "TDP4": "2026-12-11T00:50:28.132199+00:00",
@@ -1076,6 +1076,7 @@
    "2OMELI": "2026-12-10T16:10:24.750439+00:00",
    "4UMELI": "2026-12-07T02:20:20.522352+00:00",
    "53MELI": "2026-12-10T20:50:20.240730+00:00",
+   "57MELI": "2026-12-12T20:20:23.944017+00:00",
    "5YMELI": "2026-12-08T17:00:29.996112+00:00",
    "75MAIS1125MELI": "2026-12-11T17:10:33.015471+00:00",
    "7KMELIMAIS": "2026-12-11T17:00:28.829964+00:00",
@@ -1133,7 +1134,7 @@
    "MAISDESCONTO": "2026-12-08T15:30:28.341883+00:00",
    "MAISOFERTAS30": "2026-12-11T23:40:19.181636+00:00",
    "MEGADESCONTO": "2026-12-09T21:50:25.472813+00:00",
-   "MELHORESOFERTAS": "2026-12-12T19:30:29.575416+00:00",
+   "MELHORESOFERTAS": "2026-12-12T20:20:23.944017+00:00",
    "MELHORESPRECOS": "2026-12-11T22:40:24.800556+00:00",
    "MELI03": "2026-12-09T13:00:33.584956+00:00",
    "MELI0R": "2026-12-07T16:50:19.549237+00:00",
@@ -55136,6 +55137,20 @@
     }
    ]
   },
+  "cozinha essa faz philco tudo": {
+   "quando": "2026-12-12T20:20:27.531767+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-12",
+     "id": "gurudaspromos/54762",
+     "nome": "ESSA PHILCO FAZ DE TUDO NA COZINHA",
+     "preco": 417.91,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54762"
+    }
+   ]
+  },
   "cozinha inducao moderna tecnologia": {
    "quando": "2026-12-05T18:50:22.661526+00:00",
    "regs": [
@@ -62765,18 +62780,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-07T21:50:27.168632+00:00",
-   "final": 270.33,
-   "link": "https://s.click.aliexpress.com/e/_c3BkbWiZ",
-   "loja": "aliexpress",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "KOOTION X15Lite SSD NVMe 1TB M.2",
-   "normal": 270.33,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14030"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-07T22:00:31.996048+00:00",
    "final": 227.64,
    "link": "https://tecno.click/d32",
@@ -66403,6 +66406,18 @@
    "normal": 4399.0,
    "nota": 65,
    "post": "https://t.me/gurudaspromos/54758"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-12T20:20:27.531801+00:00",
+   "final": 417.91,
+   "link": "https://s.shopee.com.br/7fc7Bpxhmb",
+   "loja": "shopee",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "ESSA PHILCO FAZ DE TUDO NA COZINHA",
+   "normal": 417.91,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54762"
   }
  ],
  "radar_vistos": {
@@ -66526,9 +66541,6 @@
   "1 air autorizado claro distribuidor dourado esim iphone|5840": {
    "pelandobr": "2026-12-12T18:11:27.677701+00:00"
   },
-  "10 antiaderente black ceramic ceramico decker inducao jogo|240": {
-   "pechinchou": "2026-12-11T20:10:59.584615+00:00"
-  },
   "10 cozinha equipar pecas pra|260": {
    "gurudaspromos": "2026-12-12T16:20:30.780405+00:00"
   },
@@ -66631,6 +66643,9 @@
   "127v 417l bottom free freezer frost geladeira hisense|2500": {
    "pechinchou": "2026-12-12T04:10:47.892808+00:00"
   },
+  "127v 9kg care efficient electrolux lavar led09 maquina|1160": {
+   "pechinchou": "2026-12-12T20:20:26.680131+00:00"
+  },
   "128 15 apple gb iphone|3500": {
    "pechinchou": "2026-12-12T14:40:57.019679+00:00"
   },
@@ -66711,9 +66726,6 @@
   },
   "144hz 1ms 27 ips lg monitor ultragear|560": {
    "pelandobr": "2026-12-12T11:30:33.975851+00:00"
-  },
-  "144hz 23 456 8 full gigabyte hd ips|460": {
-   "achadosdotb": "2026-12-11T20:20:25.940682+00:00"
   },
   "144hz 24 freesync hdr10 ips lg monitor polegadas|420": {
    "achadosdotb": "2026-12-12T17:30:22.158824+00:00"
@@ -66899,6 +66911,9 @@
   "2025 amazon hd ofertao roku stick streaming|180": {
    "achadosdotb": "2026-12-12T17:00:38.415868+00:00"
   },
+  "2026 4k 50 ai lg nano nu850 polegadas|2080": {
+   "pechinchou": "2026-12-12T20:20:26.685858+00:00"
+  },
   "2026 4k 55 crystal one samsung smart tizen|2120": {
    "pechinchou": "2026-12-12T18:30:29.157431+00:00"
   },
@@ -66958,9 +66973,6 @@
   },
   "256gb mais memoria smartphone|660": {
    "achadosdotb": "2026-12-12T18:30:26.799440+00:00"
-  },
-  "26 27 adidas camisa flamengo masculina torcedor vermelho|200": {
-   "pechinchou": "2026-12-11T20:11:00.741405+00:00"
   },
   "26000mah 300w basike bluetooth caixa ipx6 som|840": {
    "achadosdotb": "2026-12-12T19:00:32.171127+00:00"
@@ -67172,9 +67184,6 @@
    "pechinchou": "2026-12-12T18:00:35.416746+00:00",
    "pelandobr": "2026-12-12T18:20:25.542689+00:00"
   },
-  "4k 65 65un85c ai hd lg pro smart|3440": {
-   "pechinchou": "2026-12-11T20:11:00.740437+00:00"
-  },
   "4k 65 65un85cbpsa ai bwz hdr10 lg nanocell|2720": {
    "pechinchou": "2026-12-12T03:20:29.502689+00:00"
   },
@@ -67247,6 +67256,9 @@
   "50 p50cra philco qled roku smart tv uhd|1480": {
    "pechinchou": "2026-12-12T04:00:29.726293+00:00"
   },
+  "50 p50cra philco qled roku smart tv uhd|1500": {
+   "pelandobr": "2026-12-12T20:20:26.670693+00:00"
+  },
   "500 bivolt brastemp bre66ak free frost geladeira inox|3280": {
    "pechinchou": "2026-12-12T03:40:47.304023+00:00"
   },
@@ -67258,6 +67270,9 @@
   },
   "50l dupla eletrico forno pfe52b philco resistencia|300": {
    "pechinchou": "2026-12-12T16:30:28.342143+00:00"
+  },
+  "512 air autorizado claro distribuidor dourado esim gb|5660": {
+   "pechinchou": "2026-12-12T20:20:26.683128+00:00"
   },
   "530bt 76h bateria ear fone jbl over tune|160": {
    "achadosdotb": "2026-12-12T15:50:24.468611+00:00"
@@ -67385,9 +67400,6 @@
   "americana dead fronteira ps5 red redemption|160": {
    "achadosdotb": "2026-12-12T01:40:42.949637+00:00"
   },
-  "amoled bettdow gps smartwatch tela|320": {
-   "achadosdotb": "2026-12-11T20:10:59.583153+00:00"
-  },
   "amoled direto ia nfc pulso recursos tela|180": {
    "gurudaspromos": "2026-12-12T17:40:53.213004+00:00"
   },
@@ -67426,9 +67438,6 @@
   },
   "baita consul lavar maquina preco roupa|1320": {
    "gurudaspromos": "2026-12-12T13:50:23.520534+00:00"
-  },
-  "balance corrida fuelcell masculino new rebel tenis v5|600": {
-   "pechinchou": "2026-12-11T20:10:59.585469+00:00"
   },
   "bar c14 led link lumina notebook positivo tecla|1280": {
    "achadosdotb": "2026-12-12T03:30:27.208478+00:00"
@@ -67551,6 +67560,9 @@
   "court low nature next nike tenis vision|320": {
    "gurudaspromos": "2026-12-12T02:00:38.646292+00:00"
   },
+  "cozinha essa faz philco tudo|420": {
+   "gurudaspromos": "2026-12-12T20:20:26.686262+00:00"
+  },
   "daqueles dualsense esse pegar pela que so vontade|360": {
    "gurudaspromos": "2026-12-12T15:16:41.830138+00:00"
   },
@@ -67618,31 +67630,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T20:10:32.119961+00:00"
+   "ultimo_ok": "2026-12-12T20:20:25.355263+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T20:10:31.462448+00:00"
+   "ultimo_ok": "2026-12-12T20:20:24.718767+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T20:10:32.763439+00:00"
+   "ultimo_ok": "2026-12-12T20:20:26.022035+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T20:10:33.042163+00:00"
+   "ultimo_ok": "2026-12-12T20:20:26.341905+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T20:10:33.354383+00:00"
+   "ultimo_ok": "2026-12-12T20:20:26.648516+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T20:10:32.450370+00:00"
+   "ultimo_ok": "2026-12-12T20:20:25.705068+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T20:10:31.772125+00:00"
+   "ultimo_ok": "2026-12-12T20:20:25.019159+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -67653,7 +67665,7 @@
  "telegram": {
   "offset": 617969562
  },
- "ultima_execucao": "2026-12-12T17:10:57-03:00",
+ "ultima_execucao": "2026-12-12T17:20:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -67987,8 +67999,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14610",
-   "achadosdotb/14611",
    "achadosdotb/14612",
    "achadosdotb/14613",
    "achadosdotb/14614",
@@ -68286,7 +68296,9 @@
    "achadosdotb/14908",
    "achadosdotb/14909",
    "achadosdotb/14910",
-   "achadosdotb/14911"
+   "achadosdotb/14911",
+   "achadosdotb/14912",
+   "achadosdotb/14913"
   ],
   "cupons_desconto": [
    "cupons_desconto/84964",
@@ -68591,7 +68603,6 @@
    "cupons_desconto/85263"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54462",
    "gurudaspromos/54463",
    "gurudaspromos/54464",
    "gurudaspromos/54465",
@@ -68890,7 +68901,8 @@
    "gurudaspromos/54758",
    "gurudaspromos/54759",
    "gurudaspromos/54760",
-   "gurudaspromos/54761"
+   "gurudaspromos/54761",
+   "gurudaspromos/54762"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -69217,14 +69229,6 @@
    "passageirodeprimeira/30096"
   ],
   "pechinchou": [
-   "pechinchou/245488",
-   "pechinchou/245489",
-   "pechinchou/245490",
-   "pechinchou/245491",
-   "pechinchou/245492",
-   "pechinchou/245493",
-   "pechinchou/245494",
-   "pechinchou/245495",
    "pechinchou/245496",
    "pechinchou/245497",
    "pechinchou/245498",
@@ -69516,11 +69520,17 @@
    "pechinchou/245786",
    "pechinchou/245787",
    "pechinchou/245788",
-   "pechinchou/245789"
+   "pechinchou/245789",
+   "pechinchou/245790",
+   "pechinchou/245791",
+   "pechinchou/245792",
+   "pechinchou/245793",
+   "pechinchou/245794",
+   "pechinchou/245795",
+   "pechinchou/245796",
+   "pechinchou/245797"
   ],
   "pelandobr": [
-   "pelandobr/105026",
-   "pelandobr/105027",
    "pelandobr/105028",
    "pelandobr/105029",
    "pelandobr/105030",
@@ -69818,7 +69828,9 @@
    "pelandobr/105322",
    "pelandobr/105323",
    "pelandobr/105324",
-   "pelandobr/105325"
+   "pelandobr/105325",
+   "pelandobr/105326",
+   "pelandobr/105327"
   ]
  }
 }
