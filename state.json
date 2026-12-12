@@ -428,28 +428,6 @@
    "tipo": "viagem",
    "ultimo": "2026-12-07T20:40:50.947675+00:00"
   },
-  "7cc57e08a9": {
-   "ativo_ate": "2026-12-04T17:42:38+00:00",
-   "chave": "viagem|passageirodeprimeira/29962|buenos-aires",
-   "chave_produto": "viagem|buenos-aires|718",
-   "destino": "lista",
-   "enviado": "2026-12-04T11:50:26.757644+00:00",
-   "ids": [
-    29,
-    31,
-    33,
-    37
-   ],
-   "link": "https://passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas/",
-   "msg": "✈️ <b>Recife → Buenos Aires — R$ 718 por pessoa</b> (teto R$ 1.100)\nGatilho: ≤ teto de R$ 1.100\n23 mil milhas Smiles × R$ 16 = R$ 368 + ~R$ 350 de taxas = <b>R$ 718</b> por pessoa (milheiro: valor-alvo do programa (sem promoção ativa vista)), contra R$ 2.294 em dinheiro ✅\nTotal para 4: ~R$ 2.872\n📉 Recorde conhecido: menor recente R$ 1.806\n📅 Conferir se há datas em abril ou agosto de 2027\n👥 Conferir 4 lugares nas datas.\n<i>Hora de viajar Trecho para Buenos Aires a partir de 23 mil milhas Smiles + taxas</i>\nFonte: @passageirodeprimeira · <a href=\"https://t.me/passageirodeprimeira/29962\">post</a> · <a href=\"https://passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas/\">matéria/oferta</a>",
-   "nome": "Recife → Buenos Aires",
-   "preco": 718.0,
-   "rep": 3,
-   "rota": "buenos-aires",
-   "status": "pendente",
-   "tipo": "viagem",
-   "ultimo": "2026-12-04T12:50:31.411673+00:00"
-  },
   "806343ce75": {
    "ativo_ate": null,
    "chave": "radar|1ms 24 fhd ips lg monitor tela|460|mercadolivre",
@@ -1044,7 +1022,7 @@
    "RBMELI": "2026-12-12T11:30:31.740098+00:00",
    "RESGATE": "2026-12-06T16:30:24.632784+00:00",
    "SEMPRECOMSP": "2026-12-07T13:30:25.616084+00:00",
-   "SEMPREOFF": "2026-12-12T11:40:24.656262+00:00",
+   "SEMPREOFF": "2026-12-12T11:50:27.314078+00:00",
    "SEUFAVORITO30": "2026-12-10T17:20:22.518540+00:00",
    "SONOMELI": "2026-12-06T21:10:20.230552+00:00",
    "SUPERDESCONTO": "2026-12-08T00:40:22.569802+00:00",
@@ -58516,6 +58494,9 @@
   "1258 a17 buds core galaxy samsung|1260": {
    "achadosdotb": "2026-12-11T16:50:32.700517+00:00"
   },
+  "127 2 220v black bluetooth caixa encore essential|960": {
+   "pechinchou": "2026-12-12T11:50:30.011204+00:00"
+  },
   "127 220v alexa aspirador fi panda plus r1|320": {
    "achadosdotb": "2026-12-12T05:20:20.563235+00:00"
   },
@@ -58952,6 +58933,9 @@
   "481l duplex efficient electrolux free frost geladeira refrigerador|2880": {
    "pechinchou": "2026-12-11T16:50:33.530161+00:00"
   },
+  "4k 50 50pqg7811 78 atmos bordas comando dolby|1980": {
+   "pechinchou": "2026-12-12T11:50:30.012573+00:00"
+  },
   "4k 50 50pug7300 atmos bluetooth dolby fi hdmi|1720": {
    "pechinchou": "2026-12-12T11:11:56.049436+00:00"
   },
@@ -58985,6 +58969,9 @@
   },
   "4k 55 55un85c ai lg smart thinq tv|2460": {
    "achadosdotb": "2026-12-11T13:10:44.605965+00:00"
+  },
+  "4k 55 bluetooth fi hq qled smart tv|1880": {
+   "achadosdotb": "2026-12-12T11:50:30.005492+00:00"
   },
   "4k 55 bluetooth fi samsung smart tv uhd|2660": {
    "achadosdotb": "2026-12-11T13:00:39.898853+00:00"
@@ -59366,31 +59353,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:40:25.693319+00:00"
+   "ultimo_ok": "2026-12-12T11:50:28.677883+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:40:25.219935+00:00"
+   "ultimo_ok": "2026-12-12T11:50:28.027845+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:40:26.217653+00:00"
+   "ultimo_ok": "2026-12-12T11:50:29.378957+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:40:26.445032+00:00"
+   "ultimo_ok": "2026-12-12T11:50:29.678245+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:40:26.661722+00:00"
+   "ultimo_ok": "2026-12-12T11:50:29.987628+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:40:25.931194+00:00"
+   "ultimo_ok": "2026-12-12T11:50:28.993522+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T11:40:25.450929+00:00"
+   "ultimo_ok": "2026-12-12T11:50:28.336694+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -59401,7 +59388,7 @@
  "telegram": {
   "offset": 617969558
  },
- "ultima_execucao": "2026-12-12T08:41:52-03:00",
+ "ultima_execucao": "2026-12-12T08:50:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -59731,8 +59718,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14500",
-   "achadosdotb/14501",
    "achadosdotb/14502",
    "achadosdotb/14503",
    "achadosdotb/14504",
@@ -60030,7 +60015,9 @@
    "achadosdotb/14798",
    "achadosdotb/14799",
    "achadosdotb/14800",
-   "achadosdotb/14801"
+   "achadosdotb/14801",
+   "achadosdotb/14802",
+   "achadosdotb/14803"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -60320,7 +60307,6 @@
    "cupons_desconto/85247"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54309",
    "gurudaspromos/54310",
    "gurudaspromos/54311",
    "gurudaspromos/54312",
@@ -60619,7 +60605,8 @@
    "gurudaspromos/54605",
    "gurudaspromos/54606",
    "gurudaspromos/54607",
-   "gurudaspromos/54608"
+   "gurudaspromos/54608",
+   "gurudaspromos/54609"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -60925,11 +60912,6 @@
    "passageirodeprimeira/30084"
   ],
   "pechinchou": [
-   "pechinchou/245291",
-   "pechinchou/245292",
-   "pechinchou/245293",
-   "pechinchou/245294",
-   "pechinchou/245295",
    "pechinchou/245296",
    "pechinchou/245297",
    "pechinchou/245298",
@@ -61224,11 +61206,14 @@
    "pechinchou/245589",
    "pechinchou/245590",
    "pechinchou/245591",
-   "pechinchou/245592"
+   "pechinchou/245592",
+   "pechinchou/245593",
+   "pechinchou/245594",
+   "pechinchou/245595",
+   "pechinchou/245596",
+   "pechinchou/245597"
   ],
   "pelandobr": [
-   "pelandobr/104957",
-   "pelandobr/104958",
    "pelandobr/104959",
    "pelandobr/104960",
    "pelandobr/104961",
@@ -61526,7 +61511,9 @@
    "pelandobr/105253",
    "pelandobr/105254",
    "pelandobr/105255",
-   "pelandobr/105256"
+   "pelandobr/105256",
+   "pelandobr/105257",
+   "pelandobr/105258"
   ]
  }
 }
