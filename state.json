@@ -909,7 +909,7 @@
    "CLIENTETOP": "2026-12-10T14:10:28.579850+00:00",
    "CLIENTEVIP": "2026-12-11T11:00:32.614053+00:00",
    "CORREAQUINOML": "2026-12-10T19:00:30.659591+00:00",
-   "CUPOM": "2026-12-12T01:30:25.344633+00:00",
+   "CUPOM": "2026-12-12T03:30:25.231607+00:00",
    "CUPOMDEOURO": "2026-12-09T22:10:30.945739+00:00",
    "CUPOMRELAMPAGO": "2026-12-07T17:40:24.746018+00:00",
    "DESCONTABF300": "2026-12-08T18:30:25.538666+00:00",
@@ -982,6 +982,7 @@
    "OFERTAVIPML": "2026-12-11T01:50:27.051634+00:00",
    "OFFHOJE": "2026-12-10T18:10:33.363139+00:00",
    "OFFPRATECHCASA": "2026-12-08T16:50:20.342102+00:00",
+   "OQMELI": "2026-12-12T03:30:25.231607+00:00",
    "PAGUEMENOS": "2026-12-09T16:20:28.839174+00:00",
    "PEGUEIJA": "2026-12-10T18:10:33.363139+00:00",
    "PELEILUMINADA": "2026-12-10T20:50:20.240730+00:00",
@@ -1041,7 +1042,7 @@
    "PRESENTES20": "2026-12-06T01:00:27.160049+00:00"
   },
   "shopee": {
-   "1212D4SH0": "2026-12-12T03:20:27.039017+00:00",
+   "1212D4SH0": "2026-12-12T03:30:25.231607+00:00",
    "APLIC": "2026-12-08T13:40:24.788007+00:00",
    "APROVEIT4AF": "2026-12-05T14:10:19.233891+00:00",
    "CH3G4ND01212": "2026-12-11T16:40:41.905302+00:00",
@@ -42437,7 +42438,7 @@
    ]
   },
   "bar c14 led link lumina notebook positivo tecla vision": {
-   "quando": "2026-12-07T20:10:43.610279+00:00",
+   "quando": "2026-12-12T03:30:27.960106+00:00",
    "regs": [
     {
      "canal": "cupons_desconto",
@@ -42456,6 +42457,15 @@
      "preco": 1259.0,
      "qtd": null,
      "url": "https://t.me/cupons_desconto/70209"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-12-12",
+     "id": "cupons_desconto/85246",
+     "nome": "Notebook Positivo Vision C14 Intel Celeron Linux 4GB 128GB eMMC 14 HD Lumina BAR",
+     "preco": 1288.65,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/85246"
     },
     {
      "canal": "pechinchou",
@@ -57488,6 +57498,9 @@
   "0 1l 2 adventure black garrafa matte stanley|180": {
    "gurudaspromos": "2026-12-11T13:20:24.002168+00:00"
   },
+  "0 250hz 34 5ms asus curvo monitor tuf|1520": {
+   "achadosdotb": "2026-12-12T03:30:27.206972+00:00"
+  },
   "0 2tb 5000mb crucial gen4 nvme p3 plus|1800": {
    "pelandobr": "2026-12-11T17:41:06.087170+00:00"
   },
@@ -57547,6 +57560,9 @@
   },
   "1 12x 336 5 825gb controle digital edicao|4040": {
    "cupons_desconto": "2026-12-11T22:50:25.143070+00:00"
+  },
+  "1 1400w 300l 500 alta aplicador compacta detergente|200": {
+   "pechinchou": "2026-12-12T03:30:27.960993+00:00"
   },
   "1 2 8gb c8128e duo notebook positivo ram|1660": {
    "achadosdotb": "2026-12-12T02:10:41.335478+00:00"
@@ -57793,6 +57809,9 @@
   },
   "180hz 1ms 24 gamer ips lg monitor ultragear|540": {
    "achadosdotb": "2026-12-11T18:50:29.130354+00:00"
+  },
+  "180hz 34 aoc curvo monitor qhd ultrawide|1280": {
+   "achadosdotb": "2026-12-12T03:30:27.205222+00:00"
   },
   "199 2 256gb 5g 60 8gb edge fusion|2200": {
    "achadosdotb": "2026-12-11T13:30:29.806569+00:00"
@@ -58242,6 +58261,9 @@
   "9kg care efficient electrolux lavar led09 maquina|1100": {
    "pechinchou": "2026-12-11T19:20:26.197267+00:00"
   },
+  "9l air digital fryer glass paf90c painel philco|300": {
+   "pechinchou": "2026-12-12T03:30:27.963651+00:00"
+  },
   "a520m ddr4 mae msi placa pro ryzen|300": {
    "achadosdotb": "2026-12-11T20:00:41.618662+00:00"
   },
@@ -58337,6 +58359,9 @@
   },
   "balance corrida fuelcell masculino new rebel tenis v5|600": {
    "pechinchou": "2026-12-11T20:10:59.585469+00:00"
+  },
+  "bar c14 led link lumina notebook positivo tecla|1280": {
+   "achadosdotb": "2026-12-12T03:30:27.208478+00:00"
   },
   "basike mecanico mode rgb teclado tri|320": {
    "achadosdotb": "2026-12-11T22:41:33.713915+00:00"
@@ -58436,31 +58461,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T03:20:28.415442+00:00"
+   "ultimo_ok": "2026-12-12T03:30:26.275229+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T03:20:27.883685+00:00"
+   "ultimo_ok": "2026-12-12T03:30:25.808250+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T03:20:28.981124+00:00"
+   "ultimo_ok": "2026-12-12T03:30:26.761756+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T03:20:29.223156+00:00"
+   "ultimo_ok": "2026-12-12T03:30:26.960476+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T03:20:29.466005+00:00"
+   "ultimo_ok": "2026-12-12T03:30:27.176597+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T03:20:28.706744+00:00"
+   "ultimo_ok": "2026-12-12T03:30:26.528747+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T03:20:28.133279+00:00"
+   "ultimo_ok": "2026-12-12T03:30:26.031804+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -58471,7 +58496,7 @@
  "telegram": {
   "offset": 617969558
  },
- "ultima_execucao": "2026-12-12T00:20:29-03:00",
+ "ultima_execucao": "2026-12-12T00:30:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -58801,9 +58826,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14465",
-   "achadosdotb/14466",
-   "achadosdotb/14467",
    "achadosdotb/14468",
    "achadosdotb/14469",
    "achadosdotb/14470",
@@ -59100,7 +59122,10 @@
    "achadosdotb/14764",
    "achadosdotb/14765",
    "achadosdotb/14766",
-   "achadosdotb/14767"
+   "achadosdotb/14767",
+   "achadosdotb/14768",
+   "achadosdotb/14769",
+   "achadosdotb/14770"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -59995,9 +60020,6 @@
    "passageirodeprimeira/30084"
   ],
   "pechinchou": [
-   "pechinchou/245249",
-   "pechinchou/245250",
-   "pechinchou/245251",
    "pechinchou/245252",
    "pechinchou/245253",
    "pechinchou/245254",
@@ -60294,7 +60316,10 @@
    "pechinchou/245547",
    "pechinchou/245548",
    "pechinchou/245549",
-   "pechinchou/245550"
+   "pechinchou/245550",
+   "pechinchou/245551",
+   "pechinchou/245552",
+   "pechinchou/245553"
   ],
   "pelandobr": [
    "pelandobr/104939",
