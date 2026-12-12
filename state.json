@@ -796,6 +796,7 @@
    "SAMSUNG": "2026-12-05T13:50:23.113774+00:00",
    "SEUNATAL": "2026-12-11T20:10:34.548112+00:00",
    "SMICE20OFF": "2026-12-10T20:50:20.240730+00:00",
+   "SONYGAMES20": "2026-12-12T04:20:21.190363+00:00",
    "TAVALENDO20": "2026-12-09T22:40:18.969162+00:00",
    "TERMICOS15": "2026-12-07T17:00:37.305401+00:00",
    "VENTILAR10": "2026-12-11T22:30:28.713413+00:00",
@@ -57917,6 +57918,9 @@
   "200x237x47cm 8 cinamomo guarda off paris portas roupa|700": {
    "pechinchou": "2026-12-11T23:20:24.791046+00:00"
   },
+  "2025 32 h5000f hd samsung smart tv|880": {
+   "pechinchou": "2026-12-12T04:20:23.310230+00:00"
+  },
   "2026 26 43 43nu850bpsa 4k 7 ai bluetooth|1660": {
    "pechinchou": "2026-12-11T11:20:25.656606+00:00"
   },
@@ -57925,6 +57929,9 @@
   },
   "2026 4k 50 ai lg nano nu850 polegadas|2140": {
    "pechinchou": "2026-12-11T12:41:01.977665+00:00"
+  },
+  "2026 4k 55 crystal one samsung smart tizen|2120": {
+   "pechinchou": "2026-12-12T04:20:23.306351+00:00"
   },
   "2026 4k 55 google qled smart tcl tv|2240": {
    "achadosdotb": "2026-12-11T10:10:53.843054+00:00"
@@ -58368,6 +58375,9 @@
   "air britania fryer redstone|260": {
    "gurudaspromos": "2026-12-11T14:10:47.711073+00:00"
   },
+  "amarelo controle dualsense edicao limitada wolverine|400": {
+   "achadosdotb": "2026-12-12T04:20:23.304904+00:00"
+  },
   "americana dead fronteira ps5 red redemption|160": {
    "achadosdotb": "2026-12-12T01:40:42.949637+00:00"
   },
@@ -58535,31 +58545,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T04:10:21.439449+00:00"
+   "ultimo_ok": "2026-12-12T04:20:22.309159+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T04:10:21.015335+00:00"
+   "ultimo_ok": "2026-12-12T04:20:21.821089+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T04:10:21.841020+00:00"
+   "ultimo_ok": "2026-12-12T04:20:22.808660+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T04:10:22.044589+00:00"
+   "ultimo_ok": "2026-12-12T04:20:23.041805+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T04:10:22.261816+00:00"
+   "ultimo_ok": "2026-12-12T04:20:23.286022+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T04:10:21.643657+00:00"
+   "ultimo_ok": "2026-12-12T04:20:22.553445+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T04:10:21.210486+00:00"
+   "ultimo_ok": "2026-12-12T04:20:22.058177+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -58570,7 +58580,7 @@
  "telegram": {
   "offset": 617969558
  },
- "ultima_execucao": "2026-12-12T01:10:47-03:00",
+ "ultima_execucao": "2026-12-12T01:20:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -58900,8 +58910,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14477",
-   "achadosdotb/14478",
    "achadosdotb/14479",
    "achadosdotb/14480",
    "achadosdotb/14481",
@@ -59199,7 +59207,9 @@
    "achadosdotb/14775",
    "achadosdotb/14776",
    "achadosdotb/14777",
-   "achadosdotb/14778"
+   "achadosdotb/14778",
+   "achadosdotb/14779",
+   "achadosdotb/14780"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -60094,9 +60104,6 @@
    "passageirodeprimeira/30084"
   ],
   "pechinchou": [
-   "pechinchou/245275",
-   "pechinchou/245276",
-   "pechinchou/245277",
    "pechinchou/245278",
    "pechinchou/245279",
    "pechinchou/245280",
@@ -60393,7 +60400,10 @@
    "pechinchou/245573",
    "pechinchou/245574",
    "pechinchou/245575",
-   "pechinchou/245576"
+   "pechinchou/245576",
+   "pechinchou/245577",
+   "pechinchou/245578",
+   "pechinchou/245579"
   ],
   "pelandobr": [
    "pelandobr/104940",
