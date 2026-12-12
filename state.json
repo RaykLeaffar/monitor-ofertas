@@ -1248,6 +1248,7 @@
   "netshoes": {
    "25JBL": "2026-12-07T16:40:24.959565+00:00",
    "BELEZA": "2026-12-11T14:30:30.374787+00:00",
+   "CUPOMVALIDO": "2026-12-12T23:50:23.050420+00:00",
    "DATADUPLA": "2026-12-12T00:30:23.302622+00:00",
    "FUT20": "2026-12-07T20:00:30.517523+00:00",
    "LIVE": "2026-12-11T21:50:21.699969+00:00",
@@ -39315,6 +39316,10 @@
    "quando": "2026-12-06T00:50:23.577909+00:00",
    "regs": []
   },
+  "4k basike bluetooth fi full hd mini projetor wi": {
+   "quando": "2026-12-12T23:50:26.243466+00:00",
+   "regs": []
+  },
   "4k hd portatil projetor": {
    "quando": "2026-12-06T23:30:28.622651+00:00",
    "regs": [
@@ -64735,19 +64740,6 @@
  },
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-08T12:30:31.189264+00:00",
-   "final": 251.92,
-   "link": "https://tecno.click/y03",
-   "loja": "amazon",
-   "minimo": 229.9,
-   "motivo": "+10% do menor preço do histórico",
-   "nome": "Mouse Ergonômico Logitech Lift Vertical",
-   "normal": 249.0,
-   "nota": 65,
-   "post": "https://t.me/achadosdotb/14053"
-  },
-  {
    "canal": "cupons_desconto",
    "data": "2026-12-08T12:40:40.734052+00:00",
    "final": 1279.0,
@@ -68373,6 +68365,18 @@
    "normal": 569.76,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14955"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-12T23:50:26.243498+00:00",
+   "final": 776.99,
+   "link": "https://tecno.click/jsk",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Mini Projetor Basike 4K Full HD com Wi-Fi/Bluetooth",
+   "normal": 776.99,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14959"
   }
  ],
  "radar_vistos": {
@@ -68567,9 +68571,6 @@
   },
   "12000 ar btus condicionado dual frio inverter lg|1760": {
    "achadosdotb": "2026-12-12T03:40:45.812673+00:00"
-  },
-  "12000 ar btus condicionado fi portatil smart wi|1520": {
-   "pelandobr": "2026-12-11T23:50:22.070574+00:00"
   },
   "120hz 1ms 27 acer gamer ips monitor nitro|580": {
    "achadosdotb": "2026-12-12T21:40:48.735840+00:00"
@@ -68893,6 +68894,9 @@
   "2026 4k 55 crystal samsung smart tv uhd|1940": {
    "achadosdotb": "2026-12-12T14:30:25.902120+00:00"
   },
+  "2026 4k 85 ai led lg mini polegadas|6000": {
+   "pechinchou": "2026-12-12T23:50:26.246542+00:00"
+  },
   "20l descongelar efficient electrolux funcao me20b micro ondas|360": {
    "pechinchou": "2026-12-12T12:30:30.149698+00:00"
   },
@@ -68985,10 +68989,6 @@
   },
   "32 32s5155 78g aoc core dled fi quad|760": {
    "pechinchou": "2026-12-12T04:40:45.571179+00:00"
-  },
-  "32 bluetooth efl fi hd smart tv wi|760": {
-   "achadosdotb": "2026-12-11T23:50:22.071979+00:00",
-   "pechinchou": "2026-12-11T23:40:48.026296+00:00"
   },
   "32 gamer lg monitor ultragear|900": {
    "pelandobr": "2026-12-12T11:41:48.859533+00:00"
@@ -69199,11 +69199,17 @@
   "4k 75 ai lg magic nano smart tv|4680": {
    "achadosdotb": "2026-12-12T18:11:27.678698+00:00"
   },
+  "4k 85 led lg mini qned smart tv|6000": {
+   "achadosdotb": "2026-12-12T23:50:25.507406+00:00"
+  },
   "4k alexa fire stick streaming tv|380": {
    "achadosdotb": "2026-12-12T14:30:25.901515+00:00"
   },
   "4k atmos dolby google smart tv vision|3280": {
    "achadosdotb": "2026-12-12T00:20:37.513003+00:00"
+  },
+  "4k basike bluetooth fi full hd mini projetor|780": {
+   "achadosdotb": "2026-12-12T23:50:25.508322+00:00"
   },
   "5 50mp combo dji fly lidar mini more|8440": {
    "achadosdotb": "2026-12-12T14:50:25.394138+00:00"
@@ -69412,6 +69418,9 @@
   },
   "apenas membros preco prime|1800": {
    "gurudaspromos": "2026-12-12T13:00:33.939990+00:00"
+  },
+  "apoio bracos cadeira ergonomica escritorio giratoria lombar syberflex|200": {
+   "pechinchou": "2026-12-12T23:50:26.247456+00:00"
   },
   "app aspirador bivolt pano passa robo smart100|280": {
    "achadosdotb": "2026-12-12T05:40:47.502784+00:00"
@@ -69622,31 +69631,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:40:19.995293+00:00"
+   "ultimo_ok": "2026-12-12T23:50:24.355753+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:40:19.486410+00:00"
+   "ultimo_ok": "2026-12-12T23:50:23.769999+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:40:20.493273+00:00"
+   "ultimo_ok": "2026-12-12T23:50:24.936930+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:40:20.727654+00:00"
+   "ultimo_ok": "2026-12-12T23:50:25.209497+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:40:20.967882+00:00"
+   "ultimo_ok": "2026-12-12T23:50:25.483955+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:40:20.249312+00:00"
+   "ultimo_ok": "2026-12-12T23:50:24.656501+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T23:40:19.732226+00:00"
+   "ultimo_ok": "2026-12-12T23:50:24.044154+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -69657,7 +69666,7 @@
  "telegram": {
   "offset": 617969562
  },
- "ultima_execucao": "2026-12-12T20:41:45-03:00",
+ "ultima_execucao": "2026-12-12T20:50:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -69991,9 +70000,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14656",
-   "achadosdotb/14657",
-   "achadosdotb/14658",
    "achadosdotb/14659",
    "achadosdotb/14660",
    "achadosdotb/14661",
@@ -70290,7 +70296,10 @@
    "achadosdotb/14954",
    "achadosdotb/14955",
    "achadosdotb/14956",
-   "achadosdotb/14957"
+   "achadosdotb/14957",
+   "achadosdotb/14958",
+   "achadosdotb/14959",
+   "achadosdotb/14960"
   ],
   "cupons_desconto": [
    "cupons_desconto/84970",
@@ -70595,8 +70604,6 @@
    "cupons_desconto/85269"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54488",
-   "gurudaspromos/54489",
    "gurudaspromos/54490",
    "gurudaspromos/54491",
    "gurudaspromos/54492",
@@ -70894,7 +70901,9 @@
    "gurudaspromos/54784",
    "gurudaspromos/54785",
    "gurudaspromos/54786",
-   "gurudaspromos/54787"
+   "gurudaspromos/54787",
+   "gurudaspromos/54788",
+   "gurudaspromos/54789"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -71222,10 +71231,6 @@
    "passageirodeprimeira/30097"
   ],
   "pechinchou": [
-   "pechinchou/245564",
-   "pechinchou/245565",
-   "pechinchou/245566",
-   "pechinchou/245567",
    "pechinchou/245568",
    "pechinchou/245569",
    "pechinchou/245570",
@@ -71521,11 +71526,13 @@
    "pechinchou/245860",
    "pechinchou/245861",
    "pechinchou/245862",
-   "pechinchou/245863"
+   "pechinchou/245863",
+   "pechinchou/245864",
+   "pechinchou/245865",
+   "pechinchou/245866",
+   "pechinchou/245867"
   ],
   "pelandobr": [
-   "pelandobr/105057",
-   "pelandobr/105058",
    "pelandobr/105059",
    "pelandobr/105060",
    "pelandobr/105061",
@@ -71823,7 +71830,9 @@
    "pelandobr/105353",
    "pelandobr/105354",
    "pelandobr/105355",
-   "pelandobr/105356"
+   "pelandobr/105356",
+   "pelandobr/105357",
+   "pelandobr/105358"
   ]
  }
 }
