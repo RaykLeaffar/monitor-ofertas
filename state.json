@@ -761,6 +761,26 @@
    "tipo": "lista",
    "ultimo": "2026-12-08T17:41:06.661914+00:00"
   },
+  "c92faf4af6": {
+   "ativo_ate": null,
+   "chave": "radar|2 calvin camisetas crew klein masculina neck|100|mercadolivre",
+   "chave_produto": "radar|2 calvin camisetas crew klein masculina neck|100|mercadolivre",
+   "destino": "radar",
+   "enviado": "2026-12-12T18:30:29.156009+00:00",
+   "ids": [
+    152
+   ],
+   "link": "https://pechin.co/132275",
+   "loja": "mercadolivre",
+   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>Kit Com 2 Camisetas Masculina Crew-neck Calvin Klein</b>\n<b>R$ 109</b> final\n📉 Menor em promoção: R$ 137 em 13/03/2026 (<a href=\"https://t.me/pechinchou/183845\">@pechinchou</a>) · típico em promoção: R$ 139\nHistórico: 5 promoções em 15 meses nos canais\nMercado Livre: R$ 109 · cupom TQMELI1 (já no preço do post) · pix (já no preço do post)\n⚠️ conferir tamanho (camiseta G, calça 42/44, tênis 41)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @pechinchou · <a href=\"https://t.me/pechinchou/245764\">post</a> · <a href=\"https://pechin.co/132275\">oferta</a>",
+   "nome": "Kit Com 2 Camisetas Masculina Crew-neck Calvin Klein",
+   "preco": 109.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Kit Com 2 Camisetas Masculina Crew-neck Calvin Klein",
+   "tipo": "radar",
+   "ultimo": "2026-12-12T18:30:29.156024+00:00"
+  },
   "d111defa5f": {
    "ativo_ate": "2026-12-12T03:36:06+00:00",
    "chave": "pelandobr/105234|lava-loucas-14|2324",
@@ -1181,7 +1201,7 @@
    "RBMELI": "2026-12-12T12:40:20.831000+00:00",
    "RESGATE": "2026-12-06T16:30:24.632784+00:00",
    "SEMPRECOMSP": "2026-12-07T13:30:25.616084+00:00",
-   "SEMPREOFF": "2026-12-12T14:20:24.093728+00:00",
+   "SEMPREOFF": "2026-12-12T18:30:24.345703+00:00",
    "SEUFAVORITO30": "2026-12-10T17:20:22.518540+00:00",
    "SONOMELI": "2026-12-06T21:10:20.230552+00:00",
    "SUPERDESCONTO": "2026-12-12T13:00:29.965593+00:00",
@@ -1189,7 +1209,8 @@
    "TDMELI": "2026-12-10T18:40:25.098169+00:00",
    "TECHMELI": "2026-12-12T00:10:22.495764+00:00",
    "TECHMELIHJ": "2026-12-12T14:10:22.126800+00:00",
-   "TECHPRACASA": "2026-12-12T18:20:23.302938+00:00",
+   "TECHPRACASA": "2026-12-12T18:30:24.345703+00:00",
+   "TQMELI1": "2026-12-12T18:30:24.345703+00:00",
    "TTMELI": "2026-12-12T05:40:23.588621+00:00",
    "UDMELI": "2026-12-07T13:20:18.743410+00:00",
    "USMELI": "2026-12-08T14:00:40.491205+00:00",
@@ -1244,7 +1265,8 @@
    "LOVI1212": "2026-12-11T18:40:24.700670+00:00",
    "NASH0COMPENSAF": "2026-12-12T14:40:24.956565+00:00",
    "PR3SENT31212SH0": "2026-12-12T12:50:23.773660+00:00",
-   "SHOPEE": "2026-12-12T18:10:19.206291+00:00"
+   "SHOPEE": "2026-12-12T18:30:24.345703+00:00",
+   "ULT1M0D0D14": "2026-12-12T18:30:24.345703+00:00"
   }
  },
  "ignorados": {
@@ -3192,6 +3214,10 @@
   "radar|2 600g creatina monohidratada nutrition soldiers|80|amazon": {
    "final": 73.0,
    "quando": "2026-12-05T23:30:32.410157+00:00"
+  },
+  "radar|2 calvin camisetas crew klein masculina neck|100|mercadolivre": {
+   "final": 109.0,
+   "quando": "2026-12-12T18:30:29.156032+00:00"
   },
   "radar|2 corrida lite puma skyrocket tenis|140|mercadolivre": {
    "final": 148.0,
@@ -21203,6 +21229,65 @@
    "quando": "2026-12-09T16:40:45.774128+00:00",
    "regs": []
   },
+  "2 calvin camisetas crew klein masculina neck": {
+   "quando": "2026-12-12T18:30:28.599185+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-03-14",
+     "id": "cupons_desconto/77846",
+     "nome": "Kit Com 2 Camisetas Masculina Crew-neck Calvin Klein",
+     "preco": 137.56,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/77846"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-09-10",
+     "id": "pechinchou/148505",
+     "nome": "Kit Com 2 Camisetas Masculina Crew-neck Calvin Klein",
+     "preco": 170.91,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/148505"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-11-21",
+     "id": "pechinchou/160976",
+     "nome": "Kit Com 2 Camisetas Masculina Crew-neck Calvin Klein",
+     "preco": 149.91,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/160976"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-03-13",
+     "id": "pechinchou/183845",
+     "nome": "Kit Com 2 Camisetas Masculina Crew-neck Calvin Klein",
+     "preco": 137.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/183845"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-02",
+     "id": "pechinchou/243527",
+     "nome": "Kit Com 2 Camisetas Masculina Crew-neck Calvin Klein",
+     "preco": 139.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/243527"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245764",
+     "nome": "Kit Com 2 Camisetas Masculina Crew-neck Calvin Klein",
+     "preco": 109.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245764"
+    }
+   ]
+  },
   "2 cameras colorida full hd noturna ptz visao woosh": {
    "quando": "2026-12-11T22:11:50.783275+00:00",
    "regs": []
@@ -26383,6 +26468,10 @@
      "url": "https://t.me/gurudaspromos/52273"
     }
    ]
+  },
+  "256gb mais memoria smartphone": {
+   "quando": "2026-12-12T18:30:27.787865+00:00",
+   "regs": []
   },
   "26 27 adidas camisa flamengo iii masculina torcedor vermelho": {
    "quando": "2026-12-07T20:00:34.337294+00:00",
@@ -61985,18 +62074,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-07T19:10:59.281615+00:00",
-   "final": 2469.0,
-   "link": "https://tecno.click/4hl",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Smart TV Philco 60 4K Roku - Oferta Black Friday",
-   "normal": 2469.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/13998"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-07T20:00:33.645988+00:00",
    "final": 2399.1,
    "link": "https://tecno.click/xks",
@@ -65622,6 +65699,18 @@
    "normal": 2599.0,
    "nota": 55,
    "post": "https://t.me/pelandobr/105311"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-12T18:30:27.787893+00:00",
+   "final": 657.39,
+   "link": "https://tecno.click/0rz",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "É MAIS MEMÓRIA Smartphone 256GB",
+   "normal": 657.39,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14888"
   }
  ],
  "radar_vistos": {
@@ -65661,6 +65750,9 @@
   "000 127v 32 7 ar btus condicionado frio|1420": {
    "pechinchou": "2026-12-12T13:00:33.933706+00:00"
   },
+  "000 220v 24 ar btus condicionado frio pac24fi|2420": {
+   "pechinchou": "2026-12-12T18:30:29.156640+00:00"
+  },
   "000 220v 9 ai ar btus compact condicionado|1700": {
    "gurudaspromos": "2026-12-12T13:30:35.783105+00:00"
   },
@@ -65687,9 +65779,6 @@
   },
   "02 492 app autosense bivolt efficient electrolux free|3780": {
    "pechinchou": "2026-12-12T15:00:38.763904+00:00"
-  },
-  "02535308 5 501 antena fi internet mini roteador|400": {
-   "pechinchou": "2026-12-11T18:30:27.949756+00:00"
   },
   "1 11 12 1335u 15 16gb 3 4|3820": {
    "pechinchou": "2026-12-12T14:10:53.347782+00:00"
@@ -65820,6 +65909,9 @@
   "120hz 4k 55 google qled tv|2460": {
    "achadosdotb": "2026-12-11T21:20:37.877099+00:00"
   },
+  "120u 15 5 acer aspire core ddr5 go|3060": {
+   "achadosdotb": "2026-12-12T18:30:26.798768+00:00"
+  },
   "1215u 15 256gb 8gb acer aspire core go|2740": {
    "achadosdotb": "2026-12-12T00:11:28.231003+00:00"
   },
@@ -65900,9 +65992,6 @@
   },
   "14 capacidade ciclo kg manchas tira|1540": {
    "gurudaspromos": "2026-12-12T17:11:40.918924+00:00"
-  },
-  "140m2 1500 6 cobertura fi intelbras roteador w6|200": {
-   "achadosdotb": "2026-12-11T18:20:33.972981+00:00"
   },
   "144hz 1ms 23 8 acer gamer ips monitor|420": {
    "achadosdotb": "2026-12-11T20:40:52.027176+00:00"
@@ -66052,6 +66141,9 @@
   "2 bluetooth caixa encore essential jbl partybox som|960": {
    "pechinchou": "2026-12-12T14:40:57.016660+00:00"
   },
+  "2 calvin camisetas crew klein masculina neck|100": {
+   "pechinchou": "2026-12-12T18:30:27.789081+00:00"
+  },
   "2 cameras colorida full hd noturna ptz visao|180": {
    "achadosdotb": "2026-12-11T22:11:50.154349+00:00"
   },
@@ -66060,6 +66152,9 @@
   },
   "2 console geracao nintendo proxima switch|3380": {
    "achadosdotb": "2026-12-12T13:30:34.953641+00:00"
+  },
+  "2 cyclone for gamepad gamesir switch wireless|240": {
+   "pelandobr": "2026-12-12T18:30:26.797893+00:00"
   },
   "20 220v 24h 6l panela pressao receitas timer|540": {
    "pechinchou": "2026-12-12T12:40:41.209486+00:00"
@@ -66092,7 +66187,7 @@
    "achadosdotb": "2026-12-12T17:00:38.415868+00:00"
   },
   "2026 4k 55 crystal one samsung smart tizen|2120": {
-   "pechinchou": "2026-12-12T04:20:23.306351+00:00"
+   "pechinchou": "2026-12-12T18:30:29.157431+00:00"
   },
   "2026 4k 55 crystal samsung smart tv uhd|1940": {
    "achadosdotb": "2026-12-12T14:30:25.902120+00:00"
@@ -66108,9 +66203,6 @@
   },
   "220 9000 ai ar btu compact condicionado dual|1580": {
    "pechinchou": "2026-12-12T16:30:29.891440+00:00"
-  },
-  "220 9000 ar btu condicionado frio hi inverter|1320": {
-   "pechinchou": "2026-12-11T18:20:33.973362+00:00"
   },
   "220v 4q cooktop inducao itatiaia master|800": {
    "gurudaspromos": "2026-12-11T23:40:48.026526+00:00"
@@ -66154,11 +66246,11 @@
   "256gb 50mp 5g 8gb c75 camera ip69 realme|1360": {
    "achadosdotb": "2026-12-12T05:10:38.866782+00:00"
   },
-  "256gb 5g barato dia smartphone|1760": {
-   "achadosdotb": "2026-12-11T18:30:27.949178+00:00"
-  },
   "256gb 5g bateria jovi monstro t1|800": {
    "achadosdotb": "2026-12-12T16:50:28.894166+00:00"
+  },
+  "256gb mais memoria smartphone|660": {
+   "achadosdotb": "2026-12-12T18:30:26.799440+00:00"
   },
   "26 27 adidas camisa flamengo masculina torcedor vermelho|200": {
    "pechinchou": "2026-12-11T20:11:00.741405+00:00"
@@ -66290,9 +66382,6 @@
   "476 brastemp brm60ab duplex free frost geladeira inteligente|2660": {
    "pechinchou": "2026-12-12T13:00:33.931974+00:00"
   },
-  "47mm galaxy lte titanio ultra2 watch|2140": {
-   "achadosdotb": "2026-12-11T18:20:33.455670+00:00"
-  },
   "480l autosense duplex efficient electrolux free frost geladeira|3300": {
    "pechinchou": "2026-12-12T13:00:33.930434+00:00"
   },
@@ -66331,9 +66420,6 @@
   },
   "4k 50 audio dolby philco smart tv|1780": {
    "achadosdotb": "2026-12-11T22:20:38.140080+00:00"
-  },
-  "4k 55 55pug7300 bluetooth comando philips smart tv|2120": {
-   "pechinchou": "2026-12-11T18:20:33.973934+00:00"
   },
   "4k 55 55q6qv hdr10 hisense qled smart tv|1760": {
    "pechinchou": "2026-12-12T03:20:29.503348+00:00",
@@ -66538,9 +66624,6 @@
   "8000hz cool68 dareu magnetico rapido teclado|240": {
    "achadosdotb": "2026-12-12T15:16:41.824616+00:00"
   },
-  "825 digital gb imperdivel ps5 slim|4300": {
-   "achadosdotb": "2026-12-11T18:30:27.948626+00:00"
-  },
   "8k cool68 dareu magnetico rapid teclado trigger|240": {
    "achadosdotb": "2026-12-11T20:00:43.330960+00:00"
   },
@@ -66733,6 +66816,9 @@
   "calvin camiseta cm6pc01tc333 klein masculino|100": {
    "pechinchou": "2026-12-12T15:50:24.472419+00:00"
   },
+  "combinar esportivo estilo looks pra puma seus visual|200": {
+   "gurudaspromos": "2026-12-12T18:30:29.157877+00:00"
+  },
   "conexao fotos incriveis mao palma rapida|980": {
    "gurudaspromos": "2026-12-12T16:30:29.892178+00:00"
   },
@@ -66831,31 +66917,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T18:20:24.467070+00:00"
+   "ultimo_ok": "2026-12-12T18:30:25.660907+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T18:20:23.880604+00:00"
+   "ultimo_ok": "2026-12-12T18:30:25.034300+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T18:20:25.047300+00:00"
+   "ultimo_ok": "2026-12-12T18:30:26.230766+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T18:20:25.269780+00:00"
+   "ultimo_ok": "2026-12-12T18:30:26.493490+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T18:20:25.512612+00:00"
+   "ultimo_ok": "2026-12-12T18:30:26.778596+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T18:20:24.729802+00:00"
+   "ultimo_ok": "2026-12-12T18:30:25.948459+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T18:20:24.177499+00:00"
+   "ultimo_ok": "2026-12-12T18:30:25.370935+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -66864,9 +66950,9 @@
   }
  },
  "telegram": {
-  "offset": 617969561
+  "offset": 617969562
  },
- "ultima_execucao": "2026-12-12T15:20:29-03:00",
+ "ultima_execucao": "2026-12-12T15:30:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -67200,8 +67286,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14585",
-   "achadosdotb/14586",
    "achadosdotb/14587",
    "achadosdotb/14588",
    "achadosdotb/14589",
@@ -67499,7 +67583,9 @@
    "achadosdotb/14883",
    "achadosdotb/14884",
    "achadosdotb/14885",
-   "achadosdotb/14886"
+   "achadosdotb/14886",
+   "achadosdotb/14887",
+   "achadosdotb/14888"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -67801,10 +67887,6 @@
    "cupons_desconto/85259"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54439",
-   "gurudaspromos/54440",
-   "gurudaspromos/54441",
-   "gurudaspromos/54442",
    "gurudaspromos/54443",
    "gurudaspromos/54444",
    "gurudaspromos/54445",
@@ -68100,7 +68182,11 @@
    "gurudaspromos/54735",
    "gurudaspromos/54736",
    "gurudaspromos/54737",
-   "gurudaspromos/54738"
+   "gurudaspromos/54738",
+   "gurudaspromos/54739",
+   "gurudaspromos/54740",
+   "gurudaspromos/54741",
+   "gurudaspromos/54742"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -68425,11 +68511,6 @@
    "passageirodeprimeira/30094"
   ],
   "pechinchou": [
-   "pechinchou/245462",
-   "pechinchou/245463",
-   "pechinchou/245464",
-   "pechinchou/245465",
-   "pechinchou/245466",
    "pechinchou/245467",
    "pechinchou/245468",
    "pechinchou/245469",
@@ -68724,10 +68805,14 @@
    "pechinchou/245760",
    "pechinchou/245761",
    "pechinchou/245762",
-   "pechinchou/245763"
+   "pechinchou/245763",
+   "pechinchou/245764",
+   "pechinchou/245765",
+   "pechinchou/245766",
+   "pechinchou/245767",
+   "pechinchou/245768"
   ],
   "pelandobr": [
-   "pelandobr/105012",
    "pelandobr/105013",
    "pelandobr/105014",
    "pelandobr/105015",
@@ -69026,7 +69111,8 @@
    "pelandobr/105308",
    "pelandobr/105309",
    "pelandobr/105310",
-   "pelandobr/105311"
+   "pelandobr/105311",
+   "pelandobr/105312"
   ]
  }
 }
