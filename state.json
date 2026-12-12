@@ -960,7 +960,7 @@
    "SONYGAMES20": "2026-12-12T04:20:21.190363+00:00",
    "TAVALENDO20": "2026-12-09T22:40:18.969162+00:00",
    "TERMICOS15": "2026-12-07T17:00:37.305401+00:00",
-   "VENTILAR10": "2026-12-12T16:50:24.211481+00:00",
+   "VENTILAR10": "2026-12-12T19:00:29.049339+00:00",
    "VIVANATAL": "2026-12-07T13:10:28.757972+00:00"
   },
   "centauro": {
@@ -1095,7 +1095,7 @@
    "GAMESELLER11": "2026-12-11T23:00:31.831782+00:00",
    "GAMESELLER12": "2026-12-12T18:20:23.302938+00:00",
    "GARAGEMPRO": "2026-12-08T12:30:27.187772+00:00",
-   "GARANTENOML": "2026-12-12T16:50:24.211481+00:00",
+   "GARANTENOML": "2026-12-12T19:00:29.049339+00:00",
    "GARANTIDO": "2026-12-12T11:40:24.656262+00:00",
    "GBMELI": "2026-12-11T19:00:28.502089+00:00",
    "GMMELI": "2026-12-05T19:20:22.035658+00:00",
@@ -1151,7 +1151,7 @@
    "MUNDOINFANTIL": "2026-12-05T22:00:27.941236+00:00",
    "NATALCETAPHIL": "2026-12-12T16:50:24.211481+00:00",
    "NOVO": "2026-12-10T15:10:23.584820+00:00",
-   "OFERTAHOJE": "2026-12-12T17:10:22.095455+00:00",
+   "OFERTAHOJE": "2026-12-12T19:00:29.049339+00:00",
    "OFERTAS": "2026-12-08T15:40:21.124698+00:00",
    "OFERTATECHCASA": "2026-12-07T21:50:24.380178+00:00",
    "OFERTAVIPML": "2026-12-11T01:50:27.051634+00:00",
@@ -20212,6 +20212,10 @@
    "quando": "2026-12-07T17:10:42.401093+00:00",
    "regs": []
   },
+  "2 393 3d a1 bambu impressora lab": {
+   "quando": "2026-12-12T19:00:32.169603+00:00",
+   "regs": []
+  },
   "2 400ml cremes hidratantes neutrogena": {
    "quando": "2026-12-09T15:41:10.855888+00:00",
    "regs": [
@@ -26627,6 +26631,20 @@
      "preco": 199.0,
      "qtd": null,
      "url": "https://t.me/pechinchou/245483"
+    }
+   ]
+  },
+  "26000mah 300w basike bluetooth caixa ipx6 som": {
+   "quando": "2026-12-12T19:00:32.803683+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-07-07",
+     "id": "pechinchou/206366",
+     "nome": "Basike Caixa De Som Bluetooth 300w Boombox TWS 40hz - 20khz Bass Boost 30000mah ",
+     "preco": 994.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/206366"
     }
    ]
   },
@@ -62367,30 +62385,6 @@
  },
  "radar_quase": [
   {
-   "canal": "pelandobr",
-   "data": "2026-12-07T20:20:27.606016+00:00",
-   "final": 189.0,
-   "link": "https://pelando.promo/5KV6W",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (6 promoções em 0 meses)",
-   "nome": "Escova Elétrica ORAL-B iO2 Sensor Pressão",
-   "normal": 128.16,
-   "nota": 55,
-   "post": "https://t.me/pelandobr/104622"
-  },
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-07T20:20:28.351282+00:00",
-   "final": 1069.23,
-   "link": "https://tecno.click/k2d",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Caixa de Som Ativa Hayonik 600W - Potência e Praticidade",
-   "normal": 1069.23,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14013"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-07T20:30:31.473336+00:00",
    "final": 255.0,
@@ -66006,6 +66000,30 @@
    "normal": 5849.1,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14892"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-12T19:00:32.169636+00:00",
+   "final": 2393.0,
+   "link": "https://tecno.click/pz9",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Impressora 3D Bambu Lab A1 a R$ 2.393",
+   "normal": 2393.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14893"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-12T19:00:32.803714+00:00",
+   "final": 833.67,
+   "link": "https://tecno.click/6va",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Caixa de Som Basike 300W Bluetooth IPX6 26000mAh",
+   "normal": 994.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14894"
   }
  ],
  "radar_vistos": {
@@ -66032,9 +66050,6 @@
   },
   "0 5 70wx2 ak55 amplificador audio aux bluetooth|160": {
    "pelandobr": "2026-12-11T20:50:22.426736+00:00"
-  },
-  "000 12 220 ar btus condicionado frio split|1580": {
-   "pechinchou": "2026-12-11T19:00:30.479880+00:00"
   },
   "000 12 32 agratto ar btus condicionado frio|1700": {
    "pechinchou": "2026-12-12T13:30:35.779250+00:00"
@@ -66119,9 +66134,6 @@
   },
   "1 3 90w aspirador bateria fio oasp630 oster|240": {
    "cupons_desconto": "2026-12-12T14:40:53.469060+00:00"
-  },
-  "1 44mm 526 ai galaxy gps watch9|1520": {
-   "achadosdotb": "2026-12-11T19:00:30.478705+00:00"
   },
   "1 512gb 80 camera huawei polegada pro pura|3440": {
    "achadosdotb": "2026-12-11T22:41:32.126869+00:00"
@@ -66222,6 +66234,9 @@
   "127 2 220v black bluetooth caixa encore essential|960": {
    "pechinchou": "2026-12-12T11:50:30.011204+00:00"
   },
+  "127 220v 3d a1 bambu fdm impressora lab|2360": {
+   "pelandobr": "2026-12-12T19:00:31.246929+00:00"
+  },
   "127 220v alexa aspirador fi panda plus r1|320": {
    "achadosdotb": "2026-12-12T05:20:20.563235+00:00"
   },
@@ -66272,9 +66287,6 @@
   },
   "12gb 512gb 5g galaxy ram s26 samsung ultra|6940": {
    "achadosdotb": "2026-12-12T01:11:19.820318+00:00"
-  },
-  "12k 220v ar classic condicionado frio gree hw|1900": {
-   "pechinchou": "2026-12-11T18:50:29.132382+00:00"
   },
   "12kg automatica consul hasta lavar maquina|1320": {
    "pechinchou": "2026-12-12T15:00:38.764262+00:00"
@@ -66367,9 +66379,6 @@
   "15iwc11 256gb 3 83was02100 8gb blue core cosmic|2340": {
    "pechinchou": "2026-12-11T22:50:26.978982+00:00"
   },
-  "15t 256gb 5g 8gb dual nfc realme sim|1600": {
-   "pechinchou": "2026-12-11T19:00:30.479348+00:00"
-  },
   "16 5 512gb 8gb fe16 ips linux ryzen|2960": {
    "achadosdotb": "2026-12-12T15:00:36.587219+00:00"
   },
@@ -66403,9 +66412,6 @@
   "18 256gb iphone lacrado max pro|8840": {
    "achadosdotb": "2026-12-12T14:40:53.481933+00:00"
   },
-  "180hz 1ms 24 gamer ips lg monitor ultragear|540": {
-   "achadosdotb": "2026-12-11T18:50:29.130354+00:00"
-  },
   "180hz 34 aoc curvo monitor qhd ultrawide|1280": {
    "achadosdotb": "2026-12-12T03:30:27.205222+00:00"
   },
@@ -66432,6 +66438,9 @@
   },
   "2 3 4k 65 audio bluetooth dolby fi|2680": {
    "pechinchou": "2026-12-12T13:50:23.516347+00:00"
+  },
+  "2 393 3d a1 bambu impressora lab|2400": {
+   "achadosdotb": "2026-12-12T19:00:31.248584+00:00"
   },
   "2 400ml extrasseca hidratante locao milk nivea pele|40": {
    "pechinchou": "2026-12-11T19:10:55.386562+00:00"
@@ -66526,9 +66535,6 @@
   "220v 80l efficient electrolux eletrico embutir forno grill|1400": {
    "pechinchou": "2026-12-12T14:40:57.018971+00:00"
   },
-  "220v 9000 ar btu condicionado frio inverter split|1320": {
-   "pelandobr": "2026-12-11T19:00:30.475944+00:00"
-  },
   "24 486 full gamer hd monitor tcl|480": {
    "achadosdotb": "2026-12-12T16:41:52.631347+00:00"
   },
@@ -66567,6 +66573,9 @@
   },
   "26 27 adidas camisa flamengo masculina torcedor vermelho|200": {
    "pechinchou": "2026-12-11T20:11:00.741405+00:00"
+  },
+  "26000mah 300w basike bluetooth caixa ipx6 som|840": {
+   "achadosdotb": "2026-12-12T19:00:32.171127+00:00"
   },
   "27 4k aoc cores imperdivel incriveis ips monitor|920": {
    "achadosdotb": "2026-12-12T01:11:19.819741+00:00"
@@ -66629,11 +66638,11 @@
   "34 bdp carina jr puma somente tenis|120": {
    "gurudaspromos": "2026-12-12T15:50:25.039004+00:00"
   },
-  "360 360mm argb chione cooler e4 gamdias v2|340": {
-   "achadosdotb": "2026-12-11T18:50:29.128941+00:00"
-  },
   "360 6a alexa dot echo geracao grafite som|460": {
    "achadosdotb": "2026-12-12T11:41:48.863461+00:00"
+  },
+  "360mm argb aura cooler kalkan lcd water|200": {
+   "achadosdotb": "2026-12-12T19:00:32.805465+00:00"
   },
   "375l b372pfmb duplex free frost geladeira gn inox|2200": {
    "pechinchou": "2026-12-12T18:11:29.155195+00:00"
@@ -66841,9 +66850,6 @@
   "50 5g acompanhar camera grande mp pra tela|900": {
    "gurudaspromos": "2026-12-12T12:00:31.051935+00:00"
   },
-  "50 8 electrolux lava louca lp08e min seca|1760": {
-   "pechinchou": "2026-12-11T18:50:29.131969+00:00"
-  },
   "50 cores fhd qled smart toshiba tv vibrantes|1880": {
    "achadosdotb": "2026-12-11T23:00:34.400382+00:00"
   },
@@ -66861,9 +66867,6 @@
   },
   "50l dupla eletrico forno pfe52b philco resistencia|300": {
    "pechinchou": "2026-12-12T16:30:28.342143+00:00"
-  },
-  "50ml app azzaro edt perfume wanted|280": {
-   "cupons_desconto": "2026-12-11T18:50:27.255769+00:00"
   },
   "530bt 76h bateria ear fone jbl over tune|160": {
    "achadosdotb": "2026-12-12T15:50:24.468611+00:00"
@@ -66897,9 +66900,6 @@
   },
   "6 antiaderente brinox carbono ceramic easy jogo life|180": {
    "pechinchou": "2026-12-12T03:40:47.299719+00:00"
-  },
-  "60 fps pele principia protetor rotina sensivel skincare|80": {
-   "pechinchou": "2026-12-11T18:50:29.133638+00:00"
   },
   "601 b550m gaming msi plus wifi6e|600": {
    "achadosdotb": "2026-12-12T17:00:38.416678+00:00"
@@ -67226,9 +67226,6 @@
   "mario nintendo oled online switch wonder|1660": {
    "achadosdotb": "2026-12-12T04:00:29.719460+00:00"
   },
-  "masculino mizuno skyrun tenis|300": {
-   "cupons_desconto": "2026-12-11T18:50:28.348737+00:00"
-  },
   "monitorzao pra top voce|480": {
    "gurudaspromos": "2026-12-12T18:20:28.626632+00:00"
   }
@@ -67236,31 +67233,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T18:50:21.236514+00:00"
+   "ultimo_ok": "2026-12-12T19:00:30.236710+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T18:50:20.699607+00:00"
+   "ultimo_ok": "2026-12-12T19:00:29.704294+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T18:50:21.747579+00:00"
+   "ultimo_ok": "2026-12-12T19:00:30.759933+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T18:50:21.980756+00:00"
+   "ultimo_ok": "2026-12-12T19:00:30.994591+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T18:50:22.277129+00:00"
+   "ultimo_ok": "2026-12-12T19:00:31.217970+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T18:50:21.499448+00:00"
+   "ultimo_ok": "2026-12-12T19:00:30.514687+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T18:50:20.947272+00:00"
+   "ultimo_ok": "2026-12-12T19:00:29.929921+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -67271,7 +67268,7 @@
  "telegram": {
   "offset": 617969562
  },
- "ultima_execucao": "2026-12-12T15:50:22-03:00",
+ "ultima_execucao": "2026-12-12T16:00:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -67605,9 +67602,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14591",
-   "achadosdotb/14592",
-   "achadosdotb/14593",
    "achadosdotb/14594",
    "achadosdotb/14595",
    "achadosdotb/14596",
@@ -67904,7 +67898,10 @@
    "achadosdotb/14889",
    "achadosdotb/14890",
    "achadosdotb/14891",
-   "achadosdotb/14892"
+   "achadosdotb/14892",
+   "achadosdotb/14893",
+   "achadosdotb/14894",
+   "achadosdotb/14895"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
@@ -68209,7 +68206,6 @@
    "cupons_desconto/85262"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54450",
    "gurudaspromos/54451",
    "gurudaspromos/54452",
    "gurudaspromos/54453",
@@ -68508,7 +68504,8 @@
    "gurudaspromos/54746",
    "gurudaspromos/54747",
    "gurudaspromos/54748",
-   "gurudaspromos/54749"
+   "gurudaspromos/54749",
+   "gurudaspromos/54750"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -68834,7 +68831,6 @@
    "passageirodeprimeira/30095"
   ],
   "pechinchou": [
-   "pechinchou/245472",
    "pechinchou/245473",
    "pechinchou/245474",
    "pechinchou/245475",
@@ -69133,10 +69129,10 @@
    "pechinchou/245770",
    "pechinchou/245771",
    "pechinchou/245772",
-   "pechinchou/245773"
+   "pechinchou/245773",
+   "pechinchou/245774"
   ],
   "pelandobr": [
-   "pelandobr/105017",
    "pelandobr/105018",
    "pelandobr/105019",
    "pelandobr/105020",
@@ -69435,7 +69431,8 @@
    "pelandobr/105313",
    "pelandobr/105314",
    "pelandobr/105315",
-   "pelandobr/105316"
+   "pelandobr/105316",
+   "pelandobr/105317"
   ]
  }
 }
