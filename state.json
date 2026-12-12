@@ -983,7 +983,7 @@
    "OFERTAVIPML": "2026-12-11T01:50:27.051634+00:00",
    "OFFHOJE": "2026-12-10T18:10:33.363139+00:00",
    "OFFPRATECHCASA": "2026-12-08T16:50:20.342102+00:00",
-   "OQMELI": "2026-12-12T03:40:21.627113+00:00",
+   "OQMELI": "2026-12-12T05:50:32.564380+00:00",
    "PAGUEMENOS": "2026-12-09T16:20:28.839174+00:00",
    "PEGUEIJA": "2026-12-10T18:10:33.363139+00:00",
    "PELEILUMINADA": "2026-12-10T20:50:20.240730+00:00",
@@ -19532,6 +19532,10 @@
      "url": "https://t.me/gurudaspromos/54386"
     }
    ]
+  },
+  "2000lm 245 pc2000 pctop projetor": {
+   "quando": "2026-12-12T05:50:35.993027+00:00",
+   "regs": []
   },
   "2000w 20h bateria bluetooth caixa philco som": {
    "quando": "2026-12-09T16:00:40.511567+00:00",
@@ -54262,18 +54266,6 @@
  "radar_quase": [
   {
    "canal": "pechinchou",
-   "data": "2026-12-07T12:30:28.640429+00:00",
-   "final": 288.0,
-   "link": "https://pechin.co/161902",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "APP STANLEY Martelete Perfurador e Rompedor SHR263KA 800W com Ponteiro e 6 Brocas SDS Plus 220V",
-   "normal": 288.0,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/244392"
-  },
-  {
-   "canal": "pechinchou",
    "data": "2026-12-07T12:30:29.322899+00:00",
    "final": 207.0,
    "link": "https://pechin.co/140764",
@@ -57902,6 +57894,18 @@
    "normal": 273.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14795"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-12T05:50:35.993062+00:00",
+   "final": 245.0,
+   "link": "https://tecno.click/bkh",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Projetor Pctop PC2000 2000lm Preto por R$245",
+   "normal": 245.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14796"
   }
  ],
  "radar_vistos": {
@@ -58306,6 +58310,9 @@
   },
   "20 aparelho decorada floralis jantar pecas porcelana tramontina|220": {
    "pechinchou": "2026-12-11T11:30:27.345996+00:00"
+  },
+  "2000lm 245 pc2000 pctop projetor|240": {
+   "achadosdotb": "2026-12-12T05:50:35.166169+00:00"
   },
   "200hz 27 evnia gamer ips monitor philips|560": {
    "achadosdotb": "2026-12-12T03:10:49.979765+00:00"
@@ -58970,31 +58977,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T05:40:24.902604+00:00"
+   "ultimo_ok": "2026-12-12T05:50:33.912353+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T05:40:24.360816+00:00"
+   "ultimo_ok": "2026-12-12T05:50:33.261350+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T05:40:25.470664+00:00"
+   "ultimo_ok": "2026-12-12T05:50:34.566535+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T05:40:25.714933+00:00"
+   "ultimo_ok": "2026-12-12T05:50:34.857411+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T05:40:25.962291+00:00"
+   "ultimo_ok": "2026-12-12T05:50:35.149119+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T05:40:25.203681+00:00"
+   "ultimo_ok": "2026-12-12T05:50:34.240932+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-12T05:40:24.616654+00:00"
+   "ultimo_ok": "2026-12-12T05:50:33.556864+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -59005,7 +59012,7 @@
  "telegram": {
   "offset": 617969558
  },
- "ultima_execucao": "2026-12-12T02:40:49-03:00",
+ "ultima_execucao": "2026-12-12T02:50:36-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -59335,7 +59342,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14494",
    "achadosdotb/14495",
    "achadosdotb/14496",
    "achadosdotb/14497",
@@ -59634,7 +59640,8 @@
    "achadosdotb/14792",
    "achadosdotb/14793",
    "achadosdotb/14794",
-   "achadosdotb/14795"
+   "achadosdotb/14795",
+   "achadosdotb/14796"
   ],
   "cupons_desconto": [
    "cupons_desconto/84963",
