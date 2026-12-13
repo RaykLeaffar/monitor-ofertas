@@ -1158,7 +1158,7 @@
    "CCMELI": "2026-12-12T23:40:18.912676+00:00",
    "CLIENTETOP": "2026-12-10T14:10:28.579850+00:00",
    "CLIENTEVIP": "2026-12-11T11:00:32.614053+00:00",
-   "CONFEREAPROMO": "2026-12-13T20:20:23.826237+00:00",
+   "CONFEREAPROMO": "2026-12-13T22:00:27.782522+00:00",
    "CORREAGORA": "2026-12-13T00:40:24.800976+00:00",
    "CORREAQUINOML": "2026-12-10T19:00:30.659591+00:00",
    "CSMELI": "2026-12-12T19:20:26.381147+00:00",
@@ -1254,6 +1254,7 @@
    "PELEILUMINADA": "2026-12-10T20:50:20.240730+00:00",
    "PLANO": "2026-12-11T00:20:29.532223+00:00",
    "PODE": "2026-12-12T18:40:23.140004+00:00",
+   "POUPAAGORA": "2026-12-13T22:00:27.782522+00:00",
    "POUPAAGORA35": "2026-12-10T14:20:25.900992+00:00",
    "POUPAMAIS": "2026-12-12T00:40:22.842545+00:00",
    "PRECOESPECIAL": "2026-12-08T12:30:27.187772+00:00",
@@ -74647,31 +74648,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T21:50:22.373666+00:00"
+   "ultimo_ok": "2026-12-13T22:00:28.770060+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T21:50:21.896392+00:00"
+   "ultimo_ok": "2026-12-13T22:00:28.322229+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T21:50:22.845972+00:00"
+   "ultimo_ok": "2026-12-13T22:00:29.210706+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T21:50:23.066759+00:00"
+   "ultimo_ok": "2026-12-13T22:00:29.417372+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T21:50:23.353293+00:00"
+   "ultimo_ok": "2026-12-13T22:00:29.626164+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T21:50:22.606374+00:00"
+   "ultimo_ok": "2026-12-13T22:00:28.991222+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T21:50:22.120061+00:00"
+   "ultimo_ok": "2026-12-13T22:00:28.535641+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -74682,7 +74683,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-13T18:50:23-03:00",
+ "ultima_execucao": "2026-12-13T19:00:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -75620,7 +75621,6 @@
    "cupons_desconto/85288"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54575",
    "gurudaspromos/54576",
    "gurudaspromos/54577",
    "gurudaspromos/54578",
@@ -75919,7 +75919,8 @@
    "gurudaspromos/54871",
    "gurudaspromos/54872",
    "gurudaspromos/54873",
-   "gurudaspromos/54874"
+   "gurudaspromos/54874",
+   "gurudaspromos/54875"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -76257,9 +76258,6 @@
    "passageirodeprimeira/30104"
   ],
   "pechinchou": [
-   "pechinchou/245684",
-   "pechinchou/245685",
-   "pechinchou/245686",
    "pechinchou/245687",
    "pechinchou/245688",
    "pechinchou/245689",
@@ -76556,10 +76554,12 @@
    "pechinchou/245980",
    "pechinchou/245981",
    "pechinchou/245982",
-   "pechinchou/245983"
+   "pechinchou/245983",
+   "pechinchou/245984",
+   "pechinchou/245985",
+   "pechinchou/245986"
   ],
   "pelandobr": [
-   "pelandobr/105170",
    "pelandobr/105171",
    "pelandobr/105172",
    "pelandobr/105173",
@@ -76858,7 +76858,8 @@
    "pelandobr/105466",
    "pelandobr/105467",
    "pelandobr/105468",
-   "pelandobr/105469"
+   "pelandobr/105469",
+   "pelandobr/105470"
   ]
  }
 }
