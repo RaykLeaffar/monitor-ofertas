@@ -74010,9 +74010,6 @@
   "100hz 34 monitor s5 samsung uwqhd va viewfinity|1220": {
    "achadosdotb": "2026-12-13T03:00:30.937520+00:00"
   },
-  "1080p 320 ajuste full hd hp luz webcam|180": {
-   "achadosdotb": "2026-12-12T20:00:31.254097+00:00"
-  },
   "1080p 320 full hd hy magcubic projetor|480": {
    "achadosdotb": "2026-12-13T13:11:13.063962+00:00"
   },
@@ -74106,9 +74103,6 @@
   },
   "144hz 1ms 32 fhd lg monitor ultragear|940": {
    "achadosdotb": "2026-12-12T20:40:41.920804+00:00"
-  },
-  "1490 4k 50 philco qled roku smart tv|1480": {
-   "achadosdotb": "2026-12-12T20:00:31.252907+00:00"
   },
   "14kg consul cwn14ab eco lavar maquina modo|1460": {
    "pechinchou": "2026-12-12T22:10:56.267874+00:00"
@@ -74347,9 +74341,6 @@
   "480l autosense duplex efficient electrolux free frost geladeira|2740": {
    "pechinchou": "2026-12-12T22:10:56.267468+00:00"
   },
-  "4k 50 alexa miniled qled smart toshiba tv|2040": {
-   "achadosdotb": "2026-12-12T20:00:31.253505+00:00"
-  },
   "4k 50 ambilight philips smart tv|2180": {
    "achadosdotb": "2026-12-12T21:30:30.007975+00:00"
   },
@@ -74582,31 +74573,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T19:50:22.534482+00:00"
+   "ultimo_ok": "2026-12-13T20:00:38.678822+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T19:50:21.885037+00:00"
+   "ultimo_ok": "2026-12-13T20:00:38.269520+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T19:50:23.175358+00:00"
+   "ultimo_ok": "2026-12-13T20:00:39.117205+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T19:50:23.466983+00:00"
+   "ultimo_ok": "2026-12-13T20:00:39.296595+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T19:50:23.774824+00:00"
+   "ultimo_ok": "2026-12-13T20:00:39.524451+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T19:50:22.848517+00:00"
+   "ultimo_ok": "2026-12-13T20:00:38.881517+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T19:50:22.200474+00:00"
+   "ultimo_ok": "2026-12-13T20:00:38.470921+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -74617,7 +74608,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-13T16:50:25-03:00",
+ "ultima_execucao": "2026-12-13T17:00:39-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -75555,7 +75546,6 @@
    "cupons_desconto/85285"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54560",
    "gurudaspromos/54561",
    "gurudaspromos/54562",
    "gurudaspromos/54563",
@@ -75854,7 +75844,8 @@
    "gurudaspromos/54856",
    "gurudaspromos/54857",
    "gurudaspromos/54858",
-   "gurudaspromos/54859"
+   "gurudaspromos/54859",
+   "gurudaspromos/54860"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -76008,7 +75999,8 @@
    "melhoresdestinos/20673",
    "melhoresdestinos/20674",
    "melhoresdestinos/20675",
-   "melhoresdestinos/20676"
+   "melhoresdestinos/20676",
+   "melhoresdestinos/20677"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -76492,7 +76484,6 @@
    "pechinchou/245975"
   ],
   "pelandobr": [
-   "pelandobr/105152",
    "pelandobr/105153",
    "pelandobr/105154",
    "pelandobr/105155",
@@ -76791,7 +76782,8 @@
    "pelandobr/105448",
    "pelandobr/105449",
    "pelandobr/105450",
-   "pelandobr/105451"
+   "pelandobr/105451",
+   "pelandobr/105452"
   ]
  }
 }
