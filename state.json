@@ -14765,6 +14765,10 @@
     }
    ]
   },
+  "13000 auto bettdow foco full hd lumens projetor": {
+   "quando": "2026-12-13T01:30:26.419222+00:00",
+   "regs": []
+  },
   "1334u 15 256gb 8gb acer aspire go i5 ram ssd": {
    "quando": "2026-12-07T03:40:43.234936+00:00",
    "regs": [
@@ -65707,10 +65711,6 @@
    "dado": null,
    "quando": "2026-12-05T12:30:30.411524+00:00"
   },
-  "book galaxy go notebook samsung snapdragon": {
-   "dado": null,
-   "quando": "2026-12-05T01:20:24.039125+00:00"
-  },
   "business city ps5 robocop rogue unfinished": {
    "dado": null,
    "quando": "2026-12-05T03:00:32.448947+00:00"
@@ -65729,18 +65729,6 @@
   }
  },
  "radar_quase": [
-  {
-   "canal": "pechinchou",
-   "data": "2026-12-08T13:09:28.023377+00:00",
-   "final": 27.99,
-   "link": "https://pechin.co/130851",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "Oral-B Pasta de Dente 3D White Branqueadora, 6 Unidades 70 g",
-   "normal": 22.81,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/244748"
-  },
   {
    "canal": "pelandobr",
    "data": "2026-12-08T13:20:23.418611+00:00",
@@ -69368,6 +69356,18 @@
    "normal": 730.14,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/54796"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-13T01:30:26.419238+00:00",
+   "final": 675.95,
+   "link": "https://tecno.click/djn",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Projetor Bettdow 13000 Lúmens Full HD com Foco Auto",
+   "normal": 675.95,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/14975"
   }
  ],
  "radar_vistos": {
@@ -69655,6 +69655,9 @@
   },
   "13 16gb 6 air apple m5 macbook retina|8700": {
    "pelandobr": "2026-12-12T10:50:33.593586+00:00"
+  },
+  "13000 auto bettdow foco full hd lumens projetor|680": {
+   "achadosdotb": "2026-12-13T01:30:25.726723+00:00"
   },
   "13kg 16 colormaq lavagem lavar lca13 maquina programas|1100": {
    "pechinchou": "2026-12-12T12:20:26.437857+00:00"
@@ -69948,9 +69951,6 @@
   "3 ideapad lenovo notebook slim|4220": {
    "gurudaspromos": "2026-12-12T21:50:23.732262+00:00"
   },
-  "3 mario meses nintendo oled online switch wonder|1680": {
-   "gurudaspromos": "2026-12-12T01:20:24.295517+00:00"
-  },
   "3050 512gb gamer i5 irx9 lenovo linux loq|4480": {
    "gurudaspromos": "2026-12-12T19:41:00.138699+00:00"
   },
@@ -70040,9 +70040,6 @@
   },
   "415 brastemp brm51mb duplex free frost geladeira litros|2320": {
    "pechinchou": "2026-12-12T15:00:38.766008+00:00"
-  },
-  "42 amazon barato edicao fica mais ps5 saros|160": {
-   "achadosdotb": "2026-12-12T01:20:24.295095+00:00"
   },
   "43 4k ai lg nanocell smart tv|1400": {
    "achadosdotb": "2026-12-12T03:40:45.815322+00:00"
@@ -70601,31 +70598,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T01:20:19.706151+00:00"
+   "ultimo_ok": "2026-12-13T01:30:24.683517+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T01:20:19.270456+00:00"
+   "ultimo_ok": "2026-12-13T01:30:24.097214+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T01:20:20.150818+00:00"
+   "ultimo_ok": "2026-12-13T01:30:25.213142+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T01:20:20.369570+00:00"
+   "ultimo_ok": "2026-12-13T01:30:25.465165+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T01:20:20.571290+00:00"
+   "ultimo_ok": "2026-12-13T01:30:25.713534+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T01:20:19.924606+00:00"
+   "ultimo_ok": "2026-12-13T01:30:24.953676+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T01:20:19.471872+00:00"
+   "ultimo_ok": "2026-12-13T01:30:24.405982+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -70636,7 +70633,7 @@
  "telegram": {
   "offset": 617969562
  },
- "ultima_execucao": "2026-12-12T22:20:20-03:00",
+ "ultima_execucao": "2026-12-12T22:30:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -70970,7 +70967,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14673",
    "achadosdotb/14674",
    "achadosdotb/14675",
    "achadosdotb/14676",
@@ -71269,7 +71265,8 @@
    "achadosdotb/14971",
    "achadosdotb/14972",
    "achadosdotb/14973",
-   "achadosdotb/14974"
+   "achadosdotb/14974",
+   "achadosdotb/14975"
   ],
   "cupons_desconto": [
    "cupons_desconto/84973",
@@ -71574,7 +71571,6 @@
    "cupons_desconto/85272"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54499",
    "gurudaspromos/54500",
    "gurudaspromos/54501",
    "gurudaspromos/54502",
@@ -71873,7 +71869,8 @@
    "gurudaspromos/54795",
    "gurudaspromos/54796",
    "gurudaspromos/54797",
-   "gurudaspromos/54798"
+   "gurudaspromos/54798",
+   "gurudaspromos/54799"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
