@@ -1159,7 +1159,7 @@
    "CCMELI": "2026-12-12T23:40:18.912676+00:00",
    "CLIENTETOP": "2026-12-10T14:10:28.579850+00:00",
    "CLIENTEVIP": "2026-12-11T11:00:32.614053+00:00",
-   "CONFEREAPROMO": "2026-12-13T16:30:29.372880+00:00",
+   "CONFEREAPROMO": "2026-12-13T20:20:23.826237+00:00",
    "CORREAGORA": "2026-12-13T00:40:24.800976+00:00",
    "CORREAQUINOML": "2026-12-10T19:00:30.659591+00:00",
    "CSMELI": "2026-12-12T19:20:26.381147+00:00",
@@ -1229,7 +1229,6 @@
    "MELISUPERCLUB": "2026-12-11T21:30:34.021364+00:00",
    "MELIUM": "2026-12-08T19:10:26.862959+00:00",
    "MELIVC": "2026-12-09T12:20:22.769471+00:00",
-   "MELIVIP15": "2026-12-06T20:20:22.739677+00:00",
    "MELIVIP35": "2026-12-11T19:30:39.794254+00:00",
    "MELIWD": "2026-12-12T12:50:23.773660+00:00",
    "MELIXD": "2026-12-10T12:50:20.883103+00:00",
@@ -62827,6 +62826,20 @@
     }
    ]
   },
+  "cozinha grande instalar lavada louca maquina precisar sem": {
+   "quando": "2026-12-13T20:20:27.257574+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-13",
+     "id": "gurudaspromos/54862",
+     "nome": "LOUÇA LAVADA SEM PRECISAR INSTALAR UMA MÁQUINA GRANDE NA COZINHA",
+     "preco": 901.51,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54862"
+    }
+   ]
+  },
   "cozinha inducao moderna tecnologia": {
    "quando": "2026-12-05T18:50:22.661526+00:00",
    "regs": [
@@ -70354,19 +70367,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-08T22:30:29.093008+00:00",
-   "final": 854.15,
-   "link": "https://www.amazon.com.br/dp/B0FPDW9PLB?linkCode=sl1&tag=gurudaspro0b8-20",
-   "loja": "amazon",
-   "minimo": 719.0,
-   "motivo": "+19% do menor preço do histórico",
-   "nome": "Monitor Gamer TCL 25 Polegadas QD-Mini LED Full HD 300Hz 1ms Freesync",
-   "normal": 896.0,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54091"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-08T23:00:33.183308+00:00",
    "final": 4490.75,
@@ -73991,6 +73991,18 @@
    "normal": 542.95,
    "nota": 55,
    "post": "https://t.me/pelandobr/105453"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-13T20:20:27.257599+00:00",
+   "final": 901.51,
+   "link": "https://s.shopee.com.br/6fjbatFdFT",
+   "loja": "shopee",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "LOUÇA LAVADA SEM PRECISAR INSTALAR UMA MÁQUINA GRANDE NA COZINHA",
+   "normal": 901.51,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54862"
   }
  ],
  "radar_vistos": {
@@ -74130,9 +74142,6 @@
   "127v 5l eletrica family fritadeira grand wap|160": {
    "pelandobr": "2026-12-12T23:11:48.211820+00:00"
   },
-  "127v 9kg care efficient electrolux lavar led09 maquina|1160": {
-   "pechinchou": "2026-12-12T20:20:26.680131+00:00"
-  },
   "128gb 15 8gb asus celeron go notebook vivobook|1760": {
    "achadosdotb": "2026-12-12T22:30:27.024382+00:00"
   },
@@ -74252,9 +74261,6 @@
   },
   "2026 32 ai hd lb650 lg smart tv|980": {
    "pechinchou": "2026-12-13T17:10:54.030601+00:00"
-  },
-  "2026 4k 50 ai lg nano nu850 polegadas|2080": {
-   "pechinchou": "2026-12-12T20:20:26.685858+00:00"
   },
   "2026 4k 85 ai led lg mini polegadas|6000": {
    "pechinchou": "2026-12-12T23:50:26.246542+00:00"
@@ -74443,14 +74449,8 @@
   "50 aquela fps pegajosa pele pra proteger seco|60": {
    "gurudaspromos": "2026-12-13T16:20:23.250844+00:00"
   },
-  "50 p50cra philco qled roku smart tv uhd|1500": {
-   "pelandobr": "2026-12-12T20:20:26.670693+00:00"
-  },
   "50mp 5g a36 amoled camera galaxy samsung super|1240": {
    "achadosdotb": "2026-12-13T14:50:19.589635+00:00"
-  },
-  "512 air autorizado claro distribuidor dourado esim gb|5660": {
-   "pechinchou": "2026-12-12T20:20:26.683128+00:00"
   },
   "53mm cragblade drivers gamer h541 headset redragon|160": {
    "achadosdotb": "2026-12-12T21:50:23.022105+00:00"
@@ -74500,6 +74500,9 @@
   },
   "960gb armazenamento kingston rapido sa400 silencioso ssd|1020": {
    "achadosdotb": "2026-12-13T02:30:24.994968+00:00"
+  },
+  "9kg care efficient electrolux lavar led09 maquina|1120": {
+   "pechinchou": "2026-12-13T20:20:26.462580+00:00"
   },
   "a9 galaxy tab tablet|1000": {
    "gurudaspromos": "2026-12-13T16:00:35.322612+00:00"
@@ -74597,8 +74600,8 @@
   "corrida mizuno neo pryzma tenis|260": {
    "pechinchou": "2026-12-12T21:50:23.026736+00:00"
   },
-  "cozinha essa faz philco tudo|420": {
-   "gurudaspromos": "2026-12-12T20:20:26.686262+00:00"
+  "cozinha grande instalar lavada louca maquina precisar sem|900": {
+   "gurudaspromos": "2026-12-13T20:20:26.465099+00:00"
   },
   "driving experiencia force g920 imersiva logitech|1460": {
    "achadosdotb": "2026-12-13T19:30:26.710702+00:00"
@@ -74626,31 +74629,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T20:10:32.745020+00:00"
+   "ultimo_ok": "2026-12-13T20:20:25.226433+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T20:10:32.164604+00:00"
+   "ultimo_ok": "2026-12-13T20:20:24.598576+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T20:10:33.280231+00:00"
+   "ultimo_ok": "2026-12-13T20:20:25.834831+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T20:10:33.536093+00:00"
+   "ultimo_ok": "2026-12-13T20:20:26.134831+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T20:10:33.829856+00:00"
+   "ultimo_ok": "2026-12-13T20:20:26.435295+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T20:10:33.000646+00:00"
+   "ultimo_ok": "2026-12-13T20:20:25.525178+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T20:10:32.467820+00:00"
+   "ultimo_ok": "2026-12-13T20:20:24.881477+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -74661,7 +74664,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-13T17:11:29-03:00",
+ "ultima_execucao": "2026-12-13T17:20:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -74995,7 +74998,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14738",
    "achadosdotb/14739",
    "achadosdotb/14740",
    "achadosdotb/14741",
@@ -75294,7 +75296,8 @@
    "achadosdotb/15034",
    "achadosdotb/15035",
    "achadosdotb/15036",
-   "achadosdotb/15037"
+   "achadosdotb/15037",
+   "achadosdotb/15038"
   ],
   "cupons_desconto": [
    "cupons_desconto/84986",
@@ -75599,7 +75602,6 @@
    "cupons_desconto/85285"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54562",
    "gurudaspromos/54563",
    "gurudaspromos/54564",
    "gurudaspromos/54565",
@@ -75898,7 +75900,8 @@
    "gurudaspromos/54858",
    "gurudaspromos/54859",
    "gurudaspromos/54860",
-   "gurudaspromos/54861"
+   "gurudaspromos/54861",
+   "gurudaspromos/54862"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -76235,8 +76238,6 @@
    "passageirodeprimeira/30103"
   ],
   "pechinchou": [
-   "pechinchou/245676",
-   "pechinchou/245677",
    "pechinchou/245678",
    "pechinchou/245679",
    "pechinchou/245680",
@@ -76534,11 +76535,11 @@
    "pechinchou/245972",
    "pechinchou/245973",
    "pechinchou/245974",
-   "pechinchou/245975"
+   "pechinchou/245975",
+   "pechinchou/245976",
+   "pechinchou/245977"
   ],
   "pelandobr": [
-   "pelandobr/105155",
-   "pelandobr/105156",
    "pelandobr/105157",
    "pelandobr/105158",
    "pelandobr/105159",
@@ -76836,7 +76837,9 @@
    "pelandobr/105451",
    "pelandobr/105452",
    "pelandobr/105453",
-   "pelandobr/105454"
+   "pelandobr/105454",
+   "pelandobr/105455",
+   "pelandobr/105456"
   ]
  }
 }
