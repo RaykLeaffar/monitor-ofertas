@@ -68289,10 +68289,6 @@
    "dado": null,
    "quando": "2026-12-05T16:10:58.071533+00:00"
   },
-  "8 generosas litros porcoes pra preparar": {
-   "dado": null,
-   "quando": "2026-12-05T15:20:28.592634+00:00"
-  },
   "a08 galaxy samsung": {
    "dado": null,
    "quando": "2026-12-05T15:50:24.351926+00:00"
@@ -72660,9 +72656,6 @@
   "balance caminhada corrida new tenis|160": {
    "pelandobr": "2026-12-13T00:11:03.241564+00:00"
   },
-  "bdp carina jr puma tenis|120": {
-   "pechinchou": "2026-12-12T15:30:29.755091+00:00"
-  },
   "bdp esportivo flex flyer masculino puma tenis|80": {
    "cupons_desconto": "2026-12-12T20:50:31.183283+00:00"
   },
@@ -72776,31 +72769,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T15:20:23.829457+00:00"
+   "ultimo_ok": "2026-12-13T15:30:36.527443+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T15:20:22.844616+00:00"
+   "ultimo_ok": "2026-12-13T15:30:35.878416+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T15:20:24.884296+00:00"
+   "ultimo_ok": "2026-12-13T15:30:37.244108+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T15:20:25.243397+00:00"
+   "ultimo_ok": "2026-12-13T15:30:37.611198+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T15:20:25.601087+00:00"
+   "ultimo_ok": "2026-12-13T15:30:37.939299+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T15:20:24.264522+00:00"
+   "ultimo_ok": "2026-12-13T15:30:36.856916+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T15:20:23.295773+00:00"
+   "ultimo_ok": "2026-12-13T15:30:36.189718+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -72811,7 +72804,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-13T12:20:26-03:00",
+ "ultima_execucao": "2026-12-13T12:30:37-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -73145,7 +73138,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14710",
    "achadosdotb/14711",
    "achadosdotb/14712",
    "achadosdotb/14713",
@@ -73444,7 +73436,8 @@
    "achadosdotb/15006",
    "achadosdotb/15007",
    "achadosdotb/15008",
-   "achadosdotb/15009"
+   "achadosdotb/15009",
+   "achadosdotb/15010"
   ],
   "cupons_desconto": [
    "cupons_desconto/84979",
@@ -73749,7 +73742,6 @@
    "cupons_desconto/85278"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54526",
    "gurudaspromos/54527",
    "gurudaspromos/54528",
    "gurudaspromos/54529",
@@ -74048,7 +74040,8 @@
    "gurudaspromos/54822",
    "gurudaspromos/54823",
    "gurudaspromos/54824",
-   "gurudaspromos/54825"
+   "gurudaspromos/54825",
+   "gurudaspromos/54826"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -74682,7 +74675,6 @@
    "pechinchou/245926"
   ],
   "pelandobr": [
-   "pelandobr/105117",
    "pelandobr/105118",
    "pelandobr/105119",
    "pelandobr/105120",
@@ -74981,7 +74973,8 @@
    "pelandobr/105413",
    "pelandobr/105414",
    "pelandobr/105415",
-   "pelandobr/105416"
+   "pelandobr/105416",
+   "pelandobr/105417"
   ]
  }
 }
