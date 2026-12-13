@@ -1116,7 +1116,7 @@
    "PAYDAYCASA100": "2026-12-07T10:50:23.402456+00:00",
    "PAYDAYCASA50": "2026-12-09T00:00:27.590886+00:00",
    "PAYDAYELETRO300": "2026-12-12T14:20:24.093728+00:00",
-   "PECHINCHOU200": "2026-12-13T18:50:25.675180+00:00",
+   "PECHINCHOU200": "2026-12-13T19:00:29.637625+00:00",
    "PRESENTE320": "2026-12-08T19:10:26.862959+00:00",
    "PRIMPIROU": "2026-12-10T22:50:21.968682+00:00",
    "RENE50": "2026-12-08T00:30:27.374021+00:00",
@@ -73940,12 +73940,18 @@
   "120 4k 65 65p7l aipq bluetooth google hdr10|2880": {
    "pechinchou": "2026-12-12T20:50:31.189391+00:00"
   },
+  "12000 220v agratto ar btus condicionado frio inverter|1600": {
+   "pechinchou": "2026-12-13T19:00:32.403359+00:00"
+  },
   "12000 220v ar btus condicionado fi frio hisense|1600": {
    "pechinchou": "2026-12-12T23:41:44.175912+00:00",
    "pelandobr": "2026-12-13T16:50:24.854253+00:00"
   },
   "12000 220v ar btus condicionado frio lg split|1960": {
    "pelandobr": "2026-12-13T11:00:36.490757+00:00"
+  },
+  "12000 agratto ar btus condicionado frio inverter top|1720": {
+   "pechinchou": "2026-12-13T19:00:32.404378+00:00"
   },
   "12000 ai ar btus condicionado frio inverter lg|1960": {
    "achadosdotb": "2026-12-12T21:40:48.736266+00:00"
@@ -73958,9 +73964,6 @@
   },
   "120kg ate cadeira d800 dellamed dobravel motorizada rodas|3020": {
    "pelandobr": "2026-12-13T14:20:26.869299+00:00"
-  },
-  "127 220v 3d a1 bambu fdm impressora lab|2360": {
-   "pelandobr": "2026-12-12T19:00:31.246929+00:00"
   },
   "127v 434 by litros philco prf535id refrigerador side|3240": {
    "pechinchou": "2026-12-13T17:30:27.015536+00:00"
@@ -74073,9 +74076,6 @@
   "2 32 a7o amazon c3 despenca encore essential|1160": {
    "achadosdotb": "2026-12-13T00:11:05.007348+00:00"
   },
-  "2 393 3d a1 bambu impressora lab|2400": {
-   "achadosdotb": "2026-12-12T19:00:31.248584+00:00"
-  },
   "2 4 4g camera celular flip p51 positivo|160": {
    "pelandobr": "2026-12-13T11:20:25.452454+00:00"
   },
@@ -74090,6 +74090,9 @@
   },
   "2 4k nintendo portatil potencia switch|3600": {
    "achadosdotb": "2026-12-13T18:50:28.815918+00:00"
+  },
+  "2 6 cr35111 gavetas guarda multimoveis portas roupas|500": {
+   "pechinchou": "2026-12-13T19:00:32.403978+00:00"
   },
   "2 6mp cameras fi ptz seguranca wi|220": {
    "pelandobr": "2026-12-12T21:00:36.327221+00:00"
@@ -74144,9 +74147,6 @@
   },
   "256gb microsd nintendo samsung switch|360": {
    "pelandobr": "2026-12-13T00:50:24.201548+00:00"
-  },
-  "26000mah 300w basike bluetooth caixa ipx6 som|840": {
-   "achadosdotb": "2026-12-12T19:00:32.171127+00:00"
   },
   "2ghz 3 4 5 5500 6ghz amd max|520": {
    "gurudaspromos": "2026-12-12T23:41:44.178946+00:00"
@@ -74447,6 +74447,9 @@
   "carote conjunto frigideiras panelas|740": {
    "gurudaspromos": "2026-12-13T01:00:30.513549+00:00"
   },
+  "colecao dark hearts kingdom ps5 seeker|200": {
+   "achadosdotb": "2026-12-13T19:00:32.398790+00:00"
+  },
   "complementar concentrado dia pra proteina whey|200": {
    "gurudaspromos": "2026-12-13T17:41:34.133575+00:00"
   },
@@ -74488,31 +74491,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T18:50:27.274690+00:00"
+   "ultimo_ok": "2026-12-13T19:00:31.144581+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T18:50:26.503585+00:00"
+   "ultimo_ok": "2026-12-13T19:00:30.273869+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T18:50:28.071120+00:00"
+   "ultimo_ok": "2026-12-13T19:00:31.781697+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T18:50:28.462258+00:00"
+   "ultimo_ok": "2026-12-13T19:00:32.132892+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T18:50:28.789874+00:00"
+   "ultimo_ok": "2026-12-13T19:00:32.379011+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T18:50:27.645147+00:00"
+   "ultimo_ok": "2026-12-13T19:00:31.468145+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T18:50:26.882822+00:00"
+   "ultimo_ok": "2026-12-13T19:00:30.618173+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -74523,7 +74526,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-13T15:50:28-03:00",
+ "ultima_execucao": "2026-12-13T16:00:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -74857,8 +74860,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14729",
-   "achadosdotb/14730",
    "achadosdotb/14731",
    "achadosdotb/14732",
    "achadosdotb/14733",
@@ -75156,7 +75157,9 @@
    "achadosdotb/15025",
    "achadosdotb/15026",
    "achadosdotb/15027",
-   "achadosdotb/15028"
+   "achadosdotb/15028",
+   "achadosdotb/15029",
+   "achadosdotb/15030"
   ],
   "cupons_desconto": [
    "cupons_desconto/84986",
@@ -75461,7 +75464,6 @@
    "cupons_desconto/85285"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54552",
    "gurudaspromos/54553",
    "gurudaspromos/54554",
    "gurudaspromos/54555",
@@ -75760,7 +75762,8 @@
    "gurudaspromos/54848",
    "gurudaspromos/54849",
    "gurudaspromos/54850",
-   "gurudaspromos/54851"
+   "gurudaspromos/54851",
+   "gurudaspromos/54852"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -76095,9 +76098,6 @@
    "passageirodeprimeira/30102"
   ],
   "pechinchou": [
-   "pechinchou/245660",
-   "pechinchou/245661",
-   "pechinchou/245662",
    "pechinchou/245663",
    "pechinchou/245664",
    "pechinchou/245665",
@@ -76394,7 +76394,10 @@
    "pechinchou/245956",
    "pechinchou/245957",
    "pechinchou/245958",
-   "pechinchou/245959"
+   "pechinchou/245959",
+   "pechinchou/245960",
+   "pechinchou/245961",
+   "pechinchou/245962"
   ],
   "pelandobr": [
    "pelandobr/105144",
