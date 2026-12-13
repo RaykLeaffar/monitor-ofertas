@@ -762,7 +762,8 @@
    "enviado": "2026-12-13T05:41:20.582061+00:00",
    "fonte": "Buscapé",
    "ids": [
-    155
+    155,
+    157
    ],
    "item_id": "lava-loucas-14",
    "link": "https://www.buscape.com.br/lead?oid=1577383462",
@@ -770,10 +771,10 @@
    "msg": "🔥 <b>Lava-louças 14 serviços — R$ 2.310 final</b> (alvo R$ 2.400)\nFast Shop: R$ 2.310\nFrete: não informado (confira no carrinho)\n📉 Menor do último ano: R$ 1.799, 14/11/2026, Buscapé, Midea 14 serviços. Esta oferta está R$ 511 acima\n<i>Lava Louças HQ Digital 14 Serviços Branca HQ-LL14SD</i>\nFonte: Buscapé · 02:41 · <a href=\"https://www.buscape.com.br/lead?oid=1577383462\">link</a>",
    "nome": "Lava-louças 14 serviços",
    "preco": 2310.0,
-   "rep": 0,
+   "rep": 1,
    "status": "pendente",
    "tipo": "lista",
-   "ultimo": "2026-12-13T05:41:20.582078+00:00"
+   "ultimo": "2026-12-13T05:59:54.196058+00:00"
   },
   "c6b5853197": {
    "ativo_ate": "2026-12-08T17:50:43.069105+00:00",
@@ -70343,9 +70344,6 @@
   "20 220v 24h 6l panela pressao receitas timer|540": {
    "pechinchou": "2026-12-12T12:40:41.209486+00:00"
   },
-  "2000lm 245 pc2000 pctop projetor|240": {
-   "achadosdotb": "2026-12-12T05:50:35.166169+00:00"
-  },
   "200w 36h 909 bluetooth caixa dr ipx6 tws|10080": {
    "achadosdotb": "2026-12-12T14:20:28.319600+00:00"
   },
@@ -71016,31 +71014,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T05:50:22.867189+00:00"
+   "ultimo_ok": "2026-12-13T05:59:52.195986+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T05:50:22.392873+00:00"
+   "ultimo_ok": "2026-12-13T05:59:51.656512+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T05:50:23.339936+00:00"
+   "ultimo_ok": "2026-12-13T05:59:52.683323+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T05:50:23.593117+00:00"
+   "ultimo_ok": "2026-12-13T05:59:52.917430+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T05:50:23.816213+00:00"
+   "ultimo_ok": "2026-12-13T05:59:53.164168+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T05:50:23.109170+00:00"
+   "ultimo_ok": "2026-12-13T05:59:52.447755+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T05:50:22.619548+00:00"
+   "ultimo_ok": "2026-12-13T05:59:51.923997+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -71051,7 +71049,7 @@
  "telegram": {
   "offset": 617969563
  },
- "ultima_execucao": "2026-12-13T02:50:23-03:00",
+ "ultima_execucao": "2026-12-13T02:59:54-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
