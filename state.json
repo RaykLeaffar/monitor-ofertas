@@ -1148,7 +1148,6 @@
    "ISDIN15": "2026-12-10T02:00:28.375232+00:00",
    "KFMELI": "2026-12-07T22:10:32.557458+00:00",
    "KSMELI": "2026-12-12T20:30:24.510532+00:00",
-   "LARCONECTADO": "2026-12-06T01:00:27.160049+00:00",
    "LEVEAGORA25": "2026-12-07T14:50:32.530358+00:00",
    "LEVEAGORA35": "2026-12-12T22:20:32.580015+00:00",
    "LOOKDODIA": "2026-12-10T17:50:26.048415+00:00",
@@ -1264,8 +1263,7 @@
    "INSANO": "2026-12-06T18:50:18.185700+00:00",
    "LIQUIDA": "2026-12-07T17:40:24.746018+00:00",
    "MELHORESDESTINOS8": "2026-12-07T17:00:37.305401+00:00",
-   "MERCADO": "2026-12-09T16:50:21.968786+00:00",
-   "PRESENTES20": "2026-12-06T01:00:27.160049+00:00"
+   "MERCADO": "2026-12-09T16:50:21.968786+00:00"
   },
   "shopee": {
    "1212D4SH0": "2026-12-12T12:40:20.831000+00:00",
@@ -55515,6 +55513,20 @@
     }
    ]
   },
+  "carote conjunto frigideiras panelas": {
+   "quando": "2026-12-13T01:00:31.228213+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-13",
+     "id": "gurudaspromos/54796",
+     "nome": "CAROTE Conjunto De Panelas E Frigideiras",
+     "preco": 730.14,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54796"
+    }
+   ]
+  },
   "cinco cozinha panelas pra renovar": {
    "quando": "2026-12-09T13:30:35.126359+00:00",
    "regs": [
@@ -65730,18 +65742,6 @@
  },
  "radar_quase": [
   {
-   "canal": "pelandobr",
-   "data": "2026-12-08T13:09:27.011580+00:00",
-   "final": 1348.0,
-   "link": "https://pelando.promo/C9Dqv",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (3 promoções em 1 meses)",
-   "nome": "Ar Condicionado Split Hi Wall Vix 9000 Btu/h Frio As-09cr2sl",
-   "normal": 1348.0,
-   "nota": 55,
-   "post": "https://t.me/pelandobr/104697"
-  },
-  {
    "canal": "pechinchou",
    "data": "2026-12-08T13:09:28.023377+00:00",
    "final": 27.99,
@@ -69368,6 +69368,18 @@
    "normal": 1915.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/14969"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-13T01:00:31.228239+00:00",
+   "final": 730.14,
+   "link": "https://www.amazon.com.br/dp/B0DL5L3T3D?tag=gurudaspro0b8-20",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "CAROTE Conjunto De Panelas E Frigideiras",
+   "normal": 730.14,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54796"
   }
  ],
  "radar_vistos": {
@@ -69767,6 +69779,9 @@
   },
   "18 256gb iphone lacrado max pro|8840": {
    "achadosdotb": "2026-12-12T14:40:53.481933+00:00"
+  },
+  "180hz 32 809 curvo gamer monitor qhd|800": {
+   "achadosdotb": "2026-12-13T01:00:30.511721+00:00"
   },
   "180hz 34 aoc curvo monitor qhd ultrawide|1280": {
    "achadosdotb": "2026-12-12T03:30:27.205222+00:00"
@@ -70491,6 +70506,9 @@
   "calvin camiseta cm6pc01tc333 klein masculino|100": {
    "pechinchou": "2026-12-12T15:50:24.472419+00:00"
   },
+  "carote conjunto frigideiras panelas|740": {
+   "gurudaspromos": "2026-12-13T01:00:30.513549+00:00"
+  },
   "combinar esportivo estilo looks pra puma seus visual|200": {
    "gurudaspromos": "2026-12-12T18:30:29.157877+00:00"
   },
@@ -70545,6 +70563,9 @@
   },
   "ecotank epson impressora l3250 multifuncional|1080": {
    "gurudaspromos": "2026-12-12T20:30:26.696719+00:00"
+  },
+  "ecotank epson impressora l3250 multifuncional|800": {
+   "pelandobr": "2026-12-13T01:00:30.510765+00:00"
   },
   "face facial nivea protetor solar specialist sun uv|40": {
    "gurudaspromos": "2026-12-13T00:20:27.788314+00:00"
@@ -70607,31 +70628,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T00:50:22.959490+00:00"
+   "ultimo_ok": "2026-12-13T01:00:29.415432+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T00:50:22.364162+00:00"
+   "ultimo_ok": "2026-12-13T01:00:28.876185+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T00:50:23.596563+00:00"
+   "ultimo_ok": "2026-12-13T01:00:29.960609+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T00:50:23.873684+00:00"
+   "ultimo_ok": "2026-12-13T01:00:30.227487+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T00:50:24.177398+00:00"
+   "ultimo_ok": "2026-12-13T01:00:30.492214+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T00:50:23.273637+00:00"
+   "ultimo_ok": "2026-12-13T01:00:29.690560+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T00:50:22.653887+00:00"
+   "ultimo_ok": "2026-12-13T01:00:29.136364+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -70642,7 +70663,7 @@
  "telegram": {
   "offset": 617969562
  },
- "ultima_execucao": "2026-12-12T21:50:26-03:00",
+ "ultima_execucao": "2026-12-12T22:00:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -70976,7 +70997,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14668",
    "achadosdotb/14669",
    "achadosdotb/14670",
    "achadosdotb/14671",
@@ -71275,7 +71295,8 @@
    "achadosdotb/14966",
    "achadosdotb/14967",
    "achadosdotb/14968",
-   "achadosdotb/14969"
+   "achadosdotb/14969",
+   "achadosdotb/14970"
   ],
   "cupons_desconto": [
    "cupons_desconto/84973",
@@ -71580,7 +71601,6 @@
    "cupons_desconto/85272"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54496",
    "gurudaspromos/54497",
    "gurudaspromos/54498",
    "gurudaspromos/54499",
@@ -71879,7 +71899,8 @@
    "gurudaspromos/54792",
    "gurudaspromos/54793",
    "gurudaspromos/54794",
-   "gurudaspromos/54795"
+   "gurudaspromos/54795",
+   "gurudaspromos/54796"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -72509,7 +72530,6 @@
    "pechinchou/245887"
   ],
   "pelandobr": [
-   "pelandobr/105068",
    "pelandobr/105069",
    "pelandobr/105070",
    "pelandobr/105071",
@@ -72808,7 +72828,8 @@
    "pelandobr/105364",
    "pelandobr/105365",
    "pelandobr/105366",
-   "pelandobr/105367"
+   "pelandobr/105367",
+   "pelandobr/105368"
   ]
  }
 }
