@@ -74081,9 +74081,6 @@
   "1080p 320 full hd hy magcubic projetor|480": {
    "achadosdotb": "2026-12-13T13:11:13.063962+00:00"
   },
-  "10kg 127v inverter lavadora philco pls11b secadora|2000": {
-   "pechinchou": "2026-12-12T20:30:26.695548+00:00"
-  },
   "10kg inverter lavadora philco secadora|2000": {
    "pelandobr": "2026-12-12T20:40:41.915756+00:00"
   },
@@ -74609,9 +74606,6 @@
   "eau legend toilette|520": {
    "gurudaspromos": "2026-12-13T18:00:33.939587+00:00"
   },
-  "ecotank epson impressora l3250 multifuncional|1080": {
-   "gurudaspromos": "2026-12-12T20:30:26.696719+00:00"
-  },
   "ecotank epson impressora l3250 multifuncional|800": {
    "pelandobr": "2026-12-13T01:00:30.510765+00:00"
   },
@@ -74629,31 +74623,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T20:20:25.226433+00:00"
+   "ultimo_ok": "2026-12-13T20:30:33.940304+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T20:20:24.598576+00:00"
+   "ultimo_ok": "2026-12-13T20:30:33.307333+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T20:20:25.834831+00:00"
+   "ultimo_ok": "2026-12-13T20:30:34.532345+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T20:20:26.134831+00:00"
+   "ultimo_ok": "2026-12-13T20:30:34.827089+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T20:20:26.435295+00:00"
+   "ultimo_ok": "2026-12-13T20:30:35.128600+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T20:20:25.525178+00:00"
+   "ultimo_ok": "2026-12-13T20:30:34.239389+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T20:20:24.881477+00:00"
+   "ultimo_ok": "2026-12-13T20:30:33.618104+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -74664,7 +74658,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-13T17:20:27-03:00",
+ "ultima_execucao": "2026-12-13T17:30:35-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -75602,7 +75596,6 @@
    "cupons_desconto/85285"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54563",
    "gurudaspromos/54564",
    "gurudaspromos/54565",
    "gurudaspromos/54566",
@@ -75901,7 +75894,8 @@
    "gurudaspromos/54859",
    "gurudaspromos/54860",
    "gurudaspromos/54861",
-   "gurudaspromos/54862"
+   "gurudaspromos/54862",
+   "gurudaspromos/54863"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -76540,8 +76534,6 @@
    "pechinchou/245977"
   ],
   "pelandobr": [
-   "pelandobr/105157",
-   "pelandobr/105158",
    "pelandobr/105159",
    "pelandobr/105160",
    "pelandobr/105161",
@@ -76839,7 +76831,9 @@
    "pelandobr/105453",
    "pelandobr/105454",
    "pelandobr/105455",
-   "pelandobr/105456"
+   "pelandobr/105456",
+   "pelandobr/105457",
+   "pelandobr/105458"
   ]
  }
 }
