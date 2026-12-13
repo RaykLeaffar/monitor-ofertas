@@ -72620,6 +72620,9 @@
   "000 12 12csgv 220v ar btus condicionado elite|1580": {
    "pechinchou": "2026-12-12T19:30:31.877506+00:00"
   },
+  "000 12 ar arc12000 btus condicionado frio in|1780": {
+   "pelandobr": "2026-12-13T17:50:23.619057+00:00"
+  },
   "000 220v 24 ar btus condicionado frio pac24fi|2420": {
    "pechinchou": "2026-12-12T18:30:29.156640+00:00"
   },
@@ -72812,9 +72815,6 @@
   },
   "14kg consul cwn14ab eco lavar maquina modo|1460": {
    "pechinchou": "2026-12-12T22:10:56.267874+00:00"
-  },
-  "15 48 acer aspire barato core fica go|2920": {
-   "achadosdotb": "2026-12-12T17:50:23.130427+00:00"
   },
   "15 5 512gb 6 7520u 8gb amd asus|2900": {
    "pechinchou": "2026-12-12T22:20:35.138769+00:00"
@@ -73313,31 +73313,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T17:40:28.086979+00:00"
+   "ultimo_ok": "2026-12-13T17:50:22.305825+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T17:40:27.345970+00:00"
+   "ultimo_ok": "2026-12-13T17:50:21.735243+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T17:40:28.823406+00:00"
+   "ultimo_ok": "2026-12-13T17:50:22.984103+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T17:40:29.181987+00:00"
+   "ultimo_ok": "2026-12-13T17:50:23.241669+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T17:40:29.556267+00:00"
+   "ultimo_ok": "2026-12-13T17:50:23.594223+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T17:40:28.399623+00:00"
+   "ultimo_ok": "2026-12-13T17:50:22.642352+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T17:40:27.722915+00:00"
+   "ultimo_ok": "2026-12-13T17:50:21.971369+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -73348,7 +73348,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-13T14:41:35-03:00",
+ "ultima_execucao": "2026-12-13T14:50:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -74286,7 +74286,6 @@
    "cupons_desconto/85282"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54544",
    "gurudaspromos/54545",
    "gurudaspromos/54546",
    "gurudaspromos/54547",
@@ -74585,7 +74584,8 @@
    "gurudaspromos/54840",
    "gurudaspromos/54841",
    "gurudaspromos/54842",
-   "gurudaspromos/54843"
+   "gurudaspromos/54843",
+   "gurudaspromos/54844"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -74919,8 +74919,6 @@
    "passageirodeprimeira/30101"
   ],
   "pechinchou": [
-   "pechinchou/245649",
-   "pechinchou/245650",
    "pechinchou/245651",
    "pechinchou/245652",
    "pechinchou/245653",
@@ -75218,11 +75216,11 @@
    "pechinchou/245945",
    "pechinchou/245946",
    "pechinchou/245947",
-   "pechinchou/245948"
+   "pechinchou/245948",
+   "pechinchou/245949",
+   "pechinchou/245950"
   ],
   "pelandobr": [
-   "pelandobr/105133",
-   "pelandobr/105134",
    "pelandobr/105135",
    "pelandobr/105136",
    "pelandobr/105137",
@@ -75520,7 +75518,9 @@
    "pelandobr/105429",
    "pelandobr/105430",
    "pelandobr/105431",
-   "pelandobr/105432"
+   "pelandobr/105432",
+   "pelandobr/105433",
+   "pelandobr/105434"
   ]
  }
 }
