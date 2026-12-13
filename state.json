@@ -987,7 +987,6 @@
    "GAMES150FF": "2026-12-07T00:30:24.997456+00:00",
    "GAMES15OFF": "2026-12-06T22:10:21.754809+00:00",
    "GAMES30": "2026-12-12T14:00:30.388816+00:00",
-   "IMPERDIVEL25": "2026-12-06T10:20:34.290195+00:00",
    "IMPERDIVEL30": "2026-12-06T12:00:33.531387+00:00",
    "LIMPEZA20": "2026-12-11T11:00:32.614053+00:00",
    "MARIANA20": "2026-12-10T16:50:21.712621+00:00",
@@ -70823,14 +70822,8 @@
   "black controle dualsense imersao midnight preco|320": {
    "achadosdotb": "2026-12-12T22:20:35.138150+00:00"
   },
-  "black controle joystick midnight ps5 sony|300": {
-   "pelandobr": "2026-12-12T10:20:35.977338+00:00"
-  },
   "black controller dualsense midnight ps5 wireless|280": {
    "achadosdotb": "2026-12-12T16:20:27.620816+00:00"
-  },
-  "black dualsense edge maxima midnight personalizacao|1040": {
-   "achadosdotb": "2026-12-12T10:30:24.981277+00:00"
   },
   "blue controle fio sem shock xbox|280": {
    "pelandobr": "2026-12-12T16:30:28.339594+00:00"
@@ -70974,31 +70967,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T10:20:26.300366+00:00"
+   "ultimo_ok": "2026-12-13T10:30:26.639812+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T10:20:25.500196+00:00"
+   "ultimo_ok": "2026-12-13T10:30:26.022176+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T10:20:26.964638+00:00"
+   "ultimo_ok": "2026-12-13T10:30:27.417085+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T10:20:27.325739+00:00"
+   "ultimo_ok": "2026-12-13T10:30:27.670945+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T10:20:27.624359+00:00"
+   "ultimo_ok": "2026-12-13T10:30:27.977682+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T10:20:26.625414+00:00"
+   "ultimo_ok": "2026-12-13T10:30:27.005620+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T10:20:25.828351+00:00"
+   "ultimo_ok": "2026-12-13T10:30:26.325256+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -71009,7 +71002,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-13T07:20:27-03:00",
+ "ultima_execucao": "2026-12-13T07:30:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -72876,7 +72869,6 @@
    "pechinchou/245887"
   ],
   "pelandobr": [
-   "pelandobr/105073",
    "pelandobr/105074",
    "pelandobr/105075",
    "pelandobr/105076",
@@ -73175,7 +73167,8 @@
    "pelandobr/105369",
    "pelandobr/105370",
    "pelandobr/105371",
-   "pelandobr/105372"
+   "pelandobr/105372",
+   "pelandobr/105373"
   ]
  }
 }
