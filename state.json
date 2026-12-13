@@ -1336,15 +1336,15 @@
   }
  },
  "paginas": {
-  "buscape:gree g-side 12000": "2026-12-13T06:40:57.328592+00:00",
-  "buscape:jbl boombox 3": "2026-12-13T06:40:47.653877+00:00",
-  "buscape:jbl boombox 4": "2026-12-13T06:40:47.193566+00:00",
-  "buscape:lava louças 10 serviços": "2026-12-13T06:40:29.010630+00:00",
-  "buscape:lava louças 14 serviços": "2026-12-13T06:40:34.516428+00:00",
-  "buscape:midea ai ecomaster 12000": "2026-12-13T06:40:48.990537+00:00",
-  "buscape:playstation 5 digital": "2026-12-13T06:40:26.833337+00:00",
-  "buscape:xiaomi robot vacuum s40": "2026-12-13T06:40:28.346187+00:00",
-  "buscape:xiaomi robot vacuum x20 pro": "2026-12-13T06:40:27.552970+00:00"
+  "buscape:gree g-side 12000": "2026-12-13T07:10:23.007625+00:00",
+  "buscape:jbl boombox 3": "2026-12-13T07:10:22.995571+00:00",
+  "buscape:jbl boombox 4": "2026-12-13T07:10:22.989490+00:00",
+  "buscape:lava louças 10 serviços": "2026-12-13T07:10:22.977499+00:00",
+  "buscape:lava louças 14 serviços": "2026-12-13T07:10:22.983606+00:00",
+  "buscape:midea ai ecomaster 12000": "2026-12-13T07:10:23.002180+00:00",
+  "buscape:playstation 5 digital": "2026-12-13T07:10:22.567372+00:00",
+  "buscape:xiaomi robot vacuum s40": "2026-12-13T07:10:22.971448+00:00",
+  "buscape:xiaomi robot vacuum x20 pro": "2026-12-13T07:10:22.965573+00:00"
  },
  "prazos_enviados": [],
  "precos": {
@@ -71012,34 +71012,34 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T07:00:38.839983+00:00"
+   "ultimo_ok": "2026-12-13T07:10:21.543142+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T07:00:38.176598+00:00"
+   "ultimo_ok": "2026-12-13T07:10:21.045347+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T07:00:39.475273+00:00"
+   "ultimo_ok": "2026-12-13T07:10:22.022027+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T07:00:39.832396+00:00"
+   "ultimo_ok": "2026-12-13T07:10:22.366540+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T07:00:40.139817+00:00"
+   "ultimo_ok": "2026-12-13T07:10:22.567335+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T07:00:39.174859+00:00"
+   "ultimo_ok": "2026-12-13T07:10:21.774895+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T07:00:38.478908+00:00"
+   "ultimo_ok": "2026-12-13T07:10:21.268915+00:00"
   },
   "Buscapé": {
-   "falhas": 0,
+   "falhas": 1,
    "ultimo_erro": "'playstation 5 digital': 403 Client Error: Forbidden for url: https://www.buscape.com.br/search?q=playstation+5+digital; 'xiaomi robot vacuum x20 pro': 403 Client Error: Forbidden for url: https://www",
    "ultimo_ok": "2026-12-13T06:40:58.380561+00:00"
   }
@@ -71047,7 +71047,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-13T04:00:40-03:00",
+ "ultima_execucao": "2026-12-13T04:10:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
