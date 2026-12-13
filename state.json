@@ -65604,17 +65604,6 @@
    "dado": null,
    "quando": "2026-12-05T15:00:36.632000+00:00"
   },
-  "256gb 5g galaxy ia potencia s26 samsung": {
-   "dado": {
-    "atual": 3998.7,
-    "fonte": "mediana de 40 dias do Buscapé",
-    "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s26-5g-256gb",
-    "min40": 3998.7,
-    "nome": "Celular Samsung Galaxy S26 5G 256GB 12 GB",
-    "normal": 4799.0
-   },
-   "quando": "2026-12-05T02:20:22.655394+00:00"
-  },
   "26h bateria bluetooth fone fuxi gamenote h6 havit": {
    "dado": null,
    "quando": "2026-12-05T11:50:29.989606+00:00"
@@ -70549,31 +70538,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T02:10:26.831152+00:00"
+   "ultimo_ok": "2026-12-13T02:20:22.439423+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T02:10:26.295422+00:00"
+   "ultimo_ok": "2026-12-13T02:20:21.933267+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T02:10:27.309551+00:00"
+   "ultimo_ok": "2026-12-13T02:20:22.978742+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T02:10:27.521934+00:00"
+   "ultimo_ok": "2026-12-13T02:20:23.353479+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T02:10:27.749775+00:00"
+   "ultimo_ok": "2026-12-13T02:20:23.619088+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T02:10:27.078481+00:00"
+   "ultimo_ok": "2026-12-13T02:20:22.719650+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T02:10:26.570855+00:00"
+   "ultimo_ok": "2026-12-13T02:20:22.177566+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -70584,7 +70573,7 @@
  "telegram": {
   "offset": 617969562
  },
- "ultima_execucao": "2026-12-12T23:11:56-03:00",
+ "ultima_execucao": "2026-12-12T23:20:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -70918,7 +70907,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14675",
    "achadosdotb/14676",
    "achadosdotb/14677",
    "achadosdotb/14678",
@@ -71217,7 +71205,8 @@
    "achadosdotb/14973",
    "achadosdotb/14974",
    "achadosdotb/14975",
-   "achadosdotb/14976"
+   "achadosdotb/14976",
+   "achadosdotb/14977"
   ],
   "cupons_desconto": [
    "cupons_desconto/84973",
