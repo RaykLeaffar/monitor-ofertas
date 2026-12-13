@@ -95,6 +95,26 @@
    "tipo": "radar",
    "ultimo": "2026-12-12T16:50:28.158747+00:00"
   },
+  "0eee9cea15": {
+   "ativo_ate": null,
+   "chave": "radar|01 mix principia serum|60|amazon",
+   "chave_produto": "radar|01 mix principia serum|60|amazon",
+   "destino": "radar",
+   "enviado": "2026-12-13T16:20:25.600083+00:00",
+   "ids": [
+    162
+   ],
+   "link": "https://www.amazon.com.br/dp/B0939SHBP8?tag=gurudaspro0b8-20",
+   "loja": "amazon",
+   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>Sérum Principia Mix-01</b>\n<b>R$ 69,50</b> final\n📉 Menor em promoção: R$ 72 em 06/11/2026 (<a href=\"https://t.me/pechinchou/233930\">@pechinchou</a>) · típico em promoção: R$ 75,46\nHistórico: 5 promoções em 14 meses nos canais\nAmazon: R$ 69,50\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @gurudaspromos · <a href=\"https://t.me/gurudaspromos/54834\">post</a> · <a href=\"https://www.amazon.com.br/dp/B0939SHBP8?tag=gurudaspro0b8-20\">oferta</a>",
+   "nome": "Sérum Principia Mix-01",
+   "preco": 69.5,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Sérum Principia Mix-01",
+   "tipo": "radar",
+   "ultimo": "2026-12-13T16:20:25.600093+00:00"
+  },
   "25d181c683": {
    "ativo_ate": null,
    "chave": "radar|4 app aquecimento cooktop fogao inducao mesa suggar|780|magalu",
@@ -1200,6 +1220,7 @@
    "MODANOMELI": "2026-12-12T17:30:20.375097+00:00",
    "MUITOBARATO": "2026-12-11T16:10:24.169102+00:00",
    "NATALCETAPHIL": "2026-12-12T16:50:24.211481+00:00",
+   "NIVEA": "2026-12-13T16:20:20.678250+00:00",
    "NOVO": "2026-12-10T15:10:23.584820+00:00",
    "OFERTAHOJE": "2026-12-12T23:40:18.912676+00:00",
    "OFERTAS": "2026-12-08T15:40:21.124698+00:00",
@@ -3201,6 +3222,10 @@
   "radar|0 03ms 240hz 27 lg monitor oled qhd|3400|mercadolivre": {
    "final": 3399.0,
    "quando": "2026-12-07T20:50:28.231076+00:00"
+  },
+  "radar|01 mix principia serum|60|amazon": {
+   "final": 69.5,
+   "quando": "2026-12-13T16:20:25.600100+00:00"
   },
   "radar|1 5 aparador barbeador eletrico oneblade philips|80|mercadolivre": {
    "final": 83.0,
@@ -5329,6 +5354,65 @@
       "ml"
      ],
      "url": "https://t.me/pechinchou/244929"
+    }
+   ]
+  },
+  "01 mix principia serum": {
+   "quando": "2026-12-13T16:20:25.081404+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2025-09-17",
+     "id": "pechinchou/149344",
+     "nome": "Kit Principia Anti-acne Gel De Limpeza + Sérum Mix-01",
+     "preco": 75.46,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/149344"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-10-16",
+     "id": "pechinchou/154360",
+     "nome": "Kit Principia Anti-acne Gel De Limpeza + Sérum Mix-01",
+     "preco": 78.46,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/154360"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-10-22",
+     "id": "pechinchou/155354",
+     "nome": "Kit Principia Anti-acne Gel De Limpeza + Sérum Mix-01",
+     "preco": 73.84,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/155354"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-06",
+     "id": "pechinchou/233930",
+     "nome": "Principia Kit Anti-acne Gel De Limpeza + Sérum Mix-01",
+     "preco": 72.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/233930"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-03-03",
+     "id": "gurudaspromos/19641",
+     "nome": "Kit Principia Anti-acne Gel De Limpeza + Sérum Mix-01",
+     "preco": 75.98,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/19641"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-13",
+     "id": "gurudaspromos/54834",
+     "nome": "Sérum Principia Mix-01",
+     "preco": 69.5,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54834"
     }
    ]
   },
@@ -42071,6 +42155,20 @@
     }
    ]
   },
+  "50 aquela fps pegajosa pele pra proteger seco sem sensacao toque": {
+   "quando": "2026-12-13T16:20:24.238042+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-13",
+     "id": "gurudaspromos/54833",
+     "nome": "FPS 50 E TOQUE SECO PRA PROTEGER A PELE SEM AQUELA SENSAÇÃO PEGAJOSA",
+     "preco": 62.26,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54833"
+    }
+   ]
+  },
   "50 bluetooth fi full hd qled smart toshiba tv vidaa wi": {
    "quando": "2026-12-07T12:40:48.836748+00:00",
    "regs": [
@@ -68450,18 +68548,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pelandobr",
-   "data": "2026-12-08T17:41:04.095335+00:00",
-   "final": 179.9,
-   "link": "https://pelando.promo/fYvux",
-   "loja": "netshoes",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Camisa Real Madrid Away 2526 SN Torcedor Adidas Masculina Azul",
-   "normal": 179.9,
-   "nota": 55,
-   "post": "https://t.me/pelandobr/104738"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-08T18:30:28.297465+00:00",
    "final": 5414.05,
@@ -72087,6 +72173,18 @@
    "normal": 2057.03,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15012"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-13T16:20:24.238073+00:00",
+   "final": 62.26,
+   "link": "https://meli.la/1fRpQKi",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "FPS 50 E TOQUE SECO PRA PROTEGER A PELE SEM AQUELA SENSAÇÃO PEGAJOSA",
+   "normal": 62.26,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54833"
   }
  ],
  "radar_vistos": {
@@ -72107,6 +72205,9 @@
   },
   "000 220v 30 ar btu condicionado eco frio|3640": {
    "pechinchou": "2026-12-12T22:41:33.606670+00:00"
+  },
+  "01 mix principia serum|60": {
+   "gurudaspromos": "2026-12-13T16:20:24.238874+00:00"
   },
   "02 43 aiwa android audio aws bl borda|1160": {
    "pechinchou": "2026-12-12T16:20:27.622471+00:00"
@@ -72635,6 +72736,9 @@
   "5 antiaderente ceramico jogo legacy panelas pecas revestimento|240": {
    "pechinchou": "2026-12-12T17:00:38.419297+00:00"
   },
+  "50 aquela fps pegajosa pele pra proteger seco|60": {
+   "gurudaspromos": "2026-12-13T16:20:23.250844+00:00"
+  },
   "50 p50cra philco qled roku smart tv uhd|1500": {
    "pelandobr": "2026-12-12T20:20:26.670693+00:00"
   },
@@ -72878,31 +72982,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T16:10:23.785741+00:00"
+   "ultimo_ok": "2026-12-13T16:20:22.083737+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T16:10:23.098811+00:00"
+   "ultimo_ok": "2026-12-13T16:20:21.316190+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T16:10:24.545861+00:00"
+   "ultimo_ok": "2026-12-13T16:20:22.636882+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T16:10:24.834829+00:00"
+   "ultimo_ok": "2026-12-13T16:20:22.907359+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T16:10:25.141819+00:00"
+   "ultimo_ok": "2026-12-13T16:20:23.232104+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T16:10:24.237568+00:00"
+   "ultimo_ok": "2026-12-13T16:20:22.344358+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-13T16:10:23.431682+00:00"
+   "ultimo_ok": "2026-12-13T16:20:21.695966+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -72913,7 +73017,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-13T13:11:52-03:00",
+ "ultima_execucao": "2026-12-13T13:20:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-06",
  "viagens": {
@@ -73247,7 +73351,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14713",
    "achadosdotb/14714",
    "achadosdotb/14715",
    "achadosdotb/14716",
@@ -73546,7 +73649,8 @@
    "achadosdotb/15009",
    "achadosdotb/15010",
    "achadosdotb/15011",
-   "achadosdotb/15012"
+   "achadosdotb/15012",
+   "achadosdotb/15013"
   ],
   "cupons_desconto": [
    "cupons_desconto/84980",
@@ -73851,9 +73955,6 @@
    "cupons_desconto/85279"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54532",
-   "gurudaspromos/54533",
-   "gurudaspromos/54534",
    "gurudaspromos/54535",
    "gurudaspromos/54536",
    "gurudaspromos/54537",
@@ -74150,7 +74251,10 @@
    "gurudaspromos/54828",
    "gurudaspromos/54829",
    "gurudaspromos/54830",
-   "gurudaspromos/54831"
+   "gurudaspromos/54831",
+   "gurudaspromos/54832",
+   "gurudaspromos/54833",
+   "gurudaspromos/54834"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -74483,8 +74587,6 @@
    "passageirodeprimeira/30100"
   ],
   "pechinchou": [
-   "pechinchou/245627",
-   "pechinchou/245628",
    "pechinchou/245629",
    "pechinchou/245630",
    "pechinchou/245631",
@@ -74782,10 +74884,11 @@
    "pechinchou/245923",
    "pechinchou/245924",
    "pechinchou/245925",
-   "pechinchou/245926"
+   "pechinchou/245926",
+   "pechinchou/245927",
+   "pechinchou/245928"
   ],
   "pelandobr": [
-   "pelandobr/105122",
    "pelandobr/105123",
    "pelandobr/105124",
    "pelandobr/105125",
@@ -75084,7 +75187,8 @@
    "pelandobr/105418",
    "pelandobr/105419",
    "pelandobr/105420",
-   "pelandobr/105421"
+   "pelandobr/105421",
+   "pelandobr/105422"
   ]
  }
 }
