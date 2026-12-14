@@ -1023,7 +1023,6 @@
    "ELO20PRIME": "2026-12-11T15:10:34.350531+00:00",
    "GAMEAWARDS10": "2026-12-11T01:10:19.650402+00:00",
    "GAMEAWARDS20": "2026-12-11T01:30:26.929024+00:00",
-   "GAMES150FF": "2026-12-07T00:30:24.997456+00:00",
    "GAMES30": "2026-12-12T14:00:30.388816+00:00",
    "LIMPEZA20": "2026-12-11T11:00:32.614053+00:00",
    "MARIANA20": "2026-12-10T16:50:21.712621+00:00",
@@ -76121,6 +76120,9 @@
   "anc buds core fio fone galaxy samsung sem|180": {
    "achadosdotb": "2026-12-13T05:00:29.379144+00:00"
   },
+  "armario compacta cozinha demobile select|840": {
+   "gurudaspromos": "2026-12-14T00:30:30.130017+00:00"
+  },
   "aspirador k800 laser pano passa robo|600": {
    "pelandobr": "2026-12-13T13:20:25.344111+00:00"
   },
@@ -76189,31 +76191,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T00:20:31.698672+00:00"
+   "ultimo_ok": "2026-12-14T00:30:28.872379+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T00:20:31.077222+00:00"
+   "ultimo_ok": "2026-12-14T00:30:28.254192+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T00:20:32.334902+00:00"
+   "ultimo_ok": "2026-12-14T00:30:29.482711+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T00:20:32.639473+00:00"
+   "ultimo_ok": "2026-12-14T00:30:29.779049+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T00:20:32.945976+00:00"
+   "ultimo_ok": "2026-12-14T00:30:30.102224+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T00:20:32.023364+00:00"
+   "ultimo_ok": "2026-12-14T00:30:29.194770+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T00:20:31.380299+00:00"
+   "ultimo_ok": "2026-12-14T00:30:28.542798+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -76224,7 +76226,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-13T21:20:33-03:00",
+ "ultima_execucao": "2026-12-13T21:30:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -77162,7 +77164,6 @@
    "cupons_desconto/85291"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54591",
    "gurudaspromos/54592",
    "gurudaspromos/54593",
    "gurudaspromos/54594",
@@ -77461,7 +77462,8 @@
    "gurudaspromos/54887",
    "gurudaspromos/54888",
    "gurudaspromos/54889",
-   "gurudaspromos/54890"
+   "gurudaspromos/54890",
+   "gurudaspromos/54891"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -78101,7 +78103,6 @@
    "pechinchou/245986"
   ],
   "pelandobr": [
-   "pelandobr/105193",
    "pelandobr/105194",
    "pelandobr/105195",
    "pelandobr/105196",
@@ -78400,7 +78401,8 @@
    "pelandobr/105489",
    "pelandobr/105490",
    "pelandobr/105491",
-   "pelandobr/105492"
+   "pelandobr/105492",
+   "pelandobr/105493"
   ]
  }
 }
