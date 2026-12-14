@@ -1195,7 +1195,7 @@
    "MELIMAIS": "2026-12-11T23:50:19.965704+00:00",
    "MELIMAYBELLINE": "2026-12-12T16:20:23.511495+00:00",
    "MELIOFF35": "2026-12-13T16:30:29.372880+00:00",
-   "MELIRO": "2026-12-14T13:00:35.088941+00:00",
+   "MELIRO": "2026-12-14T13:30:27.938753+00:00",
    "MELIS0": "2026-12-13T21:20:24.994652+00:00",
    "MELISUPERCLUB": "2026-12-13T20:40:20.468594+00:00",
    "MELIUM": "2026-12-08T19:10:26.862959+00:00",
@@ -1237,7 +1237,6 @@
    "QUEROPROMO25": "2026-12-11T19:50:35.075461+00:00",
    "RBMELI": "2026-12-12T12:40:20.831000+00:00",
    "RNMELI": "2026-12-13T23:10:27.752692+00:00",
-   "SEMPRECOMSP": "2026-12-07T13:30:25.616084+00:00",
    "SEMPREOFF": "2026-12-12T22:50:21.592444+00:00",
    "SEUFAVORITO30": "2026-12-10T17:20:22.518540+00:00",
    "SUPERDESCONTO": "2026-12-12T13:00:29.965593+00:00",
@@ -1300,8 +1299,9 @@
    "LOV1T010OFF": "2026-12-12T17:00:35.684875+00:00",
    "LOVI1212": "2026-12-11T18:40:24.700670+00:00",
    "NASH0COMPENSAF": "2026-12-13T03:20:19.683777+00:00",
+   "PR3S3NT3D3Z3MBR0": "2026-12-14T13:30:27.938753+00:00",
    "PR3SENT31212SH0": "2026-12-12T12:50:23.773660+00:00",
-   "SHOPEE": "2026-12-12T18:30:24.345703+00:00",
+   "SHOPEE": "2026-12-14T13:30:27.938753+00:00",
    "ULT1M0D0D14": "2026-12-12T18:30:24.345703+00:00"
   }
  },
@@ -20499,6 +20499,692 @@
      "preco": 5399.0,
      "qtd": null,
      "url": "https://t.me/pechinchou/241900"
+    }
+   ]
+  },
+  "16 aparelho barbear carga gillette mach3 sensitive": {
+   "quando": "2026-12-14T13:30:33.322536+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-02-26",
+     "id": "cupons_desconto/59133",
+     "nome": "3 Pacotes Carga para Aparelho de Barbear Mach3 Sensitive Gillette - 16 Unidades ",
+     "preco": 200.47,
+     "qtd": [
+      256.0,
+      "un"
+     ],
+     "url": "https://t.me/cupons_desconto/59133"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-08-20",
+     "id": "cupons_desconto/69588",
+     "nome": "Recorrente Gillette Aparelho De Barbear Mach3 Sensitive + 9 Cargas",
+     "preco": 64.72,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/69588"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-09-05",
+     "id": "cupons_desconto/70248",
+     "nome": "Recorrente Refils Para Barbear Gillette Mach3 Carbono Carga para Aparelho de Bar",
+     "preco": 33.25,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/70248"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-09-05",
+     "id": "cupons_desconto/70252",
+     "nome": "Parcelado Refils Para Barbear Gillette Mach3 Carbono Carga para Aparelho de Barb",
+     "preco": 40.99,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/70252"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-11-10",
+     "id": "cupons_desconto/73246",
+     "nome": "Carga para Aparelho de Barbear Gillette - Mach3 Sensitive 16 Cargas",
+     "preco": 40.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/73246"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-11-11",
+     "id": "cupons_desconto/73263",
+     "nome": "AppPixCarga para Aparelho de Barbear Gillette - Mach3 Sensitive 16 Cargas",
+     "preco": 36.68,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/73263"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-11-11",
+     "id": "cupons_desconto/73264",
+     "nome": "Carga para Aparelho de Barbear Gillette - Mach3 Sensitive 16 Cargas",
+     "preco": 40.75,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/73264"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-02-09",
+     "id": "cupons_desconto/76965",
+     "nome": "Gillette Mach3 - Carga para Aparelho de Barbear Leve 8 Pague 6 o pacote pode var",
+     "preco": 30.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/76965"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-04-03",
+     "id": "cupons_desconto/78386",
+     "nome": "Gillette Aparelho De Barbear Mach3 Sensitive + 9 Cargas",
+     "preco": 52.95,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/78386"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-04-03",
+     "id": "cupons_desconto/78395",
+     "nome": "Carga para Aparelho de Barbear Gillette - Mach3 Sensitive 16 Cargas",
+     "preco": 71.91,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/78395"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-04-08",
+     "id": "cupons_desconto/78534",
+     "nome": "Gillette Mach3 - Carga para Aparelho de Barbear, Leve 8 Pague 6 o pacote pode va",
+     "preco": 32.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/78534"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-04-14",
+     "id": "cupons_desconto/78703",
+     "nome": "Carga para Aparelho de Barbear Gillette - Mach3 Sensitive 16 Cargas",
+     "preco": 79.9,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/78703"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-04-17",
+     "id": "cupons_desconto/78799",
+     "nome": "Carga para Aparelho de Barbear Gillette Mach3 Sensitive 16 unidades",
+     "preco": 67.0,
+     "qtd": [
+      256.0,
+      "un"
+     ],
+     "url": "https://t.me/cupons_desconto/78799"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-04-19",
+     "id": "cupons_desconto/78834",
+     "nome": "Carga para Aparelho de Barbear Gillette - Mach3 Sensitive 16 Cargas",
+     "preco": 63.92,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/78834"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-06-04",
+     "id": "cupons_desconto/80176",
+     "nome": "Carga para Aparelho de Barbear Gillette Mach3 - 8 Unidades",
+     "preco": 47.51,
+     "qtd": [
+      64.0,
+      "un"
+     ],
+     "url": "https://t.me/cupons_desconto/80176"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-06-25",
+     "id": "cupons_desconto/80811",
+     "nome": "Carga para Aparelho de Barbear Gillette",
+     "preco": 95.9,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/80811"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-07-26",
+     "id": "cupons_desconto/81723",
+     "nome": "Gillette Mach3 Sensitive Carga Aparelho De Barbear Com Aloe 4 Unidades",
+     "preco": 34.29,
+     "qtd": [
+      16.0,
+      "un"
+     ],
+     "url": "https://t.me/cupons_desconto/81723"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-10-13",
+     "id": "cupons_desconto/83763",
+     "nome": "Gillette Mach3 Carga Para Aparelho De Barbear 16 Unidades",
+     "preco": 87.3,
+     "qtd": [
+      256.0,
+      "un"
+     ],
+     "url": "https://t.me/cupons_desconto/83763"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-10-14",
+     "id": "cupons_desconto/83768",
+     "nome": "Kit com 16 Cargas para Aparelho de Barbear Gillette Mach3 Sensitive",
+     "preco": 89.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/83768"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2024-08-18",
+     "id": "pelandobr/59642",
+     "nome": "R$ 85,04 Gillette Mach3 Carga para Aparelho de Barbear Recarregável com 3 Lâmina",
+     "preco": 85.04,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/59642"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2024-11-05",
+     "id": "pelandobr/63551",
+     "nome": "R$ 94,89 Gillette Mach3 Sensitive Carga para Aparelho de Barbear Recarregável co",
+     "preco": 94.89,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/63551"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2024-12-08",
+     "id": "pelandobr/65234",
+     "nome": "R$ 78,21 Gillette Mach3 Carga para Aparelho de Barbear Recarregável com 3 Lâmina",
+     "preco": 78.21,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/65234"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-01-27",
+     "id": "pelandobr/67764",
+     "nome": "R$ 72,00 Carga para aparelho de barbear Mach3 Sensitive 16un Gillette",
+     "preco": 72.0,
+     "qtd": [
+      16.0,
+      "un"
+     ],
+     "url": "https://t.me/pelandobr/67764"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-04-03",
+     "id": "pelandobr/71078",
+     "nome": "R$ 49,90 Gillette Mach3 - Carga para Aparelho de Barbear, Leve 8 Pague 6 o pacot",
+     "preco": 49.9,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/71078"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-04-18",
+     "id": "pelandobr/71846",
+     "nome": "R$ 83,00 Carga para aparelho de barbear Mach3 Sensitive 16un Gillette",
+     "preco": 83.0,
+     "qtd": [
+      16.0,
+      "un"
+     ],
+     "url": "https://t.me/pelandobr/71846"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-04-19",
+     "id": "pelandobr/71892",
+     "nome": "R$ 28,60 Kit Gillette 4 Cargas De Aparelho Para Barbear Gillette Mach3 Grátis Cr",
+     "preco": 28.6,
+     "qtd": [
+      150.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/71892"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-05-17",
+     "id": "pelandobr/72907",
+     "nome": "https//www.pelando.com.br/d/rdollar-8490-cupom-missao-carga-para-aparelho-de-bar",
+     "preco": 94.9,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/72907"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-05-30",
+     "id": "pelandobr/73756",
+     "nome": "https//www.pelando.com.br/d/lv2-rdollar3583-un-gillette-mach3-carga-para-aparelh",
+     "preco": 71.66,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/73756"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-05-30",
+     "id": "pelandobr/73810",
+     "nome": "https//www.pelando.com.br/d/gillette-aparelho-de-barbear-mach3-sensitive-9-carga",
+     "preco": 63.92,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/73810"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-06-06",
+     "id": "pelandobr/74258",
+     "nome": "https//www.pelando.com.br/d/carga-para-aparelho-de-barbear-mach3-sensitive-16un-",
+     "preco": 72.83,
+     "qtd": [
+      16.0,
+      "un"
+     ],
+     "url": "https://t.me/pelandobr/74258"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-05-07",
+     "id": "pelandobr/88361",
+     "nome": "Regional/Rec Gillette Mach3 Carga para Aparelho de Barbear",
+     "preco": 41.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/88361"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-10-02",
+     "id": "pelandobr/96224",
+     "nome": "Carga Para Aparelho De Barbear Gillette Mach3 Sensitive 16 Carga Verde",
+     "preco": 80.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/96224"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-10-17",
+     "id": "pelandobr/97862",
+     "nome": "Carga Para Aparelho De Barbear Gillette Mach3 Sensitive 16 Carga Verde",
+     "preco": 72.66,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/97862"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-13",
+     "id": "pelandobr/101204",
+     "nome": "Gillette Mach3 Sensitive Carga para Aparelho de Barbear com Aloe 8 Unidades",
+     "preco": 39.99,
+     "qtd": [
+      64.0,
+      "un"
+     ],
+     "url": "https://t.me/pelandobr/101204"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-18",
+     "id": "pelandobr/101894",
+     "nome": "Gillette Mach3 Carga para Aparelho de Barbear 16 Unidades",
+     "preco": 76.0,
+     "qtd": [
+      256.0,
+      "un"
+     ],
+     "url": "https://t.me/pelandobr/101894"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-22",
+     "id": "pechinchou/239561",
+     "nome": "Gillette Mach3 Carga Para Aparelho De Barbear 16 Unidades",
+     "preco": 76.0,
+     "qtd": [
+      256.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/239561"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-22",
+     "id": "pechinchou/239602",
+     "nome": "Gillette Mach3, Carga Para Aparelho De Barbear Com 3 Lâminas 8 Unidades",
+     "preco": 38.0,
+     "qtd": [
+      64.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/239602"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-23",
+     "id": "pechinchou/239717",
+     "nome": "Carga Para Aparelho De Barbear Gillette Mach3 Sensitive 16 Unidades",
+     "preco": 83.49,
+     "qtd": [
+      256.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/239717"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-23",
+     "id": "pechinchou/239904",
+     "nome": "Gillette Mach3 Carga Para Aparelho De Barbear 16 Unidades",
+     "preco": 76.09,
+     "qtd": [
+      256.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/239904"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-24",
+     "id": "pechinchou/240301",
+     "nome": "Gillette Mach3, Carga para Aparelho de Barbear com 3 Lâminas 8 Unidades",
+     "preco": 38.0,
+     "qtd": [
+      64.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/240301"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-26",
+     "id": "pechinchou/241081",
+     "nome": "Gillette Mach3 Carbono Carga Para Aparelho De Barbear Com Carvão 8 Unidades",
+     "preco": 49.9,
+     "qtd": [
+      64.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/241081"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-26",
+     "id": "pechinchou/241155",
+     "nome": "Gillette Mach3 Carga Para Aparelho De Barbear 16 Unidades",
+     "preco": 72.29,
+     "qtd": [
+      256.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/241155"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-27",
+     "id": "pechinchou/241769",
+     "nome": "Carga para Aparelho de Barbear Gillette Mach3 Sensitive 16 unidades",
+     "preco": 79.52,
+     "qtd": [
+      256.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/241769"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-28",
+     "id": "pechinchou/242603",
+     "nome": "Gillette Mach3, Carga Para Aparelho De Barbear Com 3 Lâminas 8 Unidades",
+     "preco": 36.14,
+     "qtd": [
+      64.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/242603"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-30",
+     "id": "pechinchou/243024",
+     "nome": "Carga Para Aparelho De Barbear Gillette Mach3 Sensitive 16 Unidades",
+     "preco": 79.52,
+     "qtd": [
+      256.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/243024"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-30",
+     "id": "pechinchou/243208",
+     "nome": "Gillette Mach3 Sensitive Aparelho De Barbear + 9 Cargas Para Pele Sensível",
+     "preco": 66.17,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/243208"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-02",
+     "id": "pechinchou/243554",
+     "nome": "Gillette Mach3 Carga para Aparelho de Barbear 16 Unidades",
+     "preco": 88.86,
+     "qtd": [
+      256.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/243554"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-02",
+     "id": "pechinchou/243583",
+     "nome": "Carga Para Aparelho De Barbear Gillette Mach3 Sensitive 16 Unidades",
+     "preco": 79.52,
+     "qtd": [
+      256.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/243583"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-04",
+     "id": "pechinchou/244001",
+     "nome": "Gillette Mach3, Carga para Aparelho de Barbear com 3 Lâminas 8 Unidades",
+     "preco": 44.43,
+     "qtd": [
+      64.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/244001"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-07",
+     "id": "pechinchou/244474",
+     "nome": "Gillette Mach3 Carbono Carga para Aparelho de Barbear com Carvão 8 Unidades",
+     "preco": 47.47,
+     "qtd": [
+      64.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/244474"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-07",
+     "id": "pechinchou/244548",
+     "nome": "Gillette Mach3 Sensitive Carga Para Aparelho De Barbear Com Aloe 4 Unidades",
+     "preco": 33.59,
+     "qtd": [
+      16.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/244548"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-09",
+     "id": "pechinchou/244921",
+     "nome": "Gillette Mach3, Carga para Aparelho de Barbear com 3 Lâminas 8 Unidades",
+     "preco": 43.99,
+     "qtd": [
+      64.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/244921"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245609",
+     "nome": "Gillette Mach3 Carbono Carga Para Aparelho De Barbear Com Carvão 8 Unidades",
+     "preco": 39.99,
+     "qtd": [
+      64.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/245609"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245670",
+     "nome": "Gillette Mach3, Carga Para Aparelho De Barbear Com 3 Lâminas 8 Unidades",
+     "preco": 43.99,
+     "qtd": [
+      64.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/245670"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-14",
+     "id": "pechinchou/246046",
+     "nome": "Carga para Aparelho de Barbear Gillette Mach3 Sensitive 16 unidades",
+     "preco": 83.49,
+     "qtd": [
+      256.0,
+      "un"
+     ],
+     "url": "https://t.me/pechinchou/246046"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-02-20",
+     "id": "gurudaspromos/18610",
+     "nome": "Gillette Mach3 - Carga para Aparelho de Barbear, 8 unid",
+     "preco": 39.42,
+     "qtd": [
+      8.0,
+      "un"
+     ],
+     "url": "https://t.me/gurudaspromos/18610"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-02-21",
+     "id": "gurudaspromos/18643",
+     "nome": "Gillette Aparelho De Barbear Mach3 Sensitive + 9 Cargas",
+     "preco": 52.95,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/18643"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-02-22",
+     "id": "gurudaspromos/18757",
+     "nome": "Refils Para Barbear Gillette Mach3 Carbono Carga para Aparelho de Barbear com Ca",
+     "preco": 55.84,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/18757"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-02-28",
+     "id": "gurudaspromos/19447",
+     "nome": "Gillette Aparelho De Barbear Mach3 Sensitive + 9 Cargas",
+     "preco": 52.95,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/19447"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-03-10",
+     "id": "gurudaspromos/20598",
+     "nome": "Gillette Aparelho De Barbear Mach3 Sensitive + 9 Cargas",
+     "preco": 52.95,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/20598"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-03-18",
+     "id": "gurudaspromos/21473",
+     "nome": "Gillette Aparelho De Barbear Mach3 Sensitive + 9 Cargas",
+     "preco": 52.95,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/21473"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-03-22",
+     "id": "gurudaspromos/21793",
+     "nome": "Gillette Aparelho De Barbear Mach3 Sensitive + 9 Cargas",
+     "preco": 52.95,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/21793"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-04-11",
+     "id": "gurudaspromos/23640",
+     "nome": "Gillette Aparelho De Barbear Mach3 Sensitive + 9 Cargas",
+     "preco": 52.95,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/23640"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-06-07",
+     "id": "gurudaspromos/29058",
+     "nome": "Gillette Mach3 Sensitive - 20 unidades",
+     "preco": 139.31,
+     "qtd": [
+      400.0,
+      "un"
+     ],
+     "url": "https://t.me/gurudaspromos/29058"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-12",
+     "id": "gurudaspromos/54669",
+     "nome": "REFIL DE MACH3",
+     "preco": 41.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54669"
     }
    ]
   },
@@ -52645,6 +53331,20 @@
     }
    ]
   },
+  "acompanhar cada conforto foam fresh passo pra": {
+   "quando": "2026-12-14T13:30:33.944548+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-14",
+     "id": "gurudaspromos/54936",
+     "nome": "CONFORTO FRESH FOAM PRA ACOMPANHAR CADA PASSO",
+     "preco": 558.99,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54936"
+    }
+   ]
+  },
   "acompanhar conforto dia estilo nos pes pra": {
    "quando": "2026-12-11T13:10:45.779255+00:00",
    "regs": [
@@ -75220,18 +75920,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-09T14:40:43.771933+00:00",
-   "final": 2696.61,
-   "link": "https://s.shopee.com.br/3VmQNLf6BW",
-   "loja": "shopee",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "11 KG PRA DAR CONTA DA ROUPA",
-   "normal": 2696.61,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54194"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-09T14:50:30.346991+00:00",
    "final": 2999.0,
@@ -78865,6 +79553,18 @@
    "normal": 308.51,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/54934"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-14T13:30:33.944575+00:00",
+   "final": 558.99,
+   "link": "https://meli.la/1WfdHUG",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "CONFORTO FRESH FOAM PRA ACOMPANHAR CADA PASSO",
+   "normal": 558.99,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54936"
   }
  ],
  "radar_vistos": {
@@ -78916,6 +79616,9 @@
   "1 3 aspirador autolimpante modos po vertical|1060": {
    "pelandobr": "2026-12-14T11:40:57.070982+00:00"
   },
+  "100 bluetooth caixa infinite som torre waaw|700": {
+   "achadosdotb": "2026-12-14T13:30:30.588641+00:00"
+  },
   "100 colchao conforto conhecer duas emma faces noites|1640": {
    "gurudaspromos": "2026-12-13T13:50:36.664530+00:00"
   },
@@ -78961,6 +79664,9 @@
   },
   "127v 434 by litros philco prf535id refrigerador side|3240": {
    "pechinchou": "2026-12-13T17:30:27.015536+00:00"
+  },
+  "128 15 apple gb iphone|3500": {
+   "pechinchou": "2026-12-14T13:30:30.592040+00:00"
   },
   "128 16e apple gb iphone|3040": {
    "pechinchou": "2026-12-14T13:00:37.616054+00:00"
@@ -79010,8 +79716,8 @@
   "16 256gb 3 fe16 full hd notebook ryzen|2420": {
    "achadosdotb": "2026-12-13T18:30:30.840146+00:00"
   },
-  "1700w 5l 6 8 air britania fryer funcoes|280": {
-   "pelandobr": "2026-12-13T13:30:25.594283+00:00"
+  "16 aparelho barbear carga gillette mach3 sensitive|80": {
+   "pechinchou": "2026-12-14T13:30:30.593414+00:00"
   },
   "1700w encarar limpeza pesada potencia pra quintal|800": {
    "gurudaspromos": "2026-12-13T13:50:36.664880+00:00"
@@ -79102,9 +79808,6 @@
   },
   "3 assinatura bros bundle mario meses nintendo oled|1660": {
    "cupons_desconto": "2026-12-13T22:50:23.786805+00:00"
-  },
-  "3 camisetas grafitti logo oakley|140": {
-   "gurudaspromos": "2026-12-13T13:30:25.595340+00:00"
   },
   "3 console mario meses nintendo online switch wonder|1480": {
    "achadosdotb": "2026-12-14T13:20:25.322588+00:00"
@@ -79264,6 +79967,9 @@
   "acao entra essa limpeza pesada wap|400": {
    "gurudaspromos": "2026-12-14T12:50:28.858748+00:00"
   },
+  "acompanhar cada conforto foam fresh passo pra|560": {
+   "gurudaspromos": "2026-12-14T13:30:33.324695+00:00"
+  },
   "adulto camisa hering linho longa manga masculina slim|160": {
    "pechinchou": "2026-12-13T15:00:35.877334+00:00"
   },
@@ -79352,31 +80058,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:20:23.885105+00:00"
+   "ultimo_ok": "2026-12-14T13:30:29.263558+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:20:23.131288+00:00"
+   "ultimo_ok": "2026-12-14T13:30:28.593806+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:20:24.724254+00:00"
+   "ultimo_ok": "2026-12-14T13:30:30.031074+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:20:24.990213+00:00"
+   "ultimo_ok": "2026-12-14T13:30:30.284566+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:20:25.285252+00:00"
+   "ultimo_ok": "2026-12-14T13:30:30.549937+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:20:24.336700+00:00"
+   "ultimo_ok": "2026-12-14T13:30:29.631960+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:20:23.513778+00:00"
+   "ultimo_ok": "2026-12-14T13:30:28.861876+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -79387,7 +80093,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-14T10:20:29-03:00",
+ "ultima_execucao": "2026-12-14T10:30:34-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -79653,6 +80359,11 @@
    "datas": "?",
    "quando": "2026-12-04T14:30:27.471825+00:00"
   },
+  "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/": {
+   "datas": "?",
+   "quando": "2026-12-14T13:30:34.733240+00:00",
+   "texto": ""
+  },
   "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-itau-3/": {
    "datas": "?",
    "quando": "2026-12-07T15:30:29.985121+00:00",
@@ -79729,8 +80440,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14783",
-   "achadosdotb/14784",
    "achadosdotb/14785",
    "achadosdotb/14786",
    "achadosdotb/14787",
@@ -80028,7 +80737,9 @@
    "achadosdotb/15079",
    "achadosdotb/15080",
    "achadosdotb/15081",
-   "achadosdotb/15082"
+   "achadosdotb/15082",
+   "achadosdotb/15083",
+   "achadosdotb/15084"
   ],
   "cupons_desconto": [
    "cupons_desconto/85001",
@@ -80333,9 +81044,6 @@
    "cupons_desconto/85300"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54636",
-   "gurudaspromos/54637",
-   "gurudaspromos/54638",
    "gurudaspromos/54639",
    "gurudaspromos/54640",
    "gurudaspromos/54641",
@@ -80632,7 +81340,10 @@
    "gurudaspromos/54932",
    "gurudaspromos/54933",
    "gurudaspromos/54934",
-   "gurudaspromos/54935"
+   "gurudaspromos/54935",
+   "gurudaspromos/54936",
+   "gurudaspromos/54937",
+   "gurudaspromos/54938"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -80978,14 +81689,10 @@
    "passageirodeprimeira/30105",
    "passageirodeprimeira/30106",
    "passageirodeprimeira/30107",
-   "passageirodeprimeira/30108"
+   "passageirodeprimeira/30108",
+   "passageirodeprimeira/30109"
   ],
   "pechinchou": [
-   "pechinchou/245743",
-   "pechinchou/245744",
-   "pechinchou/245745",
-   "pechinchou/245746",
-   "pechinchou/245747",
    "pechinchou/245748",
    "pechinchou/245749",
    "pechinchou/245750",
@@ -81280,11 +81987,14 @@
    "pechinchou/246039",
    "pechinchou/246040",
    "pechinchou/246041",
-   "pechinchou/246042"
+   "pechinchou/246042",
+   "pechinchou/246043",
+   "pechinchou/246044",
+   "pechinchou/246045",
+   "pechinchou/246046",
+   "pechinchou/246047"
   ],
   "pelandobr": [
-   "pelandobr/105227",
-   "pelandobr/105228",
    "pelandobr/105229",
    "pelandobr/105230",
    "pelandobr/105231",
@@ -81582,7 +82292,9 @@
    "pelandobr/105523",
    "pelandobr/105524",
    "pelandobr/105525",
-   "pelandobr/105526"
+   "pelandobr/105526",
+   "pelandobr/105527",
+   "pelandobr/105528"
   ]
  }
 }
