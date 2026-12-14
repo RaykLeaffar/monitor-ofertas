@@ -1068,6 +1068,7 @@
    "CEL100": "2026-12-12T15:40:19.304066+00:00",
    "CUPOM10": "2026-12-11T19:20:23.801746+00:00",
    "CUPOMCREME30": "2026-12-11T13:20:20.485656+00:00",
+   "CUPOMDIABIKE": "2026-12-14T14:00:40.676699+00:00",
    "CUPOMDIACOCINERO": "2026-12-09T13:10:20.370111+00:00",
    "CUPOMDIAESCOVA": "2026-12-11T15:20:25.923378+00:00",
    "CUPOMDIANATAL": "2026-12-08T13:40:24.788007+00:00",
@@ -1155,11 +1156,14 @@
    "CSMELI": "2026-12-12T19:20:26.381147+00:00",
    "CUPOM": "2026-12-12T03:30:25.231607+00:00",
    "CUPOMDEOURO": "2026-12-09T22:10:30.945739+00:00",
+   "CUPOMESPECIAL30": "2026-12-14T14:00:40.676699+00:00",
    "CUPOMRELAMPAGO": "2026-12-07T17:40:24.746018+00:00",
+   "CUPOMRELAMPAGO30": "2026-12-14T14:00:40.676699+00:00",
    "D4MELI": "2026-12-13T14:50:17.550224+00:00",
    "DATADUPLAMELI": "2026-12-12T23:10:30.702600+00:00",
    "DESCONTABF300": "2026-12-08T18:30:25.538666+00:00",
    "DESCONTACO": "2026-12-12T16:20:23.511495+00:00",
+   "EQUILIBRIOML": "2026-12-14T14:00:40.676699+00:00",
    "ESPORTES": "2026-12-11T03:00:29.268142+00:00",
    "ESQUENTA": "2026-12-09T18:00:32.977383+00:00",
    "ETMELI": "2026-12-08T19:30:30.826803+00:00",
@@ -1214,7 +1218,7 @@
    "MELIMAIS": "2026-12-11T23:50:19.965704+00:00",
    "MELIMAYBELLINE": "2026-12-12T16:20:23.511495+00:00",
    "MELIOFF35": "2026-12-13T16:30:29.372880+00:00",
-   "MELIRO": "2026-12-14T13:50:23.729271+00:00",
+   "MELIRO": "2026-12-14T14:00:40.676699+00:00",
    "MELIS0": "2026-12-13T21:20:24.994652+00:00",
    "MELISUPERCLUB": "2026-12-13T20:40:20.468594+00:00",
    "MELIUM": "2026-12-08T19:10:26.862959+00:00",
@@ -1233,6 +1237,7 @@
    "NKMELI": "2026-12-13T22:40:20.369647+00:00",
    "NOVO": "2026-12-10T15:10:23.584820+00:00",
    "OFERTAHOJE": "2026-12-12T23:40:18.912676+00:00",
+   "OFERTANAMAO": "2026-12-14T14:00:40.676699+00:00",
    "OFERTAS": "2026-12-08T15:40:21.124698+00:00",
    "OFERTATECHCASA": "2026-12-07T21:50:24.380178+00:00",
    "OFERTAVIPML": "2026-12-11T01:50:27.051634+00:00",
@@ -1269,6 +1274,7 @@
    "USMELI": "2026-12-08T14:00:40.491205+00:00",
    "VALEAPENANOML": "2026-12-11T11:30:25.288326+00:00",
    "VALEHOJEMELI": "2026-12-14T12:40:21.698408+00:00",
+   "VANTAGEMMELI": "2026-12-14T14:00:40.676699+00:00",
    "VERAO20": "2026-12-11T21:20:35.210943+00:00",
    "VIDASAUDAVEL": "2026-12-11T12:40:25.295783+00:00",
    "W9MELI": "2026-12-13T15:00:33.583179+00:00",
@@ -56696,6 +56702,20 @@
     }
    ]
   },
+  "ama correr fuelcell leveza pra quem rebel resposta v5": {
+   "quando": "2026-12-14T14:00:44.138602+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-14",
+     "id": "gurudaspromos/54952",
+     "nome": "FUELCELL REBEL V5 LEVEZA E RESPOSTA PRA QUEM AMA CORRER",
+     "preco": 642.9,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54952"
+    }
+   ]
+  },
   "anc buds core fio fone galaxy samsung sem": {
    "quando": "2026-12-13T05:00:30.673506+00:00",
    "regs": [
@@ -76007,18 +76027,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-09T16:00:40.511609+00:00",
-   "final": 854.05,
-   "link": "https://tecno.click/43s",
-   "loja": "magalu",
-   "motivo": "sem histórico suficiente (2 promoções em 1 meses)",
-   "nome": "Caixa de Som Philco 2000W com Bluetooth e Bateria 20h",
-   "normal": 599.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14270"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-09T16:40:45.774162+00:00",
    "final": 239.52,
    "link": "https://tecno.click/fpw",
@@ -79651,6 +79659,18 @@
    "normal": 370.6,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/54943"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-14T14:00:44.138631+00:00",
+   "final": 642.9,
+   "link": "https://meli.la/1qJ9ASV",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "FUELCELL REBEL V5 LEVEZA E RESPOSTA PRA QUEM AMA CORRER",
+   "normal": 642.9,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54952"
   }
  ],
  "radar_vistos": {
@@ -79707,9 +79727,6 @@
   },
   "100 bluetooth caixa infinite som torre waaw|700": {
    "achadosdotb": "2026-12-14T13:30:30.588641+00:00"
-  },
-  "100 colchao conforto conhecer duas emma faces noites|1640": {
-   "gurudaspromos": "2026-12-13T13:50:36.664530+00:00"
   },
   "10000pa aspira aspirador passa po robo v50 varre|1000": {
    "gurudaspromos": "2026-12-13T15:20:25.615351+00:00"
@@ -79820,9 +79837,6 @@
   "16 aparelho barbear carga gillette mach3 sensitive|80": {
    "pechinchou": "2026-12-14T13:30:30.593414+00:00"
   },
-  "1700w encarar limpeza pesada potencia pra quintal|800": {
-   "gurudaspromos": "2026-12-13T13:50:36.664880+00:00"
-  },
   "175 530bt 76h bateria jbl potente som tune|180": {
    "achadosdotb": "2026-12-13T16:50:26.590555+00:00"
   },
@@ -79864,9 +79878,6 @@
   },
   "2026 32 ai hd lb650 lg smart tv|980": {
    "pechinchou": "2026-12-13T17:10:54.030601+00:00"
-  },
-  "230 defrost geladeira hq litros refrigerador|1300": {
-   "gurudaspromos": "2026-12-13T13:50:37.520307+00:00"
   },
   "24 diversao hd philco praticidade roku smart tv|760": {
    "achadosdotb": "2026-12-14T01:10:58.199263+00:00"
@@ -79936,6 +79947,9 @@
   },
   "38 39 iii masculino oakley tenis voyage|180": {
    "cupons_desconto": "2026-12-13T20:50:23.102157+00:00"
+  },
+  "4 cadeiras dobravel espaco ganhar mesa pra precisar|340": {
+   "gurudaspromos": "2026-12-14T14:00:43.494323+00:00"
   },
   "4 controle dualshock fio ps4 sem|200": {
    "achadosdotb": "2026-12-14T12:50:27.608633+00:00"
@@ -80083,6 +80097,9 @@
   "ai desempenho galaxy maximo s26 samsung|4640": {
    "achadosdotb": "2026-12-13T18:00:32.076944+00:00"
   },
+  "ama correr fuelcell leveza pra quem rebel resposta|640": {
+   "gurudaspromos": "2026-12-14T14:00:43.495852+00:00"
+  },
   "aproveita garantir pra seu|2160": {
    "gurudaspromos": "2026-12-14T13:20:25.324016+00:00"
   },
@@ -80109,9 +80126,6 @@
   },
   "bluetooth buds core fone galaxy ouvido samsung|180": {
    "pelandobr": "2026-12-13T18:00:32.075393+00:00"
-  },
-  "bt galaxy samsung smartwatch watch9|1360": {
-   "pelandobr": "2026-12-13T13:50:36.660755+00:00"
   },
   "buds cancelamento core fio fone galaxy inteligente interprete|180": {
    "pechinchou": "2026-12-13T17:10:54.030290+00:00"
@@ -80165,31 +80179,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:50:24.927533+00:00"
+   "ultimo_ok": "2026-12-14T14:00:41.960356+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:50:24.336654+00:00"
+   "ultimo_ok": "2026-12-14T14:00:41.294849+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:50:25.478566+00:00"
+   "ultimo_ok": "2026-12-14T14:00:42.860260+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:50:25.720578+00:00"
+   "ultimo_ok": "2026-12-14T14:00:43.102620+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:50:25.978951+00:00"
+   "ultimo_ok": "2026-12-14T14:00:43.461522+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:50:25.189275+00:00"
+   "ultimo_ok": "2026-12-14T14:00:42.420828+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:50:24.596214+00:00"
+   "ultimo_ok": "2026-12-14T14:00:41.691941+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -80200,7 +80214,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-14T10:50:28-03:00",
+ "ultima_execucao": "2026-12-14T11:00:44-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -80552,7 +80566,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14788",
    "achadosdotb/14789",
    "achadosdotb/14790",
    "achadosdotb/14791",
@@ -80851,7 +80864,8 @@
    "achadosdotb/15084",
    "achadosdotb/15085",
    "achadosdotb/15086",
-   "achadosdotb/15087"
+   "achadosdotb/15087",
+   "achadosdotb/15088"
   ],
   "cupons_desconto": [
    "cupons_desconto/85002",
@@ -81156,12 +81170,6 @@
    "cupons_desconto/85301"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54647",
-   "gurudaspromos/54648",
-   "gurudaspromos/54649",
-   "gurudaspromos/54650",
-   "gurudaspromos/54651",
-   "gurudaspromos/54652",
    "gurudaspromos/54653",
    "gurudaspromos/54654",
    "gurudaspromos/54655",
@@ -81455,7 +81463,13 @@
    "gurudaspromos/54943",
    "gurudaspromos/54944",
    "gurudaspromos/54945",
-   "gurudaspromos/54946"
+   "gurudaspromos/54946",
+   "gurudaspromos/54947",
+   "gurudaspromos/54948",
+   "gurudaspromos/54949",
+   "gurudaspromos/54950",
+   "gurudaspromos/54951",
+   "gurudaspromos/54952"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -81618,7 +81632,8 @@
    "melhoresdestinos/20682",
    "melhoresdestinos/20683",
    "melhoresdestinos/20684",
-   "melhoresdestinos/20685"
+   "melhoresdestinos/20685",
+   "melhoresdestinos/20686"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -81808,8 +81823,6 @@
    "passageirodeprimeira/30111"
   ],
   "pechinchou": [
-   "pechinchou/245748",
-   "pechinchou/245749",
    "pechinchou/245750",
    "pechinchou/245751",
    "pechinchou/245752",
@@ -82107,11 +82120,11 @@
    "pechinchou/246044",
    "pechinchou/246045",
    "pechinchou/246046",
-   "pechinchou/246047"
+   "pechinchou/246047",
+   "pechinchou/246048",
+   "pechinchou/246049"
   ],
   "pelandobr": [
-   "pelandobr/105231",
-   "pelandobr/105232",
    "pelandobr/105233",
    "pelandobr/105234",
    "pelandobr/105235",
@@ -82409,7 +82422,9 @@
    "pelandobr/105527",
    "pelandobr/105528",
    "pelandobr/105529",
-   "pelandobr/105530"
+   "pelandobr/105530",
+   "pelandobr/105531",
+   "pelandobr/105532"
   ]
  }
 }
