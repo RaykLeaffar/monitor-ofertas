@@ -1057,7 +1057,6 @@
    "CUPOMMOP": "2026-12-11T17:00:28.829964+00:00",
    "CUPOMNUT10": "2026-12-09T17:00:36.937165+00:00",
    "CUPOMUD30": "2026-12-09T14:50:27.148885+00:00",
-   "ELFO150": "2026-12-07T13:20:18.743410+00:00",
    "EPCOM5": "2026-12-13T20:40:20.468594+00:00",
    "FERIAS20": "2026-12-08T23:10:23.821686+00:00",
    "HOHOHO220": "2026-12-07T21:00:33.864493+00:00",
@@ -1132,7 +1131,7 @@
    "CLIENTEVIP": "2026-12-11T11:00:32.614053+00:00",
    "CONFEREAPROMO": "2026-12-13T22:00:27.782522+00:00",
    "CORREAGORA": "2026-12-13T00:40:24.800976+00:00",
-   "CORREAQUI": "2026-12-14T13:10:22.199237+00:00",
+   "CORREAQUI": "2026-12-14T13:20:22.527148+00:00",
    "CORREAQUINOML": "2026-12-10T19:00:30.659591+00:00",
    "CSMELI": "2026-12-12T19:20:26.381147+00:00",
    "CUPOM": "2026-12-12T03:30:25.231607+00:00",
@@ -1249,7 +1248,6 @@
    "TECHPRACASA": "2026-12-13T18:30:27.761192+00:00",
    "TQMELI1": "2026-12-12T18:50:20.064828+00:00",
    "TTMELI": "2026-12-12T05:40:23.588621+00:00",
-   "UDMELI": "2026-12-07T13:20:18.743410+00:00",
    "USMELI": "2026-12-08T14:00:40.491205+00:00",
    "VALEAPENANOML": "2026-12-11T11:30:25.288326+00:00",
    "VALEHOJEMELI": "2026-12-14T12:40:21.698408+00:00",
@@ -1279,6 +1277,7 @@
    "ELETRONATAL": "2026-12-07T19:50:28.192201+00:00",
    "LIQUIDA": "2026-12-07T17:40:24.746018+00:00",
    "MELHORESDESTINOS8": "2026-12-07T17:00:37.305401+00:00",
+   "MELIRO": "2026-12-14T13:20:22.527148+00:00",
    "MERCADO": "2026-12-09T16:50:21.968786+00:00",
    "VALEHOJEMELI": "2026-12-14T12:20:28.051744+00:00"
   },
@@ -57414,6 +57413,20 @@
     }
    ]
   },
+  "aproveita garantir pra seu": {
+   "quando": "2026-12-14T13:20:26.095983+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-14",
+     "id": "gurudaspromos/54933",
+     "nome": "APROVEITA PRA GARANTIR O SEU",
+     "preco": 2150.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54933"
+    }
+   ]
+  },
   "aquela calca camiseta combina coringa que": {
    "quando": "2026-12-08T15:20:28.772986+00:00",
    "regs": [
@@ -68097,6 +68110,20 @@
     }
    ]
   },
+  "eletrica mais muito panela pra praticidade preparar pressao receitas suas": {
+   "quando": "2026-12-14T13:20:29.598683+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-14",
+     "id": "gurudaspromos/54934",
+     "nome": "PANELA DE PRESSÃO ELÉTRICA PRA PREPARAR SUAS RECEITAS COM MUITO MAIS PRATICIDADE",
+     "preco": 308.51,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54934"
+    }
+   ]
+  },
   "ergonomico lift logitech mouse vertical": {
    "quando": "2026-12-08T12:30:31.189202+00:00",
    "regs": [
@@ -75193,30 +75220,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "cupons_desconto",
-   "data": "2026-12-09T14:30:33.511046+00:00",
-   "final": 774.39,
-   "link": "https://promoby.me/zwtvfxk4e6",
-   "loja": "centauro",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Tênis Masculino Puma Activate Nitro Tr Hyrox - Tam 41",
-   "normal": 774.39,
-   "nota": 55,
-   "post": "https://t.me/cupons_desconto/85168"
-  },
-  {
-   "canal": "pelandobr",
-   "data": "2026-12-09T14:30:34.460326+00:00",
-   "final": 418.0,
-   "link": "https://pelando.promo/Nbn8V",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (3 promoções em 1 meses)",
-   "nome": "Placa Mãe MSI Pro B840m-b AM5",
-   "normal": 305.0,
-   "nota": 55,
-   "post": "https://t.me/pelandobr/104852"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-09T14:40:43.771933+00:00",
    "final": 2696.61,
@@ -78838,6 +78841,30 @@
    "normal": 1656.0,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/54931"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-14T13:20:26.096009+00:00",
+   "final": 2150.0,
+   "link": "https://meli.la/1JV7xxF",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "APROVEITA PRA GARANTIR O SEU",
+   "normal": 2150.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54933"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-14T13:20:29.598713+00:00",
+   "final": 308.51,
+   "link": "https://meli.la/1iQZzPu",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "PANELA DE PRESSÃO ELÉTRICA PRA PREPARAR SUAS RECEITAS COM MUITO MAIS PRATICIDADE",
+   "normal": 308.51,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54934"
   }
  ],
  "radar_vistos": {
@@ -78903,9 +78930,6 @@
   },
   "107w fi hp impressora laser monocromatica wi|900": {
    "achadosdotb": "2026-12-14T03:41:00.079374+00:00"
-  },
-  "1080p 320 full hd hy magcubic projetor|480": {
-   "achadosdotb": "2026-12-13T13:11:13.063962+00:00"
   },
   "11 14 5kg cesto efficient electrolux inox lavadora|1700": {
    "pechinchou": "2026-12-13T19:10:48.683926+00:00"
@@ -79082,6 +79106,9 @@
   "3 camisetas grafitti logo oakley|140": {
    "gurudaspromos": "2026-12-13T13:30:25.595340+00:00"
   },
+  "3 console mario meses nintendo online switch wonder|1480": {
+   "achadosdotb": "2026-12-14T13:20:25.322588+00:00"
+  },
   "3 masculino mizuno tenis titan wave|200": {
    "cupons_desconto": "2026-12-13T16:00:32.619411+00:00"
   },
@@ -79249,14 +79276,14 @@
   "ai desempenho galaxy maximo s26 samsung|4640": {
    "achadosdotb": "2026-12-13T18:00:32.076944+00:00"
   },
+  "aproveita garantir pra seu|2160": {
+   "gurudaspromos": "2026-12-14T13:20:25.324016+00:00"
+  },
   "armario compacta cozinha demobile select|840": {
    "gurudaspromos": "2026-12-14T00:30:30.130017+00:00"
   },
   "asics gel quantum tenis|260": {
    "cupons_desconto": "2026-12-14T12:50:26.150665+00:00"
-  },
-  "aspirador k800 laser pano passa robo|600": {
-   "pelandobr": "2026-12-13T13:20:25.344111+00:00"
   },
   "ate bonita dia merece mesa refeicao|220": {
    "gurudaspromos": "2026-12-14T12:50:28.858211+00:00"
@@ -79300,6 +79327,9 @@
   "cozinha grande instalar lavada louca maquina precisar sem|900": {
    "gurudaspromos": "2026-12-13T20:20:26.465099+00:00"
   },
+  "diversao lado mario nintendo pra super switch todo|1480": {
+   "gurudaspromos": "2026-12-14T13:20:25.323522+00:00"
+  },
   "driving experiencia force g920 imersiva logitech|1460": {
    "achadosdotb": "2026-12-13T19:30:26.710702+00:00"
   },
@@ -79308,6 +79338,9 @@
   },
   "eau legend toilette|520": {
    "gurudaspromos": "2026-12-13T18:00:33.939587+00:00"
+  },
+  "eletrica mais muito panela pra praticidade preparar pressao|300": {
+   "gurudaspromos": "2026-12-14T13:20:26.096754+00:00"
   },
   "iii masculino oakley tenis voyage|180": {
    "cupons_desconto": "2026-12-13T20:50:22.534078+00:00"
@@ -79319,31 +79352,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:10:23.560281+00:00"
+   "ultimo_ok": "2026-12-14T13:20:23.885105+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:10:22.884688+00:00"
+   "ultimo_ok": "2026-12-14T13:20:23.131288+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:10:24.391870+00:00"
+   "ultimo_ok": "2026-12-14T13:20:24.724254+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:10:24.628186+00:00"
+   "ultimo_ok": "2026-12-14T13:20:24.990213+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:10:26.033869+00:00"
+   "ultimo_ok": "2026-12-14T13:20:25.285252+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:10:23.934516+00:00"
+   "ultimo_ok": "2026-12-14T13:20:24.336700+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T13:10:23.277563+00:00"
+   "ultimo_ok": "2026-12-14T13:20:23.513778+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -79354,7 +79387,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-14T10:11:08-03:00",
+ "ultima_execucao": "2026-12-14T10:20:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -79696,8 +79729,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14781",
-   "achadosdotb/14782",
    "achadosdotb/14783",
    "achadosdotb/14784",
    "achadosdotb/14785",
@@ -79995,10 +80026,11 @@
    "achadosdotb/15077",
    "achadosdotb/15078",
    "achadosdotb/15079",
-   "achadosdotb/15080"
+   "achadosdotb/15080",
+   "achadosdotb/15081",
+   "achadosdotb/15082"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85000",
    "cupons_desconto/85001",
    "cupons_desconto/85002",
    "cupons_desconto/85003",
@@ -80297,13 +80329,10 @@
    "cupons_desconto/85296",
    "cupons_desconto/85297",
    "cupons_desconto/85298",
-   "cupons_desconto/85299"
+   "cupons_desconto/85299",
+   "cupons_desconto/85300"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54632",
-   "gurudaspromos/54633",
-   "gurudaspromos/54634",
-   "gurudaspromos/54635",
    "gurudaspromos/54636",
    "gurudaspromos/54637",
    "gurudaspromos/54638",
@@ -80599,7 +80628,11 @@
    "gurudaspromos/54928",
    "gurudaspromos/54929",
    "gurudaspromos/54930",
-   "gurudaspromos/54931"
+   "gurudaspromos/54931",
+   "gurudaspromos/54932",
+   "gurudaspromos/54933",
+   "gurudaspromos/54934",
+   "gurudaspromos/54935"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -81250,8 +81283,6 @@
    "pechinchou/246042"
   ],
   "pelandobr": [
-   "pelandobr/105225",
-   "pelandobr/105226",
    "pelandobr/105227",
    "pelandobr/105228",
    "pelandobr/105229",
@@ -81549,7 +81580,9 @@
    "pelandobr/105521",
    "pelandobr/105522",
    "pelandobr/105523",
-   "pelandobr/105524"
+   "pelandobr/105524",
+   "pelandobr/105525",
+   "pelandobr/105526"
   ]
  }
 }
