@@ -1199,7 +1199,7 @@
    "MELI4A": "2026-12-10T12:30:27.028351+00:00",
    "MELI4J": "2026-12-07T19:00:47.223367+00:00",
    "MELI8T": "2026-12-13T12:40:19.424680+00:00",
-   "MELIASC12": "2026-12-14T18:20:26.737266+00:00",
+   "MELIASC12": "2026-12-14T18:30:27.721236+00:00",
    "MELICOMPRAAI": "2026-12-10T13:00:33.166215+00:00",
    "MELICUPOM": "2026-12-11T17:40:27.337304+00:00",
    "MELIELSEVE": "2026-12-13T18:00:29.051981+00:00",
@@ -41816,6 +41816,47 @@
     }
    ]
   },
+  "3atm aurafit g12 gps smartwatch": {
+   "quando": "2026-12-14T18:30:33.340646+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-19",
+     "id": "pelandobr/102052",
+     "nome": "Smartwatch Aurafit G12 GPS Resistência Água Preto",
+     "preco": 219.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/102052"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-03",
+     "id": "pechinchou/243716",
+     "nome": "Relógio Smartwatch Aurafit G12, Gps, Resistência À Água 3atm Preto Mesh Preto Ve",
+     "preco": 178.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/243716"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-16",
+     "id": "gurudaspromos/50650",
+     "nome": "Smartwatch Aurafit G12, Gps",
+     "preco": 228.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/50650"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-14",
+     "id": "gurudaspromos/54997",
+     "nome": "Smartwatch Aurafit G12 GPS 3atm",
+     "preco": 228.77,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54997"
+    }
+   ]
+  },
   "3d 45h anc basike bateria fone som": {
    "quando": "2026-12-07T18:00:39.804472+00:00",
    "regs": []
@@ -78172,19 +78213,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-10T04:20:24.876122+00:00",
-   "final": 2437.08,
-   "link": "https://tecno.click/fan",
-   "loja": "shopee",
-   "minimo": 1949.9,
-   "motivo": "+25% do menor preço do histórico",
-   "nome": "Notebook Acer Aspire Go 15 com i3 e 256GB SSD",
-   "normal": 2622.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14385"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-10T04:30:31.511268+00:00",
    "final": 2807.0,
    "link": "https://tecno.click/jjb",
@@ -81818,6 +81846,18 @@
    "normal": 1273.0,
    "nota": 55,
    "post": "https://t.me/pechinchou/246106"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-14T18:30:33.340685+00:00",
+   "final": 228.77,
+   "link": "https://meli.la/16QZr8v",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (3 promoções em 1 meses)",
+   "nome": "Smartwatch Aurafit G12 GPS 3atm",
+   "normal": 219.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54997"
   }
  ],
  "radar_vistos": {
@@ -81905,6 +81945,9 @@
   "1080p 14 android full hd led projetor smart|460": {
    "achadosdotb": "2026-12-14T15:50:27.976869+00:00"
   },
+  "10kg 110v eco lavadora lavamax le1021pr prata roupas|460": {
+   "pechinchou": "2026-12-14T18:30:32.360898+00:00"
+  },
   "11 128gb 4g 8gb armazenamento caneta capa fi|1280": {
    "pechinchou": "2026-12-14T18:10:43.050268+00:00"
   },
@@ -81981,9 +82024,6 @@
   "1400w 1500psi 1800 220v 360l alta compacta lavadora|200": {
    "pechinchou": "2026-12-14T12:50:28.856045+00:00"
   },
-  "140m2 1500 6 cobertura fi intelbras roteador w6|200": {
-   "achadosdotb": "2026-12-13T18:30:30.839297+00:00"
-  },
   "144hz 1ms 23 8 acer displayport full gamer|480": {
    "pechinchou": "2026-12-14T15:50:29.801613+00:00"
   },
@@ -82002,11 +82042,11 @@
   "15 maca olha|3500": {
    "gurudaspromos": "2026-12-14T13:41:03.055521+00:00"
   },
+  "15c bateria duradoura potencia redmi xiaomi|1280": {
+   "achadosdotb": "2026-12-14T18:30:32.360247+00:00"
+  },
   "16 210h 5 5050 512gb 8gb acer core|5800": {
    "pelandobr": "2026-12-14T12:30:32.005718+00:00"
-  },
-  "16 256gb 3 fe16 full hd notebook ryzen|2420": {
-   "achadosdotb": "2026-12-13T18:30:30.840146+00:00"
   },
   "16 512gb acer aspire go notebook ssd|3420": {
    "achadosdotb": "2026-12-14T17:10:47.286237+00:00"
@@ -82145,6 +82185,9 @@
   },
   "38 39 iii masculino oakley tenis voyage|180": {
    "cupons_desconto": "2026-12-13T20:50:23.102157+00:00"
+  },
+  "3atm aurafit g12 gps smartwatch|220": {
+   "gurudaspromos": "2026-12-14T18:30:32.362058+00:00"
   },
   "4 cadeiras dobravel espaco ganhar mesa pra precisar|340": {
    "gurudaspromos": "2026-12-14T14:00:43.494323+00:00"
@@ -82418,31 +82461,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T18:20:29.697243+00:00"
+   "ultimo_ok": "2026-12-14T18:30:28.977261+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T18:20:27.277983+00:00"
+   "ultimo_ok": "2026-12-14T18:30:28.300204+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T18:20:31.818812+00:00"
+   "ultimo_ok": "2026-12-14T18:30:29.846451+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T18:20:32.069301+00:00"
+   "ultimo_ok": "2026-12-14T18:30:30.129734+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T18:20:32.430314+00:00"
+   "ultimo_ok": "2026-12-14T18:30:32.339098+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T18:20:29.958128+00:00"
+   "ultimo_ok": "2026-12-14T18:30:29.352099+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T18:20:27.589420+00:00"
+   "ultimo_ok": "2026-12-14T18:30:28.582616+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -82453,7 +82496,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-14T15:20:32-03:00",
+ "ultima_execucao": "2026-12-14T15:30:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -82810,7 +82853,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14847",
    "achadosdotb/14848",
    "achadosdotb/14849",
    "achadosdotb/14850",
@@ -83109,7 +83151,8 @@
    "achadosdotb/15143",
    "achadosdotb/15144",
    "achadosdotb/15145",
-   "achadosdotb/15146"
+   "achadosdotb/15146",
+   "achadosdotb/15147"
   ],
   "cupons_desconto": [
    "cupons_desconto/85014",
@@ -83414,7 +83457,6 @@
    "cupons_desconto/85313"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54697",
    "gurudaspromos/54698",
    "gurudaspromos/54699",
    "gurudaspromos/54700",
@@ -83713,7 +83755,8 @@
    "gurudaspromos/54993",
    "gurudaspromos/54994",
    "gurudaspromos/54995",
-   "gurudaspromos/54996"
+   "gurudaspromos/54996",
+   "gurudaspromos/54997"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -83884,7 +83927,8 @@
    "melhoresdestinos/20690",
    "melhoresdestinos/20691",
    "melhoresdestinos/20692",
-   "melhoresdestinos/20693"
+   "melhoresdestinos/20693",
+   "melhoresdestinos/20694"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -84082,9 +84126,6 @@
    "passageirodeprimeira/30119"
   ],
   "pechinchou": [
-   "pechinchou/245809",
-   "pechinchou/245810",
-   "pechinchou/245811",
    "pechinchou/245812",
    "pechinchou/245813",
    "pechinchou/245814",
@@ -84381,10 +84422,12 @@
    "pechinchou/246105",
    "pechinchou/246106",
    "pechinchou/246107",
-   "pechinchou/246108"
+   "pechinchou/246108",
+   "pechinchou/246109",
+   "pechinchou/246110",
+   "pechinchou/246111"
   ],
   "pelandobr": [
-   "pelandobr/105273",
    "pelandobr/105274",
    "pelandobr/105275",
    "pelandobr/105276",
@@ -84683,7 +84726,8 @@
    "pelandobr/105569",
    "pelandobr/105570",
    "pelandobr/105571",
-   "pelandobr/105572"
+   "pelandobr/105572",
+   "pelandobr/105573"
   ]
  }
 }
