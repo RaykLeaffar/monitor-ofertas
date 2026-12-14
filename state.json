@@ -1072,7 +1072,7 @@
    "INFLUDEZ300": "2026-12-09T20:40:24.453975+00:00",
    "LU100": "2026-12-10T22:10:24.021812+00:00",
    "LU200": "2026-12-10T19:00:30.659591+00:00",
-   "LU350": "2026-12-13T18:00:29.051981+00:00",
+   "LU350": "2026-12-14T12:20:28.051744+00:00",
    "LU50": "2026-12-11T15:30:29.180957+00:00",
    "MAGALU": "2026-12-10T22:30:30.992750+00:00",
    "MAGALU300": "2026-12-07T19:50:28.192201+00:00",
@@ -1106,7 +1106,6 @@
   "mercadolivre": {
    "02MELI": "2026-12-07T19:33:20.108764+00:00",
    "03MELI": "2026-12-11T16:40:41.905302+00:00",
-   "0UMELI": "2026-12-07T12:20:24.790610+00:00",
    "15OFFWATCH": "2026-12-11T21:20:35.210943+00:00",
    "2OMELI": "2026-12-10T16:10:24.750439+00:00",
    "53MELI": "2026-12-10T20:50:20.240730+00:00",
@@ -1133,6 +1132,7 @@
    "CLIENTEVIP": "2026-12-11T11:00:32.614053+00:00",
    "CONFEREAPROMO": "2026-12-13T22:00:27.782522+00:00",
    "CORREAGORA": "2026-12-13T00:40:24.800976+00:00",
+   "CORREAQUI": "2026-12-14T12:20:28.051744+00:00",
    "CORREAQUINOML": "2026-12-10T19:00:30.659591+00:00",
    "CSMELI": "2026-12-12T19:20:26.381147+00:00",
    "CUPOM": "2026-12-12T03:30:25.231607+00:00",
@@ -1277,7 +1277,8 @@
    "ELETRONATAL": "2026-12-07T19:50:28.192201+00:00",
    "LIQUIDA": "2026-12-07T17:40:24.746018+00:00",
    "MELHORESDESTINOS8": "2026-12-07T17:00:37.305401+00:00",
-   "MERCADO": "2026-12-09T16:50:21.968786+00:00"
+   "MERCADO": "2026-12-09T16:50:21.968786+00:00",
+   "VALEHOJEMELI": "2026-12-14T12:20:28.051744+00:00"
   },
   "shopee": {
    "1212D4SH0": "2026-12-13T03:30:27.654381+00:00",
@@ -16099,6 +16100,179 @@
      "preco": 5298.0,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/53872"
+    }
+   ]
+  },
+  "12kg automatica consul hasta lavar maquina": {
+   "quando": "2026-12-14T12:20:33.120708+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-10-09",
+     "id": "pelandobr/97039",
+     "nome": "Máquina Lavar Consul 12kg Branca Automática",
+     "preco": 1173.0,
+     "qtd": [
+      12.0,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/97039"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-01-09",
+     "id": "pechinchou/171084",
+     "nome": "Máquina De Lavar Automática Consul Hasta 12kg Branco cwm12ab",
+     "preco": 1349.0,
+     "qtd": [
+      12.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/171084"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-01-09",
+     "id": "pechinchou/171220",
+     "nome": "Máquina De Lavar Automática Consul Hasta 12kg Branco cwm12ab",
+     "preco": 1316.0,
+     "qtd": [
+      12.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/171220"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-01-10",
+     "id": "pechinchou/171342",
+     "nome": "Máquina De Lavar Automática Consul Hasta 12kg Branco cwm12ab",
+     "preco": 1214.0,
+     "qtd": [
+      12.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/171342"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-13",
+     "id": "pechinchou/236793",
+     "nome": "Máquina De Lavar Automática Consul Hasta 12kg Branco",
+     "preco": 1323.0,
+     "qtd": [
+      12.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/236793"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-23",
+     "id": "pechinchou/239987",
+     "nome": "Máquina De Lavar Automática Consul Hasta 12kg Branco",
+     "preco": 1439.0,
+     "qtd": [
+      12.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/239987"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-26",
+     "id": "pechinchou/240909",
+     "nome": "Máquina De Lavar Automática Consul Hasta 12kg Branco",
+     "preco": 1398.0,
+     "qtd": [
+      12.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/240909"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-28",
+     "id": "pechinchou/242573",
+     "nome": "Máquina De Lavar Automática Consul Hasta 12kg Branco",
+     "preco": 1291.0,
+     "qtd": [
+      12.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/242573"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-03",
+     "id": "pechinchou/243817",
+     "nome": "Máquina De Lavar Automática Consul Hasta 12kg Branco",
+     "preco": 1296.0,
+     "qtd": [
+      12.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/243817"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-08",
+     "id": "pechinchou/244794",
+     "nome": "Máquina De Lavar Automática Consul Hasta 12kg Branco",
+     "preco": 1291.0,
+     "qtd": [
+      12.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/244794"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245682",
+     "nome": "Máquina De Lavar Automática Consul Hasta 12kg Branco",
+     "preco": 1315.0,
+     "qtd": [
+      12.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/245682"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-14",
+     "id": "pechinchou/246020",
+     "nome": "Máquina De Lavar Automática Consul Hasta 12kg Branco",
+     "preco": 1367.0,
+     "qtd": [
+      12.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/246020"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-09-09",
+     "id": "gurudaspromos/40022",
+     "nome": "Máquina de Lavar Automática Consul Hasta 12kg 220v",
+     "preco": 1499.99,
+     "qtd": [
+      12.0,
+      "kg"
+     ],
+     "url": "https://t.me/gurudaspromos/40022"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-01",
+     "id": "gurudaspromos/48446",
+     "nome": "Máquina de Lavar Automática Consul 12kg",
+     "preco": 1252.0,
+     "qtd": [
+      12.0,
+      "kg"
+     ],
+     "url": "https://t.me/gurudaspromos/48446"
     }
    ]
   },
@@ -74114,18 +74288,6 @@
  "radar_quase": [
   {
    "canal": "gurudaspromos",
-   "data": "2026-12-09T12:30:33.578100+00:00",
-   "final": 284.9,
-   "link": "https://www.amazon.com.br/dp/B08932PLDY?linkCode=sl1&tag=gurudaspro0b8-20",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Depurador de Ar Mondial, Inox, 90cm",
-   "normal": 284.9,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54152"
-  },
-  {
-   "canal": "gurudaspromos",
    "data": "2026-12-09T12:30:34.319147+00:00",
    "final": 2019.0,
    "link": "https://meli.la/2Ep6KDe",
@@ -77755,6 +77917,19 @@
    "normal": 3699.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15069"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-14T12:20:33.120760+00:00",
+   "final": 1367.0,
+   "link": "https://pechin.co/158128",
+   "loja": "mercadolivre",
+   "minimo": 1173.0,
+   "motivo": "+17% do menor preço do histórico; o post diz \"corre*\"",
+   "nome": "Máquina De Lavar Automática Consul Hasta 12kg Branco",
+   "normal": 1315.0,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/246020"
   }
  ],
  "radar_vistos": {
@@ -77858,6 +78033,9 @@
   "128gb 12gb 6500 a6t ai bateria camera mah|780": {
    "cupons_desconto": "2026-12-13T20:50:23.637805+00:00"
   },
+  "12kg automatica consul hasta lavar maquina|1360": {
+   "pechinchou": "2026-12-14T12:20:31.360694+00:00"
+  },
   "12l air britania fryer oven|300": {
    "gurudaspromos": "2026-12-13T14:30:31.330720+00:00"
   },
@@ -77939,9 +78117,6 @@
   "240w 320 dagua jbl partybox potente prova som|2060": {
    "achadosdotb": "2026-12-13T15:50:34.840044+00:00"
   },
-  "256 air claro dourado gb iphone|5420": {
-   "gurudaspromos": "2026-12-13T12:11:42.050616+00:00"
-  },
   "256gb 299 3 galaxy marinho s25 samsung|3300": {
    "achadosdotb": "2026-12-13T22:50:23.788424+00:00"
   },
@@ -77999,9 +78174,6 @@
   "320 imersivo jbl partybox potencia som|2060": {
    "achadosdotb": "2026-12-13T16:00:34.646420+00:00"
   },
-  "360 camera colorido e27 im6 intelbras noturno visao|200": {
-   "achadosdotb": "2026-12-13T12:20:22.743047+00:00"
-  },
   "38 39 iii masculino oakley tenis voyage|180": {
    "cupons_desconto": "2026-12-13T20:50:23.102157+00:00"
   },
@@ -78046,6 +78218,9 @@
   },
   "476 brastemp brm60ak duplex free frost geladeira inox|2840": {
    "pechinchou": "2026-12-13T18:50:28.817316+00:00"
+  },
+  "480l autosense black duplex efficient electrolux free frost|3240": {
+   "pechinchou": "2026-12-14T12:20:33.121472+00:00"
   },
   "494 black bt71 bt71pv4ba duplex free frost geladeira|3600": {
    "pechinchou": "2026-12-14T11:00:35.095605+00:00"
@@ -78198,31 +78373,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T12:10:23.334357+00:00"
+   "ultimo_ok": "2026-12-14T12:20:29.774503+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T12:10:22.647932+00:00"
+   "ultimo_ok": "2026-12-14T12:20:28.924544+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T12:10:23.983340+00:00"
+   "ultimo_ok": "2026-12-14T12:20:30.588272+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T12:10:24.221966+00:00"
+   "ultimo_ok": "2026-12-14T12:20:30.969322+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T12:10:24.621413+00:00"
+   "ultimo_ok": "2026-12-14T12:20:31.337332+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T12:10:23.681136+00:00"
+   "ultimo_ok": "2026-12-14T12:20:30.181025+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T12:10:22.987657+00:00"
+   "ultimo_ok": "2026-12-14T12:20:29.316139+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -78233,7 +78408,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-14T09:11:09-03:00",
+ "ultima_execucao": "2026-12-14T09:20:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -78571,7 +78746,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14773",
    "achadosdotb/14774",
    "achadosdotb/14775",
    "achadosdotb/14776",
@@ -78870,10 +79044,10 @@
    "achadosdotb/15069",
    "achadosdotb/15070",
    "achadosdotb/15071",
-   "achadosdotb/15072"
+   "achadosdotb/15072",
+   "achadosdotb/15073"
   ],
   "cupons_desconto": [
-   "cupons_desconto/84995",
    "cupons_desconto/84996",
    "cupons_desconto/84997",
    "cupons_desconto/84998",
@@ -79172,12 +79346,10 @@
    "cupons_desconto/85291",
    "cupons_desconto/85292",
    "cupons_desconto/85293",
-   "cupons_desconto/85294"
+   "cupons_desconto/85294",
+   "cupons_desconto/85295"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54610",
-   "gurudaspromos/54611",
-   "gurudaspromos/54612",
    "gurudaspromos/54613",
    "gurudaspromos/54614",
    "gurudaspromos/54615",
@@ -79474,7 +79646,10 @@
    "gurudaspromos/54906",
    "gurudaspromos/54907",
    "gurudaspromos/54908",
-   "gurudaspromos/54909"
+   "gurudaspromos/54909",
+   "gurudaspromos/54910",
+   "gurudaspromos/54911",
+   "gurudaspromos/54912"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -79814,11 +79989,10 @@
    "passageirodeprimeira/30103",
    "passageirodeprimeira/30104",
    "passageirodeprimeira/30105",
-   "passageirodeprimeira/30106"
+   "passageirodeprimeira/30106",
+   "passageirodeprimeira/30107"
   ],
   "pechinchou": [
-   "pechinchou/245720",
-   "pechinchou/245721",
    "pechinchou/245722",
    "pechinchou/245723",
    "pechinchou/245724",
@@ -80116,11 +80290,11 @@
    "pechinchou/246016",
    "pechinchou/246017",
    "pechinchou/246018",
-   "pechinchou/246019"
+   "pechinchou/246019",
+   "pechinchou/246020",
+   "pechinchou/246021"
   ],
   "pelandobr": [
-   "pelandobr/105215",
-   "pelandobr/105216",
    "pelandobr/105217",
    "pelandobr/105218",
    "pelandobr/105219",
@@ -80418,7 +80592,9 @@
    "pelandobr/105511",
    "pelandobr/105512",
    "pelandobr/105513",
-   "pelandobr/105514"
+   "pelandobr/105514",
+   "pelandobr/105515",
+   "pelandobr/105516"
   ]
  }
 }
