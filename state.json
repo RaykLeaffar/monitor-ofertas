@@ -1037,14 +1037,13 @@
    "SMICE20OFF": "2026-12-10T20:50:20.240730+00:00",
    "SONYGAMES20": "2026-12-14T00:00:26.582630+00:00",
    "TAVALENDO20": "2026-12-14T15:50:25.403693+00:00",
-   "TERMICOS15": "2026-12-07T17:00:37.305401+00:00",
    "VENTILAR10": "2026-12-13T19:30:24.456901+00:00"
   },
   "centauro": {
    "12DO12": "2026-12-09T14:30:30.827594+00:00",
    "ACHADO": "2026-12-10T00:10:22.903833+00:00",
    "TOMA10": "2026-12-11T11:50:33.860551+00:00",
-   "TUDOPOR59": "2026-12-14T14:10:21.873248+00:00"
+   "TUDOPOR59": "2026-12-14T17:00:33.773063+00:00"
   },
   "epoca": {
    "12DO12": "2026-12-12T17:50:20.968295+00:00",
@@ -1131,7 +1130,7 @@
    "5YMELI": "2026-12-08T17:00:29.996112+00:00",
    "75MAIS1125MELI": "2026-12-11T17:10:33.015471+00:00",
    "7KMELIMAIS": "2026-12-11T17:00:28.829964+00:00",
-   "A9MELI": "2026-12-14T16:30:38.411260+00:00",
+   "A9MELI": "2026-12-14T17:00:33.773063+00:00",
    "ACABANDO": "2026-12-12T11:40:24.656262+00:00",
    "ACHEIOFF": "2026-12-08T16:50:20.342102+00:00",
    "APROVEITAHJ": "2026-12-12T00:20:33.546156+00:00",
@@ -1150,7 +1149,7 @@
    "CLIENTEVIP": "2026-12-11T11:00:32.614053+00:00",
    "CONFEREAPROMO": "2026-12-13T22:00:27.782522+00:00",
    "CORREAGORA": "2026-12-13T00:40:24.800976+00:00",
-   "CORREAQUI": "2026-12-14T16:50:23.385206+00:00",
+   "CORREAQUI": "2026-12-14T17:00:33.773063+00:00",
    "CORREAQUINOML": "2026-12-10T19:00:30.659591+00:00",
    "CSMELI": "2026-12-12T19:20:26.381147+00:00",
    "CUPOM": "2026-12-12T03:30:25.231607+00:00",
@@ -1302,7 +1301,6 @@
    "DUPLO14": "2026-12-11T13:40:33.205070+00:00",
    "ELETRONATAL": "2026-12-07T19:50:28.192201+00:00",
    "LIQUIDA": "2026-12-07T17:40:24.746018+00:00",
-   "MELHORESDESTINOS8": "2026-12-07T17:00:37.305401+00:00",
    "MELIRO": "2026-12-14T13:20:22.527148+00:00",
    "MERCADO": "2026-12-09T16:50:21.968786+00:00",
    "VALEHOJEMELI": "2026-12-14T12:20:28.051744+00:00"
@@ -17403,6 +17401,35 @@
       "kg"
      ],
      "url": "https://t.me/gurudaspromos/35615"
+    }
+   ]
+  },
+  "14 conta dar kg pra roupa semana vez": {
+   "quando": "2026-12-14T17:00:39.253031+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-10-20",
+     "id": "gurudaspromos/46519",
+     "nome": "14 KG PRA DAR CONTA DA ROUPA DA SEMANA",
+     "preco": 1538.91,
+     "qtd": [
+      14.0,
+      "kg"
+     ],
+     "url": "https://t.me/gurudaspromos/46519"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-14",
+     "id": "gurudaspromos/54985",
+     "nome": "14 KG PRA DAR CONTA DA ROUPA DA SEMANA DE UMA VEZ",
+     "preco": 1559.0,
+     "qtd": [
+      14.0,
+      "kg"
+     ],
+     "url": "https://t.me/gurudaspromos/54985"
     }
    ]
   },
@@ -70043,6 +70070,20 @@
     }
    ]
   },
+  "cuida enquanto poeira robo sofa voce": {
+   "quando": "2026-12-14T17:00:38.211287+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-14",
+     "id": "gurudaspromos/54983",
+     "nome": "VOCÊ NO SOFÁ ENQUANTO O ROBÔ CUIDA DA POEIRA",
+     "preco": 349.59,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54983"
+    }
+   ]
+  },
   "daqueles electrolux esse facilitam que rotina": {
    "quando": "2026-12-07T12:20:28.355897+00:00",
    "regs": [
@@ -77592,30 +77633,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-10T00:40:44.138627+00:00",
-   "final": 359.01,
-   "link": "https://tecno.click/8i7",
-   "loja": "shopee",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "Zelda Ocarina of Time - Edição Foil Switch 2",
-   "normal": 433.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14364"
-  },
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-10T00:40:44.667989+00:00",
-   "final": 854.1,
-   "link": "https://tecno.click/hj0",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Jovi Y21 128GB Bateria Monstro e 50MP",
-   "normal": 854.1,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14365"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-10T00:50:21.930552+00:00",
    "final": 191.8,
    "link": "https://tecno.click/w3e",
@@ -81239,6 +81256,30 @@
    "normal": 919.08,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/54982"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-14T17:00:38.211313+00:00",
+   "final": 349.59,
+   "link": "https://meli.la/2vaDJRR",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "VOCÊ NO SOFÁ ENQUANTO O ROBÔ CUIDA DA POEIRA",
+   "normal": 349.59,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54983"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-14T17:00:39.253071+00:00",
+   "final": 1559.0,
+   "link": "https://meli.la/2whA4iX",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "14 KG PRA DAR CONTA DA ROUPA DA SEMANA DE UMA VEZ",
+   "normal": 1538.91,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54985"
   }
  ],
  "radar_vistos": {
@@ -81317,9 +81358,6 @@
   "100 bluetooth caixa infinite som torre waaw|700": {
    "achadosdotb": "2026-12-14T13:30:30.588641+00:00"
   },
-  "100hz 24 24ms500 5ms full gamer hd lg|480": {
-   "achadosdotb": "2026-12-13T17:00:32.531666+00:00"
-  },
   "100w 3 5 basike bluetooth caixa dagua prova|360": {
    "achadosdotb": "2026-12-14T16:20:25.803145+00:00"
   },
@@ -81392,6 +81430,9 @@
   },
   "13kg agitator digital lavar ma512w130a maquina midea timer|1200": {
    "pechinchou": "2026-12-14T11:10:59.701288+00:00"
+  },
+  "14 conta dar kg pra roupa semana vez|1560": {
+   "gurudaspromos": "2026-12-14T17:00:38.211807+00:00"
   },
   "1400w 1500psi 1800 220v 360l alta compacta lavadora|200": {
    "pechinchou": "2026-12-14T12:50:28.856045+00:00"
@@ -81473,6 +81514,9 @@
   },
   "24 diversao hd philco praticidade roku smart tv|760": {
    "achadosdotb": "2026-12-14T01:10:58.199263+00:00"
+  },
+  "240gb a400 beneficio custo kingston otimo sata ssd|320": {
+   "achadosdotb": "2026-12-14T17:00:37.422640+00:00"
   },
   "249 ancient fisica kaku midia ps5 seal|240": {
    "achadosdotb": "2026-12-14T16:10:41.940760+00:00"
@@ -81658,9 +81702,6 @@
   "710ml aerolight fast flow garrafa glow quartz rose|160": {
    "gurudaspromos": "2026-12-14T16:40:41.918307+00:00"
   },
-  "780nc anc fone imersivo jbl som tune|360": {
-   "achadosdotb": "2026-12-13T17:00:32.530089+00:00"
-  },
   "8 antiaderentes bege ceramica jogo oikos panelas terrara|400": {
    "pechinchou": "2026-12-14T01:30:46.652433+00:00"
   },
@@ -81788,6 +81829,9 @@
   "cozinha grande instalar lavada louca maquina precisar sem|900": {
    "gurudaspromos": "2026-12-13T20:20:26.465099+00:00"
   },
+  "cuida enquanto poeira robo sofa voce|340": {
+   "gurudaspromos": "2026-12-14T17:00:37.426535+00:00"
+  },
   "diversao lado mario nintendo pra super switch todo|1480": {
    "gurudaspromos": "2026-12-14T13:20:25.323522+00:00"
   },
@@ -81822,31 +81866,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T16:50:24.919646+00:00"
+   "ultimo_ok": "2026-12-14T17:00:35.283259+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T16:50:24.199277+00:00"
+   "ultimo_ok": "2026-12-14T17:00:34.570436+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T16:50:25.599266+00:00"
+   "ultimo_ok": "2026-12-14T17:00:36.691014+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T16:50:25.821942+00:00"
+   "ultimo_ok": "2026-12-14T17:00:37.012763+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T16:50:26.167388+00:00"
+   "ultimo_ok": "2026-12-14T17:00:37.399838+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T16:50:25.231989+00:00"
+   "ultimo_ok": "2026-12-14T17:00:35.801041+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T16:50:24.578284+00:00"
+   "ultimo_ok": "2026-12-14T17:00:34.887909+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -81857,7 +81901,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-14T13:50:29-03:00",
+ "ultima_execucao": "2026-12-14T14:00:39-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -82214,8 +82258,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14826",
-   "achadosdotb/14827",
    "achadosdotb/14828",
    "achadosdotb/14829",
    "achadosdotb/14830",
@@ -82513,7 +82555,9 @@
    "achadosdotb/15122",
    "achadosdotb/15123",
    "achadosdotb/15124",
-   "achadosdotb/15125"
+   "achadosdotb/15125",
+   "achadosdotb/15126",
+   "achadosdotb/15127"
   ],
   "cupons_desconto": [
    "cupons_desconto/85014",
@@ -82818,9 +82862,6 @@
    "cupons_desconto/85313"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54683",
-   "gurudaspromos/54684",
-   "gurudaspromos/54685",
    "gurudaspromos/54686",
    "gurudaspromos/54687",
    "gurudaspromos/54688",
@@ -83117,7 +83158,10 @@
    "gurudaspromos/54979",
    "gurudaspromos/54980",
    "gurudaspromos/54981",
-   "gurudaspromos/54982"
+   "gurudaspromos/54982",
+   "gurudaspromos/54983",
+   "gurudaspromos/54984",
+   "gurudaspromos/54985"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -83481,10 +83525,6 @@
    "passageirodeprimeira/30116"
   ],
   "pechinchou": [
-   "pechinchou/245784",
-   "pechinchou/245785",
-   "pechinchou/245786",
-   "pechinchou/245787",
    "pechinchou/245788",
    "pechinchou/245789",
    "pechinchou/245790",
@@ -83780,10 +83820,13 @@
    "pechinchou/246080",
    "pechinchou/246081",
    "pechinchou/246082",
-   "pechinchou/246083"
+   "pechinchou/246083",
+   "pechinchou/246084",
+   "pechinchou/246085",
+   "pechinchou/246086",
+   "pechinchou/246087"
   ],
   "pelandobr": [
-   "pelandobr/105259",
    "pelandobr/105260",
    "pelandobr/105261",
    "pelandobr/105262",
@@ -84082,7 +84125,8 @@
    "pelandobr/105555",
    "pelandobr/105556",
    "pelandobr/105557",
-   "pelandobr/105558"
+   "pelandobr/105558",
+   "pelandobr/105559"
   ]
  }
 }
