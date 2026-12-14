@@ -1150,7 +1150,7 @@
    "CLIENTEVIP": "2026-12-11T11:00:32.614053+00:00",
    "CONFEREAPROMO": "2026-12-13T22:00:27.782522+00:00",
    "CORREAGORA": "2026-12-13T00:40:24.800976+00:00",
-   "CORREAQUI": "2026-12-14T16:40:23.293426+00:00",
+   "CORREAQUI": "2026-12-14T16:50:23.385206+00:00",
    "CORREAQUINOML": "2026-12-10T19:00:30.659591+00:00",
    "CSMELI": "2026-12-12T19:20:26.381147+00:00",
    "CUPOM": "2026-12-12T03:30:25.231607+00:00",
@@ -1198,7 +1198,6 @@
    "MELHORESPRECOS": "2026-12-11T22:40:24.800556+00:00",
    "MELHORESPROMOS30": "2026-12-12T23:10:30.702600+00:00",
    "MELI03": "2026-12-09T13:00:33.584956+00:00",
-   "MELI0R": "2026-12-07T16:50:19.549237+00:00",
    "MELI2Z": "2026-12-10T12:40:24.869328+00:00",
    "MELI4A": "2026-12-10T12:30:27.028351+00:00",
    "MELI4J": "2026-12-07T19:00:47.223367+00:00",
@@ -40198,6 +40197,20 @@
     }
    ]
   },
+  "32 grande polegadas pra roku seus streamings tela ter tv": {
+   "quando": "2026-12-14T16:50:29.169829+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-14",
+     "id": "gurudaspromos/54982",
+     "nome": "TV DE 32 POLEGADAS COM ROKU TV PRA TER SEUS STREAMINGS NA TELA GRANDE",
+     "preco": 919.08,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54982"
+    }
+   ]
+  },
   "320 imersivo jbl partybox potencia som": {
    "quando": "2026-12-13T16:00:35.321797+00:00",
    "regs": []
@@ -53961,6 +53974,23 @@
      "preco": 1061.91,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/54953"
+    }
+   ]
+  },
+  "80 ambientes calor encarar grandes litros pra reservatorio": {
+   "quando": "2026-12-14T16:50:27.177875+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-14",
+     "id": "gurudaspromos/54979",
+     "nome": "80 LITROS DE RESERVATÓRIO PRA ENCARAR O CALOR EM GRANDES AMBIENTES",
+     "preco": 925.57,
+     "qtd": [
+      80000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/54979"
     }
    ]
   },
@@ -77562,30 +77592,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-10T00:10:53.006163+00:00",
-   "final": 250.34,
-   "link": "https://tecno.click/clw",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "LEGO Batman Legado do Cavaleiro das Trevas no Switch 2",
-   "normal": 250.34,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14359"
-  },
-  {
-   "canal": "pechinchou",
-   "data": "2026-12-10T00:30:31.308968+00:00",
-   "final": 299.0,
-   "link": "https://pechin.co/148702",
-   "loja": "netshoes",
-   "motivo": "sem histórico suficiente (3 promoções em 1 meses)",
-   "nome": "Tênis Asics Gel-Pulse 17 Se Masculino - Azul+Verde",
-   "normal": 249.0,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/245060"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-10T00:40:44.138627+00:00",
    "final": 359.01,
    "link": "https://tecno.click/8i7",
@@ -81209,6 +81215,30 @@
    "normal": 155.96,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/54976"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-14T16:50:27.177917+00:00",
+   "final": 925.57,
+   "link": "https://meli.la/327oNJ8",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "80 LITROS DE RESERVATÓRIO PRA ENCARAR O CALOR EM GRANDES AMBIENTES",
+   "normal": 925.57,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54979"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-14T16:50:29.169859+00:00",
+   "final": 919.08,
+   "link": "https://meli.la/11Bow5J",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "TV DE 32 POLEGADAS COM ROKU TV PRA TER SEUS STREAMINGS NA TELA GRANDE",
+   "normal": 919.08,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/54982"
   }
  ],
  "radar_vistos": {
@@ -81272,6 +81302,9 @@
   "1 3 aspirador base electrolux inteligente robo|540": {
    "achadosdotb": "2026-12-14T15:40:50.124068+00:00"
   },
+  "1 3 liquidificador ninja processador triturador|1280": {
+   "pelandobr": "2026-12-14T16:50:26.198082+00:00"
+  },
   "1 3100mah 3gb 64gb 7 android armazenamento bateria|400": {
    "cupons_desconto": "2026-12-14T14:50:25.317877+00:00"
   },
@@ -81286,9 +81319,6 @@
   },
   "100hz 24 24ms500 5ms full gamer hd lg|480": {
    "achadosdotb": "2026-12-13T17:00:32.531666+00:00"
-  },
-  "100hz 24 full gamer hd led mini monitor|480": {
-   "achadosdotb": "2026-12-13T16:50:26.591468+00:00"
   },
   "100w 3 5 basike bluetooth caixa dagua prova|360": {
    "achadosdotb": "2026-12-14T16:20:25.803145+00:00"
@@ -81342,6 +81372,9 @@
   "128gb 12gb 6500 a6t ai bateria camera mah|780": {
    "cupons_desconto": "2026-12-13T20:50:23.637805+00:00"
   },
+  "128gb 16e 48mp a18 camera chip iphone|3500": {
+   "achadosdotb": "2026-12-14T16:50:26.200466+00:00"
+  },
   "128gb 5000mah 5g a27 amoled galaxy samsung super|1200": {
    "achadosdotb": "2026-12-14T12:30:34.285806+00:00"
   },
@@ -81392,9 +81425,6 @@
   },
   "16 aparelho barbear carga gillette mach3 sensitive|80": {
    "pechinchou": "2026-12-14T13:30:30.593414+00:00"
-  },
-  "175 530bt 76h bateria jbl potente som tune|180": {
-   "achadosdotb": "2026-12-13T16:50:26.590555+00:00"
   },
   "17e 23 256gb amazon iphone off|4640": {
    "achadosdotb": "2026-12-14T10:20:27.304563+00:00"
@@ -81498,6 +81528,9 @@
   "32 aoc fi hd roku smart tv wi|760": {
    "achadosdotb": "2026-12-14T03:50:21.743186+00:00"
   },
+  "32 grande polegadas pra roku seus streamings tela|920": {
+   "gurudaspromos": "2026-12-14T16:50:27.180978+00:00"
+  },
   "32gb 40mm bluetooth galaxy grafite magalu samsung smartwatch|840": {
    "pechinchou": "2026-12-14T16:20:26.556236+00:00"
   },
@@ -81589,9 +81622,6 @@
   "4k 58 philco roku smart tv|2500": {
    "achadosdotb": "2026-12-13T23:20:24.272646+00:00"
   },
-  "4k 65 65un85cbpsa ai bwz lg nano smart|2960": {
-   "pechinchou": "2026-12-13T16:50:27.277008+00:00"
-  },
   "4k 75 dolby google philips smart tv uhd|3620": {
    "achadosdotb": "2026-12-13T17:20:30.634377+00:00"
   },
@@ -81615,9 +81645,6 @@
   },
   "50 full hd roku semp shopee smart tv|1500": {
    "achadosdotb": "2026-12-14T03:30:28.943537+00:00"
-  },
-  "6 antena fi internet mini roteador satelite starlink|300": {
-   "pechinchou": "2026-12-13T16:50:27.276513+00:00"
   },
   "60 box compacto iluminado magegee mk suave|160": {
    "achadosdotb": "2026-12-14T15:00:36.075855+00:00"
@@ -81651,6 +81678,9 @@
   },
   "8 electrolux funcao higienizar inox lava loucas ls08e|1800": {
    "pechinchou": "2026-12-13T19:10:48.670889+00:00"
+  },
+  "80 ambientes calor encarar grandes litros pra reservatorio|920": {
+   "gurudaspromos": "2026-12-14T16:50:26.212120+00:00"
   },
   "80 anos casual cheio curte estilo personalidade pra|220": {
    "gurudaspromos": "2026-12-13T19:20:25.149221+00:00"
@@ -81691,6 +81721,9 @@
   },
   "ama correr fuelcell leveza pra quem rebel resposta|640": {
    "gurudaspromos": "2026-12-14T14:00:43.495852+00:00"
+  },
+  "amazfit bateria bip gps longa max smartwatch|640": {
+   "achadosdotb": "2026-12-14T16:50:26.201853+00:00"
   },
   "amazon hot infinite ps5 rush wheels|220": {
    "achadosdotb": "2026-12-14T15:20:37.254967+00:00"
@@ -81789,31 +81822,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T16:40:24.498657+00:00"
+   "ultimo_ok": "2026-12-14T16:50:24.919646+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T16:40:23.900127+00:00"
+   "ultimo_ok": "2026-12-14T16:50:24.199277+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T16:40:25.178233+00:00"
+   "ultimo_ok": "2026-12-14T16:50:25.599266+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T16:40:25.413298+00:00"
+   "ultimo_ok": "2026-12-14T16:50:25.821942+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T16:40:25.720377+00:00"
+   "ultimo_ok": "2026-12-14T16:50:26.167388+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T16:40:24.829556+00:00"
+   "ultimo_ok": "2026-12-14T16:50:25.231989+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T16:40:24.140422+00:00"
+   "ultimo_ok": "2026-12-14T16:50:24.578284+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -81824,7 +81857,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-14T13:40:43-03:00",
+ "ultima_execucao": "2026-12-14T13:50:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -82181,8 +82214,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14824",
-   "achadosdotb/14825",
    "achadosdotb/14826",
    "achadosdotb/14827",
    "achadosdotb/14828",
@@ -82480,12 +82511,11 @@
    "achadosdotb/15120",
    "achadosdotb/15121",
    "achadosdotb/15122",
-   "achadosdotb/15123"
+   "achadosdotb/15123",
+   "achadosdotb/15124",
+   "achadosdotb/15125"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85011",
-   "cupons_desconto/85012",
-   "cupons_desconto/85013",
    "cupons_desconto/85014",
    "cupons_desconto/85015",
    "cupons_desconto/85016",
@@ -82782,13 +82812,12 @@
    "cupons_desconto/85307",
    "cupons_desconto/85308",
    "cupons_desconto/85309",
-   "cupons_desconto/85310"
+   "cupons_desconto/85310",
+   "cupons_desconto/85311",
+   "cupons_desconto/85312",
+   "cupons_desconto/85313"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54679",
-   "gurudaspromos/54680",
-   "gurudaspromos/54681",
-   "gurudaspromos/54682",
    "gurudaspromos/54683",
    "gurudaspromos/54684",
    "gurudaspromos/54685",
@@ -83084,7 +83113,11 @@
    "gurudaspromos/54975",
    "gurudaspromos/54976",
    "gurudaspromos/54977",
-   "gurudaspromos/54978"
+   "gurudaspromos/54978",
+   "gurudaspromos/54979",
+   "gurudaspromos/54980",
+   "gurudaspromos/54981",
+   "gurudaspromos/54982"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -83444,12 +83477,10 @@
    "passageirodeprimeira/30112",
    "passageirodeprimeira/30113",
    "passageirodeprimeira/30114",
-   "passageirodeprimeira/30115"
+   "passageirodeprimeira/30115",
+   "passageirodeprimeira/30116"
   ],
   "pechinchou": [
-   "pechinchou/245781",
-   "pechinchou/245782",
-   "pechinchou/245783",
    "pechinchou/245784",
    "pechinchou/245785",
    "pechinchou/245786",
@@ -83746,11 +83777,12 @@
    "pechinchou/246077",
    "pechinchou/246078",
    "pechinchou/246079",
-   "pechinchou/246080"
+   "pechinchou/246080",
+   "pechinchou/246081",
+   "pechinchou/246082",
+   "pechinchou/246083"
   ],
   "pelandobr": [
-   "pelandobr/105257",
-   "pelandobr/105258",
    "pelandobr/105259",
    "pelandobr/105260",
    "pelandobr/105261",
@@ -84048,7 +84080,9 @@
    "pelandobr/105553",
    "pelandobr/105554",
    "pelandobr/105555",
-   "pelandobr/105556"
+   "pelandobr/105556",
+   "pelandobr/105557",
+   "pelandobr/105558"
   ]
  }
 }
