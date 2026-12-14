@@ -1253,7 +1253,6 @@
    "PROMOCERTAML": "2026-12-08T23:30:26.713169+00:00",
    "PROMOFLASH15": "2026-12-09T15:40:35.148676+00:00",
    "PROMOFLASH18": "2026-12-11T17:00:28.829964+00:00",
-   "PROMOMELI": "2026-12-07T21:20:27.221156+00:00",
    "QUEROPROMO25": "2026-12-11T19:50:35.075461+00:00",
    "RBMELI": "2026-12-12T12:40:20.831000+00:00",
    "RNMELI": "2026-12-13T23:10:27.752692+00:00",
@@ -78807,18 +78806,6 @@
  "radar_quase": [
   {
    "canal": "gurudaspromos",
-   "data": "2026-12-10T13:00:36.410587+00:00",
-   "final": 269.09,
-   "link": "https://meli.la/2Xaxont",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Teclado Mecânico Sem Fio Attack Shark X85pro 75% 2 cores",
-   "normal": 269.09,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54322"
-  },
-  {
-   "canal": "gurudaspromos",
    "data": "2026-12-10T13:10:42.043240+00:00",
    "final": 565.38,
    "link": "https://meli.la/13bBziq",
@@ -82452,6 +82439,19 @@
    "normal": 1499.0,
    "nota": 55,
    "post": "https://t.me/pechinchou/246139"
+  },
+  {
+   "canal": "pelandobr",
+   "data": "2026-12-14T21:30:28.736696+00:00",
+   "final": 1590.0,
+   "link": "https://pelando.promo/LF7mu",
+   "loja": "amazon",
+   "minimo": 1369.0,
+   "motivo": "+16% do menor preço do histórico",
+   "nome": "Hisense Ar Condicionado Split Inverter 12000 BTUs, Frio, R32, Wi-Fi, Branco, 220V",
+   "normal": 1598.0,
+   "nota": 55,
+   "post": "https://t.me/pelandobr/105603"
   }
  ],
  "radar_vistos": {
@@ -82548,6 +82548,9 @@
   "11l 127v 1800w 8 air fryer funcoes paf11b|280": {
    "pelandobr": "2026-12-14T19:40:38.990152+00:00"
   },
+  "11s 5g bateria monstro potencia pro redmagic|6080": {
+   "achadosdotb": "2026-12-14T21:30:28.750174+00:00"
+  },
   "12 conta dar kg pra roupa semana toda|1360": {
    "gurudaspromos": "2026-12-14T13:50:28.496120+00:00"
   },
@@ -82562,7 +82565,7 @@
   },
   "12000 220v ar btus condicionado fi frio hisense|1600": {
    "cupons_desconto": "2026-12-14T00:50:29.338849+00:00",
-   "pelandobr": "2026-12-13T16:50:24.854253+00:00"
+   "pelandobr": "2026-12-14T21:30:28.736636+00:00"
   },
   "12000 220v ar btus condicionado fi frio hisense|1700": {
    "cupons_desconto": "2026-12-14T20:50:27.738638+00:00"
@@ -82840,9 +82843,6 @@
   "4k 50 p50cra philco qled roku smart tv|1680": {
    "achadosdotb": "2026-12-14T01:20:27.154222+00:00"
   },
-  "4k 55 alexa apple home philips smart tv|2300": {
-   "achadosdotb": "2026-12-13T21:20:27.702651+00:00"
-  },
   "4k 58 philco roku smart tv|2500": {
    "achadosdotb": "2026-12-13T23:20:24.272646+00:00"
   },
@@ -82866,6 +82866,9 @@
   },
   "500g alta creatina dieta growth musculacao performance pouch|60": {
    "pechinchou": "2026-12-14T19:30:35.009865+00:00"
+  },
+  "5a alexa dot echo geracao hub|540": {
+   "achadosdotb": "2026-12-14T21:30:28.748818+00:00"
   },
   "5g a27 atinge galaxy livre menor mercado preco|1160": {
    "achadosdotb": "2026-12-14T20:50:27.740370+00:00"
@@ -83058,31 +83061,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:20:24.183159+00:00"
+   "ultimo_ok": "2026-12-14T21:30:27.832958+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:20:23.739939+00:00"
+   "ultimo_ok": "2026-12-14T21:30:27.370713+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:20:24.627702+00:00"
+   "ultimo_ok": "2026-12-14T21:30:28.295305+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:20:24.839821+00:00"
+   "ultimo_ok": "2026-12-14T21:30:28.496679+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:20:25.044245+00:00"
+   "ultimo_ok": "2026-12-14T21:30:28.711647+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:20:24.411369+00:00"
+   "ultimo_ok": "2026-12-14T21:30:28.074292+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:20:23.947572+00:00"
+   "ultimo_ok": "2026-12-14T21:30:27.584922+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -83093,7 +83096,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-14T18:20:25-03:00",
+ "ultima_execucao": "2026-12-14T18:30:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -83460,9 +83463,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14884",
-   "achadosdotb/14885",
-   "achadosdotb/14886",
    "achadosdotb/14887",
    "achadosdotb/14888",
    "achadosdotb/14889",
@@ -83759,7 +83759,10 @@
    "achadosdotb/15180",
    "achadosdotb/15181",
    "achadosdotb/15182",
-   "achadosdotb/15183"
+   "achadosdotb/15183",
+   "achadosdotb/15184",
+   "achadosdotb/15185",
+   "achadosdotb/15186"
   ],
   "cupons_desconto": [
    "cupons_desconto/85020",
@@ -84064,7 +84067,6 @@
    "cupons_desconto/85319"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54721",
    "gurudaspromos/54722",
    "gurudaspromos/54723",
    "gurudaspromos/54724",
@@ -84363,7 +84365,8 @@
    "gurudaspromos/55017",
    "gurudaspromos/55018",
    "gurudaspromos/55019",
-   "gurudaspromos/55020"
+   "gurudaspromos/55020",
+   "gurudaspromos/55021"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -84743,10 +84746,6 @@
    "passageirodeprimeira/30125"
   ],
   "pechinchou": [
-   "pechinchou/245843",
-   "pechinchou/245844",
-   "pechinchou/245845",
-   "pechinchou/245846",
    "pechinchou/245847",
    "pechinchou/245848",
    "pechinchou/245849",
@@ -85042,10 +85041,13 @@
    "pechinchou/246139",
    "pechinchou/246140",
    "pechinchou/246141",
-   "pechinchou/246143"
+   "pechinchou/246143",
+   "pechinchou/246144",
+   "pechinchou/246145",
+   "pechinchou/246146",
+   "pechinchou/246147"
   ],
   "pelandobr": [
-   "pelandobr/105303",
    "pelandobr/105304",
    "pelandobr/105305",
    "pelandobr/105306",
@@ -85344,7 +85346,8 @@
    "pelandobr/105599",
    "pelandobr/105600",
    "pelandobr/105601",
-   "pelandobr/105602"
+   "pelandobr/105602",
+   "pelandobr/105603"
   ]
  }
 }
