@@ -1007,7 +1007,7 @@
    "15OFF12DO12": "2026-12-11T13:00:34.481061+00:00",
    "15OFFBEBIDAS": "2026-12-12T18:00:31.273623+00:00",
    "15OFFELETRO": "2026-12-08T16:30:25.442194+00:00",
-   "20OFFAPP": "2026-12-12T01:40:22.541385+00:00",
+   "20OFFAPP": "2026-12-14T22:00:29.335203+00:00",
    "ACESSORIOS10": "2026-12-14T01:20:24.434388+00:00",
    "AMAZON": "2026-12-10T19:40:22.647339+00:00",
    "APROVEITA50": "2026-12-08T22:40:32.693161+00:00",
@@ -1062,7 +1062,6 @@
    "300PAYDAY": "2026-12-08T21:40:32.089599+00:00",
    "ASUS200": "2026-12-11T22:40:24.800556+00:00",
    "ASUS500": "2026-12-11T21:50:21.699969+00:00",
-   "BELEZA30": "2026-12-07T21:50:24.380178+00:00",
    "CARTEIRA320": "2026-12-11T15:30:29.180957+00:00",
    "CEL100": "2026-12-12T15:40:19.304066+00:00",
    "CUPOM10": "2026-12-11T19:20:23.801746+00:00",
@@ -1231,7 +1230,6 @@
    "OFERTAHOJE": "2026-12-12T23:40:18.912676+00:00",
    "OFERTANAMAO": "2026-12-14T14:00:40.676699+00:00",
    "OFERTAS": "2026-12-08T15:40:21.124698+00:00",
-   "OFERTATECHCASA": "2026-12-07T21:50:24.380178+00:00",
    "OFERTAVIPML": "2026-12-11T01:50:27.051634+00:00",
    "OFFAQUI": "2026-12-14T15:50:25.403693+00:00",
    "OFFAQUIHOJE": "2026-12-12T17:00:35.684875+00:00",
@@ -78806,18 +78804,6 @@
  "radar_quase": [
   {
    "canal": "gurudaspromos",
-   "data": "2026-12-10T13:10:42.043240+00:00",
-   "final": 565.38,
-   "link": "https://meli.la/13bBziq",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "A IMAGEM FLUI E O GAME GANHA OUTRA CARA",
-   "normal": 565.38,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54326"
-  },
-  {
-   "canal": "gurudaspromos",
    "data": "2026-12-10T13:10:42.668522+00:00",
    "final": 3064.0,
    "link": "https://meli.la/23cPkAW",
@@ -82452,6 +82438,19 @@
    "normal": 1598.0,
    "nota": 55,
    "post": "https://t.me/pelandobr/105603"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-14T22:00:31.698437+00:00",
+   "final": 1590.0,
+   "link": "https://pechin.co/159349",
+   "loja": "amazon",
+   "minimo": 1369.0,
+   "motivo": "+16% do menor preço do histórico",
+   "nome": "Hisense Ar Condicionado Split Inverter 12000 Btus, Frio, R32, Wi-fi, Branco, 220v",
+   "normal": 1598.0,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/246151"
   }
  ],
  "radar_vistos": {
@@ -82467,11 +82466,11 @@
   "000 12 ai ar btus condicionado frio pro|2160": {
    "pechinchou": "2026-12-14T12:50:28.856542+00:00"
   },
-  "000 12 ambiente btus deixar fresquinho inverter pra|1620": {
-   "gurudaspromos": "2026-12-13T21:50:23.369235+00:00"
-  },
   "000 12 btus calor enfrentar inverter pra tecnologia|1820": {
    "gurudaspromos": "2026-12-14T15:40:51.290162+00:00"
+  },
+  "000 22 220v 42ebvca22m5 ar btus condicionado frio|2880": {
+   "pelandobr": "2026-12-14T22:00:31.690293+00:00"
   },
   "000mah 128gb 4gb 6 7 a08 escuro galaxy|860": {
    "pechinchou": "2026-12-14T01:41:03.030686+00:00"
@@ -82499,6 +82498,9 @@
   },
   "1 128gb 168 6gb c85 poco ram xiaomi|1160": {
    "achadosdotb": "2026-12-14T18:00:34.564279+00:00"
+  },
+  "1 12l 3 air fryer oster painel touch|520": {
+   "achadosdotb": "2026-12-14T22:00:31.691062+00:00"
   },
   "1 13l 8 digital forno fryer oster pro|420": {
    "pechinchou": "2026-12-14T17:30:34.810480+00:00"
@@ -82568,6 +82570,7 @@
   },
   "12000 220v ar btus condicionado fi frio hisense|1600": {
    "cupons_desconto": "2026-12-14T00:50:29.338849+00:00",
+   "pechinchou": "2026-12-14T22:00:31.698391+00:00",
    "pelandobr": "2026-12-14T21:30:28.736636+00:00"
   },
   "12000 220v ar btus condicionado fi frio hisense|1700": {
@@ -83067,31 +83070,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:50:20.494510+00:00"
+   "ultimo_ok": "2026-12-14T22:00:30.585750+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:50:19.931225+00:00"
+   "ultimo_ok": "2026-12-14T22:00:30.048958+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:50:21.076933+00:00"
+   "ultimo_ok": "2026-12-14T22:00:31.154200+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:50:21.334859+00:00"
+   "ultimo_ok": "2026-12-14T22:00:31.407786+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:50:21.608775+00:00"
+   "ultimo_ok": "2026-12-14T22:00:31.673498+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:50:20.778542+00:00"
+   "ultimo_ok": "2026-12-14T22:00:30.876072+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:50:20.209652+00:00"
+   "ultimo_ok": "2026-12-14T22:00:30.300889+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -83102,7 +83105,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-14T18:50:21-03:00",
+ "ultima_execucao": "2026-12-14T19:00:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -83469,9 +83472,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14888",
-   "achadosdotb/14889",
-   "achadosdotb/14890",
    "achadosdotb/14891",
    "achadosdotb/14892",
    "achadosdotb/14893",
@@ -83768,7 +83768,10 @@
    "achadosdotb/15184",
    "achadosdotb/15185",
    "achadosdotb/15186",
-   "achadosdotb/15187"
+   "achadosdotb/15187",
+   "achadosdotb/15188",
+   "achadosdotb/15189",
+   "achadosdotb/15190"
   ],
   "cupons_desconto": [
    "cupons_desconto/85020",
@@ -84753,8 +84756,6 @@
    "passageirodeprimeira/30126"
   ],
   "pechinchou": [
-   "pechinchou/245850",
-   "pechinchou/245851",
    "pechinchou/245852",
    "pechinchou/245853",
    "pechinchou/245854",
@@ -85052,10 +85053,11 @@
    "pechinchou/246147",
    "pechinchou/246148",
    "pechinchou/246149",
-   "pechinchou/246150"
+   "pechinchou/246150",
+   "pechinchou/246151",
+   "pechinchou/246152"
   ],
   "pelandobr": [
-   "pelandobr/105308",
    "pelandobr/105309",
    "pelandobr/105310",
    "pelandobr/105311",
@@ -85354,7 +85356,8 @@
    "pelandobr/105604",
    "pelandobr/105605",
    "pelandobr/105606",
-   "pelandobr/105607"
+   "pelandobr/105607",
+   "pelandobr/105608"
   ]
  }
 }
