@@ -82943,9 +82943,6 @@
   "acompanhar cada conforto foam fresh passo pra|560": {
    "gurudaspromos": "2026-12-14T13:30:33.324695+00:00"
   },
-  "agua bebedouro esmaltec mesa|600": {
-   "gurudaspromos": "2026-12-13T21:41:17.513376+00:00"
-  },
   "agua duas esse geladinha natural opcoes ou purificador|440": {
    "gurudaspromos": "2026-12-14T13:00:40.639778+00:00"
   },
@@ -83070,31 +83067,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:40:25.361276+00:00"
+   "ultimo_ok": "2026-12-14T21:50:20.494510+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:40:24.886432+00:00"
+   "ultimo_ok": "2026-12-14T21:50:19.931225+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:40:25.831270+00:00"
+   "ultimo_ok": "2026-12-14T21:50:21.076933+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:40:26.056622+00:00"
+   "ultimo_ok": "2026-12-14T21:50:21.334859+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:40:26.281455+00:00"
+   "ultimo_ok": "2026-12-14T21:50:21.608775+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:40:25.607015+00:00"
+   "ultimo_ok": "2026-12-14T21:50:20.778542+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T21:40:25.121818+00:00"
+   "ultimo_ok": "2026-12-14T21:50:20.209652+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -83105,7 +83102,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-14T18:40:43-03:00",
+ "ultima_execucao": "2026-12-14T18:50:21-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -84076,7 +84073,6 @@
    "cupons_desconto/85319"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54723",
    "gurudaspromos/54724",
    "gurudaspromos/54725",
    "gurudaspromos/54726",
@@ -84375,7 +84371,8 @@
    "gurudaspromos/55019",
    "gurudaspromos/55020",
    "gurudaspromos/55021",
-   "gurudaspromos/55022"
+   "gurudaspromos/55022",
+   "gurudaspromos/55023"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -84752,11 +84749,10 @@
    "passageirodeprimeira/30122",
    "passageirodeprimeira/30123",
    "passageirodeprimeira/30124",
-   "passageirodeprimeira/30125"
+   "passageirodeprimeira/30125",
+   "passageirodeprimeira/30126"
   ],
   "pechinchou": [
-   "pechinchou/245848",
-   "pechinchou/245849",
    "pechinchou/245850",
    "pechinchou/245851",
    "pechinchou/245852",
@@ -85054,11 +85050,11 @@
    "pechinchou/246145",
    "pechinchou/246146",
    "pechinchou/246147",
-   "pechinchou/246148"
+   "pechinchou/246148",
+   "pechinchou/246149",
+   "pechinchou/246150"
   ],
   "pelandobr": [
-   "pelandobr/105306",
-   "pelandobr/105307",
    "pelandobr/105308",
    "pelandobr/105309",
    "pelandobr/105310",
@@ -85356,7 +85352,9 @@
    "pelandobr/105602",
    "pelandobr/105603",
    "pelandobr/105604",
-   "pelandobr/105605"
+   "pelandobr/105605",
+   "pelandobr/105606",
+   "pelandobr/105607"
   ]
  }
 }
