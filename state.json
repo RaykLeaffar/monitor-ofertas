@@ -76517,9 +76517,6 @@
   "220 alta easywash electrolux lavadora pressao qws1650 volts|320": {
    "pechinchou": "2026-12-13T12:30:26.387362+00:00"
   },
-  "220v 333 consul crm40mb duplex free frost geladeira|1780": {
-   "pechinchou": "2026-12-13T11:50:24.718490+00:00"
-  },
   "230 defrost geladeira hq litros refrigerador|1300": {
    "gurudaspromos": "2026-12-13T13:50:37.520307+00:00"
   },
@@ -76708,9 +76705,6 @@
   "a9 galaxy tab tablet|1000": {
    "gurudaspromos": "2026-12-13T16:00:35.322612+00:00"
   },
-  "adamantium controle dualsense edicao fio limitada marvels playstation|400": {
-   "pelandobr": "2026-12-13T11:41:38.370671+00:00"
-  },
   "adulto camisa hering linho longa manga masculina slim|160": {
    "pechinchou": "2026-12-13T15:00:35.877334+00:00"
   },
@@ -76782,31 +76776,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T11:40:24.789844+00:00"
+   "ultimo_ok": "2026-12-14T11:50:24.467237+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T11:40:24.002134+00:00"
+   "ultimo_ok": "2026-12-14T11:50:23.620945+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T11:40:25.729502+00:00"
+   "ultimo_ok": "2026-12-14T11:50:25.710535+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T11:40:26.033859+00:00"
+   "ultimo_ok": "2026-12-14T11:50:26.281503+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T11:40:26.263555+00:00"
+   "ultimo_ok": "2026-12-14T11:50:26.649164+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T11:40:25.307992+00:00"
+   "ultimo_ok": "2026-12-14T11:50:25.229421+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T11:40:24.346286+00:00"
+   "ultimo_ok": "2026-12-14T11:50:23.958709+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -76817,7 +76811,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-14T08:40:57-03:00",
+ "ultima_execucao": "2026-12-14T08:50:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -77759,7 +77753,6 @@
    "cupons_desconto/85294"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54605",
    "gurudaspromos/54606",
    "gurudaspromos/54607",
    "gurudaspromos/54608",
@@ -78058,7 +78051,8 @@
    "gurudaspromos/54901",
    "gurudaspromos/54902",
    "gurudaspromos/54903",
-   "gurudaspromos/54904"
+   "gurudaspromos/54904",
+   "gurudaspromos/54905"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -78395,11 +78389,10 @@
    "passageirodeprimeira/30102",
    "passageirodeprimeira/30103",
    "passageirodeprimeira/30104",
-   "passageirodeprimeira/30105"
+   "passageirodeprimeira/30105",
+   "passageirodeprimeira/30106"
   ],
   "pechinchou": [
-   "pechinchou/245711",
-   "pechinchou/245712",
    "pechinchou/245713",
    "pechinchou/245714",
    "pechinchou/245715",
@@ -78697,11 +78690,11 @@
    "pechinchou/246007",
    "pechinchou/246008",
    "pechinchou/246009",
-   "pechinchou/246010"
+   "pechinchou/246010",
+   "pechinchou/246011",
+   "pechinchou/246012"
   ],
   "pelandobr": [
-   "pelandobr/105212",
-   "pelandobr/105213",
    "pelandobr/105214",
    "pelandobr/105215",
    "pelandobr/105216",
@@ -78999,7 +78992,9 @@
    "pelandobr/105508",
    "pelandobr/105509",
    "pelandobr/105510",
-   "pelandobr/105511"
+   "pelandobr/105511",
+   "pelandobr/105512",
+   "pelandobr/105513"
   ]
  }
 }
