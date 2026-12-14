@@ -1153,6 +1153,7 @@
    "DATADUPLAMELI": "2026-12-12T23:10:30.702600+00:00",
    "DESCONTABF300": "2026-12-08T18:30:25.538666+00:00",
    "DESCONTACO": "2026-12-12T16:20:23.511495+00:00",
+   "DESCONTODOML30": "2026-12-14T22:20:20.993861+00:00",
    "EQUILIBRIOML": "2026-12-14T14:00:40.676699+00:00",
    "ESPORTES": "2026-12-11T03:00:29.268142+00:00",
    "ESQUENTA": "2026-12-09T18:00:32.977383+00:00",
@@ -1181,7 +1182,7 @@
    "LOOKDODIA": "2026-12-10T17:50:26.048415+00:00",
    "LYMELI": "2026-12-10T18:40:25.098169+00:00",
    "M9MELI": "2026-12-09T13:00:33.584956+00:00",
-   "MAISDESCONTO": "2026-12-08T15:30:28.341883+00:00",
+   "MAISDESCONTO": "2026-12-14T22:20:20.993861+00:00",
    "MAISOFERTAS30": "2026-12-11T23:40:19.181636+00:00",
    "MAISOFERTAS35": "2026-12-12T21:00:33.613219+00:00",
    "MEGADESCONTO": "2026-12-09T21:50:25.472813+00:00",
@@ -82477,6 +82478,9 @@
   "007 amazon edicao especial first light ps5|200": {
    "achadosdotb": "2026-12-14T19:40:38.991425+00:00"
   },
+  "05 bocas electrolux experience fe5dc fogao perfectcook360 piso|2440": {
+   "pelandobr": "2026-12-14T22:20:23.299847+00:00"
+  },
   "08 256gb 32 50 5g 6 7 8gb|1600": {
    "cupons_desconto": "2026-12-14T14:50:25.318378+00:00"
   },
@@ -82524,6 +82528,9 @@
   },
   "10 15 espaco funcoes litros pra preparar receitas|380": {
    "gurudaspromos": "2026-12-14T13:50:27.882999+00:00"
+  },
+  "10 2k 32 audio care controle dolby eye|720": {
+   "pelandobr": "2026-12-14T22:20:23.301204+00:00"
   },
   "10 aluminio antiaderente jogo max panelas pecas revestimento|360": {
    "pechinchou": "2026-12-14T14:40:41.905620+00:00"
@@ -82659,6 +82666,9 @@
   "18k 220v ar condicionado electrolux hw inverter maxcomfort|2640": {
    "pechinchou": "2026-12-14T13:00:37.626151+00:00"
   },
+  "192 90 fit3 galaxy grafite samsung|200": {
+   "achadosdotb": "2026-12-14T22:20:23.302216+00:00"
+  },
   "2 256gb nintendo resort sports switch|3700": {
    "achadosdotb": "2026-12-14T21:20:25.070835+00:00"
   },
@@ -82691,6 +82701,9 @@
   },
   "2027 26 4k 50 led m75h mini samsung|2260": {
    "pechinchou": "2026-12-14T17:50:27.365394+00:00"
+  },
+  "2027 26 4k 70 crystal samsung smart tv|3920": {
+   "pechinchou": "2026-12-14T22:20:23.307461+00:00"
   },
   "2027 4k 55 ai oled s85h samsung vision|5360": {
    "achadosdotb": "2026-12-14T14:11:06.942443+00:00"
@@ -83069,31 +83082,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T22:10:25.886767+00:00"
+   "ultimo_ok": "2026-12-14T22:20:22.158707+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T22:10:24.995948+00:00"
+   "ultimo_ok": "2026-12-14T22:20:21.612340+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T22:10:26.538413+00:00"
+   "ultimo_ok": "2026-12-14T22:20:22.722984+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T22:10:26.844422+00:00"
+   "ultimo_ok": "2026-12-14T22:20:22.993109+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T22:10:27.154095+00:00"
+   "ultimo_ok": "2026-12-14T22:20:23.285542+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T22:10:26.209044+00:00"
+   "ultimo_ok": "2026-12-14T22:20:22.443343+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-14T22:10:25.294624+00:00"
+   "ultimo_ok": "2026-12-14T22:20:21.867572+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -83104,7 +83117,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-14T19:10:51-03:00",
+ "ultima_execucao": "2026-12-14T19:20:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -83471,8 +83484,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14892",
-   "achadosdotb/14893",
    "achadosdotb/14894",
    "achadosdotb/14895",
    "achadosdotb/14896",
@@ -83770,7 +83781,9 @@
    "achadosdotb/15188",
    "achadosdotb/15189",
    "achadosdotb/15190",
-   "achadosdotb/15191"
+   "achadosdotb/15191",
+   "achadosdotb/15192",
+   "achadosdotb/15193"
   ],
   "cupons_desconto": [
    "cupons_desconto/85020",
@@ -84075,7 +84088,6 @@
    "cupons_desconto/85319"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54725",
    "gurudaspromos/54726",
    "gurudaspromos/54727",
    "gurudaspromos/54728",
@@ -84374,7 +84386,8 @@
    "gurudaspromos/55021",
    "gurudaspromos/55022",
    "gurudaspromos/55023",
-   "gurudaspromos/55024"
+   "gurudaspromos/55024",
+   "gurudaspromos/55025"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -84752,13 +84765,10 @@
    "passageirodeprimeira/30123",
    "passageirodeprimeira/30124",
    "passageirodeprimeira/30125",
-   "passageirodeprimeira/30126"
+   "passageirodeprimeira/30126",
+   "passageirodeprimeira/30127"
   ],
   "pechinchou": [
-   "pechinchou/245852",
-   "pechinchou/245853",
-   "pechinchou/245854",
-   "pechinchou/245855",
    "pechinchou/245856",
    "pechinchou/245857",
    "pechinchou/245858",
@@ -85054,11 +85064,13 @@
    "pechinchou/246149",
    "pechinchou/246150",
    "pechinchou/246151",
-   "pechinchou/246152"
+   "pechinchou/246152",
+   "pechinchou/246153",
+   "pechinchou/246154",
+   "pechinchou/246155",
+   "pechinchou/246156"
   ],
   "pelandobr": [
-   "pelandobr/105311",
-   "pelandobr/105312",
    "pelandobr/105313",
    "pelandobr/105314",
    "pelandobr/105315",
@@ -85356,7 +85368,9 @@
    "pelandobr/105607",
    "pelandobr/105608",
    "pelandobr/105609",
-   "pelandobr/105610"
+   "pelandobr/105610",
+   "pelandobr/105611",
+   "pelandobr/105612"
   ]
  }
 }
