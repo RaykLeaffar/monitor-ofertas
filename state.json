@@ -1004,6 +1004,7 @@
   "amazon": {
    "150OFF": "2026-12-11T16:20:21.854745+00:00",
    "15MARVEL": "2026-12-14T22:40:23.294881+00:00",
+   "15OFF": "2026-12-15T00:20:18.108894+00:00",
    "15OFF12DO12": "2026-12-11T13:00:34.481061+00:00",
    "15OFFBEBIDAS": "2026-12-12T18:00:31.273623+00:00",
    "15OFFELETRO": "2026-12-08T16:30:25.442194+00:00",
@@ -1153,7 +1154,7 @@
    "D4MELI": "2026-12-13T14:50:17.550224+00:00",
    "DATADUPLAMELI": "2026-12-12T23:10:30.702600+00:00",
    "DESCONTABF300": "2026-12-08T18:30:25.538666+00:00",
-   "DESCONTACO": "2026-12-12T16:20:23.511495+00:00",
+   "DESCONTACO": "2026-12-15T00:20:18.108894+00:00",
    "DESCONTODOML30": "2026-12-14T22:20:20.993861+00:00",
    "EQUILIBRIOML": "2026-12-14T14:00:40.676699+00:00",
    "ESPORTES": "2026-12-11T03:00:29.268142+00:00",
@@ -1236,7 +1237,7 @@
    "OFFAQUIHOJE": "2026-12-12T17:00:35.684875+00:00",
    "OFFHOJE": "2026-12-10T18:10:33.363139+00:00",
    "OFFPRATECHCASA": "2026-12-08T16:50:20.342102+00:00",
-   "OPAECONOMIZEI": "2026-12-15T00:10:18.499235+00:00",
+   "OPAECONOMIZEI": "2026-12-15T00:20:18.108894+00:00",
    "OQMELI": "2026-12-12T05:50:32.564380+00:00",
    "PAGUEMENOS": "2026-12-09T16:20:28.839174+00:00",
    "PARABABYS": "2026-12-14T18:50:24.634030+00:00",
@@ -75579,8 +75580,18 @@
    ]
   },
   "fio g321 gamer headset logitech sem": {
-   "quando": "2026-12-07T00:00:33.376952+00:00",
-   "regs": []
+   "quando": "2026-12-15T00:20:20.686536+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-07",
+     "id": "pelandobr/104576",
+     "nome": "Headset Gamer Logitech G321 LIGHTSPEED para PC, PS4, PS5, Switch, Mobile",
+     "preco": 281.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/104576"
+    }
+   ]
   },
   "fit3 galaxy samsung smartwatch": {
    "quando": "2026-12-12T12:20:27.940222+00:00",
@@ -79658,18 +79669,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-10T14:00:43.263226+00:00",
-   "final": 208.56,
-   "link": "https://meli.la/1Uu63Cp",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Mini Esmerilhadeira Angular Mt M0901 Turquesa - Makita",
-   "normal": 208.56,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54344"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-10T14:10:50.603088+00:00",
    "final": 5819.04,
@@ -83307,6 +83306,18 @@
    "normal": 189.0,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/55034"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-15T00:20:20.686570+00:00",
+   "final": 305.91,
+   "link": "https://tecno.click/2fn",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Headset Gamer Sem Fio Logitech G321 - Branco",
+   "normal": 281.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15205"
   }
  ],
  "radar_vistos": {
@@ -83825,9 +83836,6 @@
   "9k ar condicionado electrolux hw inverter maxcomfort|1580": {
    "pechinchou": "2026-12-14T20:50:28.460516+00:00"
   },
-  "a11 buds core fio galaxy samsung sem tab|1320": {
-   "pelandobr": "2026-12-14T00:11:02.638244+00:00"
-  },
   "a17 buds core fone galaxy|1260": {
    "achadosdotb": "2026-12-14T14:50:25.319880+00:00"
   },
@@ -83945,6 +83953,9 @@
   "estudar full hd ips notebook pra tela|2180": {
    "gurudaspromos": "2026-12-14T20:30:39.147340+00:00"
   },
+  "fio g321 gamer headset logitech sem|300": {
+   "achadosdotb": "2026-12-15T00:20:20.108513+00:00"
+  },
   "fio jbl lapela microfone quantum sem stream usb|180": {
    "pelandobr": "2026-12-14T14:50:25.319264+00:00"
   },
@@ -83967,31 +83978,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:10:19.581272+00:00"
+   "ultimo_ok": "2026-12-15T00:20:19.120349+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:10:19.100525+00:00"
+   "ultimo_ok": "2026-12-15T00:20:18.653223+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:10:20.063195+00:00"
+   "ultimo_ok": "2026-12-15T00:20:19.561029+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:10:20.308270+00:00"
+   "ultimo_ok": "2026-12-15T00:20:19.771660+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:10:20.532633+00:00"
+   "ultimo_ok": "2026-12-15T00:20:20.089449+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:10:19.828403+00:00"
+   "ultimo_ok": "2026-12-15T00:20:19.353037+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:10:19.325110+00:00"
+   "ultimo_ok": "2026-12-15T00:20:18.872237+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -84002,7 +84013,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-14T21:10:36-03:00",
+ "ultima_execucao": "2026-12-14T21:20:21-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -84369,9 +84380,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14903",
-   "achadosdotb/14904",
-   "achadosdotb/14905",
    "achadosdotb/14906",
    "achadosdotb/14907",
    "achadosdotb/14908",
@@ -84668,7 +84676,10 @@
    "achadosdotb/15199",
    "achadosdotb/15200",
    "achadosdotb/15201",
-   "achadosdotb/15202"
+   "achadosdotb/15202",
+   "achadosdotb/15203",
+   "achadosdotb/15204",
+   "achadosdotb/15205"
   ],
   "cupons_desconto": [
    "cupons_desconto/85023",
@@ -84973,7 +84984,6 @@
    "cupons_desconto/85322"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54738",
    "gurudaspromos/54739",
    "gurudaspromos/54740",
    "gurudaspromos/54741",
@@ -85272,7 +85282,8 @@
    "gurudaspromos/55034",
    "gurudaspromos/55035",
    "gurudaspromos/55036",
-   "gurudaspromos/55037"
+   "gurudaspromos/55037",
+   "gurudaspromos/55038"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -85657,11 +85668,6 @@
    "passageirodeprimeira/30129"
   ],
   "pechinchou": [
-   "pechinchou/245884",
-   "pechinchou/245885",
-   "pechinchou/245886",
-   "pechinchou/245887",
-   "pechinchou/245888",
    "pechinchou/245889",
    "pechinchou/245890",
    "pechinchou/245891",
@@ -85956,11 +85962,14 @@
    "pechinchou/246181",
    "pechinchou/246182",
    "pechinchou/246183",
-   "pechinchou/246184"
+   "pechinchou/246184",
+   "pechinchou/246185",
+   "pechinchou/246186",
+   "pechinchou/246187",
+   "pechinchou/246188",
+   "pechinchou/246189"
   ],
   "pelandobr": [
-   "pelandobr/105329",
-   "pelandobr/105330",
    "pelandobr/105331",
    "pelandobr/105332",
    "pelandobr/105333",
@@ -86258,7 +86267,9 @@
    "pelandobr/105625",
    "pelandobr/105626",
    "pelandobr/105627",
-   "pelandobr/105628"
+   "pelandobr/105628",
+   "pelandobr/105629",
+   "pelandobr/105630"
   ]
  }
 }
