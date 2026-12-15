@@ -7,6 +7,7 @@
  },
  "alertados": {
   "milhas|melhoresdestinos/20637": "2026-12-10T16:00:45.452455+00:00",
+  "milhas|melhoresdestinos/20717": "2026-12-15T20:10:36.307098+00:00",
   "offer1577383462|lava-loucas-14|2310": "2026-12-13T05:41:20.582087+00:00",
   "pelandobr/105234|lava-loucas-14|2324": "2026-12-12T00:40:25.071917+00:00",
   "pelandobr/105302|lava-loucas-14|2324": "2026-12-12T17:20:24.013556+00:00",
@@ -673,6 +674,22 @@
    "tipo": "radar",
    "ultimo": "2026-12-12T18:20:28.616145+00:00"
   },
+  "9ca0f17e89": {
+   "ativo_ate": null,
+   "chave": "milhas|melhoresdestinos/20717",
+   "destino": "lista",
+   "enviado": "2026-12-15T20:10:36.307075+00:00",
+   "ids": [
+    170
+   ],
+   "msg": "✈️💳 <b>Milheiro barato: Smiles a R$ 12,42</b> (alvo R$ 16)\nmilheiro informado no post: R$ 12,42\n<i>Clube Smiles</i>\nPara 4 pessoas, multiplique as milhas da emissão por 4.\nFonte: @melhoresdestinos · <a href=\"https://t.me/melhoresdestinos/20717\">post</a>",
+   "nome": "milhas Smiles",
+   "preco": 12.42,
+   "rep": 0,
+   "status": "enviado",
+   "tipo": "viagem",
+   "ultimo": "2026-12-15T20:10:36.307092+00:00"
+  },
   "a7958a8835": {
    "ativo_ate": null,
    "chave": "radar|1 50 694 full google hd hdr10 semp|1700|shopee",
@@ -1299,9 +1316,9 @@
    "quando": "2026-12-14T20:10:38.519234+00:00"
   },
   "smiles": {
-   "custo": 15.46,
-   "link": "https://t.me/melhoresdestinos/20637",
-   "quando": "2026-12-10T16:00:44.093100+00:00"
+   "custo": 12.42,
+   "link": "https://t.me/melhoresdestinos/20717",
+   "quando": "2026-12-15T20:10:35.061774+00:00"
   }
  },
  "paginas": {
@@ -87684,31 +87701,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T20:00:38.204100+00:00"
+   "ultimo_ok": "2026-12-15T20:10:33.712265+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T20:00:37.537341+00:00"
+   "ultimo_ok": "2026-12-15T20:10:33.040714+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T20:00:38.857904+00:00"
+   "ultimo_ok": "2026-12-15T20:10:34.376667+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T20:00:39.147638+00:00"
+   "ultimo_ok": "2026-12-15T20:10:34.716569+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T20:00:39.452039+00:00"
+   "ultimo_ok": "2026-12-15T20:10:35.026684+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T20:00:38.538079+00:00"
+   "ultimo_ok": "2026-12-15T20:10:34.024278+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T20:00:37.849612+00:00"
+   "ultimo_ok": "2026-12-15T20:10:33.365922+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -87719,7 +87736,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-15T17:00:39-03:00",
+ "ultima_execucao": "2026-12-15T17:10:36-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -88732,7 +88749,6 @@
    "cupons_desconto/85334"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54864",
    "gurudaspromos/54865",
    "gurudaspromos/54866",
    "gurudaspromos/54867",
@@ -89031,7 +89047,8 @@
    "gurudaspromos/55160",
    "gurudaspromos/55161",
    "gurudaspromos/55162",
-   "gurudaspromos/55163"
+   "gurudaspromos/55163",
+   "gurudaspromos/55164"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -89225,7 +89242,8 @@
    "melhoresdestinos/20713",
    "melhoresdestinos/20714",
    "melhoresdestinos/20715",
-   "melhoresdestinos/20716"
+   "melhoresdestinos/20716",
+   "melhoresdestinos/20717"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -89452,9 +89470,6 @@
    "passageirodeprimeira/30148"
   ],
   "pechinchou": [
-   "pechinchou/246067",
-   "pechinchou/246068",
-   "pechinchou/246069",
    "pechinchou/246070",
    "pechinchou/246071",
    "pechinchou/246072",
@@ -89751,10 +89766,12 @@
    "pechinchou/246364",
    "pechinchou/246365",
    "pechinchou/246366",
-   "pechinchou/246367"
+   "pechinchou/246367",
+   "pechinchou/246368",
+   "pechinchou/246369",
+   "pechinchou/246370"
   ],
   "pelandobr": [
-   "pelandobr/105430",
    "pelandobr/105431",
    "pelandobr/105432",
    "pelandobr/105433",
@@ -90053,7 +90070,8 @@
    "pelandobr/105726",
    "pelandobr/105727",
    "pelandobr/105728",
-   "pelandobr/105729"
+   "pelandobr/105729",
+   "pelandobr/105730"
   ]
  }
 }
