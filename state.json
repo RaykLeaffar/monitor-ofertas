@@ -1197,7 +1197,7 @@
    "OPAECONOMIZEI": "2026-12-15T16:10:29.125649+00:00",
    "OQMELI": "2026-12-12T05:50:32.564380+00:00",
    "PAGUEMENOS": "2026-12-09T16:20:28.839174+00:00",
-   "PARABABYS": "2026-12-15T10:40:21.885215+00:00",
+   "PARABABYS": "2026-12-15T18:10:21.285403+00:00",
    "PEGUEIJA": "2026-12-10T18:10:33.363139+00:00",
    "PELEILUMINADA": "2026-12-10T20:50:20.240730+00:00",
    "PLANETA12": "2026-12-15T16:20:22.481715+00:00",
@@ -1229,13 +1229,14 @@
    "VALEHOJEMELI": "2026-12-15T13:40:30.455539+00:00",
    "VALEPROMOS": "2026-12-15T14:50:21.547357+00:00",
    "VANTAGEMMELI": "2026-12-14T14:00:40.676699+00:00",
-   "VEMAGORA": "2026-12-15T18:00:24.054947+00:00",
+   "VEMAGORA": "2026-12-15T18:10:21.285403+00:00",
    "VERAO20": "2026-12-11T21:20:35.210943+00:00",
    "VIDASAUDAVEL": "2026-12-11T12:40:25.295783+00:00",
    "W9MELI": "2026-12-13T15:00:33.583179+00:00",
    "X0MELI": "2026-12-11T13:10:23.941037+00:00",
    "XEMELI": "2026-12-15T15:40:24.871277+00:00",
    "XQMELIMAIS": "2026-12-12T17:40:22.641936+00:00",
+   "Z2MELI": "2026-12-15T18:10:21.285403+00:00",
    "ZFMELI": "2026-12-10T04:00:28.863995+00:00"
   },
   "netshoes": {
@@ -72333,6 +72334,20 @@
     }
    ]
   },
+  "cafe cafeteria casa cremosidade": {
+   "quando": "2026-12-15T18:10:35.692683+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-15",
+     "id": "gurudaspromos/55151",
+     "nome": "CAFÉ COM CREMOSIDADE DE CAFETERIA EM CASA",
+     "preco": 524.4,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55151"
+    }
+   ]
+  },
   "cafe estiver onde voce": {
    "quando": "2026-12-05T18:10:58.637258+00:00",
    "regs": [
@@ -80476,6 +80491,20 @@
    "quando": "2026-12-14T16:10:38.976815+00:00",
    "regs": []
   },
+  "lacoste masculina polo": {
+   "quando": "2026-12-15T18:10:34.988981+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-15",
+     "id": "pechinchou/246326",
+     "nome": "Polo Masculina Lacoste - Original",
+     "preco": 179.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/246326"
+    }
+   ]
+  },
   "lavar pra tudo": {
    "quando": "2026-12-12T12:50:26.700046+00:00",
    "regs": [
@@ -82839,30 +82868,6 @@
  },
  "radar_normal": {},
  "radar_quase": [
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-10T22:00:36.205474+00:00",
-   "final": 2823.0,
-   "link": "https://tecno.click/023",
-   "loja": "magalu",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "TV TCL 65 QLED 4K 2026 Imersão e Inteligência",
-   "normal": 2781.9,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14526"
-  },
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-10T22:00:36.882782+00:00",
-   "final": 180.17,
-   "link": "https://tecno.click/2t2",
-   "loja": "aliexpress",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "GameSir Nova 2 Lite Iron Man - Controle Sem Fio Versátil",
-   "normal": 192.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14527"
-  },
   {
    "canal": "gurudaspromos",
    "data": "2026-12-10T22:11:00.066406+00:00",
@@ -86485,6 +86490,30 @@
    "normal": 179.0,
    "nota": 55,
    "post": "https://t.me/pechinchou/246314"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-15T18:10:34.989014+00:00",
+   "final": 179.0,
+   "link": "https://pechin.co/139703",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Polo Masculina Lacoste - Original",
+   "normal": 179.0,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/246326"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-15T18:10:35.692710+00:00",
+   "final": 524.4,
+   "link": "https://s.shopee.com.br/3g62gC7y7U",
+   "loja": "shopee",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "CAFÉ COM CREMOSIDADE DE CAFETERIA EM CASA",
+   "normal": 524.4,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55151"
   }
  ],
  "radar_vistos": {
@@ -86496,6 +86525,9 @@
   },
   "0 2 887ml black copo quencher stanley|160": {
    "pechinchou": "2026-12-15T01:50:23.926893+00:00"
+  },
+  "0 20khz 3 35hz 46h 500w 81000mah app|2180": {
+   "pechinchou": "2026-12-15T18:10:32.206588+00:00"
   },
   "0 250hz 34 5ms asus curvo monitor tuf|1860": {
    "achadosdotb": "2026-12-15T17:30:25.099659+00:00"
@@ -86544,9 +86576,6 @@
   },
   "1 110w 2 bluetooth cinema jbl soundbar|680": {
    "pelandobr": "2026-12-15T13:30:26.077866+00:00"
-  },
-  "1 128gb 168 6gb c85 poco ram xiaomi|1160": {
-   "achadosdotb": "2026-12-14T18:00:34.564279+00:00"
   },
   "1 12l 220v 4 air digital fryer philco|420": {
    "achadosdotb": "2026-12-15T14:50:42.414257+00:00"
@@ -86811,9 +86840,6 @@
   "220v aspirador c20 eufy potente robo succao|2720": {
    "pelandobr": "2026-12-15T13:50:39.914331+00:00"
   },
-  "240hz 34 curvo lg oled smart ultragear|5620": {
-   "achadosdotb": "2026-12-14T18:00:34.563213+00:00"
-  },
   "240hz acer full gamer hd monitor nitro|640": {
    "achadosdotb": "2026-12-14T19:30:31.389989+00:00"
   },
@@ -86852,6 +86878,9 @@
   },
   "34 36 lite masculino puma skyrocket tam tenis|160": {
    "pelandobr": "2026-12-15T17:00:30.243964+00:00"
+  },
+  "360 360mm argb chione cooler e4 gamdias v2|380": {
+   "achadosdotb": "2026-12-15T18:10:32.204676+00:00"
   },
   "360 370 headset jbl quantum wireless|360": {
    "achadosdotb": "2026-12-15T14:20:39.812125+00:00"
@@ -87131,8 +87160,8 @@
   "c214 cadeira gamer hela redragon|420": {
    "achadosdotb": "2026-12-15T17:30:25.098785+00:00"
   },
-  "canon g3110 impressora mega multifuncional tank tanque tinta|740": {
-   "pelandobr": "2026-12-14T18:00:34.562371+00:00"
+  "cafe cafeteria casa cremosidade|520": {
+   "gurudaspromos": "2026-12-15T18:10:34.989964+00:00"
   },
   "casal colchao d33 espuma prorelax|680": {
    "gurudaspromos": "2026-12-15T16:00:35.193327+00:00"
@@ -87191,6 +87220,9 @@
   "gabinete gamer harry magic potter redragon trunk|620": {
    "achadosdotb": "2026-12-15T17:51:15.418838+00:00"
   },
+  "lacoste masculina polo|180": {
+   "pechinchou": "2026-12-15T18:10:32.208424+00:00"
+  },
   "m2r multi smartwatch wr206|200": {
    "cupons_desconto": "2026-12-14T22:40:46.288859+00:00"
   }
@@ -87198,31 +87230,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T18:00:26.610060+00:00"
+   "ultimo_ok": "2026-12-15T18:10:30.248013+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T18:00:25.853416+00:00"
+   "ultimo_ok": "2026-12-15T18:10:23.789502+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T18:00:27.521964+00:00"
+   "ultimo_ok": "2026-12-15T18:10:31.435918+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T18:00:29.002742+00:00"
+   "ultimo_ok": "2026-12-15T18:10:31.915145+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T18:00:29.420265+00:00"
+   "ultimo_ok": "2026-12-15T18:10:32.180296+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T18:00:27.065279+00:00"
+   "ultimo_ok": "2026-12-15T18:10:30.669204+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T18:00:26.178140+00:00"
+   "ultimo_ok": "2026-12-15T18:10:29.869954+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -87233,7 +87265,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-15T15:00:29-03:00",
+ "ultima_execucao": "2026-12-15T15:10:35-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -87618,7 +87650,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15008",
    "achadosdotb/15009",
    "achadosdotb/15010",
    "achadosdotb/15011",
@@ -87917,7 +87948,8 @@
    "achadosdotb/15304",
    "achadosdotb/15305",
    "achadosdotb/15306",
-   "achadosdotb/15307"
+   "achadosdotb/15307",
+   "achadosdotb/15309"
   ],
   "cupons_desconto": [
    "cupons_desconto/85032",
@@ -88222,8 +88254,6 @@
    "cupons_desconto/85331"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54850",
-   "gurudaspromos/54851",
    "gurudaspromos/54852",
    "gurudaspromos/54853",
    "gurudaspromos/54854",
@@ -88521,7 +88551,9 @@
    "gurudaspromos/55146",
    "gurudaspromos/55147",
    "gurudaspromos/55148",
-   "gurudaspromos/55149"
+   "gurudaspromos/55149",
+   "gurudaspromos/55150",
+   "gurudaspromos/55151"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -88934,12 +88966,6 @@
    "passageirodeprimeira/30145"
   ],
   "pechinchou": [
-   "pechinchou/246022",
-   "pechinchou/246023",
-   "pechinchou/246024",
-   "pechinchou/246025",
-   "pechinchou/246026",
-   "pechinchou/246027",
    "pechinchou/246028",
    "pechinchou/246029",
    "pechinchou/246030",
@@ -89233,11 +89259,15 @@
    "pechinchou/246319",
    "pechinchou/246320",
    "pechinchou/246321",
-   "pechinchou/246322"
+   "pechinchou/246322",
+   "pechinchou/246323",
+   "pechinchou/246324",
+   "pechinchou/246325",
+   "pechinchou/246326",
+   "pechinchou/246327",
+   "pechinchou/246328"
   ],
   "pelandobr": [
-   "pelandobr/105410",
-   "pelandobr/105411",
    "pelandobr/105412",
    "pelandobr/105413",
    "pelandobr/105414",
@@ -89535,7 +89565,9 @@
    "pelandobr/105706",
    "pelandobr/105707",
    "pelandobr/105708",
-   "pelandobr/105709"
+   "pelandobr/105709",
+   "pelandobr/105710",
+   "pelandobr/105711"
   ]
  }
 }
