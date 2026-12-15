@@ -1236,7 +1236,7 @@
    "VALEHOJEMELI": "2026-12-15T13:40:30.455539+00:00",
    "VALEPROMOS": "2026-12-15T14:50:21.547357+00:00",
    "VANTAGEMMELI": "2026-12-14T14:00:40.676699+00:00",
-   "VEMAGORA": "2026-12-15T14:30:24.960712+00:00",
+   "VEMAGORA": "2026-12-15T15:10:18.944084+00:00",
    "VERAO20": "2026-12-11T21:20:35.210943+00:00",
    "VIDASAUDAVEL": "2026-12-11T12:40:25.295783+00:00",
    "W9MELI": "2026-12-13T15:00:33.583179+00:00",
@@ -10890,6 +10890,10 @@
      "url": "https://t.me/gurudaspromos/54317"
     }
    ]
+  },
+  "12 cacarolas conjunto jogo panelas pecas": {
+   "quando": "2026-12-15T15:10:28.304054+00:00",
+   "regs": []
   },
   "12 experience flex masculino nike run tenis": {
    "quando": "2026-12-05T18:30:27.952364+00:00",
@@ -82441,18 +82445,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-10T20:00:32.714015+00:00",
-   "final": 169.9,
-   "link": "https://tecno.click/rof",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Furadeira Impacto Black Tools 50Nm Brushless",
-   "normal": 169.9,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14499"
-  },
-  {
    "canal": "pechinchou",
    "data": "2026-12-10T20:30:36.472809+00:00",
    "final": 1546.0,
@@ -86089,6 +86081,18 @@
    "normal": 173.4,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15266"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-15T15:10:28.304090+00:00",
+   "final": 618.29,
+   "link": "https://www.magazineluiza.com.br/a/p/akb2g407d5?promoterid=5078059&utmsource=divulgador&utmmedium=magalu&utmcampaign=5078059",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Jogo Conjunto de Panelas Caçarolas 12 Peças",
+   "normal": 618.29,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55104"
   }
  ],
  "radar_vistos": {
@@ -86211,6 +86215,9 @@
   },
   "11s 5g bateria monstro potencia pro redmagic|6080": {
    "achadosdotb": "2026-12-14T21:30:28.750174+00:00"
+  },
+  "12 cacarolas conjunto jogo panelas pecas|620": {
+   "gurudaspromos": "2026-12-15T15:10:22.838563+00:00"
   },
   "120 16 2 5 acer aspire desconto go|3420": {
    "achadosdotb": "2026-12-14T20:40:51.727962+00:00"
@@ -86608,9 +86615,6 @@
   "6 botoes g703 gamer lightspeed logitech mouse rgb|280": {
    "pelandobr": "2026-12-14T17:40:49.604214+00:00"
   },
-  "60 box compacto iluminado magegee mk suave|160": {
-   "achadosdotb": "2026-12-14T15:00:36.075855+00:00"
-  },
   "7 8700f amd desempenho eficiencia ryzen|1320": {
    "achadosdotb": "2026-12-14T15:50:29.129855+00:00"
   },
@@ -86650,9 +86654,6 @@
   },
   "a36 ainda camera esse galaxy lindo olha telao|1280": {
    "gurudaspromos": "2026-12-15T13:20:53.151799+00:00"
-  },
-  "access conforto controle personalizacao ps5|260": {
-   "achadosdotb": "2026-12-14T15:00:35.356124+00:00"
   },
   "access controle fio ps5 sem sony|240": {
    "pelandobr": "2026-12-15T14:10:25.874071+00:00"
@@ -86808,31 +86809,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:00:31.943083+00:00"
+   "ultimo_ok": "2026-12-15T15:10:20.276251+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:00:29.387562+00:00"
+   "ultimo_ok": "2026-12-15T15:10:19.627027+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:00:32.653157+00:00"
+   "ultimo_ok": "2026-12-15T15:10:22.273793+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:00:34.132233+00:00"
+   "ultimo_ok": "2026-12-15T15:10:22.545616+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:00:34.420749+00:00"
+   "ultimo_ok": "2026-12-15T15:10:22.804644+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:00:32.325513+00:00"
+   "ultimo_ok": "2026-12-15T15:10:21.316741+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:00:31.622038+00:00"
+   "ultimo_ok": "2026-12-15T15:10:19.904262+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -86843,7 +86844,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-15T12:00:34-03:00",
+ "ultima_execucao": "2026-12-15T12:10:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -87223,8 +87224,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14971",
-   "achadosdotb/14972",
    "achadosdotb/14973",
    "achadosdotb/14974",
    "achadosdotb/14975",
@@ -87522,7 +87521,9 @@
    "achadosdotb/15267",
    "achadosdotb/15268",
    "achadosdotb/15269",
-   "achadosdotb/15270"
+   "achadosdotb/15270",
+   "achadosdotb/15271",
+   "achadosdotb/15272"
   ],
   "cupons_desconto": [
    "cupons_desconto/85029",
@@ -87827,7 +87828,6 @@
    "cupons_desconto/85328"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54804",
    "gurudaspromos/54805",
    "gurudaspromos/54806",
    "gurudaspromos/54807",
@@ -88126,7 +88126,8 @@
    "gurudaspromos/55100",
    "gurudaspromos/55101",
    "gurudaspromos/55102",
-   "gurudaspromos/55103"
+   "gurudaspromos/55103",
+   "gurudaspromos/55104"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -88524,7 +88525,8 @@
    "passageirodeprimeira/30135",
    "passageirodeprimeira/30136",
    "passageirodeprimeira/30137",
-   "passageirodeprimeira/30138"
+   "passageirodeprimeira/30138",
+   "passageirodeprimeira/30139"
   ],
   "pechinchou": [
    "pechinchou/245979",
@@ -88829,8 +88831,6 @@
    "pechinchou/246279"
   ],
   "pelandobr": [
-   "pelandobr/105382",
-   "pelandobr/105383",
    "pelandobr/105384",
    "pelandobr/105385",
    "pelandobr/105386",
@@ -89128,7 +89128,9 @@
    "pelandobr/105678",
    "pelandobr/105679",
    "pelandobr/105680",
-   "pelandobr/105681"
+   "pelandobr/105681",
+   "pelandobr/105682",
+   "pelandobr/105683"
   ]
  }
 }
