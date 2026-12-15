@@ -1118,7 +1118,7 @@
    "DESCONTABF300": "2026-12-15T12:10:16.701512+00:00",
    "DESCONTACO": "2026-12-15T00:20:18.108894+00:00",
    "DESCONTODOML30": "2026-12-14T22:20:20.993861+00:00",
-   "EQUILIBRIOML": "2026-12-15T15:50:17.747273+00:00",
+   "EQUILIBRIOML": "2026-12-15T23:40:22.334888+00:00",
    "ESPORTES": "2026-12-11T03:00:29.268142+00:00",
    "ESQUENTA": "2026-12-09T18:00:32.977383+00:00",
    "EXCLUSIVONOMELI": "2026-12-14T17:10:24.029798+00:00",
@@ -1133,12 +1133,12 @@
    "GAMESELLER12": "2026-12-12T21:30:27.451768+00:00",
    "GARANTENOML": "2026-12-12T19:00:29.049339+00:00",
    "GARANTIDO": "2026-12-12T11:40:24.656262+00:00",
-   "GARIMPEI": "2026-12-14T15:30:31.127510+00:00",
+   "GARIMPEI": "2026-12-15T23:40:22.334888+00:00",
    "GBMELI": "2026-12-11T19:00:28.502089+00:00",
    "HORADABRINCADEIRA": "2026-12-11T12:20:23.483882+00:00",
    "HORADAPROMO": "2026-12-11T01:30:26.929024+00:00",
    "ISDIN15": "2026-12-10T02:00:28.375232+00:00",
-   "KITSDEPRESENTE": "2026-12-14T22:50:30.610559+00:00",
+   "KITSDEPRESENTE": "2026-12-15T23:40:22.334888+00:00",
    "KSMELI": "2026-12-12T20:30:24.510532+00:00",
    "LEVEAGORA35": "2026-12-15T18:00:24.054947+00:00",
    "LOOKDODIA": "2026-12-10T17:50:26.048415+00:00",
@@ -1206,7 +1206,6 @@
    "POUPAAGORA": "2026-12-13T22:00:27.782522+00:00",
    "POUPAAGORA35": "2026-12-10T14:20:25.900992+00:00",
    "POUPAMAIS": "2026-12-12T00:40:22.842545+00:00",
-   "PROMOCERTAML": "2026-12-08T23:30:26.713169+00:00",
    "PROMOFLASH15": "2026-12-09T15:40:35.148676+00:00",
    "PROMOFLASH18": "2026-12-11T17:00:28.829964+00:00",
    "QUEROPROMO25": "2026-12-11T19:50:35.075461+00:00",
@@ -1217,7 +1216,7 @@
    "SEUCUPOM": "2026-12-15T18:30:22.546074+00:00",
    "SEUFAVORITO30": "2026-12-10T17:20:22.518540+00:00",
    "SUPERDESCONTO": "2026-12-12T13:00:29.965593+00:00",
-   "SUPERPROMO35": "2026-12-15T18:50:28.155231+00:00",
+   "SUPERPROMO35": "2026-12-15T23:40:22.334888+00:00",
    "TDMELI": "2026-12-10T18:40:25.098169+00:00",
    "TECHMELI": "2026-12-12T00:10:22.495764+00:00",
    "TECHMELIHJ": "2026-12-12T14:10:22.126800+00:00",
@@ -47219,6 +47218,20 @@
     }
    ]
   },
+  "41 adidas break masculino start tenis": {
+   "quando": "2026-12-15T23:40:25.819202+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-15",
+     "id": "pelandobr/105763",
+     "nome": "Tênis Masculino Break Start adidas - 41",
+     "preco": 191.15,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/105763"
+    }
+   ]
+  },
   "41 br iii liso masculino oakley off tenis voyage white": {
    "quando": "2026-12-15T17:40:29.923785+00:00",
    "regs": [
@@ -84443,19 +84456,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pelandobr",
-   "data": "2026-12-11T02:10:52.957590+00:00",
-   "final": 295.88,
-   "link": "https://pelando.promo/31YaG",
-   "loja": "amazon",
-   "minimo": 249.98,
-   "motivo": "+18% do menor preço do histórico",
-   "nome": "Controle sem fio PlayStation DualSense Branco",
-   "normal": 378.05,
-   "nota": 55,
-   "post": "https://t.me/pelandobr/105097"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-11T02:30:32.635905+00:00",
    "final": 192.0,
@@ -88090,6 +88090,18 @@
    "normal": 209.98,
    "nota": 55,
    "post": "https://t.me/cupons_desconto/85343"
+  },
+  {
+   "canal": "pelandobr",
+   "data": "2026-12-15T23:40:25.819231+00:00",
+   "final": 191.15,
+   "link": "https://pelando.promo/CxKwF",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Tênis Masculino Break Start adidas - 41",
+   "normal": 191.15,
+   "nota": 55,
+   "post": "https://t.me/pelandobr/105763"
   }
  ],
  "radar_vistos": {
@@ -88169,9 +88181,6 @@
   "100 100w 14h 4 alok alto ate autonomia|660": {
    "cupons_desconto": "2026-12-15T14:50:39.694912+00:00"
   },
-  "100ml calvin ck eau klein one toilette|460": {
-   "gurudaspromos": "2026-12-14T23:30:23.372018+00:00"
-  },
   "1080p 320 ajuste full hd hp luz webcam|180": {
    "achadosdotb": "2026-12-15T17:51:15.419483+00:00"
   },
@@ -88207,6 +88216,9 @@
   },
   "127v 12l air digital fritadeira fryer midea oven|400": {
    "pechinchou": "2026-12-15T17:30:25.102552+00:00"
+  },
+  "127v 13kg 16 colormaq lavagem lavar lca13abranac maquina|1240": {
+   "pechinchou": "2026-12-15T23:40:25.833975+00:00"
   },
   "128 atual gb idea lenovo luiza magazine melhor|1640": {
    "achadosdotb": "2026-12-15T14:00:28.014357+00:00"
@@ -88466,6 +88478,9 @@
   "400l 400w amplificada bluetooth caixa cm som|380": {
    "achadosdotb": "2026-12-15T16:00:35.190141+00:00"
   },
+  "41 adidas break masculino start tenis|200": {
+   "pelandobr": "2026-12-15T23:40:25.089176+00:00"
+  },
   "41 br iii liso masculino oakley off tenis|180": {
    "pechinchou": "2026-12-15T17:40:29.347524+00:00"
   },
@@ -88480,9 +88495,6 @@
   },
   "446l black frost geladeira inox inverter look panasonic|3040": {
    "gurudaspromos": "2026-12-15T17:10:31.508944+00:00"
-  },
-  "44mm galaxy samsung smartwatch watch9|1340": {
-   "pelandobr": "2026-12-14T23:30:23.366885+00:00"
   },
   "473l duplex free frost geladeira midea|2900": {
    "pelandobr": "2026-12-14T23:40:44.247817+00:00"
@@ -88745,31 +88757,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T23:30:22.053575+00:00"
+   "ultimo_ok": "2026-12-15T23:40:23.860463+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T23:30:21.563718+00:00"
+   "ultimo_ok": "2026-12-15T23:40:23.271011+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T23:30:22.564943+00:00"
+   "ultimo_ok": "2026-12-15T23:40:24.443482+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T23:30:22.797107+00:00"
+   "ultimo_ok": "2026-12-15T23:40:24.731641+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T23:30:23.059292+00:00"
+   "ultimo_ok": "2026-12-15T23:40:25.065643+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T23:30:22.311712+00:00"
+   "ultimo_ok": "2026-12-15T23:40:24.154565+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T23:30:21.804488+00:00"
+   "ultimo_ok": "2026-12-15T23:40:23.548480+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -88780,7 +88792,7 @@
  "telegram": {
   "offset": 617969566
  },
- "ultima_execucao": "2026-12-15T20:30:23-03:00",
+ "ultima_execucao": "2026-12-15T20:40:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -89793,8 +89805,6 @@
    "cupons_desconto/85343"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54885",
-   "gurudaspromos/54886",
    "gurudaspromos/54887",
    "gurudaspromos/54888",
    "gurudaspromos/54889",
@@ -90092,7 +90102,9 @@
    "gurudaspromos/55181",
    "gurudaspromos/55182",
    "gurudaspromos/55183",
-   "gurudaspromos/55184"
+   "gurudaspromos/55184",
+   "gurudaspromos/55185",
+   "gurudaspromos/55186"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -90520,10 +90532,6 @@
    "passageirodeprimeira/30153"
   ],
   "pechinchou": [
-   "pechinchou/246124",
-   "pechinchou/246125",
-   "pechinchou/246126",
-   "pechinchou/246127",
    "pechinchou/246128",
    "pechinchou/246129",
    "pechinchou/246130",
@@ -90819,11 +90827,13 @@
    "pechinchou/246421",
    "pechinchou/246422",
    "pechinchou/246423",
-   "pechinchou/246424"
+   "pechinchou/246424",
+   "pechinchou/246425",
+   "pechinchou/246426",
+   "pechinchou/246427",
+   "pechinchou/246428"
   ],
   "pelandobr": [
-   "pelandobr/105463",
-   "pelandobr/105464",
    "pelandobr/105465",
    "pelandobr/105466",
    "pelandobr/105467",
@@ -91121,7 +91131,9 @@
    "pelandobr/105759",
    "pelandobr/105760",
    "pelandobr/105761",
-   "pelandobr/105762"
+   "pelandobr/105762",
+   "pelandobr/105763",
+   "pelandobr/105764"
   ]
  }
 }
