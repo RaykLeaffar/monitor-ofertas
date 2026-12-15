@@ -1088,6 +1088,7 @@
    "CORREAGORA": "2026-12-13T00:40:24.800976+00:00",
    "CORREAQUI": "2026-12-14T23:10:18.477864+00:00",
    "CORREAQUINOML": "2026-12-10T19:00:30.659591+00:00",
+   "CORREQUETEM": "2026-12-15T22:40:23.509280+00:00",
    "CSMELI": "2026-12-12T19:20:26.381147+00:00",
    "CUPOM": "2026-12-12T03:30:25.231607+00:00",
    "CUPOMDEOURO": "2026-12-09T22:10:30.945739+00:00",
@@ -87996,9 +87997,6 @@
   "8 couro cowboy future gabinete gamer genuino geometric|420": {
    "pelandobr": "2026-12-15T00:50:30.753029+00:00"
   },
-  "887ml copo cream quencher stanley|160": {
-   "gurudaspromos": "2026-12-14T22:30:30.597819+00:00"
-  },
   "9 black decker eletrico forno litros|180": {
    "pechinchou": "2026-12-15T16:00:35.190971+00:00"
   },
@@ -88168,31 +88166,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T22:30:23.967999+00:00"
+   "ultimo_ok": "2026-12-15T22:40:24.779288+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T22:30:23.491686+00:00"
+   "ultimo_ok": "2026-12-15T22:40:24.161140+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T22:30:24.476581+00:00"
+   "ultimo_ok": "2026-12-15T22:40:25.295071+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T22:30:24.696584+00:00"
+   "ultimo_ok": "2026-12-15T22:40:25.547780+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T22:30:24.931610+00:00"
+   "ultimo_ok": "2026-12-15T22:40:25.800164+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T22:30:24.225257+00:00"
+   "ultimo_ok": "2026-12-15T22:40:25.042079+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T22:30:23.725565+00:00"
+   "ultimo_ok": "2026-12-15T22:40:24.426125+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -88203,7 +88201,7 @@
  "telegram": {
   "offset": 617969566
  },
- "ultima_execucao": "2026-12-15T19:30:25-03:00",
+ "ultima_execucao": "2026-12-15T19:40:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -89216,7 +89214,6 @@
    "cupons_desconto/85340"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54879",
    "gurudaspromos/54880",
    "gurudaspromos/54881",
    "gurudaspromos/54882",
@@ -89515,7 +89512,8 @@
    "gurudaspromos/55175",
    "gurudaspromos/55176",
    "gurudaspromos/55177",
-   "gurudaspromos/55178"
+   "gurudaspromos/55178",
+   "gurudaspromos/55179"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -89938,11 +89936,10 @@
    "passageirodeprimeira/30149",
    "passageirodeprimeira/30150",
    "passageirodeprimeira/30151",
-   "passageirodeprimeira/30152"
+   "passageirodeprimeira/30152",
+   "passageirodeprimeira/30153"
   ],
   "pechinchou": [
-   "pechinchou/246121",
-   "pechinchou/246122",
    "pechinchou/246123",
    "pechinchou/246124",
    "pechinchou/246125",
@@ -90240,11 +90237,11 @@
    "pechinchou/246418",
    "pechinchou/246419",
    "pechinchou/246420",
-   "pechinchou/246421"
+   "pechinchou/246421",
+   "pechinchou/246422",
+   "pechinchou/246423"
   ],
   "pelandobr": [
-   "pelandobr/105453",
-   "pelandobr/105454",
    "pelandobr/105455",
    "pelandobr/105456",
    "pelandobr/105457",
@@ -90542,7 +90539,9 @@
    "pelandobr/105749",
    "pelandobr/105750",
    "pelandobr/105751",
-   "pelandobr/105752"
+   "pelandobr/105752",
+   "pelandobr/105753",
+   "pelandobr/105754"
   ]
  }
 }
