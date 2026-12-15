@@ -87469,6 +87469,9 @@
   "593 7 75 flip jbl portatil potente som|600": {
    "achadosdotb": "2026-12-15T19:00:32.539974+00:00"
   },
+  "5a alexa amazon b09b8vgcr8 dot echo geracao smart|380": {
+   "pechinchou": "2026-12-15T19:30:27.605868+00:00"
+  },
   "5a alexa dot echo geracao hub|540": {
    "achadosdotb": "2026-12-14T21:30:28.748818+00:00"
   },
@@ -87678,31 +87681,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T19:20:37.905057+00:00"
+   "ultimo_ok": "2026-12-15T19:30:25.341938+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T19:20:36.140297+00:00"
+   "ultimo_ok": "2026-12-15T19:30:24.667637+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T19:20:40.831943+00:00"
+   "ultimo_ok": "2026-12-15T19:30:27.015248+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T19:20:41.387653+00:00"
+   "ultimo_ok": "2026-12-15T19:30:27.306752+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T19:20:42.523130+00:00"
+   "ultimo_ok": "2026-12-15T19:30:27.586757+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T19:20:38.573149+00:00"
+   "ultimo_ok": "2026-12-15T19:30:26.724916+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T19:20:37.263021+00:00"
+   "ultimo_ok": "2026-12-15T19:30:24.989297+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -87713,7 +87716,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-15T16:21:11-03:00",
+ "ultima_execucao": "2026-12-15T16:30:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -87875,6 +87878,26 @@
     "nome": "Pacote América do Sul (voo + hotel com café, 4–7 noites)",
     "quando": "2026-12-04T11:10+00:00",
     "valor": 2270.0
+   }
+  },
+  "pacote-caribe-ai": {
+   "hist": [
+    [
+     "2026-12-15",
+     7830.0
+    ]
+   ],
+   "melhor": {
+    "link": "https://t.me/melhoresdestinos/20716",
+    "nome": "Caribe all inclusive (voo + resort, 5–7 noites)",
+    "quando": "2026-12-15T19:30+00:00",
+    "valor": 7830.0
+   },
+   "ultimo": {
+    "link": "https://t.me/melhoresdestinos/20716",
+    "nome": "Caribe all inclusive (voo + resort, 5–7 noites)",
+    "quando": "2026-12-15T19:30+00:00",
+    "valor": 7830.0
    }
   },
   "pacote-nacional": {
@@ -88102,7 +88125,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15025",
    "achadosdotb/15026",
    "achadosdotb/15027",
    "achadosdotb/15028",
@@ -88401,7 +88423,8 @@
    "achadosdotb/15322",
    "achadosdotb/15323",
    "achadosdotb/15324",
-   "achadosdotb/15325"
+   "achadosdotb/15325",
+   "achadosdotb/15326"
   ],
   "cupons_desconto": [
    "cupons_desconto/85035",
@@ -88706,7 +88729,6 @@
    "cupons_desconto/85334"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54860",
    "gurudaspromos/54861",
    "gurudaspromos/54862",
    "gurudaspromos/54863",
@@ -89005,7 +89027,8 @@
    "gurudaspromos/55156",
    "gurudaspromos/55157",
    "gurudaspromos/55158",
-   "gurudaspromos/55159"
+   "gurudaspromos/55159",
+   "gurudaspromos/55160"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -89198,7 +89221,8 @@
    "melhoresdestinos/20712",
    "melhoresdestinos/20713",
    "melhoresdestinos/20714",
-   "melhoresdestinos/20715"
+   "melhoresdestinos/20715",
+   "melhoresdestinos/20716"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -89424,8 +89448,6 @@
    "passageirodeprimeira/30147"
   ],
   "pechinchou": [
-   "pechinchou/246057",
-   "pechinchou/246058",
    "pechinchou/246059",
    "pechinchou/246060",
    "pechinchou/246061",
@@ -89723,10 +89745,11 @@
    "pechinchou/246354",
    "pechinchou/246355",
    "pechinchou/246356",
-   "pechinchou/246357"
+   "pechinchou/246357",
+   "pechinchou/246358",
+   "pechinchou/246359"
   ],
   "pelandobr": [
-   "pelandobr/105423",
    "pelandobr/105424",
    "pelandobr/105425",
    "pelandobr/105426",
@@ -90025,7 +90048,8 @@
    "pelandobr/105719",
    "pelandobr/105720",
    "pelandobr/105721",
-   "pelandobr/105722"
+   "pelandobr/105722",
+   "pelandobr/105723"
   ]
  }
 }
