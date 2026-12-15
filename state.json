@@ -1086,12 +1086,12 @@
    "PECHINCHOU200": "2026-12-13T19:20:22.035344+00:00",
    "PRESENTE10": "2026-12-15T15:40:24.871277+00:00",
    "PRIMPIROU": "2026-12-10T22:50:21.968682+00:00",
-   "TEL500": "2026-12-15T13:40:30.455539+00:00",
+   "TEL500": "2026-12-15T20:40:30.951768+00:00",
    "TOMA100": "2026-12-15T14:00:25.421376+00:00",
    "TOMA150": "2026-12-14T01:20:24.434388+00:00",
    "TOMA200": "2026-12-15T15:20:24.217605+00:00",
    "TOMA250": "2026-12-12T15:10:20.601926+00:00",
-   "TOMA300": "2026-12-15T19:10:17.212526+00:00",
+   "TOMA300": "2026-12-15T20:40:30.951768+00:00",
    "TOMA350": "2026-12-12T00:40:22.842545+00:00",
    "TOMA500": "2026-12-12T00:00:31.997093+00:00",
    "UD12": "2026-12-11T14:30:30.374787+00:00",
@@ -28774,6 +28774,35 @@
     }
    ]
   },
+  "2 5g 998 ai fe galaxy s26": {
+   "quando": "2026-12-15T20:40:34.384056+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-10",
+     "id": "pechinchou/245263",
+     "nome": "Smartphone Samsung Galaxy S26 Fe 128gb 5g 8gb Ram Grafite 6,7 Câm. Tripla + Self",
+     "preco": 2998.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/245263"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-14",
+     "id": "pechinchou/246162",
+     "nome": "Smartphone Samsung Galaxy S26 Fe 128gb 5g 8gb Ram Azul Cobalto 6,7 Câm. Tripla +",
+     "preco": 2998.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/246162"
+    }
+   ]
+  },
   "2 600g creatina monohidratada nutrition soldiers": {
    "quando": "2026-12-05T23:30:31.874342+00:00",
    "regs": [
@@ -32716,6 +32745,10 @@
      "url": "https://t.me/gurudaspromos/54807"
     }
    ]
+  },
+  "256 cupom gb ja menor motorola preco que signature tem vimos": {
+   "quando": "2026-12-15T20:40:35.223503+00:00",
+   "regs": []
   },
   "256gb 299 3 galaxy marinho s25 samsung": {
    "quando": "2026-12-13T22:50:25.555146+00:00",
@@ -83478,30 +83511,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-10T23:40:49.415558+00:00",
-   "final": 6103.31,
-   "link": "https://tecno.click/kkd",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "TV 85 LG QNED70 Mini LED 4K Smart",
-   "normal": 6103.31,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14539"
-  },
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-11T00:11:22.610072+00:00",
-   "final": 461.81,
-   "link": "https://tecno.click/izg",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (4 promoções em 1 meses)",
-   "nome": "Monitor Portátil AOC 15.6 FHD USB-C Preto",
-   "normal": 385.17,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14542"
-  },
-  {
    "canal": "pechinchou",
    "data": "2026-12-11T00:11:23.138710+00:00",
    "final": 189.0,
@@ -87125,6 +87134,30 @@
    "normal": 483.99,
    "nota": 55,
    "post": "https://t.me/cupons_desconto/85337"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-15T20:40:34.384099+00:00",
+   "final": 2998.0,
+   "link": "https://tecno.click/b1a",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (2 promoções em 0 meses)",
+   "nome": "Galaxy S26 FE 5G com Galaxy AI por R$ 2.998",
+   "normal": 2998.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15333"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-15T20:40:35.223535+00:00",
+   "final": 4199.1,
+   "link": "https://tecno.click/0qm",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Motorola Signature 256 GB tem menor preço que já vimos com cupom",
+   "normal": 4199.1,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15334"
   }
  ],
  "radar_vistos": {
@@ -87163,6 +87196,9 @@
   },
   "01 220v 8l afd air bi cesto duplo|480": {
    "pechinchou": "2026-12-15T14:30:30.887288+00:00"
+  },
+  "01 32l af air fryer timer ultra ut|180": {
+   "cupons_desconto": "2026-12-15T20:40:33.533540+00:00"
   },
   "03 220v 80w air cl climatizador flash mondial|280": {
    "pechinchou": "2026-12-15T14:10:25.874956+00:00"
@@ -87407,6 +87443,9 @@
   "2 4ghz bluetooth fuxi gamer h6 havit headset|180": {
    "achadosdotb": "2026-12-15T00:40:51.684524+00:00"
   },
+  "2 5g 998 ai fe galaxy s26|3000": {
+   "achadosdotb": "2026-12-15T20:40:33.541791+00:00"
+  },
   "2 bluetooth caixa encore essential jbl partybox som|1020": {
    "pechinchou": "2026-12-15T14:00:30.320543+00:00"
   },
@@ -87418,9 +87457,6 @@
   },
   "20 aparelho decorada floralis jantar pecas porcelana tramontina|220": {
    "pechinchou": "2026-12-15T13:40:42.552206+00:00"
-  },
-  "200 256 camera foto gb guardar mais mp|1620": {
-   "gurudaspromos": "2026-12-14T20:30:40.698719+00:00"
   },
   "200w graves pra sentir som subwoofer|440": {
    "gurudaspromos": "2026-12-15T17:30:25.104525+00:00"
@@ -87445,6 +87481,9 @@
   },
   "220v aspirador c20 eufy potente robo succao|2720": {
    "pelandobr": "2026-12-15T13:50:39.914331+00:00"
+  },
+  "256 cupom gb ja menor motorola preco que|4200": {
+   "achadosdotb": "2026-12-15T20:40:34.384970+00:00"
   },
   "256gb 5g bateria jovi monstro t1|1700": {
    "achadosdotb": "2026-12-15T18:30:28.678373+00:00"
@@ -87569,9 +87608,6 @@
   "473l duplex free frost geladeira midea|2900": {
    "pelandobr": "2026-12-14T23:40:44.247817+00:00"
   },
-  "4k 50 50u6125 aoc bivolt led smart tv|1800": {
-   "pechinchou": "2026-12-14T20:30:37.932031+00:00"
-  },
   "4k 50 cinema curtir essa filmes imagem jogos|2240": {
    "gurudaspromos": "2026-12-15T17:00:30.985919+00:00"
   },
@@ -87685,9 +87721,6 @@
   "access controle fio ps5 sem sony|240": {
    "pelandobr": "2026-12-15T14:10:25.874071+00:00"
   },
-  "acesso alexa alimentado amazon anteci configuracao controle fire|260": {
-   "pechinchou": "2026-12-14T20:30:39.146884+00:00"
-  },
   "acompanhar funcoes pra rotina sua varias|2940": {
    "gurudaspromos": "2026-12-15T18:50:59.172290+00:00"
   },
@@ -87754,6 +87787,9 @@
   "bluetooth caixa encore essential jbl partybox som|1020": {
    "pelandobr": "2026-12-15T15:00:34.446983+00:00"
   },
+  "bluetooth caixa grip jbl portatil som|320": {
+   "pelandobr": "2026-12-15T20:40:33.537893+00:00"
+  },
   "boa estudar opcao pra trabalhar|2040": {
    "gurudaspromos": "2026-12-15T14:30:30.890886+00:00"
   },
@@ -87808,9 +87844,6 @@
   "escrivaninha estante lateral match|300": {
    "cupons_desconto": "2026-12-14T20:50:27.738143+00:00"
   },
-  "estudar full hd ips notebook pra tela|2180": {
-   "gurudaspromos": "2026-12-14T20:30:39.147340+00:00"
-  },
   "fio g321 gamer headset logitech sem|300": {
    "achadosdotb": "2026-12-15T00:20:20.108513+00:00"
   },
@@ -87836,31 +87869,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T20:30:23.812958+00:00"
+   "ultimo_ok": "2026-12-15T20:40:32.296719+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T20:30:23.275075+00:00"
+   "ultimo_ok": "2026-12-15T20:40:31.646875+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T20:30:24.341409+00:00"
+   "ultimo_ok": "2026-12-15T20:40:32.919025+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T20:30:24.584694+00:00"
+   "ultimo_ok": "2026-12-15T20:40:33.217410+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T20:30:24.862688+00:00"
+   "ultimo_ok": "2026-12-15T20:40:33.518704+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T20:30:24.080666+00:00"
+   "ultimo_ok": "2026-12-15T20:40:32.605345+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T20:30:23.539860+00:00"
+   "ultimo_ok": "2026-12-15T20:40:31.953593+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -87871,7 +87904,7 @@
  "telegram": {
   "offset": 617969566
  },
- "ultima_execucao": "2026-12-15T17:30:26-03:00",
+ "ultima_execucao": "2026-12-15T17:40:35-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -88280,9 +88313,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15032",
-   "achadosdotb/15033",
-   "achadosdotb/15034",
    "achadosdotb/15035",
    "achadosdotb/15036",
    "achadosdotb/15037",
@@ -88579,12 +88609,12 @@
    "achadosdotb/15329",
    "achadosdotb/15330",
    "achadosdotb/15331",
-   "achadosdotb/15332"
+   "achadosdotb/15332",
+   "achadosdotb/15333",
+   "achadosdotb/15334",
+   "achadosdotb/15335"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85038",
-   "cupons_desconto/85039",
-   "cupons_desconto/85040",
    "cupons_desconto/85041",
    "cupons_desconto/85042",
    "cupons_desconto/85043",
@@ -88881,11 +88911,12 @@
    "cupons_desconto/85334",
    "cupons_desconto/85335",
    "cupons_desconto/85336",
-   "cupons_desconto/85337"
+   "cupons_desconto/85337",
+   "cupons_desconto/85338",
+   "cupons_desconto/85339",
+   "cupons_desconto/85340"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54867",
-   "gurudaspromos/54868",
    "gurudaspromos/54869",
    "gurudaspromos/54870",
    "gurudaspromos/54871",
@@ -89183,7 +89214,9 @@
    "gurudaspromos/55163",
    "gurudaspromos/55164",
    "gurudaspromos/55165",
-   "gurudaspromos/55166"
+   "gurudaspromos/55166",
+   "gurudaspromos/55167",
+   "gurudaspromos/55168"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -89606,10 +89639,6 @@
    "passageirodeprimeira/30149"
   ],
   "pechinchou": [
-   "pechinchou/246074",
-   "pechinchou/246075",
-   "pechinchou/246076",
-   "pechinchou/246077",
    "pechinchou/246078",
    "pechinchou/246079",
    "pechinchou/246080",
@@ -89905,11 +89934,13 @@
    "pechinchou/246371",
    "pechinchou/246372",
    "pechinchou/246373",
-   "pechinchou/246374"
+   "pechinchou/246374",
+   "pechinchou/246375",
+   "pechinchou/246376",
+   "pechinchou/246377",
+   "pechinchou/246378"
   ],
   "pelandobr": [
-   "pelandobr/105434",
-   "pelandobr/105435",
    "pelandobr/105436",
    "pelandobr/105437",
    "pelandobr/105438",
@@ -90207,7 +90238,9 @@
    "pelandobr/105730",
    "pelandobr/105731",
    "pelandobr/105732",
-   "pelandobr/105733"
+   "pelandobr/105733",
+   "pelandobr/105734",
+   "pelandobr/105735"
   ]
  }
 }
