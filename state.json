@@ -964,11 +964,10 @@
   },
   "amazon": {
    "150OFF": "2026-12-11T16:20:21.854745+00:00",
-   "15MARVEL": "2026-12-15T15:20:24.217605+00:00",
+   "15MARVEL": "2026-12-15T16:30:37.248658+00:00",
    "15OFF": "2026-12-15T00:20:18.108894+00:00",
    "15OFF12DO12": "2026-12-11T13:00:34.481061+00:00",
    "15OFFBEBIDAS": "2026-12-12T18:00:31.273623+00:00",
-   "15OFFELETRO": "2026-12-08T16:30:25.442194+00:00",
    "20OFFAPP": "2026-12-14T22:00:29.335203+00:00",
    "ACESSORIOS10": "2026-12-14T01:20:24.434388+00:00",
    "AMAZON": "2026-12-10T19:40:22.647339+00:00",
@@ -1237,7 +1236,7 @@
    "VALEHOJEMELI": "2026-12-15T13:40:30.455539+00:00",
    "VALEPROMOS": "2026-12-15T14:50:21.547357+00:00",
    "VANTAGEMMELI": "2026-12-14T14:00:40.676699+00:00",
-   "VEMAGORA": "2026-12-15T16:20:22.481715+00:00",
+   "VEMAGORA": "2026-12-15T16:30:37.248658+00:00",
    "VERAO20": "2026-12-11T21:20:35.210943+00:00",
    "VIDASAUDAVEL": "2026-12-11T12:40:25.295783+00:00",
    "W9MELI": "2026-12-13T15:00:33.583179+00:00",
@@ -57004,6 +57003,20 @@
     }
    ]
   },
+  "650w montar ou pc potencia pra seu turbinar": {
+   "quando": "2026-12-15T16:30:52.123900+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-15",
+     "id": "gurudaspromos/55125",
+     "nome": "650W DE POTÊNCIA PRA MONTAR OU TURBINAR SEU PC",
+     "preco": 252.07,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55125"
+    }
+   ]
+  },
   "7 8700f amd desempenho eficiencia ryzen": {
    "quando": "2026-12-14T15:50:29.799250+00:00",
    "regs": []
@@ -82591,18 +82604,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-10T20:50:23.212685+00:00",
-   "final": 2613.0,
-   "link": "https://tecno.click/8sp",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Smart TV Philco 60 4K Roku - Oferta Black Friday",
-   "normal": 2613.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14511"
-  },
-  {
    "canal": "pechinchou",
    "data": "2026-12-10T21:10:50.597496+00:00",
    "final": 221.0,
@@ -86237,9 +86238,24 @@
    "normal": 549.31,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/55123"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-15T16:30:52.123931+00:00",
+   "final": 252.07,
+   "link": "https://meli.la/2k2s3jh",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "650W DE POTÊNCIA PRA MONTAR OU TURBINAR SEU PC",
+   "normal": 252.07,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55125"
   }
  ],
  "radar_vistos": {
+  "0 144hz 24 24g50f 5ms agon aoc g50|540": {
+   "achadosdotb": "2026-12-15T16:30:49.574636+00:00"
+  },
   "0 2 887ml black copo quencher stanley|160": {
    "pechinchou": "2026-12-15T01:50:23.926893+00:00"
   },
@@ -86750,6 +86766,9 @@
   "6 botoes g703 gamer lightspeed logitech mouse rgb|280": {
    "pelandobr": "2026-12-14T17:40:49.604214+00:00"
   },
+  "650w montar ou pc potencia pra seu turbinar|260": {
+   "gurudaspromos": "2026-12-15T16:30:49.577349+00:00"
+  },
   "710ml aerolight fast flow garrafa glow quartz rose|160": {
    "gurudaspromos": "2026-12-14T16:40:41.918307+00:00"
   },
@@ -86919,6 +86938,9 @@
   "epson full google hd portatil projetor tv|2000": {
    "achadosdotb": "2026-12-15T02:00:30.424988+00:00"
   },
+  "ergonomico lift logitech mouse vertical|240": {
+   "achadosdotb": "2026-12-15T16:30:49.575534+00:00"
+  },
   "escrivaninha estante lateral match|300": {
    "cupons_desconto": "2026-12-14T20:50:27.738143+00:00"
   },
@@ -86941,31 +86963,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T16:20:25.671727+00:00"
+   "ultimo_ok": "2026-12-15T16:30:45.219261+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T16:20:23.315224+00:00"
+   "ultimo_ok": "2026-12-15T16:30:41.496805+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T16:20:26.761460+00:00"
+   "ultimo_ok": "2026-12-15T16:30:46.252797+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T16:20:27.211833+00:00"
+   "ultimo_ok": "2026-12-15T16:30:49.195151+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T16:20:27.879049+00:00"
+   "ultimo_ok": "2026-12-15T16:30:49.551525+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T16:20:26.351353+00:00"
+   "ultimo_ok": "2026-12-15T16:30:45.635926+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T16:20:23.699844+00:00"
+   "ultimo_ok": "2026-12-15T16:30:41.970779+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -86976,7 +86998,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-15T13:21:00-03:00",
+ "ultima_execucao": "2026-12-15T13:30:52-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -87356,9 +87378,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14989",
-   "achadosdotb/14990",
-   "achadosdotb/14991",
    "achadosdotb/14992",
    "achadosdotb/14993",
    "achadosdotb/14994",
@@ -87655,7 +87674,10 @@
    "achadosdotb/15285",
    "achadosdotb/15286",
    "achadosdotb/15287",
-   "achadosdotb/15288"
+   "achadosdotb/15288",
+   "achadosdotb/15289",
+   "achadosdotb/15290",
+   "achadosdotb/15291"
   ],
   "cupons_desconto": [
    "cupons_desconto/85029",
@@ -87960,8 +87982,6 @@
    "cupons_desconto/85328"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54824",
-   "gurudaspromos/54825",
    "gurudaspromos/54826",
    "gurudaspromos/54827",
    "gurudaspromos/54828",
@@ -88259,7 +88279,9 @@
    "gurudaspromos/55120",
    "gurudaspromos/55121",
    "gurudaspromos/55122",
-   "gurudaspromos/55123"
+   "gurudaspromos/55123",
+   "gurudaspromos/55124",
+   "gurudaspromos/55125"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -88666,8 +88688,6 @@
    "passageirodeprimeira/30141"
   ],
   "pechinchou": [
-   "pechinchou/245993",
-   "pechinchou/245994",
    "pechinchou/245995",
    "pechinchou/245996",
    "pechinchou/245997",
@@ -88965,10 +88985,11 @@
    "pechinchou/246290",
    "pechinchou/246291",
    "pechinchou/246292",
-   "pechinchou/246293"
+   "pechinchou/246293",
+   "pechinchou/246294",
+   "pechinchou/246295"
   ],
   "pelandobr": [
-   "pelandobr/105396",
    "pelandobr/105397",
    "pelandobr/105398",
    "pelandobr/105399",
@@ -89267,7 +89288,8 @@
    "pelandobr/105692",
    "pelandobr/105693",
    "pelandobr/105694",
-   "pelandobr/105695"
+   "pelandobr/105695",
+   "pelandobr/105696"
   ]
  }
 }
