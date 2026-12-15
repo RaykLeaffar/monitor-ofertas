@@ -83810,6 +83810,9 @@
   "8 casal easy guarda portas roupa slim|1060": {
    "gurudaspromos": "2026-12-14T14:11:08.053616+00:00"
   },
+  "8 couro cowboy future gabinete gamer genuino geometric|420": {
+   "pelandobr": "2026-12-15T00:50:30.753029+00:00"
+  },
   "8 deluxe kart mario nintendo switch|280": {
    "achadosdotb": "2026-12-14T13:11:03.330302+00:00"
   },
@@ -83970,31 +83973,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:40:26.316474+00:00"
+   "ultimo_ok": "2026-12-15T00:50:29.955444+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:40:25.642763+00:00"
+   "ultimo_ok": "2026-12-15T00:50:29.527556+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:40:26.903314+00:00"
+   "ultimo_ok": "2026-12-15T00:50:30.371162+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:40:27.180400+00:00"
+   "ultimo_ok": "2026-12-15T00:50:30.544507+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:40:27.458356+00:00"
+   "ultimo_ok": "2026-12-15T00:50:30.734087+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:40:26.609099+00:00"
+   "ultimo_ok": "2026-12-15T00:50:30.171638+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:40:25.921259+00:00"
+   "ultimo_ok": "2026-12-15T00:50:29.729285+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -84005,7 +84008,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-14T21:40:52-03:00",
+ "ultima_execucao": "2026-12-14T21:50:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -84372,8 +84375,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14909",
-   "achadosdotb/14910",
    "achadosdotb/14911",
    "achadosdotb/14912",
    "achadosdotb/14913",
@@ -84671,12 +84672,11 @@
    "achadosdotb/15205",
    "achadosdotb/15206",
    "achadosdotb/15207",
-   "achadosdotb/15208"
+   "achadosdotb/15208",
+   "achadosdotb/15209",
+   "achadosdotb/15210"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85023",
-   "cupons_desconto/85024",
-   "cupons_desconto/85025",
    "cupons_desconto/85026",
    "cupons_desconto/85027",
    "cupons_desconto/85028",
@@ -84973,10 +84973,12 @@
    "cupons_desconto/85319",
    "cupons_desconto/85320",
    "cupons_desconto/85321",
-   "cupons_desconto/85322"
+   "cupons_desconto/85322",
+   "cupons_desconto/85323",
+   "cupons_desconto/85324",
+   "cupons_desconto/85325"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54741",
    "gurudaspromos/54742",
    "gurudaspromos/54743",
    "gurudaspromos/54744",
@@ -85275,7 +85277,8 @@
    "gurudaspromos/55037",
    "gurudaspromos/55038",
    "gurudaspromos/55039",
-   "gurudaspromos/55040"
+   "gurudaspromos/55040",
+   "gurudaspromos/55041"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -85962,8 +85965,6 @@
    "pechinchou/246189"
   ],
   "pelandobr": [
-   "pelandobr/105334",
-   "pelandobr/105335",
    "pelandobr/105336",
    "pelandobr/105337",
    "pelandobr/105338",
@@ -86261,7 +86262,9 @@
    "pelandobr/105630",
    "pelandobr/105631",
    "pelandobr/105632",
-   "pelandobr/105633"
+   "pelandobr/105633",
+   "pelandobr/105634",
+   "pelandobr/105635"
   ]
  }
 }
