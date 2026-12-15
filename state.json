@@ -1057,6 +1057,7 @@
    "CUPOMINFLUYT": "2026-12-14T23:10:18.477864+00:00",
    "CUPOMMOP": "2026-12-11T17:00:28.829964+00:00",
    "CUPOMNUT10": "2026-12-09T17:00:36.937165+00:00",
+   "CUPOMTENIS": "2026-12-15T01:50:21.386531+00:00",
    "CUPOMUD30": "2026-12-09T14:50:27.148885+00:00",
    "EPCOM5": "2026-12-14T15:40:24.251082+00:00",
    "FERIAS20": "2026-12-08T23:10:23.821686+00:00",
@@ -10429,7 +10430,7 @@
    "regs": []
   },
   "11 alexa black echo friday hd show tela": {
-   "quando": "2026-12-07T15:50:28.796546+00:00",
+   "quando": "2026-12-15T01:50:23.918912+00:00",
    "regs": []
   },
   "11 conta dar kg pra roupa": {
@@ -80254,18 +80255,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-10T14:10:51.292357+00:00",
-   "final": 416.0,
-   "link": "https://meli.la/14tzZTo",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (4 promoções em 2 meses)",
-   "nome": "Placa-mae Msi Pro B840m-b Am5",
-   "normal": 312.49,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54345"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-10T14:30:30.007986+00:00",
    "final": 3399.0,
@@ -83903,9 +83892,24 @@
    "normal": 2874.03,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15216"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-15T01:50:23.918948+00:00",
+   "final": 1649.0,
+   "link": "https://tecno.click/2in",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Echo Show 11 com Alexa+ Tela HD - Oferta Black Friday",
+   "normal": 1649.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15217"
   }
  ],
  "radar_vistos": {
+  "0 2 887ml black copo quencher stanley|160": {
+   "pechinchou": "2026-12-15T01:50:23.926893+00:00"
+  },
   "0 3d 42h 6 aberto audio bateria bluetooth|180": {
    "achadosdotb": "2026-12-14T20:40:51.726602+00:00"
   },
@@ -83920,9 +83924,6 @@
   },
   "000 22 220v 42ebvca22m5 ar btus condicionado frio|2880": {
    "pelandobr": "2026-12-14T22:00:31.690293+00:00"
-  },
-  "000mah 128gb 4gb 6 7 a08 escuro galaxy|860": {
-   "pechinchou": "2026-12-14T01:41:03.030686+00:00"
   },
   "007 amazon edicao especial first light ps5|200": {
    "achadosdotb": "2026-12-14T19:40:38.991425+00:00"
@@ -84004,6 +84005,9 @@
   },
   "11 128gb 4g 8gb armazenamento caneta capa fi|1280": {
    "pechinchou": "2026-12-14T18:10:43.050268+00:00"
+  },
+  "11 alexa black echo friday hd show tela|1640": {
+   "achadosdotb": "2026-12-15T01:50:23.342803+00:00"
   },
   "11l 127v 1800w 8 air fryer funcoes oven|280": {
    "pechinchou": "2026-12-14T18:40:41.468077+00:00"
@@ -84569,31 +84573,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T01:40:22.027830+00:00"
+   "ultimo_ok": "2026-12-15T01:50:22.417455+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T01:40:21.527007+00:00"
+   "ultimo_ok": "2026-12-15T01:50:21.943586+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T01:40:22.640612+00:00"
+   "ultimo_ok": "2026-12-15T01:50:22.905386+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T01:40:22.874773+00:00"
+   "ultimo_ok": "2026-12-15T01:50:23.108350+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T01:40:23.121891+00:00"
+   "ultimo_ok": "2026-12-15T01:50:23.320223+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T01:40:22.288487+00:00"
+   "ultimo_ok": "2026-12-15T01:50:22.688015+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T01:40:21.774575+00:00"
+   "ultimo_ok": "2026-12-15T01:50:22.167639+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -84604,7 +84608,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-14T22:40:43-03:00",
+ "ultima_execucao": "2026-12-14T22:50:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -84971,7 +84975,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14917",
    "achadosdotb/14918",
    "achadosdotb/14919",
    "achadosdotb/14920",
@@ -85270,7 +85273,8 @@
    "achadosdotb/15213",
    "achadosdotb/15214",
    "achadosdotb/15215",
-   "achadosdotb/15216"
+   "achadosdotb/15216",
+   "achadosdotb/15217"
   ],
   "cupons_desconto": [
    "cupons_desconto/85026",
@@ -85575,7 +85579,6 @@
    "cupons_desconto/85325"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54746",
    "gurudaspromos/54747",
    "gurudaspromos/54748",
    "gurudaspromos/54749",
@@ -85874,7 +85877,8 @@
    "gurudaspromos/55042",
    "gurudaspromos/55043",
    "gurudaspromos/55044",
-   "gurudaspromos/55045"
+   "gurudaspromos/55045",
+   "gurudaspromos/55046"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -86259,10 +86263,6 @@
    "passageirodeprimeira/30129"
   ],
   "pechinchou": [
-   "pechinchou/245904",
-   "pechinchou/245905",
-   "pechinchou/245906",
-   "pechinchou/245907",
    "pechinchou/245908",
    "pechinchou/245909",
    "pechinchou/245910",
@@ -86558,7 +86558,11 @@
    "pechinchou/246201",
    "pechinchou/246202",
    "pechinchou/246203",
-   "pechinchou/246204"
+   "pechinchou/246204",
+   "pechinchou/246205",
+   "pechinchou/246206",
+   "pechinchou/246207",
+   "pechinchou/246208"
   ],
   "pelandobr": [
    "pelandobr/105337",
