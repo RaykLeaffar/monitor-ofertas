@@ -1068,6 +1068,7 @@
    "PAYDAYCASA50": "2026-12-09T00:00:27.590886+00:00",
    "PAYDAYELETRO300": "2026-12-12T14:20:24.093728+00:00",
    "PECHINCHOU200": "2026-12-13T19:20:22.035344+00:00",
+   "PRESENTE10": "2026-12-15T15:40:24.871277+00:00",
    "PRESENTE320": "2026-12-08T19:10:26.862959+00:00",
    "PRIMPIROU": "2026-12-10T22:50:21.968682+00:00",
    "TEL500": "2026-12-15T13:40:30.455539+00:00",
@@ -1195,13 +1196,12 @@
    "NOVO": "2026-12-10T15:10:23.584820+00:00",
    "OFERTAHOJE": "2026-12-12T23:40:18.912676+00:00",
    "OFERTANAMAO": "2026-12-14T14:00:40.676699+00:00",
-   "OFERTAS": "2026-12-08T15:40:21.124698+00:00",
    "OFERTAVIPML": "2026-12-11T01:50:27.051634+00:00",
    "OFFAQUI": "2026-12-14T15:50:25.403693+00:00",
    "OFFAQUIHOJE": "2026-12-12T17:00:35.684875+00:00",
    "OFFHOJE": "2026-12-10T18:10:33.363139+00:00",
    "OFFPRATECHCASA": "2026-12-08T16:50:20.342102+00:00",
-   "OPAECONOMIZEI": "2026-12-15T15:20:24.217605+00:00",
+   "OPAECONOMIZEI": "2026-12-15T15:40:24.871277+00:00",
    "OQMELI": "2026-12-12T05:50:32.564380+00:00",
    "PAGUEMENOS": "2026-12-09T16:20:28.839174+00:00",
    "PARABABYS": "2026-12-15T10:40:21.885215+00:00",
@@ -1241,6 +1241,7 @@
    "VIDASAUDAVEL": "2026-12-11T12:40:25.295783+00:00",
    "W9MELI": "2026-12-13T15:00:33.583179+00:00",
    "X0MELI": "2026-12-11T13:10:23.941037+00:00",
+   "XEMELI": "2026-12-15T15:40:24.871277+00:00",
    "XQMELIMAIS": "2026-12-12T17:40:22.641936+00:00",
    "ZFMELI": "2026-12-10T04:00:28.863995+00:00"
   },
@@ -86188,6 +86189,9 @@
   "1 3 liquidificador ninja processador triturador|1280": {
    "pelandobr": "2026-12-14T16:50:26.198082+00:00"
   },
+  "1 7 77 7700x3d 783 8 am5 nucleos|1780": {
+   "achadosdotb": "2026-12-15T15:40:32.313412+00:00"
+  },
   "10 128gb 2k 4 4gb core octa ram|1180": {
    "gurudaspromos": "2026-12-15T01:40:41.886591+00:00"
   },
@@ -86642,6 +86646,9 @@
   "8 aluminio antiaderente bege ceramico jogo oikos panelas|320": {
    "pechinchou": "2026-12-15T01:10:46.767237+00:00"
   },
+  "8 aperto organizar portas pra sem tudo|720": {
+   "gurudaspromos": "2026-12-15T15:40:32.315926+00:00"
+  },
   "8 couro cowboy future gabinete gamer genuino geometric|420": {
    "pelandobr": "2026-12-15T00:50:30.753029+00:00"
   },
@@ -86817,31 +86824,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:30:29.665735+00:00"
+   "ultimo_ok": "2026-12-15T15:40:30.024466+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:30:28.863501+00:00"
+   "ultimo_ok": "2026-12-15T15:40:26.111560+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:30:32.563917+00:00"
+   "ultimo_ok": "2026-12-15T15:40:31.584170+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:30:34.746638+00:00"
+   "ultimo_ok": "2026-12-15T15:40:31.919752+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:30:35.090817+00:00"
+   "ultimo_ok": "2026-12-15T15:40:32.281708+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:30:32.135928+00:00"
+   "ultimo_ok": "2026-12-15T15:40:30.516680+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:30:29.260707+00:00"
+   "ultimo_ok": "2026-12-15T15:40:28.936082+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -86852,7 +86859,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-15T12:30:35-03:00",
+ "ultima_execucao": "2026-12-15T12:40:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -87232,8 +87239,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14977",
-   "achadosdotb/14978",
    "achadosdotb/14979",
    "achadosdotb/14980",
    "achadosdotb/14981",
@@ -87531,7 +87536,9 @@
    "achadosdotb/15273",
    "achadosdotb/15274",
    "achadosdotb/15275",
-   "achadosdotb/15276"
+   "achadosdotb/15276",
+   "achadosdotb/15277",
+   "achadosdotb/15278"
   ],
   "cupons_desconto": [
    "cupons_desconto/85029",
@@ -87836,8 +87843,6 @@
    "cupons_desconto/85328"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54809",
-   "gurudaspromos/54810",
    "gurudaspromos/54811",
    "gurudaspromos/54812",
    "gurudaspromos/54813",
@@ -88135,7 +88140,9 @@
    "gurudaspromos/55105",
    "gurudaspromos/55106",
    "gurudaspromos/55107",
-   "gurudaspromos/55108"
+   "gurudaspromos/55108",
+   "gurudaspromos/55109",
+   "gurudaspromos/55110"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -88536,11 +88543,10 @@
    "passageirodeprimeira/30136",
    "passageirodeprimeira/30137",
    "passageirodeprimeira/30138",
-   "passageirodeprimeira/30139"
+   "passageirodeprimeira/30139",
+   "passageirodeprimeira/30140"
   ],
   "pechinchou": [
-   "pechinchou/245981",
-   "pechinchou/245982",
    "pechinchou/245983",
    "pechinchou/245984",
    "pechinchou/245985",
@@ -88838,10 +88844,11 @@
    "pechinchou/246278",
    "pechinchou/246279",
    "pechinchou/246280",
-   "pechinchou/246281"
+   "pechinchou/246281",
+   "pechinchou/246282",
+   "pechinchou/246283"
   ],
   "pelandobr": [
-   "pelandobr/105388",
    "pelandobr/105389",
    "pelandobr/105390",
    "pelandobr/105391",
@@ -89140,7 +89147,8 @@
    "pelandobr/105684",
    "pelandobr/105685",
    "pelandobr/105686",
-   "pelandobr/105687"
+   "pelandobr/105687",
+   "pelandobr/105688"
   ]
  }
 }
