@@ -1236,7 +1236,7 @@
    "VALEHOJEMELI": "2026-12-15T13:40:30.455539+00:00",
    "VALEPROMOS": "2026-12-15T14:50:21.547357+00:00",
    "VANTAGEMMELI": "2026-12-14T14:00:40.676699+00:00",
-   "VEMAGORA": "2026-12-15T15:20:24.217605+00:00",
+   "VEMAGORA": "2026-12-15T15:30:27.928192+00:00",
    "VERAO20": "2026-12-11T21:20:35.210943+00:00",
    "VIDASAUDAVEL": "2026-12-11T12:40:25.295783+00:00",
    "W9MELI": "2026-12-13T15:00:33.583179+00:00",
@@ -86412,6 +86412,9 @@
   "2024 40 40s5045 5045 78g aoc dled full|1220": {
    "pechinchou": "2026-12-15T14:40:24.730776+00:00"
   },
+  "2024 40 aoc full hd roku smart tv|1220": {
+   "achadosdotb": "2026-12-15T15:30:35.127437+00:00"
+  },
   "2025 amazon hd ofertao roku stick streaming|180": {
    "achadosdotb": "2026-12-15T02:40:53.788380+00:00"
   },
@@ -86807,9 +86810,6 @@
   "iv ps4 raider remastered tomb vi|180": {
    "achadosdotb": "2026-12-14T16:10:38.070746+00:00"
   },
-  "jbl lapela quantum stream usb wireless|340": {
-   "achadosdotb": "2026-12-14T15:30:34.178575+00:00"
-  },
   "m2r multi smartwatch wr206|200": {
    "cupons_desconto": "2026-12-14T22:40:46.288859+00:00"
   }
@@ -86817,31 +86817,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:20:30.674988+00:00"
+   "ultimo_ok": "2026-12-15T15:30:29.665735+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:20:26.189489+00:00"
+   "ultimo_ok": "2026-12-15T15:30:28.863501+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:20:32.185394+00:00"
+   "ultimo_ok": "2026-12-15T15:30:32.563917+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:20:33.312433+00:00"
+   "ultimo_ok": "2026-12-15T15:30:34.746638+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:20:34.124458+00:00"
+   "ultimo_ok": "2026-12-15T15:30:35.090817+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:20:31.512332+00:00"
+   "ultimo_ok": "2026-12-15T15:30:32.135928+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T15:20:29.732612+00:00"
+   "ultimo_ok": "2026-12-15T15:30:29.260707+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -86852,7 +86852,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-15T12:20:52-03:00",
+ "ultima_execucao": "2026-12-15T12:30:35-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -86948,7 +86948,7 @@
     ],
     [
      "2026-12-15",
-     7300.0
+     4099.0
     ]
    ],
    "melhor": {
@@ -86958,10 +86958,10 @@
     "valor": 1056.0
    },
    "ultimo": {
-    "link": "https://t.me/melhoresdestinos/20702",
+    "link": "https://t.me/melhoresdestinos/20708",
     "nome": "Recife/Nordeste → Europa",
-    "quando": "2026-12-15T11:50+00:00",
-    "valor": 7300.0
+    "quando": "2026-12-15T15:30+00:00",
+    "valor": 4099.0
    }
   },
   "montevideu": {
@@ -87232,7 +87232,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14976",
    "achadosdotb/14977",
    "achadosdotb/14978",
    "achadosdotb/14979",
@@ -87531,7 +87530,8 @@
    "achadosdotb/15272",
    "achadosdotb/15273",
    "achadosdotb/15274",
-   "achadosdotb/15275"
+   "achadosdotb/15275",
+   "achadosdotb/15276"
   ],
   "cupons_desconto": [
    "cupons_desconto/85029",
@@ -87836,8 +87836,6 @@
    "cupons_desconto/85328"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54807",
-   "gurudaspromos/54808",
    "gurudaspromos/54809",
    "gurudaspromos/54810",
    "gurudaspromos/54811",
@@ -88135,7 +88133,9 @@
    "gurudaspromos/55103",
    "gurudaspromos/55104",
    "gurudaspromos/55105",
-   "gurudaspromos/55106"
+   "gurudaspromos/55106",
+   "gurudaspromos/55107",
+   "gurudaspromos/55108"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -88320,7 +88320,8 @@
    "melhoresdestinos/20704",
    "melhoresdestinos/20705",
    "melhoresdestinos/20706",
-   "melhoresdestinos/20707"
+   "melhoresdestinos/20707",
+   "melhoresdestinos/20708"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -88840,8 +88841,6 @@
    "pechinchou/246281"
   ],
   "pelandobr": [
-   "pelandobr/105386",
-   "pelandobr/105387",
    "pelandobr/105388",
    "pelandobr/105389",
    "pelandobr/105390",
@@ -89139,7 +89138,9 @@
    "pelandobr/105682",
    "pelandobr/105683",
    "pelandobr/105684",
-   "pelandobr/105685"
+   "pelandobr/105685",
+   "pelandobr/105686",
+   "pelandobr/105687"
   ]
  }
 }
