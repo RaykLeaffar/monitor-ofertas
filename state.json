@@ -81293,6 +81293,10 @@
     }
    ]
   },
+  "infantil lilas mesa unicornio": {
+   "quando": "2026-12-15T22:30:25.602316+00:00",
+   "regs": []
+  },
   "internet mini portatil satelite starlink via": {
    "quando": "2026-12-08T12:30:30.418672+00:00",
    "regs": [
@@ -83832,19 +83836,6 @@
  },
  "radar_normal": {},
  "radar_quase": [
-  {
-   "canal": "pelandobr",
-   "data": "2026-12-11T00:30:30.916686+00:00",
-   "final": 99.0,
-   "link": "https://pelando.promo/DYjV3",
-   "loja": "mercadolivre",
-   "minimo": 89.99,
-   "motivo": "+10% do menor preço do histórico",
-   "nome": "Tênis Mizuno Wave Creation Corrida Academia",
-   "normal": 424.99,
-   "nota": 60,
-   "post": "https://t.me/pelandobr/105091"
-  },
   {
    "canal": "gurudaspromos",
    "data": "2026-12-11T00:40:51.057953+00:00",
@@ -87480,6 +87471,18 @@
    "normal": 2949.1,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15339"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-15T22:30:25.602347+00:00",
+   "final": 158.36,
+   "link": "https://www.magazineluiza.com.br/a/p/fk2954c2ff?promoterid=5078059&utmsource=divulgador&utmmedium=magalu&utmcampaign=5078059",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Kit Mesa Infantil Unicórnio Lilás",
+   "normal": 158.36,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55178"
   }
  ],
  "radar_vistos": {
@@ -88152,6 +88155,9 @@
   "gabinete gamer harry magic potter redragon trunk|620": {
    "achadosdotb": "2026-12-15T17:51:15.418838+00:00"
   },
+  "infantil lilas mesa unicornio|160": {
+   "gurudaspromos": "2026-12-15T22:30:24.951681+00:00"
+  },
   "lacoste masculina polo|180": {
    "pechinchou": "2026-12-15T18:10:32.208424+00:00"
   },
@@ -88162,31 +88168,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T22:20:19.878811+00:00"
+   "ultimo_ok": "2026-12-15T22:30:23.967999+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T22:20:19.281353+00:00"
+   "ultimo_ok": "2026-12-15T22:30:23.491686+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T22:20:20.482182+00:00"
+   "ultimo_ok": "2026-12-15T22:30:24.476581+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T22:20:20.760059+00:00"
+   "ultimo_ok": "2026-12-15T22:30:24.696584+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T22:20:21.062358+00:00"
+   "ultimo_ok": "2026-12-15T22:30:24.931610+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T22:20:20.182241+00:00"
+   "ultimo_ok": "2026-12-15T22:30:24.225257+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T22:20:19.575591+00:00"
+   "ultimo_ok": "2026-12-15T22:30:23.725565+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -88197,7 +88203,7 @@
  "telegram": {
   "offset": 617969566
  },
- "ultima_execucao": "2026-12-15T19:20:44-03:00",
+ "ultima_execucao": "2026-12-15T19:30:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -89210,7 +89216,6 @@
    "cupons_desconto/85340"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54878",
    "gurudaspromos/54879",
    "gurudaspromos/54880",
    "gurudaspromos/54881",
@@ -89509,7 +89514,8 @@
    "gurudaspromos/55174",
    "gurudaspromos/55175",
    "gurudaspromos/55176",
-   "gurudaspromos/55177"
+   "gurudaspromos/55177",
+   "gurudaspromos/55178"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -89935,12 +89941,6 @@
    "passageirodeprimeira/30152"
   ],
   "pechinchou": [
-   "pechinchou/246115",
-   "pechinchou/246116",
-   "pechinchou/246117",
-   "pechinchou/246118",
-   "pechinchou/246119",
-   "pechinchou/246120",
    "pechinchou/246121",
    "pechinchou/246122",
    "pechinchou/246123",
@@ -90234,7 +90234,13 @@
    "pechinchou/246412",
    "pechinchou/246413",
    "pechinchou/246414",
-   "pechinchou/246415"
+   "pechinchou/246415",
+   "pechinchou/246416",
+   "pechinchou/246417",
+   "pechinchou/246418",
+   "pechinchou/246419",
+   "pechinchou/246420",
+   "pechinchou/246421"
   ],
   "pelandobr": [
    "pelandobr/105453",
