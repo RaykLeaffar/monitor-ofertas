@@ -87303,6 +87303,9 @@
   "256gb 5g bateria jovi monstro t1|1700": {
    "achadosdotb": "2026-12-15T18:30:28.678373+00:00"
   },
+  "256gb 8 c85 dual poco sim xiaomi|1100": {
+   "achadosdotb": "2026-12-15T20:00:39.475580+00:00"
+  },
   "256gb 8 global m1 pad poco tablet xiaomi|1960": {
    "achadosdotb": "2026-12-15T19:00:32.540362+00:00"
   },
@@ -87681,31 +87684,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T19:50:25.668211+00:00"
+   "ultimo_ok": "2026-12-15T20:00:38.204100+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T19:50:25.039025+00:00"
+   "ultimo_ok": "2026-12-15T20:00:37.537341+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T19:50:26.247455+00:00"
+   "ultimo_ok": "2026-12-15T20:00:38.857904+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T19:50:26.511225+00:00"
+   "ultimo_ok": "2026-12-15T20:00:39.147638+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T19:50:26.794363+00:00"
+   "ultimo_ok": "2026-12-15T20:00:39.452039+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T19:50:25.964888+00:00"
+   "ultimo_ok": "2026-12-15T20:00:38.538079+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T19:50:25.316225+00:00"
+   "ultimo_ok": "2026-12-15T20:00:37.849612+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -87716,7 +87719,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-15T16:50:46-03:00",
+ "ultima_execucao": "2026-12-15T17:00:39-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -88125,8 +88128,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15030",
-   "achadosdotb/15031",
    "achadosdotb/15032",
    "achadosdotb/15033",
    "achadosdotb/15034",
@@ -88424,7 +88425,9 @@
    "achadosdotb/15327",
    "achadosdotb/15328",
    "achadosdotb/15329",
-   "achadosdotb/15330"
+   "achadosdotb/15330",
+   "achadosdotb/15331",
+   "achadosdotb/15332"
   ],
   "cupons_desconto": [
    "cupons_desconto/85035",
@@ -88729,7 +88732,6 @@
    "cupons_desconto/85334"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54863",
    "gurudaspromos/54864",
    "gurudaspromos/54865",
    "gurudaspromos/54866",
@@ -89028,7 +89030,8 @@
    "gurudaspromos/55159",
    "gurudaspromos/55160",
    "gurudaspromos/55161",
-   "gurudaspromos/55162"
+   "gurudaspromos/55162",
+   "gurudaspromos/55163"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -89449,10 +89452,6 @@
    "passageirodeprimeira/30148"
   ],
   "pechinchou": [
-   "pechinchou/246063",
-   "pechinchou/246064",
-   "pechinchou/246065",
-   "pechinchou/246066",
    "pechinchou/246067",
    "pechinchou/246068",
    "pechinchou/246069",
@@ -89748,11 +89747,13 @@
    "pechinchou/246360",
    "pechinchou/246361",
    "pechinchou/246362",
-   "pechinchou/246363"
+   "pechinchou/246363",
+   "pechinchou/246364",
+   "pechinchou/246365",
+   "pechinchou/246366",
+   "pechinchou/246367"
   ],
   "pelandobr": [
-   "pelandobr/105428",
-   "pelandobr/105429",
    "pelandobr/105430",
    "pelandobr/105431",
    "pelandobr/105432",
@@ -90050,7 +90051,9 @@
    "pelandobr/105724",
    "pelandobr/105725",
    "pelandobr/105726",
-   "pelandobr/105727"
+   "pelandobr/105727",
+   "pelandobr/105728",
+   "pelandobr/105729"
   ]
  }
 }
