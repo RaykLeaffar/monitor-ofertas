@@ -674,26 +674,6 @@
    "tipo": "radar",
    "ultimo": "2026-12-12T18:20:28.616145+00:00"
   },
-  "9966f0e9a3": {
-   "ativo_ate": null,
-   "chave": "radar|200w 909 caixa dr sabala som|1120|mercadolivre",
-   "chave_produto": "radar|200w 909 caixa dr sabala som|1120|mercadolivre",
-   "destino": "radar",
-   "enviado": "2026-12-07T00:20:32.522072+00:00",
-   "ids": [
-    79
-   ],
-   "link": "https://tecno.click/q7p",
-   "loja": "mercadolivre",
-   "msg": "⚡ <b>RADAR · 2% acima do menor do histórico</b>\n<b>Caixa de Som Sabala DR-909 200W</b>\n<b>R$ 1.119</b> final\n📉 Menor em promoção: R$ 1.096 em 03/03/2026 (<a href=\"https://t.me/pechinchou/180990\">@pechinchou</a>) · típico em promoção: R$ 1.185,50\nHistórico: 8 promoções em 8 meses nos canais\nMercado Livre: R$ 1.119\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @achadosdotb · <a href=\"https://t.me/achadosdotb/13860\">post</a> · <a href=\"https://tecno.click/q7p\">oferta</a>",
-   "nome": "Caixa de Som Sabala DR-909 200W",
-   "preco": 1119.0,
-   "rep": 0,
-   "status": "enviado",
-   "termo": "Caixa de Som Sabala DR-909 200W",
-   "tipo": "radar",
-   "ultimo": "2026-12-07T00:20:32.522087+00:00"
-  },
   "a65a4e088b": {
    "ativo_ate": null,
    "chave": "radar|100ml azzaro masculino perfume wanted|280|amazon",
@@ -1106,7 +1086,6 @@
    "PECHINCHOU200": "2026-12-13T19:20:22.035344+00:00",
    "PRESENTE320": "2026-12-08T19:10:26.862959+00:00",
    "PRIMPIROU": "2026-12-10T22:50:21.968682+00:00",
-   "RENE50": "2026-12-08T00:30:27.374021+00:00",
    "TEL500": "2026-12-14T22:50:30.610559+00:00",
    "TOMA150": "2026-12-14T01:20:24.434388+00:00",
    "TOMA250": "2026-12-12T15:10:20.601926+00:00",
@@ -3302,10 +3281,6 @@
   "radar|2 corrida lite puma skyrocket tenis|140|mercadolivre": {
    "final": 148.0,
    "quando": "2026-12-10T20:10:53.683582+00:00"
-  },
-  "radar|200w 909 caixa dr sabala som|1120|mercadolivre": {
-   "final": 1119.0,
-   "quando": "2026-12-07T00:20:32.522095+00:00"
   },
   "radar|25 26 adidas camisa home madrid masculina real|160|netshoes": {
    "final": 161.0,
@@ -83545,6 +83520,9 @@
   "2 256gb nintendo resort sports switch|3700": {
    "achadosdotb": "2026-12-14T21:20:25.070835+00:00"
   },
+  "2 3 bundle meses nintendo nso resort sports|4000": {
+   "achadosdotb": "2026-12-15T00:30:28.163966+00:00"
+  },
   "2 4 4s audio canais pro processador taramps|160": {
    "achadosdotb": "2026-12-14T21:10:41.295399+00:00"
   },
@@ -83978,31 +83956,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:20:19.120349+00:00"
+   "ultimo_ok": "2026-12-15T00:30:27.216067+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:20:18.653223+00:00"
+   "ultimo_ok": "2026-12-15T00:30:26.710554+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:20:19.561029+00:00"
+   "ultimo_ok": "2026-12-15T00:30:27.714974+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:20:19.771660+00:00"
+   "ultimo_ok": "2026-12-15T00:30:27.919108+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:20:20.089449+00:00"
+   "ultimo_ok": "2026-12-15T00:30:28.135554+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:20:19.353037+00:00"
+   "ultimo_ok": "2026-12-15T00:30:27.502545+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-15T00:20:18.872237+00:00"
+   "ultimo_ok": "2026-12-15T00:30:26.958102+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -84013,7 +83991,7 @@
  "telegram": {
   "offset": 617969565
  },
- "ultima_execucao": "2026-12-14T21:20:21-03:00",
+ "ultima_execucao": "2026-12-14T21:30:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -84380,7 +84358,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/14906",
    "achadosdotb/14907",
    "achadosdotb/14908",
    "achadosdotb/14909",
@@ -84679,7 +84656,8 @@
    "achadosdotb/15202",
    "achadosdotb/15203",
    "achadosdotb/15204",
-   "achadosdotb/15205"
+   "achadosdotb/15205",
+   "achadosdotb/15206"
   ],
   "cupons_desconto": [
    "cupons_desconto/85023",
@@ -84984,7 +84962,6 @@
    "cupons_desconto/85322"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54739",
    "gurudaspromos/54740",
    "gurudaspromos/54741",
    "gurudaspromos/54742",
@@ -85283,7 +85260,8 @@
    "gurudaspromos/55035",
    "gurudaspromos/55036",
    "gurudaspromos/55037",
-   "gurudaspromos/55038"
+   "gurudaspromos/55038",
+   "gurudaspromos/55039"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -85970,8 +85948,6 @@
    "pechinchou/246189"
   ],
   "pelandobr": [
-   "pelandobr/105331",
-   "pelandobr/105332",
    "pelandobr/105333",
    "pelandobr/105334",
    "pelandobr/105335",
@@ -86269,7 +86245,9 @@
    "pelandobr/105627",
    "pelandobr/105628",
    "pelandobr/105629",
-   "pelandobr/105630"
+   "pelandobr/105630",
+   "pelandobr/105631",
+   "pelandobr/105632"
   ]
  }
 }
