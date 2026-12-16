@@ -1042,6 +1042,7 @@
    "ATENTU12": "2026-12-15T13:40:30.455539+00:00",
    "BARBALIUS10": "2026-12-15T23:30:20.942691+00:00",
    "BASEFORTE": "2026-12-11T13:20:20.485656+00:00",
+   "BDMEL18": "2026-12-16T19:30:21.263216+00:00",
    "BOAESCOLHAMELI": "2026-12-11T21:40:27.011221+00:00",
    "BOASFESTAS": "2026-12-16T16:10:28.991857+00:00",
    "BSJMEL1": "2026-12-16T15:30:28.710159+00:00",
@@ -1049,6 +1050,7 @@
    "CCMELI": "2026-12-12T23:40:18.912676+00:00",
    "CLIENTETOP": "2026-12-10T14:10:28.579850+00:00",
    "CLIENTEVIP": "2026-12-11T11:00:32.614053+00:00",
+   "COMPRAS": "2026-12-16T19:30:21.263216+00:00",
    "CONFEREAPROMO": "2026-12-13T22:00:27.782522+00:00",
    "CORREAGORA": "2026-12-13T00:40:24.800976+00:00",
    "CORREAQUI": "2026-12-14T23:10:18.477864+00:00",
@@ -1131,6 +1133,7 @@
    "MODA1212": "2026-12-12T18:20:23.302938+00:00",
    "MODANOMELI": "2026-12-12T17:30:20.375097+00:00",
    "MUITOBARATO": "2026-12-11T16:10:24.169102+00:00",
+   "NATAL15MERCADO": "2026-12-16T19:30:21.263216+00:00",
    "NATALCETAPHIL": "2026-12-15T11:50:20.110034+00:00",
    "NBKP10": "2026-12-16T16:00:31.806491+00:00",
    "NIVEA": "2026-12-13T16:20:20.678250+00:00",
@@ -1148,7 +1151,7 @@
    "PECHINCHA": "2026-12-16T15:20:22.650556+00:00",
    "PEGUEIJA": "2026-12-10T18:10:33.363139+00:00",
    "PELEILUMINADA": "2026-12-10T20:50:20.240730+00:00",
-   "PLANETA12": "2026-12-15T16:20:22.481715+00:00",
+   "PLANETA12": "2026-12-16T19:30:21.263216+00:00",
    "PLANO": "2026-12-11T00:20:29.532223+00:00",
    "PODE": "2026-12-12T18:40:23.140004+00:00",
    "POUPAAGORA": "2026-12-13T22:00:27.782522+00:00",
@@ -76889,6 +76892,89 @@
     }
    ]
   },
+  "cadeira ergonomica escritorio mesh nr17": {
+   "quando": "2026-12-16T19:30:35.003883+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-16",
+     "id": "pechinchou/228041",
+     "nome": "Cadeira De Escritorio Ergonomica Nr17 Glorious Marqs Home Giratoria Resistente R",
+     "preco": 323.0,
+     "qtd": [
+      180.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/228041"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-23",
+     "id": "pechinchou/229475",
+     "nome": "Cadeira De Escritorio Ergonomica Nr17 Glorious Marqs Home Giratoria Resistente R",
+     "preco": 399.0,
+     "qtd": [
+      180.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/229475"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-31",
+     "id": "pechinchou/231866",
+     "nome": "Cadeira De Escritório Presidente Nr17 120kg Ergonômica Giratória Com Tela Mesh C",
+     "preco": 229.0,
+     "qtd": [
+      120.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/231866"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-10",
+     "id": "pechinchou/235039",
+     "nome": "Cadeira De Escritorio Ergonomica Nr17 Glorious Marqs Home Giratoria Resistente R",
+     "preco": 338.0,
+     "qtd": [
+      180.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/235039"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-18",
+     "id": "pechinchou/238547",
+     "nome": "Cadeira De Escritorio Ergonomica Nr17 Glorious Marqs Home Giratoria Resistente R",
+     "preco": 315.0,
+     "qtd": [
+      180.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/238547"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-16",
+     "id": "pechinchou/246560",
+     "nome": "Cadeira Escritório Presidente Ergonômica Nr17 Marqs Home Arcanis Cinza Com Apoio",
+     "preco": 373.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/246560"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-16",
+     "id": "gurudaspromos/55316",
+     "nome": "Cadeira Escritorio Ergonomica Mesh Nr17",
+     "preco": 251.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55316"
+    }
+   ]
+  },
   "cadeira ergonomica escritorio veneza": {
    "quando": "2026-12-13T15:11:05.323566+00:00",
    "regs": [
@@ -87780,18 +87866,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-11T13:41:10.145689+00:00",
-   "final": 1061.1,
-   "link": "https://meli.la/1uuauej",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "CHEGOU EM CASA É SÓ ABRIR O SOFÁ E RELAXAR",
-   "normal": 1061.1,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54507"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-11T13:50:25.812440+00:00",
    "final": 1394.91,
@@ -91426,6 +91500,18 @@
    "normal": 1682.99,
    "nota": 55,
    "post": "https://t.me/cupons_desconto/85362"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-16T19:30:35.003923+00:00",
+   "final": 251.0,
+   "link": "https://meli.la/2rH2RDQ",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (6 promoções em 2 meses)",
+   "nome": "Cadeira Escritorio Ergonomica Mesh Nr17",
+   "normal": 330.5,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55316"
   }
  ],
  "radar_vistos": {
@@ -91510,6 +91596,9 @@
   },
   "12000 220v ar btus condicionado fi frio hisense|1680": {
    "pechinchou": "2026-12-16T19:21:33.044551+00:00"
+  },
+  "12000 ar btus condicionado fi frio hisense split|1680": {
+   "pelandobr": "2026-12-16T19:30:29.102017+00:00"
   },
   "120hz 2 4 4k 65 65c835 assistente bluetooth|3740": {
    "pechinchou": "2026-12-15T22:20:44.279664+00:00"
@@ -91628,6 +91717,9 @@
   "2 aspirador bivolt controle karcher navegacao po rcv|720": {
    "pechinchou": "2026-12-16T19:21:33.045282+00:00"
   },
+  "2 base carregamento controles dualsense|160": {
+   "achadosdotb": "2026-12-16T19:30:29.104885+00:00"
+  },
   "2 cadeiras conjunto tapaua|400": {
    "pechinchou": "2026-12-16T18:40:26.021746+00:00"
   },
@@ -91678,6 +91770,9 @@
   },
   "3 assinatura bros bundle mario meses nintendo online|1600": {
    "pechinchou": "2026-12-16T14:20:36.345997+00:00"
+  },
+  "30w ativo bluetooth caixa monster som subwoofer|200": {
+   "achadosdotb": "2026-12-16T19:30:29.103996+00:00"
   },
   "32 hd hq smart tv|880": {
    "gurudaspromos": "2026-12-15T21:30:27.800867+00:00"
@@ -91781,9 +91876,6 @@
   "590l black electrolux geladeira inox inverter|6200": {
    "achadosdotb": "2026-12-15T21:30:26.700336+00:00"
   },
-  "5a alexa amazon b09b8vgcr8 dot echo geracao smart|380": {
-   "pechinchou": "2026-12-15T19:30:27.605868+00:00"
-  },
   "60w bassike bluetooth caixa ipx6 powerbank som|260": {
    "achadosdotb": "2026-12-16T17:10:41.905817+00:00"
   },
@@ -91883,6 +91975,9 @@
   "buds3 fone ouvido samsung|560": {
    "gurudaspromos": "2026-12-16T14:10:26.948730+00:00"
   },
+  "cadeira ergonomica escritorio mesh nr17|260": {
+   "gurudaspromos": "2026-12-16T19:30:29.109406+00:00"
+  },
   "cadeira ergonomica fit gamer ray rgb|600": {
    "achadosdotb": "2026-12-16T01:40:20.560563+00:00"
   },
@@ -91935,31 +92030,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T19:20:27.775306+00:00"
+   "ultimo_ok": "2026-12-16T19:30:27.616326+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T19:20:24.479317+00:00"
+   "ultimo_ok": "2026-12-16T19:30:24.143705+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T19:20:29.250669+00:00"
+   "ultimo_ok": "2026-12-16T19:30:28.455710+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T19:20:30.787493+00:00"
+   "ultimo_ok": "2026-12-16T19:30:28.770162+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T19:20:31.436916+00:00"
+   "ultimo_ok": "2026-12-16T19:30:29.087966+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T19:20:28.850854+00:00"
+   "ultimo_ok": "2026-12-16T19:30:28.011235+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T19:20:24.845199+00:00"
+   "ultimo_ok": "2026-12-16T19:30:26.451961+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -91970,7 +92065,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-16T16:21:33-03:00",
+ "ultima_execucao": "2026-12-16T16:30:35-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -92450,8 +92545,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15115",
-   "achadosdotb/15116",
    "achadosdotb/15117",
    "achadosdotb/15118",
    "achadosdotb/15119",
@@ -92749,7 +92842,9 @@
    "achadosdotb/15414",
    "achadosdotb/15415",
    "achadosdotb/15416",
-   "achadosdotb/15417"
+   "achadosdotb/15417",
+   "achadosdotb/15418",
+   "achadosdotb/15419"
   ],
   "cupons_desconto": [
    "cupons_desconto/85063",
@@ -93054,7 +93149,6 @@
    "cupons_desconto/85362"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55016",
    "gurudaspromos/55017",
    "gurudaspromos/55018",
    "gurudaspromos/55019",
@@ -93353,7 +93447,8 @@
    "gurudaspromos/55312",
    "gurudaspromos/55313",
    "gurudaspromos/55314",
-   "gurudaspromos/55315"
+   "gurudaspromos/55315",
+   "gurudaspromos/55316"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -93561,7 +93656,8 @@
    "melhoresdestinos/20727",
    "melhoresdestinos/20728",
    "melhoresdestinos/20729",
-   "melhoresdestinos/20730"
+   "melhoresdestinos/20730",
+   "melhoresdestinos/20731"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -93806,13 +93902,10 @@
    "passageirodeprimeira/30166",
    "passageirodeprimeira/30167",
    "passageirodeprimeira/30168",
-   "passageirodeprimeira/30169"
+   "passageirodeprimeira/30169",
+   "passageirodeprimeira/30170"
   ],
   "pechinchou": [
-   "pechinchou/246274",
-   "pechinchou/246275",
-   "pechinchou/246276",
-   "pechinchou/246277",
    "pechinchou/246278",
    "pechinchou/246279",
    "pechinchou/246280",
@@ -94108,10 +94201,13 @@
    "pechinchou/246570",
    "pechinchou/246571",
    "pechinchou/246572",
-   "pechinchou/246573"
+   "pechinchou/246573",
+   "pechinchou/246574",
+   "pechinchou/246575",
+   "pechinchou/246576",
+   "pechinchou/246577"
   ],
   "pelandobr": [
-   "pelandobr/105562",
    "pelandobr/105563",
    "pelandobr/105564",
    "pelandobr/105565",
@@ -94410,7 +94506,8 @@
    "pelandobr/105858",
    "pelandobr/105859",
    "pelandobr/105860",
-   "pelandobr/105861"
+   "pelandobr/105861",
+   "pelandobr/105862"
   ]
  }
 }
