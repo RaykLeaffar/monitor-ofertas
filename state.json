@@ -1236,15 +1236,15 @@
   }
  },
  "paginas": {
-  "buscape:gree g-side 12000": "2026-12-16T21:21:32.196082+00:00",
-  "buscape:jbl boombox 3": "2026-12-16T21:21:24.307325+00:00",
-  "buscape:jbl boombox 4": "2026-12-16T21:21:23.701559+00:00",
-  "buscape:lava louças 10 serviços": "2026-12-16T21:20:36.856570+00:00",
-  "buscape:lava louças 14 serviços": "2026-12-16T21:20:53.311901+00:00",
-  "buscape:midea ai ecomaster 12000": "2026-12-16T21:21:26.096754+00:00",
-  "buscape:playstation 5 digital": "2026-12-16T21:20:29.183614+00:00",
-  "buscape:xiaomi robot vacuum s40": "2026-12-16T21:20:34.177077+00:00",
-  "buscape:xiaomi robot vacuum x20 pro": "2026-12-16T21:20:31.869874+00:00"
+  "buscape:gree g-side 12000": "2026-12-16T21:50:20.939964+00:00",
+  "buscape:jbl boombox 3": "2026-12-16T21:50:20.928076+00:00",
+  "buscape:jbl boombox 4": "2026-12-16T21:50:20.922015+00:00",
+  "buscape:lava louças 10 serviços": "2026-12-16T21:50:20.910073+00:00",
+  "buscape:lava louças 14 serviços": "2026-12-16T21:50:20.915927+00:00",
+  "buscape:midea ai ecomaster 12000": "2026-12-16T21:50:20.933859+00:00",
+  "buscape:playstation 5 digital": "2026-12-16T21:50:20.561535+00:00",
+  "buscape:xiaomi robot vacuum s40": "2026-12-16T21:50:20.904183+00:00",
+  "buscape:xiaomi robot vacuum x20 pro": "2026-12-16T21:50:20.897430+00:00"
  },
  "prazos_enviados": [],
  "precos": {
@@ -93204,6 +93204,9 @@
   "2 aspirador bivolt controle karcher navegacao po rcv|720": {
    "pechinchou": "2026-12-16T19:21:33.045282+00:00"
   },
+  "2 aspirador bivolt controle karcher rcv robo|720": {
+   "pelandobr": "2026-12-16T21:50:20.959202+00:00"
+  },
   "2 base carregamento controles dualsense|160": {
    "achadosdotb": "2026-12-16T19:30:29.104885+00:00"
   },
@@ -93236,6 +93239,9 @@
   },
   "256gb 4gb 50mp 5200 6 9 ai bateria|880": {
    "pechinchou": "2026-12-15T22:00:32.489618+00:00"
+  },
+  "256gb 5g 70 edge motorola pro smartphone|2900": {
+   "pelandobr": "2026-12-16T21:50:20.958955+00:00"
   },
   "256gb 5g ai camera galaxy s26 samsung tripla|4000": {
    "achadosdotb": "2026-12-16T21:00:32.586412+00:00"
@@ -93523,34 +93529,34 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T21:40:33.250176+00:00"
+   "ultimo_ok": "2026-12-16T21:50:19.660454+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T21:40:32.597925+00:00"
+   "ultimo_ok": "2026-12-16T21:50:19.198582+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T21:40:33.873884+00:00"
+   "ultimo_ok": "2026-12-16T21:50:20.124271+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T21:40:34.186169+00:00"
+   "ultimo_ok": "2026-12-16T21:50:20.312926+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T21:40:34.480570+00:00"
+   "ultimo_ok": "2026-12-16T21:50:20.561486+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T21:40:33.567306+00:00"
+   "ultimo_ok": "2026-12-16T21:50:19.909504+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T21:40:32.923154+00:00"
+   "ultimo_ok": "2026-12-16T21:50:19.405091+00:00"
   },
   "Buscapé": {
-   "falhas": 0,
+   "falhas": 1,
    "ultimo_erro": "'playstation 5 digital': 403 Client Error: Forbidden for url: https://www.buscape.com.br/search?q=playstation+5+digital; 'xiaomi robot vacuum x20 pro': 403 Client Error: Forbidden for url: https://www",
    "ultimo_ok": "2026-12-16T21:21:34.885362+00:00"
   }
@@ -93558,7 +93564,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-16T18:40:35-03:00",
+ "ultima_execucao": "2026-12-16T18:50:20-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -94642,7 +94648,6 @@
    "cupons_desconto/85365"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55032",
    "gurudaspromos/55033",
    "gurudaspromos/55034",
    "gurudaspromos/55035",
@@ -94941,7 +94946,8 @@
    "gurudaspromos/55328",
    "gurudaspromos/55329",
    "gurudaspromos/55330",
-   "gurudaspromos/55331"
+   "gurudaspromos/55331",
+   "gurudaspromos/55332"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -95406,7 +95412,6 @@
    "passageirodeprimeira/30174"
   ],
   "pechinchou": [
-   "pechinchou/246304",
    "pechinchou/246305",
    "pechinchou/246306",
    "pechinchou/246307",
@@ -95705,11 +95710,10 @@
    "pechinchou/246600",
    "pechinchou/246601",
    "pechinchou/246602",
-   "pechinchou/246603"
+   "pechinchou/246603",
+   "pechinchou/246604"
   ],
   "pelandobr": [
-   "pelandobr/105583",
-   "pelandobr/105584",
    "pelandobr/105585",
    "pelandobr/105586",
    "pelandobr/105587",
@@ -96007,7 +96011,9 @@
    "pelandobr/105879",
    "pelandobr/105880",
    "pelandobr/105881",
-   "pelandobr/105882"
+   "pelandobr/105882",
+   "pelandobr/105883",
+   "pelandobr/105884"
   ]
  }
 }
