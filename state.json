@@ -13,7 +13,8 @@
   "offer1577383462|lava-loucas-14|2310": "2026-12-13T05:41:20.582087+00:00",
   "pelandobr/105234|lava-loucas-14|2324": "2026-12-12T00:40:25.071917+00:00",
   "pelandobr/105302|lava-loucas-14|2324": "2026-12-12T17:20:24.013556+00:00",
-  "viagem|melhoresdestinos/20639|montevideu": "2026-12-10T18:30:36.919320+00:00"
+  "viagem|melhoresdestinos/20639|montevideu": "2026-12-10T18:30:36.919320+00:00",
+  "viagem|melhoresdestinos/20727|peru-america-sul": "2026-12-16T15:10:25.930401+00:00"
  },
  "alertas": {
   "01bd58d7b9": {
@@ -752,6 +753,25 @@
    "tipo": "radar",
    "ultimo": "2026-12-13T23:00:34.396022+00:00"
   },
+  "c448041735": {
+   "ativo_ate": "2026-12-16T21:05:58+00:00",
+   "chave": "viagem|melhoresdestinos/20727|peru-america-sul",
+   "chave_produto": "viagem|peru-america-sul|986",
+   "destino": "lista",
+   "enviado": "2026-12-16T15:10:25.930372+00:00",
+   "ids": [
+    176
+   ],
+   "link": "https://melhores.la/gkfRSI",
+   "msg": "✈️ <b>Recife → Peru e outras capitais da América do Sul — R$ 986 por pessoa</b> (teto R$ 1.300)\nGatilho: ≤ teto de R$ 1.300\nTotal para 4: ~R$ 3.944\n📉 Recorde conhecido: sem histórico confiável do Recife (o monitor calibra)\n📅 Conferir se há datas em abril ou agosto de 2027\n👥 Conferir 4 lugares nas datas.\n<i>Paraguai barato</i>\nFonte: @melhoresdestinos · <a href=\"https://t.me/melhoresdestinos/20727\">post</a> · <a href=\"https://melhores.la/gkfRSI\">matéria/oferta</a>",
+   "nome": "Recife → Peru e outras capitais da América do Sul",
+   "preco": 986.0,
+   "rep": 0,
+   "rota": "peru-america-sul",
+   "status": "pendente",
+   "tipo": "viagem",
+   "ultimo": "2026-12-16T15:10:25.930390+00:00"
+  },
   "c55230e644": {
    "ativo_ate": "2026-12-13T06:21:19.261062+00:00",
    "chave": "offer1577383462|lava-loucas-14|2310",
@@ -1254,6 +1274,7 @@
    "5D3D3SC0NT0": "2026-12-12T14:20:24.093728+00:00",
    "70OFFN01212": "2026-12-13T17:00:30.031379+00:00",
    "BORACOMPR4RAF": "2026-12-12T22:10:27.697902+00:00",
+   "BR1ND3F3L1Z": "2026-12-16T15:10:20.739204+00:00",
    "C0M3C0U01212": "2026-12-12T12:50:23.773660+00:00",
    "CH0COT0N3SH0": "2026-12-14T19:10:32.665688+00:00",
    "CH3G0U01212": "2026-12-12T13:10:22.333281+00:00",
@@ -1268,7 +1289,7 @@
    "NASH0COMPENSAF": "2026-12-13T03:20:19.683777+00:00",
    "PR3S3NT3D3Z3MBR0": "2026-12-14T13:30:27.938753+00:00",
    "PR3SENT31212SH0": "2026-12-12T12:50:23.773660+00:00",
-   "SHOPEE": "2026-12-16T14:00:32.795662+00:00",
+   "SHOPEE": "2026-12-16T15:10:20.739204+00:00",
    "ULT1M0D0D14": "2026-12-12T18:30:24.345703+00:00"
   }
  },
@@ -91229,9 +91250,6 @@
   "12 aparelho jantar mare marrom pecas porcelana redondo|180": {
    "pechinchou": "2026-12-16T01:50:41.095008+00:00"
   },
-  "12 cacarolas conjunto jogo panelas pecas|620": {
-   "gurudaspromos": "2026-12-15T15:10:22.838563+00:00"
-  },
   "120hz 2 4 4k 65 65c835 assistente bluetooth|3740": {
    "pechinchou": "2026-12-15T22:20:44.279664+00:00"
   },
@@ -91698,31 +91716,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:00:46.700336+00:00"
+   "ultimo_ok": "2026-12-16T15:10:22.173994+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:00:45.756468+00:00"
+   "ultimo_ok": "2026-12-16T15:10:21.472893+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:00:47.977477+00:00"
+   "ultimo_ok": "2026-12-16T15:10:22.996752+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:00:48.387209+00:00"
+   "ultimo_ok": "2026-12-16T15:10:23.282493+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:00:49.636741+00:00"
+   "ultimo_ok": "2026-12-16T15:10:23.573313+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:00:46.964631+00:00"
+   "ultimo_ok": "2026-12-16T15:10:22.581597+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:00:46.018636+00:00"
+   "ultimo_ok": "2026-12-16T15:10:21.764024+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -91733,7 +91751,7 @@
  "telegram": {
   "offset": 617969567
  },
- "ultima_execucao": "2026-12-16T12:00:49-03:00",
+ "ultima_execucao": "2026-12-16T12:10:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -91945,6 +91963,26 @@
     "valor": 1846.0
    }
   },
+  "peru-america-sul": {
+   "hist": [
+    [
+     "2026-12-16",
+     986.0
+    ]
+   ],
+   "melhor": {
+    "link": "https://t.me/melhoresdestinos/20727",
+    "nome": "Recife → Peru e outras capitais da América do Sul",
+    "quando": "2026-12-16T15:10+00:00",
+    "valor": 986.0
+   },
+   "ultimo": {
+    "link": "https://t.me/melhoresdestinos/20727",
+    "nome": "Recife → Peru e outras capitais da América do Sul",
+    "quando": "2026-12-16T15:10+00:00",
+    "valor": 986.0
+   }
+  },
   "santiago": {
    "hist": [
     [
@@ -92026,6 +92064,10 @@
   "https://melhores.la/cLSlSQ": {
    "datas": "sim",
    "quando": "2026-12-10T18:30:35.876182+00:00"
+  },
+  "https://melhores.la/gkfRSI": {
+   "datas": "?",
+   "quando": "2026-12-16T15:10:24.892787+00:00"
   },
   "https://melhores.la/hKdMt2": {
    "datas": "?",
@@ -92775,8 +92817,6 @@
    "cupons_desconto/85353"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54962",
-   "gurudaspromos/54963",
    "gurudaspromos/54964",
    "gurudaspromos/54965",
    "gurudaspromos/54966",
@@ -93074,7 +93114,9 @@
    "gurudaspromos/55258",
    "gurudaspromos/55259",
    "gurudaspromos/55260",
-   "gurudaspromos/55261"
+   "gurudaspromos/55261",
+   "gurudaspromos/55262",
+   "gurudaspromos/55263"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -93278,7 +93320,8 @@
    "melhoresdestinos/20723",
    "melhoresdestinos/20724",
    "melhoresdestinos/20725",
-   "melhoresdestinos/20726"
+   "melhoresdestinos/20726",
+   "melhoresdestinos/20727"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -93514,7 +93557,9 @@
    "passageirodeprimeira/30157",
    "passageirodeprimeira/30158",
    "passageirodeprimeira/30159",
-   "passageirodeprimeira/30160"
+   "passageirodeprimeira/30160",
+   "passageirodeprimeira/30161",
+   "passageirodeprimeira/30162"
   ],
   "pechinchou": [
    "pechinchou/246206",
@@ -93819,7 +93864,6 @@
    "pechinchou/246505"
   ],
   "pelandobr": [
-   "pelandobr/105521",
    "pelandobr/105522",
    "pelandobr/105523",
    "pelandobr/105524",
@@ -94118,7 +94162,8 @@
    "pelandobr/105817",
    "pelandobr/105818",
    "pelandobr/105819",
-   "pelandobr/105820"
+   "pelandobr/105820",
+   "pelandobr/105821"
   ]
  }
 }
