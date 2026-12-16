@@ -1084,7 +1084,7 @@
    "D4MELI": "2026-12-13T14:50:17.550224+00:00",
    "DATADUPLAMELI": "2026-12-12T23:10:30.702600+00:00",
    "DESCONTABF300": "2026-12-15T12:10:16.701512+00:00",
-   "DESCONTACO": "2026-12-15T00:20:18.108894+00:00",
+   "DESCONTACO": "2026-12-16T17:30:22.077270+00:00",
    "DESCONTODOML30": "2026-12-14T22:20:20.993861+00:00",
    "EQUILIBRIOML": "2026-12-16T11:50:18.656283+00:00",
    "ESPECIAL": "2026-12-16T16:40:23.231856+00:00",
@@ -91199,9 +91199,6 @@
   "0 20khz 3 35hz 46h 500w 81000mah app|2180": {
    "pechinchou": "2026-12-15T18:10:32.206588+00:00"
   },
-  "0 250hz 34 5ms asus curvo monitor tuf|1860": {
-   "achadosdotb": "2026-12-15T17:30:25.099659+00:00"
-  },
   "000 12 127v 12fc1nbp 3 ar btu condicionado|1700": {
    "pechinchou": "2026-12-16T16:40:38.512438+00:00"
   },
@@ -91287,9 +91284,6 @@
   },
   "120w 3 5 bluetooth gcz soundbar subwoofer|540": {
    "achadosdotb": "2026-12-16T14:40:24.620285+00:00"
-  },
-  "127v 12l air digital fritadeira fryer midea oven|400": {
-   "pechinchou": "2026-12-15T17:30:25.102552+00:00"
   },
   "127v 13kg 16 colormaq lavagem lavar lca13abranac maquina|1240": {
    "pechinchou": "2026-12-15T23:40:25.833975+00:00"
@@ -91380,9 +91374,6 @@
   },
   "2 5g 998 ai fe galaxy s26|3000": {
    "achadosdotb": "2026-12-15T20:40:33.541791+00:00"
-  },
-  "200w graves pra sentir som subwoofer|440": {
-   "gurudaspromos": "2026-12-15T17:30:25.104525+00:00"
   },
   "2026 32 ai hd lb650 lg smart tv|1000": {
    "pechinchou": "2026-12-16T02:30:23.202460+00:00"
@@ -91486,6 +91477,9 @@
   "437l by geladeira inox inverter philco prf535i side|2960": {
    "pechinchou": "2026-12-15T21:10:24.115321+00:00"
   },
+  "46 assar dourar eletrico embutir forno grelhar litros|1000": {
+   "pechinchou": "2026-12-16T17:30:25.216659+00:00"
+  },
   "47 alexa amazon cupom echo extra off spot|480": {
    "achadosdotb": "2026-12-16T17:21:32.030379+00:00"
   },
@@ -91503,9 +91497,6 @@
   },
   "4k 50 hisense smart tv|2000": {
    "gurudaspromos": "2026-12-16T01:40:21.244067+00:00"
-  },
-  "4k 55 audio bivolt dolby hdr10 led roku|2000": {
-   "pechinchou": "2026-12-15T17:30:25.103536+00:00"
   },
   "4k 65 google neo smart tv uhd vizzion|2940": {
    "pechinchou": "2026-12-16T13:51:25.148136+00:00"
@@ -91645,9 +91636,6 @@
   "buds3 fone ouvido samsung|560": {
    "gurudaspromos": "2026-12-16T14:10:26.948730+00:00"
   },
-  "c214 cadeira gamer hela redragon|420": {
-   "achadosdotb": "2026-12-15T17:30:25.098785+00:00"
-  },
   "cadeira ergonomica fit gamer ray rgb|600": {
    "achadosdotb": "2026-12-16T01:40:20.560563+00:00"
   },
@@ -91706,31 +91694,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T17:20:22.871453+00:00"
+   "ultimo_ok": "2026-12-16T17:30:23.770190+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T17:20:21.793917+00:00"
+   "ultimo_ok": "2026-12-16T17:30:23.025599+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T17:20:23.773613+00:00"
+   "ultimo_ok": "2026-12-16T17:30:24.501281+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T17:20:26.490668+00:00"
+   "ultimo_ok": "2026-12-16T17:30:24.911274+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T17:20:29.150216+00:00"
+   "ultimo_ok": "2026-12-16T17:30:25.183316+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T17:20:23.359911+00:00"
+   "ultimo_ok": "2026-12-16T17:30:24.139877+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T17:20:22.161156+00:00"
+   "ultimo_ok": "2026-12-16T17:30:23.362209+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -91741,7 +91729,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-16T14:21:32-03:00",
+ "ultima_execucao": "2026-12-16T14:30:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -92204,6 +92192,11 @@
    "quando": "2026-12-09T13:20:28.458820+00:00",
    "texto": " com a oferta, que e valida ate 21h do dia 31 de dezembro, e possivel gerar o milheiro a partir de r$ 15,52"
   },
+  "https://passageirodeprimeira.com/transfira-pontos-esfera-para-a-smiles-usando-pontos-dinheiro-milheiro-smiles-a-partir-de-r-1504/": {
+   "datas": "?",
+   "quando": "2026-12-16T17:30:26.013007+00:00",
+   "texto": "\n \n \n \n \n \n \n transfira pontos esfera para a smiles usando pontos + dinheiro - milheiro smiles a partir de r$ 15,04 \n \n vitor both   16/12/2026 \n \n \n promocoes \n \n \n t | 000 milhas a partir de r$ 15 o cpm na modalidade pontos + dinheiro e mais atrativo do que o milheiro regular do programa clientes podem parcelar a compra em ate 12x sem juros nas b | mos identificar um cpm [custo para cada mil pontos] de r$ 27 na modalidade pontos + dinheiro, valor mais atrativo que o milheiro regular do programa"
+  },
   "https://passageirodeprimeira.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo/": {
    "datas": "?",
    "quando": "2026-12-04T16:00:40.363164+00:00",
@@ -92514,7 +92507,6 @@
    "achadosdotb/15401"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85058",
    "cupons_desconto/85059",
    "cupons_desconto/85060",
    "cupons_desconto/85061",
@@ -92813,10 +92805,10 @@
    "cupons_desconto/85354",
    "cupons_desconto/85355",
    "cupons_desconto/85356",
-   "cupons_desconto/85357"
+   "cupons_desconto/85357",
+   "cupons_desconto/85358"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54997",
    "gurudaspromos/54998",
    "gurudaspromos/54999",
    "gurudaspromos/55000",
@@ -93115,7 +93107,8 @@
    "gurudaspromos/55293",
    "gurudaspromos/55294",
    "gurudaspromos/55295",
-   "gurudaspromos/55296"
+   "gurudaspromos/55296",
+   "gurudaspromos/55297"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -93562,13 +93555,10 @@
    "passageirodeprimeira/30162",
    "passageirodeprimeira/30163",
    "passageirodeprimeira/30164",
-   "passageirodeprimeira/30165"
+   "passageirodeprimeira/30165",
+   "passageirodeprimeira/30166"
   ],
   "pechinchou": [
-   "pechinchou/246240",
-   "pechinchou/246241",
-   "pechinchou/246242",
-   "pechinchou/246243",
    "pechinchou/246244",
    "pechinchou/246245",
    "pechinchou/246246",
@@ -93864,10 +93854,13 @@
    "pechinchou/246536",
    "pechinchou/246537",
    "pechinchou/246538",
-   "pechinchou/246539"
+   "pechinchou/246539",
+   "pechinchou/246540",
+   "pechinchou/246541",
+   "pechinchou/246542",
+   "pechinchou/246543"
   ],
   "pelandobr": [
-   "pelandobr/105543",
    "pelandobr/105544",
    "pelandobr/105545",
    "pelandobr/105546",
@@ -94166,7 +94159,8 @@
    "pelandobr/105839",
    "pelandobr/105840",
    "pelandobr/105841",
-   "pelandobr/105842"
+   "pelandobr/105842",
+   "pelandobr/105843"
   ]
  }
 }
