@@ -92704,31 +92704,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T19:50:27.046340+00:00"
+   "ultimo_ok": "2026-12-16T20:00:28.807373+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T19:50:26.533669+00:00"
+   "ultimo_ok": "2026-12-16T20:00:28.234206+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T19:50:27.543028+00:00"
+   "ultimo_ok": "2026-12-16T20:00:29.337718+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T19:50:27.756011+00:00"
+   "ultimo_ok": "2026-12-16T20:00:29.637515+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T19:50:27.985998+00:00"
+   "ultimo_ok": "2026-12-16T20:00:29.914918+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T19:50:27.281633+00:00"
+   "ultimo_ok": "2026-12-16T20:00:29.080484+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T19:50:26.764428+00:00"
+   "ultimo_ok": "2026-12-16T20:00:28.505689+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -92739,7 +92739,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-16T16:51:27-03:00",
+ "ultima_execucao": "2026-12-16T17:00:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -93823,7 +93823,6 @@
    "cupons_desconto/85362"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55020",
    "gurudaspromos/55021",
    "gurudaspromos/55022",
    "gurudaspromos/55023",
@@ -94122,7 +94121,8 @@
    "gurudaspromos/55316",
    "gurudaspromos/55317",
    "gurudaspromos/55318",
-   "gurudaspromos/55319"
+   "gurudaspromos/55319",
+   "gurudaspromos/55320"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -94577,12 +94577,10 @@
    "passageirodeprimeira/30167",
    "passageirodeprimeira/30168",
    "passageirodeprimeira/30169",
-   "passageirodeprimeira/30170"
+   "passageirodeprimeira/30170",
+   "passageirodeprimeira/30171"
   ],
   "pechinchou": [
-   "pechinchou/246281",
-   "pechinchou/246282",
-   "pechinchou/246283",
    "pechinchou/246284",
    "pechinchou/246285",
    "pechinchou/246286",
@@ -94879,10 +94877,12 @@
    "pechinchou/246577",
    "pechinchou/246578",
    "pechinchou/246579",
-   "pechinchou/246580"
+   "pechinchou/246580",
+   "pechinchou/246581",
+   "pechinchou/246582",
+   "pechinchou/246583"
   ],
   "pelandobr": [
-   "pelandobr/105566",
    "pelandobr/105567",
    "pelandobr/105568",
    "pelandobr/105569",
@@ -95181,7 +95181,8 @@
    "pelandobr/105862",
    "pelandobr/105863",
    "pelandobr/105864",
-   "pelandobr/105865"
+   "pelandobr/105865",
+   "pelandobr/105866"
   ]
  }
 }
