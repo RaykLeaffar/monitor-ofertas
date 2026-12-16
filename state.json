@@ -88468,6 +88468,9 @@
   "01 facial fps60 principia protetor ps solar|60": {
    "pelandobr": "2026-12-16T00:00:25.720208+00:00"
   },
+  "02 1400w 34 espelhado micro mo mondial ondas|480": {
+   "pechinchou": "2026-12-16T11:00:31.565381+00:00"
+  },
   "03 220v 80w air cl climatizador flash mondial|280": {
    "pechinchou": "2026-12-15T14:10:25.874956+00:00"
   },
@@ -89046,31 +89049,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T10:50:22.474970+00:00"
+   "ultimo_ok": "2026-12-16T11:00:29.271304+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T10:50:20.347788+00:00"
+   "ultimo_ok": "2026-12-16T11:00:28.683929+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T10:50:23.039924+00:00"
+   "ultimo_ok": "2026-12-16T11:00:30.859944+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T10:50:23.358270+00:00"
+   "ultimo_ok": "2026-12-16T11:00:31.267797+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T10:50:23.577753+00:00"
+   "ultimo_ok": "2026-12-16T11:00:31.545495+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T10:50:22.797988+00:00"
+   "ultimo_ok": "2026-12-16T11:00:29.535792+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T10:50:20.635369+00:00"
+   "ultimo_ok": "2026-12-16T11:00:28.926762+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -89081,7 +89084,7 @@
  "telegram": {
   "offset": 617969566
  },
- "ultima_execucao": "2026-12-16T07:50:38-03:00",
+ "ultima_execucao": "2026-12-16T08:00:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -89490,7 +89493,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15051",
    "achadosdotb/15052",
    "achadosdotb/15053",
    "achadosdotb/15054",
@@ -89789,7 +89791,8 @@
    "achadosdotb/15348",
    "achadosdotb/15349",
    "achadosdotb/15350",
-   "achadosdotb/15351"
+   "achadosdotb/15351",
+   "achadosdotb/15352"
   ],
   "cupons_desconto": [
    "cupons_desconto/85048",
@@ -90821,8 +90824,6 @@
    "passageirodeprimeira/30153"
   ],
   "pechinchou": [
-   "pechinchou/246160",
-   "pechinchou/246161",
    "pechinchou/246162",
    "pechinchou/246163",
    "pechinchou/246164",
@@ -91120,10 +91121,11 @@
    "pechinchou/246456",
    "pechinchou/246457",
    "pechinchou/246458",
-   "pechinchou/246459"
+   "pechinchou/246459",
+   "pechinchou/246460",
+   "pechinchou/246461"
   ],
   "pelandobr": [
-   "pelandobr/105483",
    "pelandobr/105484",
    "pelandobr/105485",
    "pelandobr/105486",
@@ -91422,7 +91424,8 @@
    "pelandobr/105779",
    "pelandobr/105780",
    "pelandobr/105781",
-   "pelandobr/105782"
+   "pelandobr/105782",
+   "pelandobr/105783"
   ]
  }
 }
