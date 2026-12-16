@@ -1010,7 +1010,7 @@
    "PECHINCHOU200": "2026-12-13T19:20:22.035344+00:00",
    "PRESENTE10": "2026-12-16T13:40:21.087976+00:00",
    "PRIMPIROU": "2026-12-10T22:50:21.968682+00:00",
-   "TEL200": "2026-12-16T21:00:28.761372+00:00",
+   "TEL200": "2026-12-16T23:10:18.281307+00:00",
    "TEL50": "2026-12-16T12:30:25.025144+00:00",
    "TEL500": "2026-12-16T21:59:41.927403+00:00",
    "TOMA100": "2026-12-15T14:00:25.421376+00:00",
@@ -17443,7 +17443,7 @@
    ]
   },
   "12gb 256gb 5g galaxy prata ram s25": {
-   "quando": "2026-12-10T20:40:52.969259+00:00",
+   "quando": "2026-12-16T23:10:22.291061+00:00",
    "regs": [
     {
      "canal": "cupons_desconto",
@@ -17688,18 +17688,6 @@
     {
      "canal": "pelandobr",
      "data": "2026-11-11",
-     "id": "pelandobr/100810",
-     "nome": "Celular Samsung Galaxy S25 Ultra 5G, 256GB, 12GB RAM",
-     "preco": 4298.0,
-     "qtd": [
-      0.005,
-      "kg"
-     ],
-     "url": "https://t.me/pelandobr/100810"
-    },
-    {
-     "canal": "pelandobr",
-     "data": "2026-11-11",
      "id": "pelandobr/100836",
      "nome": "Samsung Galaxy S25 Ultra 5G 256GB Azul 12GB RAM",
      "preco": 4421.0,
@@ -17924,6 +17912,18 @@
       "kg"
      ],
      "url": "https://t.me/pelandobr/104305"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-12",
+     "id": "pelandobr/105335",
+     "nome": "Celular Samsung Galaxy S25 5G, 256GB, Prata",
+     "preco": 3304.61,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/105335"
     },
     {
      "canal": "pechinchou",
@@ -18167,18 +18167,6 @@
     },
     {
      "canal": "gurudaspromos",
-     "data": "2026-05-24",
-     "id": "gurudaspromos/27621",
-     "nome": "Samsung Galaxy S25 Ultra 5G 256GB 12GB RAM",
-     "preco": 5049.0,
-     "qtd": [
-      0.005,
-      "kg"
-     ],
-     "url": "https://t.me/gurudaspromos/27621"
-    },
-    {
-     "canal": "gurudaspromos",
      "data": "2026-05-26",
      "id": "gurudaspromos/27792",
      "nome": "Samsung Galaxy S25 Ultra 5G, 256GB, 12GB RAM",
@@ -18302,6 +18290,15 @@
       "kg"
      ],
      "url": "https://t.me/gurudaspromos/52273"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-13",
+     "id": "gurudaspromos/54838",
+     "nome": "12 GB DE RAM, 256 GB DE MEMÓRIA E CÂMERA TRIPLA O GALAXY S25 É UM PACOTE COMPLET",
+     "preco": 3628.8,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54838"
     }
    ]
   },
@@ -67402,7 +67399,7 @@
    ]
   },
   "aiwa boombox caixa plus som": {
-   "quando": "2026-12-11T03:00:32.283267+00:00",
+   "quando": "2026-12-16T23:10:23.794919+00:00",
    "regs": [
     {
      "canal": "cupons_desconto",
@@ -67583,6 +67580,15 @@
      "preco": 1101.0,
      "qtd": null,
      "url": "https://t.me/pechinchou/244294"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245587",
+     "nome": "Caixa De Som Boombox Plus Aiwa Bbs-01-bg 200w Bluetooth 30h Ip66 Usb Cinza",
+     "preco": 1061.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245587"
     },
     {
      "canal": "gurudaspromos",
@@ -89422,18 +89428,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-11T14:20:27.756548+00:00",
-   "final": 1259.09,
-   "link": "https://tecno.click/8rf",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Soundbar Samsung com subwoofer sai 43% mais barata para o fim de ano na Amazon",
-   "normal": 1259.09,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14618"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-11T14:20:28.507059+00:00",
    "final": 675.36,
    "link": "https://tecno.click/vcg",
@@ -93067,6 +93061,19 @@
    "normal": 1799.91,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15432"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-16T23:10:22.291219+00:00",
+   "final": 3299.0,
+   "link": "https://tecno.click/ml2",
+   "loja": "magalu",
+   "minimo": 2799.0,
+   "motivo": "+18% do menor preço do histórico",
+   "nome": "Galaxy S25 5G 256GB Prata - 12GB RAM",
+   "normal": 4265.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15445"
   }
  ],
  "radar_vistos": {
@@ -93118,6 +93125,9 @@
   "10 128gb 4gb 759 a07 galaxy ram samsung|760": {
    "achadosdotb": "2026-12-16T12:30:27.731803+00:00"
   },
+  "100 4 academia amoled bateria bluetooth chamadas comp|200": {
+   "pechinchou": "2026-12-16T23:10:23.799750+00:00"
+  },
   "1000 3d barbeador cabecas eletrico philips serie|140": {
    "pelandobr": "2026-12-16T15:51:27.328360+00:00"
   },
@@ -93133,9 +93143,6 @@
   "11 16 210h 5 512gb 59mf 8gb acer|5560": {
    "cupons_desconto": "2026-12-16T00:52:15.254862+00:00",
    "pelandobr": "2026-12-15T22:10:23.640403+00:00"
-  },
-  "11 asics excite gel tenis|200": {
-   "pelandobr": "2026-12-15T23:00:29.096378+00:00"
   },
   "110v 20kg eco lavadora lavamax suggar|540": {
    "achadosdotb": "2026-12-16T20:11:33.722145+00:00"
@@ -93203,6 +93210,9 @@
   "12gb 256gb 5g celular prata ram s25 samsung|3300": {
    "pelandobr": "2026-12-16T18:51:54.985518+00:00"
   },
+  "12gb 256gb 5g galaxy prata ram s25|3300": {
+   "achadosdotb": "2026-12-16T23:10:20.675572+00:00"
+  },
   "12kg automatica consul hasta lavar maquina|1360": {
    "pechinchou": "2026-12-16T16:30:30.983132+00:00"
   },
@@ -93247,6 +93257,9 @@
   },
   "17 2 apple cosmico iphone laranja max pro|200": {
    "pechinchou": "2026-12-16T18:40:26.023502+00:00"
+  },
+  "17 256 esim gb iphone|4900": {
+   "pelandobr": "2026-12-16T23:10:20.672431+00:00"
   },
   "180 6 aster cadeiras liz mdf mesa moderna|1360": {
    "pechinchou": "2026-12-16T18:40:26.025263+00:00"
@@ -93319,6 +93332,9 @@
   },
   "260l cycle dc35a defrost duplex electrolux freezer geladeira|1860": {
    "cupons_desconto": "2026-12-16T16:40:38.500123+00:00"
+  },
+  "267 90 amazon marvels ps5 wolverine|260": {
+   "achadosdotb": "2026-12-16T23:10:20.674716+00:00"
   },
   "2x 300g creatina|60": {
    "gurudaspromos": "2026-12-16T13:30:27.030934+00:00"
@@ -93488,6 +93504,9 @@
   "airtech bau bege colchao nuvia ortobom queen superpocket|1960": {
    "pechinchou": "2026-12-16T12:51:02.874077+00:00"
   },
+  "aiwa boombox caixa plus som|1300": {
+   "achadosdotb": "2026-12-16T23:10:22.292480+00:00"
+  },
   "android compativel consoles controle ios nano pc smart|360": {
    "pelandobr": "2026-12-16T18:40:26.016052+00:00"
   },
@@ -93600,31 +93619,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T23:00:27.636217+00:00"
+   "ultimo_ok": "2026-12-16T23:10:19.594627+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T23:00:26.942868+00:00"
+   "ultimo_ok": "2026-12-16T23:10:19.034553+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T23:00:28.272842+00:00"
+   "ultimo_ok": "2026-12-16T23:10:20.155421+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T23:00:28.554083+00:00"
+   "ultimo_ok": "2026-12-16T23:10:20.401927+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T23:00:28.844639+00:00"
+   "ultimo_ok": "2026-12-16T23:10:20.654863+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T23:00:27.939041+00:00"
+   "ultimo_ok": "2026-12-16T23:10:19.907230+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T23:00:27.238075+00:00"
+   "ultimo_ok": "2026-12-16T23:10:19.300450+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -93635,7 +93654,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-16T20:00:29-03:00",
+ "ultima_execucao": "2026-12-16T20:10:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -94115,9 +94134,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15141",
-   "achadosdotb/15142",
-   "achadosdotb/15143",
    "achadosdotb/15144",
    "achadosdotb/15145",
    "achadosdotb/15146",
@@ -94414,7 +94430,10 @@
    "achadosdotb/15440",
    "achadosdotb/15441",
    "achadosdotb/15442",
-   "achadosdotb/15443"
+   "achadosdotb/15443",
+   "achadosdotb/15444",
+   "achadosdotb/15445",
+   "achadosdotb/15446"
   ],
   "cupons_desconto": [
    "cupons_desconto/85069",
@@ -94719,7 +94738,6 @@
    "cupons_desconto/85368"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55041",
    "gurudaspromos/55042",
    "gurudaspromos/55043",
    "gurudaspromos/55044",
@@ -95018,7 +95036,8 @@
    "gurudaspromos/55337",
    "gurudaspromos/55338",
    "gurudaspromos/55339",
-   "gurudaspromos/55340"
+   "gurudaspromos/55340",
+   "gurudaspromos/55341"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -95230,7 +95249,8 @@
    "melhoresdestinos/20731",
    "melhoresdestinos/20732",
    "melhoresdestinos/20733",
-   "melhoresdestinos/20734"
+   "melhoresdestinos/20734",
+   "melhoresdestinos/20735"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -95484,8 +95504,6 @@
    "passageirodeprimeira/30175"
   ],
   "pechinchou": [
-   "pechinchou/246314",
-   "pechinchou/246315",
    "pechinchou/246316",
    "pechinchou/246317",
    "pechinchou/246318",
@@ -95783,10 +95801,11 @@
    "pechinchou/246610",
    "pechinchou/246611",
    "pechinchou/246612",
-   "pechinchou/246613"
+   "pechinchou/246613",
+   "pechinchou/246614",
+   "pechinchou/246615"
   ],
   "pelandobr": [
-   "pelandobr/105597",
    "pelandobr/105598",
    "pelandobr/105599",
    "pelandobr/105600",
@@ -96085,7 +96104,8 @@
    "pelandobr/105893",
    "pelandobr/105894",
    "pelandobr/105895",
-   "pelandobr/105896"
+   "pelandobr/105896",
+   "pelandobr/105897"
   ]
  }
 }
