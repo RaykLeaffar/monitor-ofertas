@@ -942,7 +942,6 @@
  "cupons_vistos": {
   "aliexpress": {
    "FF0332": "2026-12-14T14:30:42.818719+00:00",
-   "IFP51OPR": "2026-12-09T15:00:38.776949+00:00",
    "IFPIPJWN": "2026-12-14T16:20:22.544424+00:00",
    "IFPQPOKL": "2026-12-13T18:00:29.051981+00:00",
    "IFPWYXQR": "2026-12-10T02:10:23.044024+00:00",
@@ -91626,9 +91625,6 @@
   "black bora controle jogar midnight|320": {
    "gurudaspromos": "2026-12-16T12:30:32.171849+00:00"
   },
-  "bluetooth caixa encore essential jbl partybox som|1020": {
-   "pelandobr": "2026-12-15T15:00:34.446983+00:00"
-  },
   "bluetooth caixa grip jbl portatil som|320": {
    "pelandobr": "2026-12-15T20:40:33.537893+00:00"
   },
@@ -91702,31 +91698,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T14:50:23.589524+00:00"
+   "ultimo_ok": "2026-12-16T15:00:46.700336+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T14:50:22.880928+00:00"
+   "ultimo_ok": "2026-12-16T15:00:45.756468+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T14:50:24.429674+00:00"
+   "ultimo_ok": "2026-12-16T15:00:47.977477+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T14:50:24.751845+00:00"
+   "ultimo_ok": "2026-12-16T15:00:48.387209+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T14:50:25.210886+00:00"
+   "ultimo_ok": "2026-12-16T15:00:49.636741+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T14:50:24.084693+00:00"
+   "ultimo_ok": "2026-12-16T15:00:46.964631+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T14:50:23.203775+00:00"
+   "ultimo_ok": "2026-12-16T15:00:46.018636+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -91735,9 +91731,9 @@
   }
  },
  "telegram": {
-  "offset": 617969566
+  "offset": 617969567
  },
- "ultima_execucao": "2026-12-16T11:51:34-03:00",
+ "ultima_execucao": "2026-12-16T12:00:49-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -92175,7 +92171,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15082",
    "achadosdotb/15083",
    "achadosdotb/15084",
    "achadosdotb/15085",
@@ -92474,7 +92469,8 @@
    "achadosdotb/15379",
    "achadosdotb/15380",
    "achadosdotb/15382",
-   "achadosdotb/15383"
+   "achadosdotb/15383",
+   "achadosdotb/15384"
   ],
   "cupons_desconto": [
    "cupons_desconto/85054",
@@ -92779,7 +92775,6 @@
    "cupons_desconto/85353"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54961",
    "gurudaspromos/54962",
    "gurudaspromos/54963",
    "gurudaspromos/54964",
@@ -93078,7 +93073,8 @@
    "gurudaspromos/55257",
    "gurudaspromos/55258",
    "gurudaspromos/55259",
-   "gurudaspromos/55260"
+   "gurudaspromos/55260",
+   "gurudaspromos/55261"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -93521,7 +93517,6 @@
    "passageirodeprimeira/30160"
   ],
   "pechinchou": [
-   "pechinchou/246205",
    "pechinchou/246206",
    "pechinchou/246207",
    "pechinchou/246208",
@@ -93820,10 +93815,10 @@
    "pechinchou/246501",
    "pechinchou/246502",
    "pechinchou/246503",
-   "pechinchou/246504"
+   "pechinchou/246504",
+   "pechinchou/246505"
   ],
   "pelandobr": [
-   "pelandobr/105520",
    "pelandobr/105521",
    "pelandobr/105522",
    "pelandobr/105523",
@@ -94122,7 +94117,8 @@
    "pelandobr/105816",
    "pelandobr/105817",
    "pelandobr/105818",
-   "pelandobr/105819"
+   "pelandobr/105819",
+   "pelandobr/105820"
   ]
  }
 }
