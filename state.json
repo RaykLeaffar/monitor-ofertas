@@ -1060,7 +1060,6 @@
    "MOTOROLA100": "2026-12-10T15:50:30.230314+00:00",
    "MOTOROLA300": "2026-12-09T13:50:21.659402+00:00",
    "MOTOROLA50": "2026-12-09T17:50:22.542381+00:00",
-   "PAYDAYCASA50": "2026-12-09T00:00:27.590886+00:00",
    "PAYDAYELETRO300": "2026-12-12T14:20:24.093728+00:00",
    "PECHINCHOU200": "2026-12-13T19:20:22.035344+00:00",
    "PRESENTE10": "2026-12-15T15:40:24.871277+00:00",
@@ -88366,6 +88365,9 @@
   "127v 13kg 16 colormaq lavagem lavar lca13abranac maquina|1240": {
    "pechinchou": "2026-12-15T23:40:25.833975+00:00"
   },
+  "127v 394l duplex free frost geladeira inverter midea|2180": {
+   "pelandobr": "2026-12-16T00:10:18.998655+00:00"
+  },
   "128 atual gb idea lenovo luiza magazine melhor|1640": {
    "achadosdotb": "2026-12-15T14:00:28.014357+00:00"
   },
@@ -88497,9 +88499,6 @@
   },
   "2 bluetooth caixa encore essential jbl partybox som|1020": {
    "pechinchou": "2026-12-15T14:00:30.320543+00:00"
-  },
-  "2 br fisica midia orbitals switch|180": {
-   "achadosdotb": "2026-12-15T00:00:31.942927+00:00"
   },
   "2 capa ocarina padrao switch zelda|340": {
    "achadosdotb": "2026-12-15T03:50:21.631555+00:00"
@@ -88897,31 +88896,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T00:00:24.703573+00:00"
+   "ultimo_ok": "2026-12-16T00:10:17.946712+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T00:00:24.201431+00:00"
+   "ultimo_ok": "2026-12-16T00:10:17.424965+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T00:00:25.243272+00:00"
+   "ultimo_ok": "2026-12-16T00:10:18.455209+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T00:00:25.465954+00:00"
+   "ultimo_ok": "2026-12-16T00:10:18.741949+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T00:00:25.707570+00:00"
+   "ultimo_ok": "2026-12-16T00:10:18.985073+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T00:00:24.998498+00:00"
+   "ultimo_ok": "2026-12-16T00:10:18.190132+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T00:00:24.433013+00:00"
+   "ultimo_ok": "2026-12-16T00:10:17.674653+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -88932,7 +88931,7 @@
  "telegram": {
   "offset": 617969566
  },
- "ultima_execucao": "2026-12-15T21:00:27-03:00",
+ "ultima_execucao": "2026-12-15T21:10:19-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -89945,7 +89944,6 @@
    "cupons_desconto/85343"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54889",
    "gurudaspromos/54890",
    "gurudaspromos/54891",
    "gurudaspromos/54892",
@@ -90244,7 +90242,8 @@
    "gurudaspromos/55185",
    "gurudaspromos/55186",
    "gurudaspromos/55187",
-   "gurudaspromos/55188"
+   "gurudaspromos/55188",
+   "gurudaspromos/55189"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -90672,9 +90671,6 @@
    "passageirodeprimeira/30153"
   ],
   "pechinchou": [
-   "pechinchou/246128",
-   "pechinchou/246129",
-   "pechinchou/246130",
    "pechinchou/246131",
    "pechinchou/246132",
    "pechinchou/246133",
@@ -90971,11 +90967,12 @@
    "pechinchou/246425",
    "pechinchou/246426",
    "pechinchou/246427",
-   "pechinchou/246428"
+   "pechinchou/246428",
+   "pechinchou/246429",
+   "pechinchou/246430",
+   "pechinchou/246431"
   ],
   "pelandobr": [
-   "pelandobr/105468",
-   "pelandobr/105469",
    "pelandobr/105470",
    "pelandobr/105471",
    "pelandobr/105472",
@@ -91273,7 +91270,9 @@
    "pelandobr/105764",
    "pelandobr/105765",
    "pelandobr/105766",
-   "pelandobr/105767"
+   "pelandobr/105767",
+   "pelandobr/105768",
+   "pelandobr/105769"
   ]
  }
 }
