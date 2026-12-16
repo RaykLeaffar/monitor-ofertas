@@ -1057,6 +1057,7 @@
    "CORREQUETEM": "2026-12-15T22:40:23.509280+00:00",
    "CSMELI": "2026-12-12T19:20:26.381147+00:00",
    "CUPOM": "2026-12-12T03:30:25.231607+00:00",
+   "CUPOMDISPONIVEL30": "2026-12-16T23:00:26.222844+00:00",
    "CUPOMESPECIAL30": "2026-12-14T14:00:40.676699+00:00",
    "CUPOMRELAMPAGO30": "2026-12-14T14:00:40.676699+00:00",
    "D4MELI": "2026-12-13T14:50:17.550224+00:00",
@@ -1159,6 +1160,7 @@
    "RBMELI": "2026-12-12T12:40:20.831000+00:00",
    "RNMELI": "2026-12-13T23:10:27.752692+00:00",
    "SALVAMEUBOLSO": "2026-12-16T16:20:29.744381+00:00",
+   "SELECAONOML30": "2026-12-16T23:00:26.222844+00:00",
    "SEMPREML": "2026-12-14T17:20:23.132598+00:00",
    "SEMPREOFF": "2026-12-12T22:50:21.592444+00:00",
    "SEUCUPOM": "2026-12-15T18:30:22.546074+00:00",
@@ -93590,36 +93592,39 @@
   },
   "jogo neuhaus panelas|560": {
    "gurudaspromos": "2026-12-16T20:51:24.761610+00:00"
+  },
+  "mario nintendo oled online switch wonder|1660": {
+   "achadosdotb": "2026-12-16T23:00:28.868101+00:00"
   }
  },
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T22:50:18.237313+00:00"
+   "ultimo_ok": "2026-12-16T23:00:27.636217+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T22:50:17.705803+00:00"
+   "ultimo_ok": "2026-12-16T23:00:26.942868+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T22:50:18.727855+00:00"
+   "ultimo_ok": "2026-12-16T23:00:28.272842+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T22:50:18.968442+00:00"
+   "ultimo_ok": "2026-12-16T23:00:28.554083+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T22:50:19.220547+00:00"
+   "ultimo_ok": "2026-12-16T23:00:28.844639+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T22:50:18.475540+00:00"
+   "ultimo_ok": "2026-12-16T23:00:27.939041+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T22:50:17.964672+00:00"
+   "ultimo_ok": "2026-12-16T23:00:27.238075+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -93630,7 +93635,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-16T19:51:21-03:00",
+ "ultima_execucao": "2026-12-16T20:00:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -94110,8 +94115,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15139",
-   "achadosdotb/15140",
    "achadosdotb/15141",
    "achadosdotb/15142",
    "achadosdotb/15143",
@@ -94409,7 +94412,9 @@
    "achadosdotb/15438",
    "achadosdotb/15439",
    "achadosdotb/15440",
-   "achadosdotb/15441"
+   "achadosdotb/15441",
+   "achadosdotb/15442",
+   "achadosdotb/15443"
   ],
   "cupons_desconto": [
    "cupons_desconto/85069",
@@ -94714,9 +94719,6 @@
    "cupons_desconto/85368"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55038",
-   "gurudaspromos/55039",
-   "gurudaspromos/55040",
    "gurudaspromos/55041",
    "gurudaspromos/55042",
    "gurudaspromos/55043",
@@ -95013,7 +95015,10 @@
    "gurudaspromos/55334",
    "gurudaspromos/55335",
    "gurudaspromos/55336",
-   "gurudaspromos/55337"
+   "gurudaspromos/55337",
+   "gurudaspromos/55338",
+   "gurudaspromos/55339",
+   "gurudaspromos/55340"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -95781,8 +95786,6 @@
    "pechinchou/246613"
   ],
   "pelandobr": [
-   "pelandobr/105595",
-   "pelandobr/105596",
    "pelandobr/105597",
    "pelandobr/105598",
    "pelandobr/105599",
@@ -96080,7 +96083,9 @@
    "pelandobr/105891",
    "pelandobr/105892",
    "pelandobr/105893",
-   "pelandobr/105894"
+   "pelandobr/105894",
+   "pelandobr/105895",
+   "pelandobr/105896"
   ]
  }
 }
