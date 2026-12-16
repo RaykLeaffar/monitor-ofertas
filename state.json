@@ -1008,7 +1008,6 @@
    "CUPOMBR30": "2026-12-15T19:20:31.896367+00:00",
    "CUPOMCREME30": "2026-12-11T13:20:20.485656+00:00",
    "CUPOMDIABIKE": "2026-12-14T17:50:22.543960+00:00",
-   "CUPOMDIACOCINERO": "2026-12-09T13:10:20.370111+00:00",
    "CUPOMDIAESCOVA": "2026-12-11T15:20:25.923378+00:00",
    "CUPOMDIANUTELLA": "2026-12-15T13:20:23.431818+00:00",
    "CUPOMDIAPOTES": "2026-12-10T13:10:22.409485+00:00",
@@ -1120,7 +1119,7 @@
    "LEVEAGORA35": "2026-12-15T18:00:24.054947+00:00",
    "LOOKDODIA": "2026-12-10T17:50:26.048415+00:00",
    "LYMELI": "2026-12-10T18:40:25.098169+00:00",
-   "M26ELI": "2026-12-16T13:00:28.529850+00:00",
+   "M26ELI": "2026-12-16T13:10:30.863532+00:00",
    "MAISDESCONTO": "2026-12-14T22:20:20.993861+00:00",
    "MAISOFERTAS30": "2026-12-11T23:40:19.181636+00:00",
    "MAISOFERTAS35": "2026-12-12T21:00:33.613219+00:00",
@@ -1143,7 +1142,7 @@
    "MELILCMAIS": "2026-12-11T11:10:33.653953+00:00",
    "MELIM1": "2026-12-09T15:30:30.173563+00:00",
    "MELIMAIS": "2026-12-11T23:50:19.965704+00:00",
-   "MELIMAISTECH": "2026-12-16T13:00:28.529850+00:00",
+   "MELIMAISTECH": "2026-12-16T13:10:30.863532+00:00",
    "MELIMAYBELLINE": "2026-12-12T16:20:23.511495+00:00",
    "MELIOFF35": "2026-12-13T16:30:29.372880+00:00",
    "MELIRH": "2026-12-15T18:40:29.087438+00:00",
@@ -1191,7 +1190,7 @@
    "SEMPREOFF": "2026-12-12T22:50:21.592444+00:00",
    "SEUCUPOM": "2026-12-15T18:30:22.546074+00:00",
    "SEUFAVORITO30": "2026-12-10T17:20:22.518540+00:00",
-   "SHJDMEL17": "2026-12-16T13:00:28.529850+00:00",
+   "SHJDMEL17": "2026-12-16T13:10:30.863532+00:00",
    "SUPERDESCONTO": "2026-12-12T13:00:29.965593+00:00",
    "SUPERPROMO35": "2026-12-15T23:40:22.334888+00:00",
    "TDMELI": "2026-12-10T18:40:25.098169+00:00",
@@ -61134,6 +61133,20 @@
    "quando": "2026-12-14T12:50:28.854403+00:00",
    "regs": []
   },
+  "8 blf08bs brastemp lava loucas servicos": {
+   "quando": "2026-12-16T13:10:37.174825+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-16",
+     "id": "gurudaspromos/55239",
+     "nome": "Lava Loucas 8 Servicos Brastemp Blf08bs",
+     "preco": 1571.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55239"
+    }
+   ]
+  },
   "8 casal easy guarda portas roupa slim": {
    "quando": "2026-12-14T14:11:10.035218+00:00",
    "regs": [
@@ -75639,6 +75652,20 @@
    "quando": "2026-12-07T16:10:51.267011+00:00",
    "regs": []
   },
+  "compacto levar lugar pra qualquer tablet": {
+   "quando": "2026-12-16T13:10:35.311884+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-16",
+     "id": "gurudaspromos/55238",
+     "nome": "TABLET COMPACTO PRA LEVAR PRA QUALQUER LUGAR",
+     "preco": 395.1,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55238"
+    }
+   ]
+  },
   "complementar concentrado dia pra proteina whey": {
    "quando": "2026-12-13T17:41:35.005242+00:00",
    "regs": [
@@ -85957,31 +85984,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-11T12:30:31.807867+00:00",
-   "final": 2469.0,
-   "link": "https://tecno.click/ojq",
-   "loja": "mercadolivre",
-   "minimo": 2339.0,
-   "motivo": "+6% do menor preço do histórico",
-   "nome": "Notebook VAIO FE16 Ryzen 3",
-   "normal": 2836.0,
-   "nota": 65,
-   "post": "https://t.me/achadosdotb/14590"
-  },
-  {
-   "canal": "gurudaspromos",
-   "data": "2026-12-11T12:30:32.467992+00:00",
-   "final": 193.39,
-   "link": "https://meli.la/1Q1V947",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "AQUELE TÊNIS CASUAL QUE COMBINA COM QUASE TUDO E DEIXA O VISUAL ARRUMADO SEM ESFORÇO",
-   "normal": 193.39,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54476"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-11T12:41:02.775344+00:00",
    "final": 2259.0,
@@ -89604,6 +89606,30 @@
    "normal": 902.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15358"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-16T13:10:35.311916+00:00",
+   "final": 395.1,
+   "link": "https://meli.la/1piRUon",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "TABLET COMPACTO PRA LEVAR PRA QUALQUER LUGAR",
+   "normal": 395.1,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55238"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-16T13:10:37.174856+00:00",
+   "final": 1571.0,
+   "link": "https://meli.la/1pA1cvA",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Lava Loucas 8 Servicos Brastemp Blf08bs",
+   "normal": 1571.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55239"
   }
  ],
  "radar_vistos": {
@@ -89636,6 +89662,9 @@
   },
   "000 10 10cwbrvgu02 127v ar aw btus condicionado|1660": {
    "pechinchou": "2026-12-15T16:50:36.153880+00:00"
+  },
+  "01 2200w 8l afd air bi cesto dual|420": {
+   "pechinchou": "2026-12-16T13:10:33.273935+00:00"
   },
   "01 2200w 8l afd air bi dual fryer|480": {
    "pelandobr": "2026-12-15T16:20:59.324970+00:00"
@@ -89673,6 +89702,9 @@
   "1 17 apple cosmico iphone laranja pro tb|8840": {
    "cupons_desconto": "2026-12-15T18:40:38.480281+00:00",
    "pechinchou": "2026-12-15T11:30:40.565007+00:00"
+  },
+  "1 18m luiza madeira magazine pes rack turin|220": {
+   "achadosdotb": "2026-12-16T13:10:33.273555+00:00"
   },
   "1 2 200w 3 5 bt controle led|440": {
    "pechinchou": "2026-12-15T13:40:42.552732+00:00"
@@ -89719,9 +89751,6 @@
   },
   "120hz 2 4 4k 65 65c835 assistente bluetooth|3740": {
    "pechinchou": "2026-12-15T22:20:44.279664+00:00"
-  },
-  "120w 20800mah 908 bluetooth caixa dr pro sabala|540": {
-   "achadosdotb": "2026-12-15T13:10:27.979679+00:00"
   },
   "120w botar caixa essa potencia potente pra som|540": {
    "gurudaspromos": "2026-12-15T16:20:59.337762+00:00"
@@ -89809,9 +89838,6 @@
   },
   "169 2 26 99 ea fc fisico sports|160": {
    "achadosdotb": "2026-12-16T04:10:21.054602+00:00"
-  },
-  "17 512gb apple cosmico iphone laranja pro|9000": {
-   "achadosdotb": "2026-12-15T13:10:27.980711+00:00"
   },
   "175 530bt 76h bateria jbl potente som tune|180": {
    "achadosdotb": "2026-12-15T18:00:29.436310+00:00"
@@ -89960,6 +89986,9 @@
   "41 br iii liso masculino oakley off tenis|180": {
    "pechinchou": "2026-12-15T17:40:29.347524+00:00"
   },
+  "42 amazon desconto five fone fuxi gamer h7|220": {
+   "achadosdotb": "2026-12-16T13:10:33.268874+00:00"
+  },
   "437l by geladeira inox inverter philco prf535i side|2960": {
    "pechinchou": "2026-12-15T21:10:24.115321+00:00"
   },
@@ -90012,11 +90041,17 @@
   "50 full hd roku semp shopee smart tv|1700": {
    "achadosdotb": "2026-12-16T03:40:23.518801+00:00"
   },
+  "500gb confiabilidade gen4 kingston nv3 nvme ssd velocidade|700": {
+   "achadosdotb": "2026-12-16T13:10:33.270306+00:00"
+  },
   "50ml azzaro masculino most perfume the wanted|360": {
    "pelandobr": "2026-12-15T15:50:36.108477+00:00"
   },
   "50mp 5g a36 amoled camera galaxy samsung super|1240": {
    "achadosdotb": "2026-12-15T14:50:43.004996+00:00"
+  },
+  "50mp 5g amoled camera super tela|1180": {
+   "gurudaspromos": "2026-12-16T13:10:37.175375+00:00"
   },
   "53 cloud dts gamer headset hyperx iii mm|600": {
    "pelandobr": "2026-12-15T15:50:36.108003+00:00"
@@ -90051,6 +90086,9 @@
   },
   "8 asics gel masculino nagoya tenis|220": {
    "pelandobr": "2026-12-15T22:50:36.415697+00:00"
+  },
+  "8 blf08bs brastemp lava loucas servicos|1580": {
+   "gurudaspromos": "2026-12-16T13:10:35.312272+00:00"
   },
   "81hb02d 8bitdo controle fio sem ultimate xbox|240": {
    "pelandobr": "2026-12-16T11:50:36.136192+00:00"
@@ -90181,6 +90219,9 @@
   "chega lavando louca perder tempo|2940": {
    "gurudaspromos": "2026-12-15T16:00:35.193733+00:00"
   },
+  "compacto levar lugar pra qualquer tablet|400": {
+   "gurudaspromos": "2026-12-16T13:10:33.274788+00:00"
+  },
   "controle dualsense edicao ilimitada marathon mobile pc ps5|360": {
    "pelandobr": "2026-12-15T14:20:39.809156+00:00"
   },
@@ -90189,9 +90230,6 @@
   },
   "cozinha inducao moderna rapidez|1000": {
    "gurudaspromos": "2026-12-16T13:00:37.338241+00:00"
-  },
-  "dessa mesa olha qualidade|940": {
-   "gurudaspromos": "2026-12-15T13:10:27.992059+00:00"
   },
   "ergonomico lift logitech mouse vertical|240": {
    "achadosdotb": "2026-12-15T16:30:49.575534+00:00"
@@ -90218,31 +90256,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T13:00:30.159791+00:00"
+   "ultimo_ok": "2026-12-16T13:10:31.998310+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T13:00:29.269335+00:00"
+   "ultimo_ok": "2026-12-16T13:10:31.379584+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T13:00:31.484509+00:00"
+   "ultimo_ok": "2026-12-16T13:10:32.656804+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T13:00:31.830566+00:00"
+   "ultimo_ok": "2026-12-16T13:10:32.983597+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T13:00:32.100175+00:00"
+   "ultimo_ok": "2026-12-16T13:10:33.249790+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T13:00:31.135733+00:00"
+   "ultimo_ok": "2026-12-16T13:10:32.382137+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T13:00:29.810374+00:00"
+   "ultimo_ok": "2026-12-16T13:10:31.669640+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -90253,7 +90291,7 @@
  "telegram": {
   "offset": 617969566
  },
- "ultima_execucao": "2026-12-16T10:00:37-03:00",
+ "ultima_execucao": "2026-12-16T10:10:37-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -90518,6 +90556,11 @@
    "datas": "?",
    "quando": "2026-12-04T12:40:55.725399+00:00"
   },
+  "https://melhores.la/HrCTIg": {
+   "datas": "?",
+   "quando": "2026-12-16T13:10:37.740730+00:00",
+   "texto": ""
+  },
   "https://melhores.la/Pys1DA": {
    "datas": "?",
    "quando": "2026-12-04T13:20:32.033536+00:00",
@@ -90671,9 +90714,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15058",
-   "achadosdotb/15059",
-   "achadosdotb/15060",
    "achadosdotb/15061",
    "achadosdotb/15062",
    "achadosdotb/15063",
@@ -90970,7 +91010,10 @@
    "achadosdotb/15355",
    "achadosdotb/15356",
    "achadosdotb/15357",
-   "achadosdotb/15358"
+   "achadosdotb/15358",
+   "achadosdotb/15359",
+   "achadosdotb/15360",
+   "achadosdotb/15361"
   ],
   "cupons_desconto": [
    "cupons_desconto/85051",
@@ -91275,10 +91318,6 @@
    "cupons_desconto/85350"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54938",
-   "gurudaspromos/54939",
-   "gurudaspromos/54940",
-   "gurudaspromos/54941",
    "gurudaspromos/54942",
    "gurudaspromos/54943",
    "gurudaspromos/54944",
@@ -91574,7 +91613,11 @@
    "gurudaspromos/55234",
    "gurudaspromos/55235",
    "gurudaspromos/55236",
-   "gurudaspromos/55237"
+   "gurudaspromos/55237",
+   "gurudaspromos/55238",
+   "gurudaspromos/55239",
+   "gurudaspromos/55240",
+   "gurudaspromos/55241"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -91772,7 +91815,8 @@
    "melhoresdestinos/20717",
    "melhoresdestinos/20718",
    "melhoresdestinos/20719",
-   "melhoresdestinos/20720"
+   "melhoresdestinos/20720",
+   "melhoresdestinos/20721"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -92004,12 +92048,10 @@
    "passageirodeprimeira/30153",
    "passageirodeprimeira/30154",
    "passageirodeprimeira/30155",
-   "passageirodeprimeira/30156"
+   "passageirodeprimeira/30156",
+   "passageirodeprimeira/30157"
   ],
   "pechinchou": [
-   "pechinchou/246184",
-   "pechinchou/246185",
-   "pechinchou/246186",
    "pechinchou/246187",
    "pechinchou/246188",
    "pechinchou/246189",
@@ -92306,10 +92348,12 @@
    "pechinchou/246480",
    "pechinchou/246481",
    "pechinchou/246482",
-   "pechinchou/246483"
+   "pechinchou/246483",
+   "pechinchou/246484",
+   "pechinchou/246485",
+   "pechinchou/246486"
   ],
   "pelandobr": [
-   "pelandobr/105504",
    "pelandobr/105505",
    "pelandobr/105506",
    "pelandobr/105507",
@@ -92608,7 +92652,8 @@
    "pelandobr/105800",
    "pelandobr/105801",
    "pelandobr/105802",
-   "pelandobr/105803"
+   "pelandobr/105803",
+   "pelandobr/105804"
   ]
  }
 }
