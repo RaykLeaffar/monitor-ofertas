@@ -1067,7 +1067,6 @@
    "BOASFESTAS": "2026-12-16T16:10:28.991857+00:00",
    "BSJMEL1": "2026-12-16T15:30:28.710159+00:00",
    "BTMELI": "2026-12-12T21:50:20.586451+00:00",
-   "CANTONOVO": "2026-12-09T17:40:20.860765+00:00",
    "CCMELI": "2026-12-12T23:40:18.912676+00:00",
    "CLIENTETOP": "2026-12-10T14:10:28.579850+00:00",
    "CLIENTEVIP": "2026-12-11T11:00:32.614053+00:00",
@@ -91465,9 +91464,6 @@
   "41 adidas break masculino start tenis|200": {
    "pelandobr": "2026-12-15T23:40:25.089176+00:00"
   },
-  "41 br iii liso masculino oakley off tenis|180": {
-   "pechinchou": "2026-12-15T17:40:29.347524+00:00"
-  },
   "42 amazon desconto five fone fuxi gamer h7|220": {
    "achadosdotb": "2026-12-16T13:10:33.268874+00:00"
   },
@@ -91591,9 +91587,6 @@
   "airtech bau bege colchao nuvia ortobom queen superpocket|1960": {
    "pechinchou": "2026-12-16T12:51:02.874077+00:00"
   },
-  "ambarado azzaro baunilha especiado fougere fragrancia gengibre intensa|360": {
-   "pechinchou": "2026-12-15T17:40:25.335857+00:00"
-  },
   "antiderrapante baixo cano casual masculino reserva tenis|180": {
    "pechinchou": "2026-12-15T19:00:32.541682+00:00"
   },
@@ -91694,31 +91687,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T17:30:23.770190+00:00"
+   "ultimo_ok": "2026-12-16T17:40:21.721161+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T17:30:23.025599+00:00"
+   "ultimo_ok": "2026-12-16T17:40:18.332970+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T17:30:24.501281+00:00"
+   "ultimo_ok": "2026-12-16T17:40:26.600723+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T17:30:24.911274+00:00"
+   "ultimo_ok": "2026-12-16T17:40:29.586058+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T17:30:25.183316+00:00"
+   "ultimo_ok": "2026-12-16T17:40:29.921690+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T17:30:24.139877+00:00"
+   "ultimo_ok": "2026-12-16T17:40:24.937064+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T17:30:23.362209+00:00"
+   "ultimo_ok": "2026-12-16T17:40:18.611383+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -91729,7 +91722,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-16T14:30:26-03:00",
+ "ultima_execucao": "2026-12-16T14:40:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -92809,7 +92802,6 @@
    "cupons_desconto/85358"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54998",
    "gurudaspromos/54999",
    "gurudaspromos/55000",
    "gurudaspromos/55001",
@@ -93108,7 +93100,8 @@
    "gurudaspromos/55294",
    "gurudaspromos/55295",
    "gurudaspromos/55296",
-   "gurudaspromos/55297"
+   "gurudaspromos/55297",
+   "gurudaspromos/55298"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -93559,10 +93552,6 @@
    "passageirodeprimeira/30166"
   ],
   "pechinchou": [
-   "pechinchou/246244",
-   "pechinchou/246245",
-   "pechinchou/246246",
-   "pechinchou/246247",
    "pechinchou/246248",
    "pechinchou/246249",
    "pechinchou/246250",
@@ -93858,11 +93847,13 @@
    "pechinchou/246540",
    "pechinchou/246541",
    "pechinchou/246542",
-   "pechinchou/246543"
+   "pechinchou/246543",
+   "pechinchou/246544",
+   "pechinchou/246545",
+   "pechinchou/246546",
+   "pechinchou/246547"
   ],
   "pelandobr": [
-   "pelandobr/105544",
-   "pelandobr/105545",
    "pelandobr/105546",
    "pelandobr/105547",
    "pelandobr/105548",
@@ -94160,7 +94151,9 @@
    "pelandobr/105840",
    "pelandobr/105841",
    "pelandobr/105842",
-   "pelandobr/105843"
+   "pelandobr/105843",
+   "pelandobr/105844",
+   "pelandobr/105845"
   ]
  }
 }
