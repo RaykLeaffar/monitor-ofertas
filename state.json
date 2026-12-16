@@ -74054,6 +74054,10 @@
     }
    ]
   },
+  "cadeira ergonomica fit gamer ray rgb": {
+   "quando": "2026-12-16T01:40:21.243693+00:00",
+   "regs": []
+  },
   "cadeira ergonomica homenow nr17 presidente toledo": {
    "quando": "2026-12-08T19:00:38.511203+00:00",
    "regs": [
@@ -84750,18 +84754,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-11T03:40:51.757219+00:00",
-   "final": 8599.0,
-   "link": "https://tecno.click/1ku",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (7 promoções em 1 meses)",
-   "nome": "Notebook Gamer Acer Nitro V 16 RTX 5060",
-   "normal": 6599.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14572"
-  },
-  {
    "canal": "pelandobr",
    "data": "2026-12-11T03:50:27.287393+00:00",
    "final": 160.26,
@@ -88396,6 +88388,18 @@
    "normal": 77.9,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/55198"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-16T01:40:21.243723+00:00",
+   "final": 590.46,
+   "link": "https://tecno.click/8qx",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Cadeira Gamer X-Ray Fit RGB Ergonômica Preta",
+   "normal": 590.46,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15346"
   }
  ],
  "radar_vistos": {
@@ -88794,6 +88798,9 @@
   "4k 50 cinema curtir essa filmes imagem jogos|2240": {
    "gurudaspromos": "2026-12-15T17:00:30.985919+00:00"
   },
+  "4k 50 hisense smart tv|2000": {
+   "gurudaspromos": "2026-12-16T01:40:21.244067+00:00"
+  },
   "4k 55 55m450ss ai antirreflexo aprimorado painel polegadas|2200": {
    "pechinchou": "2026-12-15T01:40:41.885920+00:00"
   },
@@ -88979,6 +88986,9 @@
   "c214 cadeira gamer hela redragon|420": {
    "achadosdotb": "2026-12-15T17:30:25.098785+00:00"
   },
+  "cadeira ergonomica fit gamer ray rgb|600": {
+   "achadosdotb": "2026-12-16T01:40:20.560563+00:00"
+  },
   "cafe cafeteria casa cremosidade|520": {
    "gurudaspromos": "2026-12-15T18:10:34.989964+00:00"
   },
@@ -89018,9 +89028,6 @@
   "fio fisica guitarra kramer ps5 sem stage tour|1660": {
    "pelandobr": "2026-12-15T22:20:44.276734+00:00"
   },
-  "fisica midia ps5 saros|160": {
-   "achadosdotb": "2026-12-15T01:30:32.052772+00:00"
-  },
   "g305 gamer lightspeed logitech mouse wireless|160": {
    "achadosdotb": "2026-12-15T17:10:31.500038+00:00"
   },
@@ -89040,31 +89047,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T01:30:26.098164+00:00"
+   "ultimo_ok": "2026-12-16T01:40:19.521172+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T01:30:25.510284+00:00"
+   "ultimo_ok": "2026-12-16T01:40:18.984319+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T01:30:26.638403+00:00"
+   "ultimo_ok": "2026-12-16T01:40:20.034981+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T01:30:26.901809+00:00"
+   "ultimo_ok": "2026-12-16T01:40:20.258974+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T01:30:27.159716+00:00"
+   "ultimo_ok": "2026-12-16T01:40:20.544239+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T01:30:26.391209+00:00"
+   "ultimo_ok": "2026-12-16T01:40:19.793329+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T01:30:25.769210+00:00"
+   "ultimo_ok": "2026-12-16T01:40:19.272240+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -89075,7 +89082,7 @@
  "telegram": {
   "offset": 617969566
  },
- "ultima_execucao": "2026-12-15T22:30:27-03:00",
+ "ultima_execucao": "2026-12-15T22:40:21-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -89484,7 +89491,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15045",
    "achadosdotb/15046",
    "achadosdotb/15047",
    "achadosdotb/15048",
@@ -89783,7 +89789,8 @@
    "achadosdotb/15342",
    "achadosdotb/15343",
    "achadosdotb/15344",
-   "achadosdotb/15345"
+   "achadosdotb/15345",
+   "achadosdotb/15346"
   ],
   "cupons_desconto": [
    "cupons_desconto/85047",
@@ -90088,8 +90095,6 @@
    "cupons_desconto/85346"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54901",
-   "gurudaspromos/54902",
    "gurudaspromos/54903",
    "gurudaspromos/54904",
    "gurudaspromos/54905",
@@ -90387,7 +90392,9 @@
    "gurudaspromos/55197",
    "gurudaspromos/55198",
    "gurudaspromos/55199",
-   "gurudaspromos/55200"
+   "gurudaspromos/55200",
+   "gurudaspromos/55201",
+   "gurudaspromos/55202"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
