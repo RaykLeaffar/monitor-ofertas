@@ -760,17 +760,18 @@
    "destino": "lista",
    "enviado": "2026-12-16T15:10:25.930372+00:00",
    "ids": [
-    176
+    176,
+    178
    ],
    "link": "https://melhores.la/gkfRSI",
    "msg": "✈️ <b>Recife → Peru e outras capitais da América do Sul — R$ 986 por pessoa</b> (teto R$ 1.300)\nGatilho: ≤ teto de R$ 1.300\nTotal para 4: ~R$ 3.944\n📉 Recorde conhecido: sem histórico confiável do Recife (o monitor calibra)\n📅 Conferir se há datas em abril ou agosto de 2027\n👥 Conferir 4 lugares nas datas.\n<i>Paraguai barato</i>\nFonte: @melhoresdestinos · <a href=\"https://t.me/melhoresdestinos/20727\">post</a> · <a href=\"https://melhores.la/gkfRSI\">matéria/oferta</a>",
    "nome": "Recife → Peru e outras capitais da América do Sul",
    "preco": 986.0,
-   "rep": 0,
+   "rep": 1,
    "rota": "peru-america-sul",
    "status": "pendente",
    "tipo": "viagem",
-   "ultimo": "2026-12-16T15:10:25.930390+00:00"
+   "ultimo": "2026-12-16T15:30:38.891266+00:00"
   },
   "c55230e644": {
    "ativo_ate": "2026-12-13T06:21:19.261062+00:00",
@@ -1108,6 +1109,7 @@
    "BASEFORTE": "2026-12-11T13:20:20.485656+00:00",
    "BOAESCOLHAMELI": "2026-12-11T21:40:27.011221+00:00",
    "BOASFESTAS": "2026-12-15T12:50:20.620370+00:00",
+   "BSJMEL1": "2026-12-16T15:30:28.710159+00:00",
    "BTMELI": "2026-12-12T21:50:20.586451+00:00",
    "CANTONOVO": "2026-12-09T17:40:20.860765+00:00",
    "CCMELI": "2026-12-12T23:40:18.912676+00:00",
@@ -1174,7 +1176,6 @@
    "MELIHOJE": "2026-12-12T22:30:24.996151+00:00",
    "MELIJO": "2026-12-12T16:00:26.553605+00:00",
    "MELILCMAIS": "2026-12-11T11:10:33.653953+00:00",
-   "MELIM1": "2026-12-09T15:30:30.173563+00:00",
    "MELIMAIS": "2026-12-11T23:50:19.965704+00:00",
    "MELIMAISTECH": "2026-12-16T14:40:20.732801+00:00",
    "MELIMAYBELLINE": "2026-12-12T16:20:23.511495+00:00",
@@ -1194,6 +1195,7 @@
    "MODANOMELI": "2026-12-12T17:30:20.375097+00:00",
    "MUITOBARATO": "2026-12-11T16:10:24.169102+00:00",
    "NATALCETAPHIL": "2026-12-15T11:50:20.110034+00:00",
+   "NBKP10": "2026-12-16T15:30:28.710159+00:00",
    "NIVEA": "2026-12-13T16:20:20.678250+00:00",
    "NKMELI": "2026-12-13T22:40:20.369647+00:00",
    "NOVO": "2026-12-10T15:10:23.584820+00:00",
@@ -23636,6 +23638,10 @@
   },
   "16 256gb 5 819 iphone plus": {
    "quando": "2026-12-10T11:10:52.086284+00:00",
+   "regs": []
+  },
+  "16 39 4 barato book fica galaxy gb magalu mais ram": {
+   "quando": "2026-12-16T15:30:37.617978+00:00",
    "regs": []
   },
   "16 5 512gb 8gb fe16 ips linux ryzen vaio": {
@@ -87508,18 +87514,6 @@
  "radar_quase": [
   {
    "canal": "gurudaspromos",
-   "data": "2026-12-11T13:10:45.172775+00:00",
-   "final": 1231.12,
-   "link": "https://meli.la/13GDf81",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "ESSE VIOLETA DA SAMSUNG TÁ UM ARRASO",
-   "normal": 1231.12,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54492"
-  },
-  {
-   "canal": "gurudaspromos",
    "data": "2026-12-11T13:10:45.779288+00:00",
    "final": 279.99,
    "link": "https://meli.la/2ne9QDr",
@@ -91154,6 +91148,18 @@
    "normal": 281.95,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/55258"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-16T15:30:37.618012+00:00",
+   "final": 4094.1,
+   "link": "https://tecno.click/9fa",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Galaxy Book 4 com 16 GB de RAM fica 39% mais barato no Magalu",
+   "normal": 4094.1,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15386"
   }
  ],
  "radar_vistos": {
@@ -91321,6 +91327,9 @@
   "1500 6 band dual intelbras mesh roteador w6|180": {
    "achadosdotb": "2026-12-15T19:40:25.820402+00:00"
   },
+  "16 39 4 barato book fica galaxy gb|4100": {
+   "achadosdotb": "2026-12-16T15:30:36.023859+00:00"
+  },
   "165hz 5g desempenho extremo motorola signature tela|4220": {
    "achadosdotb": "2026-12-15T19:10:27.286682+00:00"
   },
@@ -91353,9 +91362,6 @@
   },
   "200w graves pra sentir som subwoofer|440": {
    "gurudaspromos": "2026-12-15T17:30:25.104525+00:00"
-  },
-  "2024 40 aoc full hd roku smart tv|1220": {
-   "achadosdotb": "2026-12-15T15:30:35.127437+00:00"
   },
   "2026 32 ai hd lb650 lg smart tv|1000": {
    "pechinchou": "2026-12-16T02:30:23.202460+00:00"
@@ -91712,31 +91718,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:20:24.799895+00:00"
+   "ultimo_ok": "2026-12-16T15:30:30.545701+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:20:23.452427+00:00"
+   "ultimo_ok": "2026-12-16T15:30:29.482711+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:20:25.790317+00:00"
+   "ultimo_ok": "2026-12-16T15:30:31.542469+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:20:26.436160+00:00"
+   "ultimo_ok": "2026-12-16T15:30:35.432767+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:20:26.895805+00:00"
+   "ultimo_ok": "2026-12-16T15:30:36.002670+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:20:25.263187+00:00"
+   "ultimo_ok": "2026-12-16T15:30:30.994717+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:20:23.864815+00:00"
+   "ultimo_ok": "2026-12-16T15:30:29.969245+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -91747,7 +91753,7 @@
  "telegram": {
   "offset": 617969568
  },
- "ultima_execucao": "2026-12-16T12:21:33-03:00",
+ "ultima_execucao": "2026-12-16T12:30:38-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -92214,8 +92220,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15084",
-   "achadosdotb/15085",
    "achadosdotb/15086",
    "achadosdotb/15087",
    "achadosdotb/15088",
@@ -92513,7 +92517,9 @@
    "achadosdotb/15382",
    "achadosdotb/15383",
    "achadosdotb/15384",
-   "achadosdotb/15385"
+   "achadosdotb/15385",
+   "achadosdotb/15386",
+   "achadosdotb/15387"
   ],
   "cupons_desconto": [
    "cupons_desconto/85054",
@@ -92818,8 +92824,6 @@
    "cupons_desconto/85353"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54967",
-   "gurudaspromos/54968",
    "gurudaspromos/54969",
    "gurudaspromos/54970",
    "gurudaspromos/54971",
@@ -93117,7 +93121,9 @@
    "gurudaspromos/55263",
    "gurudaspromos/55264",
    "gurudaspromos/55265",
-   "gurudaspromos/55266"
+   "gurudaspromos/55266",
+   "gurudaspromos/55267",
+   "gurudaspromos/55268"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -93564,12 +93570,6 @@
    "passageirodeprimeira/30163"
   ],
   "pechinchou": [
-   "pechinchou/246207",
-   "pechinchou/246208",
-   "pechinchou/246209",
-   "pechinchou/246210",
-   "pechinchou/246211",
-   "pechinchou/246212",
    "pechinchou/246213",
    "pechinchou/246214",
    "pechinchou/246215",
@@ -93863,10 +93863,15 @@
    "pechinchou/246503",
    "pechinchou/246504",
    "pechinchou/246505",
-   "pechinchou/246506"
+   "pechinchou/246506",
+   "pechinchou/246507",
+   "pechinchou/246508",
+   "pechinchou/246509",
+   "pechinchou/246510",
+   "pechinchou/246511",
+   "pechinchou/246512"
   ],
   "pelandobr": [
-   "pelandobr/105524",
    "pelandobr/105525",
    "pelandobr/105526",
    "pelandobr/105527",
@@ -94165,7 +94170,8 @@
    "pelandobr/105820",
    "pelandobr/105821",
    "pelandobr/105822",
-   "pelandobr/105823"
+   "pelandobr/105823",
+   "pelandobr/105824"
   ]
  }
 }
