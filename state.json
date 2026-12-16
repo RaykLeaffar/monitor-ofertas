@@ -25218,6 +25218,20 @@
     }
    ]
   },
+  "169 2 26 99 ea fc fisico sports switch": {
+   "quando": "2026-12-16T04:10:21.960780+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-06-19",
+     "id": "pelandobr/90137",
+     "nome": "EA SPORTS FC 26",
+     "preco": 25.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/90137"
+    }
+   ]
+  },
   "169 maleta parafusadeira pecas": {
    "quando": "2026-12-09T17:00:41.969421+00:00",
    "regs": []
@@ -84752,18 +84766,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pelandobr",
-   "data": "2026-12-11T03:50:27.287393+00:00",
-   "final": 160.26,
-   "link": "https://pelando.promo/WRpTG",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Tênis Corrida Puma Scendo Pro 2 41",
-   "normal": 160.26,
-   "nota": 55,
-   "post": "https://t.me/pelandobr/105098"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-11T04:00:32.803967+00:00",
    "final": 647.0,
@@ -88398,6 +88400,18 @@
    "normal": 590.46,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15346"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-16T04:10:21.960814+00:00",
+   "final": 169.99,
+   "link": "https://tecno.click/6cz",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "EA Sports FC 26 Switch 2 Físico por R$ 169,99",
+   "normal": 25.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15349"
   }
  ],
  "radar_vistos": {
@@ -88588,6 +88602,9 @@
   },
   "165hz 5g desempenho extremo motorola signature tela|4220": {
    "achadosdotb": "2026-12-15T19:10:27.286682+00:00"
+  },
+  "169 2 26 99 ea fc fisico sports|160": {
+   "achadosdotb": "2026-12-16T04:10:21.054602+00:00"
   },
   "16e 3mil|3040": {
    "gurudaspromos": "2026-12-15T12:50:59.335464+00:00"
@@ -89015,31 +89032,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T04:00:29.498306+00:00"
+   "ultimo_ok": "2026-12-16T04:10:20.078874+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T04:00:28.889516+00:00"
+   "ultimo_ok": "2026-12-16T04:10:19.508607+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T04:00:30.043037+00:00"
+   "ultimo_ok": "2026-12-16T04:10:20.572223+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T04:00:30.303893+00:00"
+   "ultimo_ok": "2026-12-16T04:10:20.809327+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T04:00:30.575979+00:00"
+   "ultimo_ok": "2026-12-16T04:10:21.034484+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T04:00:29.765595+00:00"
+   "ultimo_ok": "2026-12-16T04:10:20.360084+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T04:00:29.182029+00:00"
+   "ultimo_ok": "2026-12-16T04:10:19.719159+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -89050,7 +89067,7 @@
  "telegram": {
   "offset": 617969566
  },
- "ultima_execucao": "2026-12-16T01:00:30-03:00",
+ "ultima_execucao": "2026-12-16T01:10:21-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -89459,8 +89476,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15048",
-   "achadosdotb/15049",
    "achadosdotb/15050",
    "achadosdotb/15051",
    "achadosdotb/15052",
@@ -89758,7 +89773,9 @@
    "achadosdotb/15345",
    "achadosdotb/15346",
    "achadosdotb/15347",
-   "achadosdotb/15348"
+   "achadosdotb/15348",
+   "achadosdotb/15349",
+   "achadosdotb/15350"
   ],
   "cupons_desconto": [
    "cupons_desconto/85047",
