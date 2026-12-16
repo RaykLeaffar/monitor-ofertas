@@ -92294,6 +92294,9 @@
   "128 15 apple gb iphone|3500": {
    "pechinchou": "2026-12-16T16:30:30.983577+00:00"
   },
+  "128 16 apple gb iphone ultramarino|4700": {
+   "pechinchou": "2026-12-16T20:30:26.602764+00:00"
+  },
   "128gb 12mp 5000 50mp 5g 6 6gb 7|1180": {
    "pechinchou": "2026-12-16T12:51:02.873096+00:00"
   },
@@ -92429,9 +92432,6 @@
   "260l cycle dc35a defrost duplex electrolux freezer geladeira|1860": {
    "cupons_desconto": "2026-12-16T16:40:38.500123+00:00"
   },
-  "27 42 asics cumulus gel masculino tam tenis|400": {
-   "cupons_desconto": "2026-12-15T20:30:24.879860+00:00"
-  },
   "2x 300g creatina|60": {
    "gurudaspromos": "2026-12-16T13:30:27.030934+00:00"
   },
@@ -92452,9 +92452,6 @@
   },
   "37 44 air ao excee max nike tenis|420": {
    "gurudaspromos": "2026-12-16T13:40:26.979158+00:00"
-  },
-  "37 5x adidas masculino tam tenis ultraboost|480": {
-   "cupons_desconto": "2026-12-15T20:30:25.930349+00:00"
   },
   "37 6 adidas br runfalcon tenis|280": {
    "pechinchou": "2026-12-16T13:30:26.373032+00:00"
@@ -92645,6 +92642,9 @@
   "bocas cooktop eci04ep eos inducao quatro|760": {
    "gurudaspromos": "2026-12-16T16:30:30.984676+00:00"
   },
+  "buds cancelamento core fio fone galaxy inteligente interprete|180": {
+   "pechinchou": "2026-12-16T20:30:26.600089+00:00"
+  },
   "buds core fio fone galaxy ouvido samsung sem|180": {
    "pelandobr": "2026-12-16T19:40:48.142553+00:00"
   },
@@ -92709,31 +92709,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T20:20:33.748186+00:00"
+   "ultimo_ok": "2026-12-16T20:30:25.413754+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T20:20:32.664441+00:00"
+   "ultimo_ok": "2026-12-16T20:30:24.809064+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T20:20:34.388934+00:00"
+   "ultimo_ok": "2026-12-16T20:30:26.015168+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T20:20:34.683363+00:00"
+   "ultimo_ok": "2026-12-16T20:30:26.298986+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T20:20:35.004980+00:00"
+   "ultimo_ok": "2026-12-16T20:30:26.573990+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T20:20:34.085349+00:00"
+   "ultimo_ok": "2026-12-16T20:30:25.713466+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T20:20:32.987012+00:00"
+   "ultimo_ok": "2026-12-16T20:30:25.087684+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -92744,7 +92744,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-16T17:21:42-03:00",
+ "ultima_execucao": "2026-12-16T17:30:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -93828,7 +93828,6 @@
    "cupons_desconto/85362"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55023",
    "gurudaspromos/55024",
    "gurudaspromos/55025",
    "gurudaspromos/55026",
@@ -94127,7 +94126,8 @@
    "gurudaspromos/55319",
    "gurudaspromos/55320",
    "gurudaspromos/55321",
-   "gurudaspromos/55322"
+   "gurudaspromos/55322",
+   "gurudaspromos/55323"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -94585,14 +94585,10 @@
    "passageirodeprimeira/30168",
    "passageirodeprimeira/30169",
    "passageirodeprimeira/30170",
-   "passageirodeprimeira/30171"
+   "passageirodeprimeira/30171",
+   "passageirodeprimeira/30172"
   ],
   "pechinchou": [
-   "pechinchou/246288",
-   "pechinchou/246289",
-   "pechinchou/246290",
-   "pechinchou/246291",
-   "pechinchou/246292",
    "pechinchou/246293",
    "pechinchou/246294",
    "pechinchou/246295",
@@ -94887,10 +94883,14 @@
    "pechinchou/246584",
    "pechinchou/246585",
    "pechinchou/246586",
-   "pechinchou/246587"
+   "pechinchou/246587",
+   "pechinchou/246588",
+   "pechinchou/246589",
+   "pechinchou/246590",
+   "pechinchou/246591",
+   "pechinchou/246592"
   ],
   "pelandobr": [
-   "pelandobr/105571",
    "pelandobr/105572",
    "pelandobr/105573",
    "pelandobr/105574",
@@ -95189,7 +95189,8 @@
    "pelandobr/105867",
    "pelandobr/105868",
    "pelandobr/105869",
-   "pelandobr/105870"
+   "pelandobr/105870",
+   "pelandobr/105871"
   ]
  }
 }
