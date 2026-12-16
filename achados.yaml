@@ -2,15 +2,9 @@
 # A rotina reescreve este arquivo; o monitor manda no Telegram cada achado novo uma única vez.
 # Campos: id (único), tipo (item | viagem | radar | aviso), titulo, preco, loja, link,
 #         item_id (de produtos.yaml, quando for item da lista), rota (de viagens.yaml), detalhe, fonte, data.
-ultima_varredura: "2026-12-15 07:20"   # AAAA-MM-DD HH:MM (a rotina atualiza todo dia)
-resumo: "Varredura: ~45 consultas (9 buscas no Buscapé, 2 no Zoom, 7 páginas de produto com histórico de 40 dias, ~30 buscas em posts antigos de canais, 6 WebSearch/WebFetch). Menor preço visto (alvo): PS5 R$ 4.369 bundle / R$ 4.599 Slim Digital (3.500); X20 Pro R$ 3.856 em 220 V (3.300); S40 R$ 1.425 (850); lava-louças 10 R$ 2.795 Brastemp BLF10BB 220 V (2.300; Philco R$ 1.869 fora das marcas do item); lava-louças 14 R$ 2.690 Midea (2.400); Boombox 4 R$ 2.149 (1.750); Boombox 3 R$ 1.795 (1.500); Midea Ecomaster R$ 2.402 (1.700); Gree G-Side R$ 2.350 (1.800). Nada no alvo. Mudou: referência do PS5 Digital caiu para R$ 2.639 (dez/2025, canais). Cupons: nenhum confirmado na página da loja, sem mudança. X20 Pro continua sem referência (sem histórico no Buscapé/Zoom nem posts nos canais). Viagens: nada em abril/agosto de 2027 dentro do teto (Gol Recife–Buenos Aires 08–15/04/2027 R$ 1.927, teto 1.100; TAP Recife–Lisboa abril/2027 desde R$ 6.960, teto 2.700; Santiago desde R$ 1.980 em março; Costa Diadema 01/04/2027 sem preço por noite confirmado). Sites que falharam: KaBuM (cupons 404), Magalu, Amazon, Mercado Livre, sites de companhias e armadoras (só WebSearch)."
+ultima_varredura: "2026-12-16 07:30"   # AAAA-MM-DD HH:MM (a rotina atualiza todo dia)
+resumo: "Varredura: ~50 consultas (9 buscas no Buscapé, 7 páginas de produto com histórico de 40 dias, ~30 buscas em posts de canais, 9 WebSearch). Menor preço visto (alvo): PS5 Digital R$ 4.461 bundle / R$ 4.599 Slim (3.500); X20 Pro R$ 3.856 em 220 V (3.300); S40 R$ 1.425 (850); lava-louças 10 R$ 2.795 Brastemp BLF10BB (2.300; Philco R$ 1.869 fora das marcas do item); lava-louças 14 R$ 2.690 Midea (2.400); Boombox 4 R$ 1.852 (1.750); Boombox 3 R$ 1.894 (1.500); Midea Ecomaster R$ 2.339 (1.700); Gree G-Side R$ 2.350 (1.800). Nada no alvo. Mudou: referência do lava-louças 10 caiu para R$ 1.999 (26/11/2026, Buscapé). Cupons: nada confirmado em página de loja ou em 2 fontes com validade, sem mudança. X20 Pro segue sem referência (sem página de produto nem posts nos canais); S40 só aparece como S40 Pro nos canais (fora do item). Viagens: nada em abril/agosto de 2027 dentro do teto (Decolar Recife–Lisboa abril/2027 R$ 4.564, teto 2.700; Recife–Buenos Aires R$ 2.102, teto 1.100; Recife–Santiago R$ 2.103, teto 1.000; Mediterrâneo agosto/2027 MSC ~US$ 971 por pessoa em 7 noites, bem acima do teto por noite; Costa Diadema abril/2027 ~R$ 539–732 por noite; pacote Caribe sem datas de 2027). Sites que falharam: KaBuM, Magalu, Amazon, Mercado Livre e sites de companhias/armadoras (só WebSearch)."
 achados:
-  - id: 2026-12-06-aviso-varredura
-    tipo: aviso
-    titulo: "Referência Boombox 3 atualizada"
-    detalhe: "Referência JBL Boombox 3: R$ 1.209 em 26/11/2026 (Buscapé, histórico de preços na Black Friday, caso isolado), antes R$ 1.386. Cupons: sem mudança."
-    fonte: "Buscapé (histórico de 40 dias)"
-    data: 2026-12-06
   - id: 2026-12-13-aviso-varredura
     tipo: aviso
     titulo: "Referência Boombox 4 atualizada"
@@ -23,3 +17,9 @@ achados:
     detalhe: "Referência PS5 Digital: R$ 2.639 em 17/12/2025 (Guru das Promoções, Slim Digital 825GB com cupom; Pelando R$ 2.649 em 16/12/2025 no Magalu), antes R$ 3.376. Cupons: sem mudança."
     fonte: "Canais Guru das Promoções e Pelando (posts antigos)"
     data: 2026-12-15
+  - id: 2026-12-16-aviso-varredura
+    tipo: aviso
+    titulo: "Referência lava-louças 10 serviços atualizada"
+    detalhe: "Referência lava-louças 10 serviços: R$ 1.998,80 em 26/11/2026 (Buscapé, histórico de 40 dias, Brastemp BLF10BB, caso isolado de 1 dia; voltagem não confirmada), antes R$ 2.199. Cupons: sem mudança."
+    fonte: "Buscapé (histórico de 40 dias)"
+    data: 2026-12-16

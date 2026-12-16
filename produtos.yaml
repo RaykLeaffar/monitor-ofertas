@@ -76,7 +76,7 @@ itens:
     excluir: ["peca*", "cesto*", "detergente*", "pastilha*", "secante*", "abrilhantador*", "mangueira*", "sal"]
     # recordes de 2026: LL10X R$ 2.199 (loja Electrolux, isolado), LB10E R$ 2.426 (Webcontinental),
     # BLF10BB R$ 2.547 (Magalu app), Midea R$ 2.594; normal R$ 2.900–3.500
-    referencia: {preco: 2199, quando: "2026", fonte: "loja Electrolux, LL10X, caso isolado"}
+    referencia: {preco: 1998.8, quando: "26/11/2026", fonte: "Buscapé, histórico de 40 dias, Brastemp BLF10BB (Black Friday; voltagem não confirmada), caso isolado de 1 dia"}
     buscas: ["lava louças 10 serviços"]
     urls: []
 
