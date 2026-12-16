@@ -1195,7 +1195,7 @@
    "MODANOMELI": "2026-12-12T17:30:20.375097+00:00",
    "MUITOBARATO": "2026-12-11T16:10:24.169102+00:00",
    "NATALCETAPHIL": "2026-12-15T11:50:20.110034+00:00",
-   "NBKP10": "2026-12-16T15:30:28.710159+00:00",
+   "NBKP10": "2026-12-16T15:40:17.900128+00:00",
    "NIVEA": "2026-12-13T16:20:20.678250+00:00",
    "NKMELI": "2026-12-13T22:40:20.369647+00:00",
    "NOVO": "2026-12-10T15:10:23.584820+00:00",
@@ -91718,31 +91718,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:30:30.545701+00:00"
+   "ultimo_ok": "2026-12-16T15:40:19.275474+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:30:29.482711+00:00"
+   "ultimo_ok": "2026-12-16T15:40:18.545713+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:30:31.542469+00:00"
+   "ultimo_ok": "2026-12-16T15:40:20.938423+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:30:35.432767+00:00"
+   "ultimo_ok": "2026-12-16T15:40:23.047449+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:30:36.002670+00:00"
+   "ultimo_ok": "2026-12-16T15:40:23.498009+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:30:30.994717+00:00"
+   "ultimo_ok": "2026-12-16T15:40:19.950282+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T15:30:29.969245+00:00"
+   "ultimo_ok": "2026-12-16T15:40:18.875695+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -91751,9 +91751,9 @@
   }
  },
  "telegram": {
-  "offset": 617969568
+  "offset": 617969569
  },
- "ultima_execucao": "2026-12-16T12:30:38-03:00",
+ "ultima_execucao": "2026-12-16T12:40:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -91950,6 +91950,10 @@
     [
      "2026-12-14",
      1846.0
+    ],
+    [
+     "2026-12-16",
+     1109.0
     ]
    ],
    "melhor": {
@@ -91959,10 +91963,10 @@
     "valor": 824.0
    },
    "ultimo": {
-    "link": "https://t.me/melhoresdestinos/20684",
+    "link": "https://t.me/melhoresdestinos/20728",
     "nome": "Nacional fora do Nordeste",
-    "quando": "2026-12-14T13:11+00:00",
-    "valor": 1846.0
+    "quando": "2026-12-16T15:40+00:00",
+    "valor": 1109.0
    }
   },
   "peru-america-sul": {
@@ -93328,7 +93332,8 @@
    "melhoresdestinos/20724",
    "melhoresdestinos/20725",
    "melhoresdestinos/20726",
-   "melhoresdestinos/20727"
+   "melhoresdestinos/20727",
+   "melhoresdestinos/20728"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -93570,9 +93575,6 @@
    "passageirodeprimeira/30163"
   ],
   "pechinchou": [
-   "pechinchou/246213",
-   "pechinchou/246214",
-   "pechinchou/246215",
    "pechinchou/246216",
    "pechinchou/246217",
    "pechinchou/246218",
@@ -93869,11 +93871,12 @@
    "pechinchou/246509",
    "pechinchou/246510",
    "pechinchou/246511",
-   "pechinchou/246512"
+   "pechinchou/246512",
+   "pechinchou/246513",
+   "pechinchou/246514",
+   "pechinchou/246515"
   ],
   "pelandobr": [
-   "pelandobr/105525",
-   "pelandobr/105526",
    "pelandobr/105527",
    "pelandobr/105528",
    "pelandobr/105529",
@@ -94171,7 +94174,9 @@
    "pelandobr/105821",
    "pelandobr/105822",
    "pelandobr/105823",
-   "pelandobr/105824"
+   "pelandobr/105824",
+   "pelandobr/105825",
+   "pelandobr/105826"
   ]
  }
 }
