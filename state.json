@@ -91036,9 +91036,6 @@
   "03 220v 80w air cl climatizador flash mondial|260": {
    "pechinchou": "2026-12-16T14:00:37.279537+00:00"
   },
-  "03 220v 80w air cl climatizador flash mondial|280": {
-   "pechinchou": "2026-12-15T14:10:25.874956+00:00"
-  },
   "03 air cl climatizador flash mondial|260": {
    "achadosdotb": "2026-12-16T12:40:37.739054+00:00"
   },
@@ -91420,9 +91417,6 @@
   "a57 atencao chamar chegou galaxy pra|2260": {
    "gurudaspromos": "2026-12-16T01:20:36.918104+00:00"
   },
-  "access controle fio ps5 sem sony|240": {
-   "pelandobr": "2026-12-15T14:10:25.874071+00:00"
-  },
   "acesso alexa alimentado amazon anteci configuracao controle fire|240": {
    "pechinchou": "2026-12-16T10:40:33.590173+00:00"
   },
@@ -91507,6 +91501,9 @@
   "bolo essa faceis ficam mais massas muito pao|340": {
    "gurudaspromos": "2026-12-15T15:50:41.283722+00:00"
   },
+  "buds3 fone ouvido samsung|560": {
+   "gurudaspromos": "2026-12-16T14:10:26.948730+00:00"
+  },
   "c214 cadeira gamer hela redragon|420": {
    "achadosdotb": "2026-12-15T17:30:25.098785+00:00"
   },
@@ -91574,31 +91571,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T14:00:35.564947+00:00"
+   "ultimo_ok": "2026-12-16T14:10:24.362178+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T14:00:33.652438+00:00"
+   "ultimo_ok": "2026-12-16T14:10:22.126396+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T14:00:36.449429+00:00"
+   "ultimo_ok": "2026-12-16T14:10:26.225953+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T14:00:36.790441+00:00"
+   "ultimo_ok": "2026-12-16T14:10:26.629308+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T14:00:37.243141+00:00"
+   "ultimo_ok": "2026-12-16T14:10:26.927482+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T14:00:35.968634+00:00"
+   "ultimo_ok": "2026-12-16T14:10:25.396134+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T14:00:34.104497+00:00"
+   "ultimo_ok": "2026-12-16T14:10:22.927720+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -91609,7 +91606,7 @@
  "telegram": {
   "offset": 617969566
  },
- "ultima_execucao": "2026-12-16T11:00:37-03:00",
+ "ultima_execucao": "2026-12-16T11:10:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -92037,8 +92034,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15070",
-   "achadosdotb/15071",
    "achadosdotb/15072",
    "achadosdotb/15073",
    "achadosdotb/15074",
@@ -92336,7 +92331,9 @@
    "achadosdotb/15367",
    "achadosdotb/15368",
    "achadosdotb/15369",
-   "achadosdotb/15370"
+   "achadosdotb/15370",
+   "achadosdotb/15371",
+   "achadosdotb/15372"
   ],
   "cupons_desconto": [
    "cupons_desconto/85051",
@@ -92641,7 +92638,6 @@
    "cupons_desconto/85350"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54954",
    "gurudaspromos/54955",
    "gurudaspromos/54956",
    "gurudaspromos/54957",
@@ -92940,7 +92936,8 @@
    "gurudaspromos/55250",
    "gurudaspromos/55251",
    "gurudaspromos/55252",
-   "gurudaspromos/55253"
+   "gurudaspromos/55253",
+   "gurudaspromos/55254"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -93376,7 +93373,8 @@
    "passageirodeprimeira/30155",
    "passageirodeprimeira/30156",
    "passageirodeprimeira/30157",
-   "passageirodeprimeira/30158"
+   "passageirodeprimeira/30158",
+   "passageirodeprimeira/30159"
   ],
   "pechinchou": [
    "pechinchou/246195",
@@ -93681,8 +93679,6 @@
    "pechinchou/246494"
   ],
   "pelandobr": [
-   "pelandobr/105512",
-   "pelandobr/105513",
    "pelandobr/105514",
    "pelandobr/105515",
    "pelandobr/105516",
@@ -93980,7 +93976,9 @@
    "pelandobr/105808",
    "pelandobr/105809",
    "pelandobr/105810",
-   "pelandobr/105811"
+   "pelandobr/105811",
+   "pelandobr/105812",
+   "pelandobr/105813"
   ]
  }
 }
