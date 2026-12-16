@@ -1021,6 +1021,7 @@
   },
   "centauro": {
    "ACHADO": "2026-12-10T00:10:22.903833+00:00",
+   "MAIS15": "2026-12-16T16:40:23.231856+00:00",
    "TENISOFERTAS": "2026-12-15T18:20:19.474507+00:00",
    "TOMA10": "2026-12-11T11:50:33.860551+00:00",
    "TUDOPOR59": "2026-12-14T17:00:33.773063+00:00",
@@ -1133,6 +1134,7 @@
    "DESCONTACO": "2026-12-15T00:20:18.108894+00:00",
    "DESCONTODOML30": "2026-12-14T22:20:20.993861+00:00",
    "EQUILIBRIOML": "2026-12-16T11:50:18.656283+00:00",
+   "ESPECIAL": "2026-12-16T16:40:23.231856+00:00",
    "ESPORTES": "2026-12-11T03:00:29.268142+00:00",
    "ESQUENTA": "2026-12-09T18:00:32.977383+00:00",
    "EXCLUSIVONOMELI": "2026-12-14T17:10:24.029798+00:00",
@@ -2531,10 +2533,10 @@
    "dia": {
     "data": "2026-12-16",
     "min": {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
-     "preco": 4369.9,
-     "quando": "2026-12-16T03:50-03:00"
+     "fonte": "@cupons_desconto",
+     "link": "https://t.me/cupons_desconto/85357",
+     "preco": 4139.08,
+     "quando": "2026-12-16T13:40-03:00"
     }
    },
    "min": {
@@ -2544,12 +2546,6 @@
     "quando": "2026-12-02T17:50-03:00"
    },
    "ultimos": [
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
-     "preco": 4599.0,
-     "quando": "2026-12-16T09:20-03:00"
-    },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-edicao-digital-slim-1-tb-sony-limitada-do-30-aniversario-4k",
@@ -2723,6 +2719,12 @@
      "link": "https://www.buscape.com.br/console-de-video-game/console-playstation-5-edicao-digital-slim-1-tb-sony-limitada-do-30-aniversario-4k",
      "preco": 8699.9,
      "quando": "2026-12-16T13:20-03:00"
+    },
+    {
+     "fonte": "@cupons_desconto",
+     "link": "https://t.me/cupons_desconto/85357",
+     "preco": 4139.08,
+     "quando": "2026-12-16T13:40-03:00"
     }
    ]
   },
@@ -77154,6 +77156,20 @@
     }
    ]
   },
+  "chinelo masculino mizuno slide wave": {
+   "quando": "2026-12-16T16:40:38.499311+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-12-16",
+     "id": "cupons_desconto/85354",
+     "nome": "Chinelo Mizuno Slide Wave Masculino",
+     "preco": 229.49,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/85354"
+    }
+   ]
+  },
   "cinco cozinha panelas pra renovar": {
    "quando": "2026-12-09T13:30:35.126359+00:00",
    "regs": [
@@ -87536,19 +87552,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-11T13:20:24.867927+00:00",
-   "final": 179.0,
-   "link": "https://meli.la/183up89",
-   "loja": "mercadolivre",
-   "minimo": 152.03,
-   "motivo": "+18% do menor preço do histórico",
-   "nome": "Garrafa Térmica Stanley Adventure 2.0 Matte Black 1L",
-   "normal": 172.3,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54495"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-11T13:30:31.252509+00:00",
    "final": 2199.0,
@@ -91183,14 +91186,23 @@
    "normal": 1457.19,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15388"
+  },
+  {
+   "canal": "cupons_desconto",
+   "data": "2026-12-16T16:40:38.499348+00:00",
+   "final": 229.49,
+   "link": "https://promoby.me/3x1imlw1yw",
+   "loja": "centauro",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Chinelo Mizuno Slide Wave Masculino",
+   "normal": 229.49,
+   "nota": 55,
+   "post": "https://t.me/cupons_desconto/85354"
   }
  ],
  "radar_vistos": {
   "0 1 2 300w 4 5 amplificador bluetooth|300": {
    "pelandobr": "2026-12-16T12:20:46.949832+00:00"
-  },
-  "0 144hz 24 24g50f 5ms agon aoc g50|540": {
-   "achadosdotb": "2026-12-15T16:30:49.574636+00:00"
   },
   "0 180hz 32 5ms aoc curvo gamer monitor|1140": {
    "achadosdotb": "2026-12-15T17:10:31.501929+00:00"
@@ -91215,6 +91227,9 @@
   },
   "000 10 10cwbrvgu02 127v ar aw btus condicionado|1660": {
    "pechinchou": "2026-12-15T16:50:36.153880+00:00"
+  },
+  "000 12 127v 12fc1nbp 3 ar btu condicionado|1700": {
+   "pechinchou": "2026-12-16T16:40:38.512438+00:00"
   },
   "01 2200w 8l afd air bi cesto dual|420": {
    "pechinchou": "2026-12-16T13:10:33.273935+00:00"
@@ -91425,6 +91440,9 @@
   "256gb fe flagship galaxy jetblack s25|3800": {
    "achadosdotb": "2026-12-16T13:53:26.154353+00:00"
   },
+  "260l cycle dc35a defrost duplex electrolux freezer geladeira|1860": {
+   "cupons_desconto": "2026-12-16T16:40:38.500123+00:00"
+  },
   "27 42 asics cumulus gel masculino tam tenis|400": {
    "cupons_desconto": "2026-12-15T20:30:24.879860+00:00"
   },
@@ -91466,9 +91484,6 @@
   },
   "4 50h anc endurance esportivo jbl peak tws|560": {
    "achadosdotb": "2026-12-15T22:20:44.277630+00:00"
-  },
-  "4 clean oral precision refil|40": {
-   "pelandobr": "2026-12-15T16:40:20.690442+00:00"
   },
   "40mm ai bt galaxy samsung watch8|1100": {
    "achadosdotb": "2026-12-16T13:30:26.372653+00:00"
@@ -91554,9 +91569,6 @@
   "60 facial fps fusion isdin protetor solar water|60": {
    "pelandobr": "2026-12-15T18:50:53.851805+00:00"
   },
-  "650w montar ou pc potencia pra seu turbinar|260": {
-   "gurudaspromos": "2026-12-15T16:30:49.577349+00:00"
-  },
   "8 aparelho barbear carbono carga carvao gillette mach3|40": {
    "pechinchou": "2026-12-16T12:10:33.363023+00:00"
   },
@@ -91635,9 +91647,6 @@
   "balance corrida fuelcell new rebel tenis v5|640": {
    "gurudaspromos": "2026-12-16T13:20:41.195473+00:00"
   },
-  "base carregamento completo esse fio mouse redragon sem|160": {
-   "gurudaspromos": "2026-12-15T16:40:24.131028+00:00"
-  },
   "bastao facial fresh neutrogena protetor solar sun|80": {
    "gurudaspromos": "2026-12-16T01:20:37.588376+00:00"
   },
@@ -91671,6 +91680,9 @@
   "cancelamento fone imersivo ldac p31i ruido soundcore|280": {
    "achadosdotb": "2026-12-15T18:30:28.677606+00:00"
   },
+  "chinelo masculino mizuno slide wave|220": {
+   "cupons_desconto": "2026-12-16T16:40:36.879947+00:00"
+  },
   "compacto levar lugar pra qualquer tablet|400": {
    "gurudaspromos": "2026-12-16T13:10:33.274788+00:00"
   },
@@ -91688,9 +91700,6 @@
   },
   "discos leitor ps5 seu slim|600": {
    "gurudaspromos": "2026-12-16T13:20:41.195070+00:00"
-  },
-  "ergonomico lift logitech mouse vertical|240": {
-   "achadosdotb": "2026-12-15T16:30:49.575534+00:00"
   },
   "fio fisica guitarra kramer ps5 sem stage tour|1660": {
    "pelandobr": "2026-12-15T22:20:44.276734+00:00"
@@ -91720,31 +91729,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T16:30:26.394573+00:00"
+   "ultimo_ok": "2026-12-16T16:40:31.250303+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T16:30:22.985626+00:00"
+   "ultimo_ok": "2026-12-16T16:40:26.264125+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T16:30:27.257804+00:00"
+   "ultimo_ok": "2026-12-16T16:40:35.106619+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T16:30:30.703215+00:00"
+   "ultimo_ok": "2026-12-16T16:40:36.554033+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T16:30:30.956605+00:00"
+   "ultimo_ok": "2026-12-16T16:40:36.860095+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T16:30:26.876738+00:00"
+   "ultimo_ok": "2026-12-16T16:40:32.580406+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T16:30:25.839934+00:00"
+   "ultimo_ok": "2026-12-16T16:40:28.992426+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -91755,7 +91764,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-16T13:30:31-03:00",
+ "ultima_execucao": "2026-12-16T13:40:38-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -92226,7 +92235,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15092",
    "achadosdotb/15093",
    "achadosdotb/15094",
    "achadosdotb/15095",
@@ -92525,13 +92533,10 @@
    "achadosdotb/15390",
    "achadosdotb/15391",
    "achadosdotb/15392",
-   "achadosdotb/15393"
+   "achadosdotb/15393",
+   "achadosdotb/15394"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85054",
-   "cupons_desconto/85055",
-   "cupons_desconto/85056",
-   "cupons_desconto/85057",
    "cupons_desconto/85058",
    "cupons_desconto/85059",
    "cupons_desconto/85060",
@@ -92827,12 +92832,13 @@
    "cupons_desconto/85350",
    "cupons_desconto/85351",
    "cupons_desconto/85352",
-   "cupons_desconto/85353"
+   "cupons_desconto/85353",
+   "cupons_desconto/85354",
+   "cupons_desconto/85355",
+   "cupons_desconto/85356",
+   "cupons_desconto/85357"
   ],
   "gurudaspromos": [
-   "gurudaspromos/54984",
-   "gurudaspromos/54985",
-   "gurudaspromos/54986",
    "gurudaspromos/54987",
    "gurudaspromos/54988",
    "gurudaspromos/54989",
@@ -93129,7 +93135,10 @@
    "gurudaspromos/55280",
    "gurudaspromos/55281",
    "gurudaspromos/55282",
-   "gurudaspromos/55283"
+   "gurudaspromos/55283",
+   "gurudaspromos/55284",
+   "gurudaspromos/55285",
+   "gurudaspromos/55286"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -93578,8 +93587,6 @@
    "passageirodeprimeira/30164"
   ],
   "pechinchou": [
-   "pechinchou/246226",
-   "pechinchou/246227",
    "pechinchou/246228",
    "pechinchou/246229",
    "pechinchou/246230",
@@ -93877,10 +93884,11 @@
    "pechinchou/246522",
    "pechinchou/246523",
    "pechinchou/246524",
-   "pechinchou/246525"
+   "pechinchou/246525",
+   "pechinchou/246526",
+   "pechinchou/246527"
   ],
   "pelandobr": [
-   "pelandobr/105535",
    "pelandobr/105536",
    "pelandobr/105537",
    "pelandobr/105538",
@@ -94179,7 +94187,8 @@
    "pelandobr/105831",
    "pelandobr/105832",
    "pelandobr/105833",
-   "pelandobr/105834"
+   "pelandobr/105834",
+   "pelandobr/105835"
   ]
  }
 }
