@@ -34122,6 +34122,35 @@
     }
    ]
   },
+  "200ml control derma liquido nivea sabonete": {
+   "quando": "2026-12-17T22:30:25.663284+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-17",
+     "id": "pelandobr/106029",
+     "nome": "Sabonete Líquido Derma Control NIVEA 200ml",
+     "preco": 47.0,
+     "qtd": [
+      200.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/106029"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-17",
+     "id": "pechinchou/246796",
+     "nome": "Nivea Sabonete Líquido Derma Control Defende 200ml, Limpeza Corporal, Previne Re",
+     "preco": 4.71,
+     "qtd": [
+      200.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/246796"
+    }
+   ]
+  },
   "200w 300 black caixa dr friday sabala som": {
    "quando": "2026-12-06T17:40:41.742438+00:00",
    "regs": []
@@ -94341,18 +94370,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-12T05:40:49.020004+00:00",
-   "final": 273.0,
-   "link": "https://tecno.click/ysd",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Robô Aspirador e Passa Pano Smart100 - Bivolt com App",
-   "normal": 273.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14795"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-12T05:50:35.993062+00:00",
    "final": 245.0,
    "link": "https://tecno.click/bkh",
@@ -97987,6 +98004,18 @@
    "normal": 19.9,
    "nota": 55,
    "post": "https://t.me/pechinchou/246811"
+  },
+  {
+   "canal": "pelandobr",
+   "data": "2026-12-17T22:30:25.663321+00:00",
+   "final": 47.0,
+   "link": "https://pelando.promo/Uynwu",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Sabonete Líquido Derma Control NIVEA 200ml",
+   "normal": 4.71,
+   "nota": 55,
+   "post": "https://t.me/pelandobr/106029"
   }
  ],
  "radar_vistos": {
@@ -98173,9 +98202,6 @@
   "180hz 1ms 27 amd dp frameless freesync full|620": {
    "cupons_desconto": "2026-12-17T00:51:16.209416+00:00"
   },
-  "189 45 fit3 galaxy grafite|180": {
-   "achadosdotb": "2026-12-16T22:21:20.792713+00:00"
-  },
   "199 3 4k 65 qled smart toshiba tv|3200": {
    "achadosdotb": "2026-12-17T16:10:30.367369+00:00"
   },
@@ -98214,6 +98240,9 @@
   },
   "20 essentials graphic moletom nature puma|200": {
    "gurudaspromos": "2026-12-17T21:40:33.057224+00:00"
+  },
+  "200ml control derma liquido nivea sabonete|40": {
+   "pelandobr": "2026-12-17T22:30:24.754187+00:00"
   },
   "200w 20khz 35hz 36h 39000mah 4 5 909|960": {
    "pechinchou": "2026-12-16T23:21:21.057343+00:00"
@@ -98494,9 +98523,6 @@
   "8 aluminio antiaderente ceramico ecoglide jogo panelas pecas|200": {
    "pechinchou": "2026-12-17T01:40:27.279631+00:00"
   },
-  "8 blf08bs brastemp lava loucas servicos|1480": {
-   "pechinchou": "2026-12-16T22:21:20.793361+00:00"
-  },
   "8 capacidade comida cubas duas litros mais muito|480": {
    "gurudaspromos": "2026-12-17T13:50:49.592276+00:00"
   },
@@ -98684,31 +98710,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T22:20:30.972940+00:00"
+   "ultimo_ok": "2026-12-17T22:30:23.676181+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T22:20:30.321100+00:00"
+   "ultimo_ok": "2026-12-17T22:30:23.066145+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T22:20:31.487297+00:00"
+   "ultimo_ok": "2026-12-17T22:30:24.247367+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T22:20:31.751021+00:00"
+   "ultimo_ok": "2026-12-17T22:30:24.484978+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T22:20:31.987834+00:00"
+   "ultimo_ok": "2026-12-17T22:30:24.737996+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T22:20:31.187684+00:00"
+   "ultimo_ok": "2026-12-17T22:30:23.978001+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T22:20:30.628971+00:00"
+   "ultimo_ok": "2026-12-17T22:30:23.343256+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -98719,7 +98745,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-17T19:20:47-03:00",
+ "ultima_execucao": "2026-12-17T19:30:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -99253,7 +99279,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15277",
    "achadosdotb/15278",
    "achadosdotb/15279",
    "achadosdotb/15280",
@@ -99552,7 +99577,8 @@
    "achadosdotb/15576",
    "achadosdotb/15577",
    "achadosdotb/15578",
-   "achadosdotb/15579"
+   "achadosdotb/15579",
+   "achadosdotb/15580"
   ],
   "cupons_desconto": [
    "cupons_desconto/85094",
@@ -99857,7 +99883,6 @@
    "cupons_desconto/85393"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55215",
    "gurudaspromos/55216",
    "gurudaspromos/55217",
    "gurudaspromos/55218",
@@ -100156,7 +100181,8 @@
    "gurudaspromos/55511",
    "gurudaspromos/55512",
    "gurudaspromos/55513",
-   "gurudaspromos/55514"
+   "gurudaspromos/55514",
+   "gurudaspromos/55515"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -100656,7 +100682,6 @@
    "passageirodeprimeira/30193"
   ],
   "pechinchou": [
-   "pechinchou/246514",
    "pechinchou/246515",
    "pechinchou/246516",
    "pechinchou/246517",
@@ -100955,10 +100980,10 @@
    "pechinchou/246810",
    "pechinchou/246811",
    "pechinchou/246812",
-   "pechinchou/246813"
+   "pechinchou/246813",
+   "pechinchou/246814"
   ],
   "pelandobr": [
-   "pelandobr/105729",
    "pelandobr/105730",
    "pelandobr/105731",
    "pelandobr/105732",
@@ -101257,7 +101282,8 @@
    "pelandobr/106025",
    "pelandobr/106026",
    "pelandobr/106027",
-   "pelandobr/106028"
+   "pelandobr/106028",
+   "pelandobr/106029"
   ]
  }
 }
