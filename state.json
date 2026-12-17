@@ -631,6 +631,26 @@
    "tipo": "viagem",
    "ultimo": "2026-12-15T20:10:36.307092+00:00"
   },
+  "a40cec4b72": {
+   "ativo_ate": null,
+   "chave": "radar|amoled cardiaco fit3 galaxy monitor smartwatch tela|160|mercadolivre",
+   "chave_produto": "radar|amoled cardiaco fit3 galaxy monitor smartwatch tela|160|mercadolivre",
+   "destino": "radar",
+   "enviado": "2026-12-17T12:10:31.058492+00:00",
+   "ids": [
+    185
+   ],
+   "link": "https://tecno.click/hzi",
+   "loja": "mercadolivre",
+   "msg": "⚡ <b>RADAR · no menor preço do histórico</b>\n<b>Galaxy Fit3 Smartwatch Tela Amoled e Monitor Cardíaco</b>\n<b>R$ 152,10</b> final\n📉 Menor em promoção: R$ 152 em 17/12/2026 (<a href=\"https://t.me/pechinchou/246674\">@pechinchou</a>) · típico em promoção: R$ 244,41\nHistórico: 11 promoções em 33 meses nos canais\nMercado Livre: R$ 152,10\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @achadosdotb · <a href=\"https://t.me/achadosdotb/15462\">post</a> · <a href=\"https://tecno.click/hzi\">oferta</a>",
+   "nome": "Galaxy Fit3 Smartwatch Tela Amoled e Monitor Cardíaco",
+   "preco": 152.1,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Galaxy Fit3 Smartwatch Tela Amoled e Monitor Cardíaco",
+   "tipo": "radar",
+   "ultimo": "2026-12-17T12:10:31.058510+00:00"
+  },
   "a7958a8835": {
    "ativo_ate": null,
    "chave": "radar|1 50 694 full google hd hdr10 semp|1700|shopee",
@@ -1143,7 +1163,7 @@
    "OQMELI": "2026-12-12T05:50:32.564380+00:00",
    "PARABABYS": "2026-12-15T18:20:19.474507+00:00",
    "PECHINCHA": "2026-12-16T15:20:22.650556+00:00",
-   "PEGUEIJA": "2026-12-10T18:10:33.363139+00:00",
+   "PEGUEIJA": "2026-12-17T12:10:19.681504+00:00",
    "PELEILUMINADA": "2026-12-10T20:50:20.240730+00:00",
    "PERFUMES10OFF": "2026-12-17T02:00:28.153602+00:00",
    "PLANETA12": "2026-12-16T20:40:17.204493+00:00",
@@ -3270,6 +3290,10 @@
   "radar|50l dupla eletrico forno pfe52b philco resistencia|300|shopee": {
    "final": 294.0,
    "quando": "2026-12-12T16:30:29.883683+00:00"
+  },
+  "radar|amoled cardiaco fit3 galaxy monitor smartwatch tela|160|mercadolivre": {
+   "final": 152.1,
+   "quando": "2026-12-17T12:10:31.058518+00:00"
   },
   "radar|asics gel nunobiki tenis|280|netshoes": {
    "final": 279.0,
@@ -68925,6 +68949,113 @@
     }
    ]
   },
+  "amoled cardiaco fit3 galaxy monitor smartwatch tela": {
+   "quando": "2026-12-17T12:10:30.552511+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-04-05",
+     "id": "cupons_desconto/38721",
+     "nome": "Estudantes Smartphone Samsung Galaxy A35 5G 128GB 6GB RAM Tela 6,6 + Smartwatch ",
+     "preco": 1524.15,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/cupons_desconto/38721"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-07-10",
+     "id": "pelandobr/76274",
+     "nome": "214 - Galaxy Fit3 Smartwatch Tela 1.6 Grafite",
+     "preco": 199.9,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/76274"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-04",
+     "id": "pelandobr/99945",
+     "nome": "Smartwatch Samsung Galaxy Fit3 Rosé, Tela 1.6",
+     "preco": 156.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/99945"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2024-08-06",
+     "id": "pechinchou/103728",
+     "nome": "BARATOOOO Smartwatch Samsung Galaxy Fit3",
+     "preco": 244.41,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/103728"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2024-09-04",
+     "id": "pechinchou/106672",
+     "nome": "BARATOOOO Smartwatch Samsung Galaxy Fit3",
+     "preco": 322.1,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/106672"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2024-10-05",
+     "id": "pechinchou/109989",
+     "nome": "Smartwatch Samsung Galaxy Fit3, Tela AMOLED 1.6, Pulseira Esportiva Prata, Resis",
+     "preco": 297.87,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/109989"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2024-10-13",
+     "id": "pechinchou/110923",
+     "nome": "Smartwatch Samsung Galaxy Fit3, Tela AMOLED 1.6, Pulseira Esportiva Prata, Resis",
+     "preco": 288.87,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/110923"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2024-10-18",
+     "id": "pechinchou/111539",
+     "nome": "Smartwatch Samsung Galaxy Fit3, Tela AMOLED 1.6, Pulseira Esportiva Prata, Resis",
+     "preco": 288.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/111539"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2024-10-21",
+     "id": "pechinchou/111774",
+     "nome": "Smartwatch Samsung Galaxy Fit3, Tela AMOLED 1.6, Pulseira Esportiva Prata, Resis",
+     "preco": 222.56,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/111774"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-08",
+     "id": "pechinchou/244856",
+     "nome": "Samsung Galaxy Fit3 Smartwatch Tela Amoled 1.6 Bluetooth Monitor Cardíaco Bateri",
+     "preco": 179.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/244856"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-17",
+     "id": "pechinchou/246674",
+     "nome": "Samsung Galaxy Fit3 Smartwatch Tela Amoled 1.6 Bluetooth Monitor Cardíaco Bateri",
+     "preco": 152.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/246674"
+    }
+   ]
+  },
   "anc barato bom buds core galaxy magalu natal tem": {
    "quando": "2026-12-15T14:50:43.003993+00:00",
    "regs": []
@@ -89721,6 +89852,20 @@
     }
    ]
   },
+  "masculino puma rs surge tenis": {
+   "quando": "2026-12-17T12:10:29.119965+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-17",
+     "id": "pelandobr/105929",
+     "nome": "Tênis Masculino Puma Rs Surge Branco",
+     "preco": 368.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/105929"
+    }
+   ]
+  },
   "mizuno neo pryzma tenis": {
    "quando": "2026-12-07T17:00:39.917762+00:00",
    "regs": [
@@ -90283,18 +90428,6 @@
  },
  "radar_normal": {},
  "radar_quase": [
-  {
-   "canal": "gurudaspromos",
-   "data": "2026-12-11T16:41:12.400482+00:00",
-   "final": 5997.98,
-   "link": "https://meli.la/1c1kHk9",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Smart TV LG 85 QNED Mini LED AI 2026",
-   "normal": 5997.98,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54539"
-  },
   {
    "canal": "achadosdotb",
    "data": "2026-12-11T16:50:32.699237+00:00",
@@ -93931,6 +94064,18 @@
    "normal": 146.0,
    "nota": 55,
    "post": "https://t.me/pelandobr/105925"
+  },
+  {
+   "canal": "pelandobr",
+   "data": "2026-12-17T12:10:29.120007+00:00",
+   "final": 368.0,
+   "link": "https://pelando.promo/IEHn7",
+   "loja": "dafiti",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Tênis Masculino Puma Rs Surge Branco",
+   "normal": 368.0,
+   "nota": 55,
+   "post": "https://t.me/pelandobr/105929"
   }
  ],
  "radar_vistos": {
@@ -94403,6 +94548,9 @@
   "amazon metaphor ps5 refantazio|160": {
    "achadosdotb": "2026-12-17T00:51:17.709937+00:00"
   },
+  "amoled cardiaco fit3 galaxy monitor smartwatch tela|160": {
+   "achadosdotb": "2026-12-17T12:10:29.131026+00:00"
+  },
   "android compativel consoles controle ios nano pc smart|360": {
    "pelandobr": "2026-12-16T18:40:26.016052+00:00"
   },
@@ -94513,36 +94661,39 @@
   },
   "mario nintendo oled online switch wonder|1660": {
    "achadosdotb": "2026-12-16T23:00:28.868101+00:00"
+  },
+  "masculino puma rs surge tenis|360": {
+   "pelandobr": "2026-12-17T12:10:25.182936+00:00"
   }
  },
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:00:29.871629+00:00"
+   "ultimo_ok": "2026-12-17T12:10:22.066524+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:00:29.313307+00:00"
+   "ultimo_ok": "2026-12-17T12:10:20.420293+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:00:30.539990+00:00"
+   "ultimo_ok": "2026-12-17T12:10:22.846774+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:00:31.110313+00:00"
+   "ultimo_ok": "2026-12-17T12:10:24.816164+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:00:31.388463+00:00"
+   "ultimo_ok": "2026-12-17T12:10:25.163727+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:00:30.228601+00:00"
+   "ultimo_ok": "2026-12-17T12:10:22.501500+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:00:29.570497+00:00"
+   "ultimo_ok": "2026-12-17T12:10:20.803314+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -94553,7 +94704,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-17T09:00:35-03:00",
+ "ultima_execucao": "2026-12-17T09:10:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -95033,7 +95184,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15159",
    "achadosdotb/15160",
    "achadosdotb/15161",
    "achadosdotb/15162",
@@ -95332,7 +95482,8 @@
    "achadosdotb/15458",
    "achadosdotb/15459",
    "achadosdotb/15460",
-   "achadosdotb/15461"
+   "achadosdotb/15461",
+   "achadosdotb/15462"
   ],
   "cupons_desconto": [
    "cupons_desconto/85073",
@@ -95637,8 +95788,6 @@
    "cupons_desconto/85372"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55076",
-   "gurudaspromos/55077",
    "gurudaspromos/55078",
    "gurudaspromos/55079",
    "gurudaspromos/55080",
@@ -95936,7 +96085,9 @@
    "gurudaspromos/55372",
    "gurudaspromos/55373",
    "gurudaspromos/55374",
-   "gurudaspromos/55375"
+   "gurudaspromos/55375",
+   "gurudaspromos/55376",
+   "gurudaspromos/55377"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -96406,7 +96557,6 @@
    "passageirodeprimeira/30177"
   ],
   "pechinchou": [
-   "pechinchou/246376",
    "pechinchou/246377",
    "pechinchou/246378",
    "pechinchou/246379",
@@ -96705,11 +96855,10 @@
    "pechinchou/246672",
    "pechinchou/246673",
    "pechinchou/246674",
-   "pechinchou/246675"
+   "pechinchou/246675",
+   "pechinchou/246676"
   ],
   "pelandobr": [
-   "pelandobr/105629",
-   "pelandobr/105630",
    "pelandobr/105631",
    "pelandobr/105632",
    "pelandobr/105633",
@@ -97007,7 +97156,9 @@
    "pelandobr/105925",
    "pelandobr/105926",
    "pelandobr/105927",
-   "pelandobr/105928"
+   "pelandobr/105928",
+   "pelandobr/105929",
+   "pelandobr/105930"
   ]
  }
 }
