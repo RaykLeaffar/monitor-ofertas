@@ -37,6 +37,26 @@
    "tipo": "radar",
    "ultimo": "2026-12-10T18:40:55.582885+00:00"
   },
+  "062f4b3dd0": {
+   "ativo_ate": null,
+   "chave": "radar|3 acessivel amd expansivel fe16 ryzen vaio|2440|mercadolivre",
+   "chave_produto": "radar|3 acessivel amd expansivel fe16 ryzen vaio|2440|mercadolivre",
+   "destino": "radar",
+   "enviado": "2026-12-17T12:40:36.539698+00:00",
+   "ids": [
+    186
+   ],
+   "link": "https://tecno.click/lpp",
+   "loja": "mercadolivre",
+   "msg": "⚡ <b>RADAR · 5% acima do menor do histórico</b>\n<b>VAIO FE16 AMD Ryzen 3 Expansível e Acessível</b>\n<b>R$ 2.450</b> final\n📉 Menor em promoção: R$ 2.339 em 16/12/2025 (<a href=\"https://t.me/pechinchou/167511\">@pechinchou</a>) · típico em promoção: R$ 2.732\nHistórico: 30 promoções em 19 meses nos canais\nMercado Livre: R$ 2.450 · cupom MNIFLI (já no preço do post) · pix (já no preço do post)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @achadosdotb · <a href=\"https://t.me/achadosdotb/15466\">post</a> · <a href=\"https://tecno.click/lpp\">oferta</a>",
+   "nome": "VAIO FE16 AMD Ryzen 3 Expansível e Acessível",
+   "preco": 2450.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "VAIO FE16 AMD Ryzen 3 Expansível e Acessível",
+   "tipo": "radar",
+   "ultimo": "2026-12-17T12:40:36.539714+00:00"
+  },
   "07a1937067": {
    "ativo_ate": null,
    "chave": "radar|11 128gb bateria huawei matepad monstra se tablet|640|shopee",
@@ -961,7 +981,6 @@
    "NATALFELIZ": "2026-12-10T19:40:22.647339+00:00",
    "PORTO15OFF": "2026-12-12T00:20:33.546156+00:00",
    "PRIME20FIRE": "2026-12-16T15:20:22.650556+00:00",
-   "PRIMEELETRO": "2026-12-10T12:40:24.869328+00:00",
    "PRIMEGAME5": "2026-12-10T17:30:27.967273+00:00",
    "SEUNATAL": "2026-12-12T16:40:27.926143+00:00",
    "SMICE20OFF": "2026-12-10T20:50:20.240730+00:00",
@@ -1114,7 +1133,6 @@
    "MELHORESOFERTAS": "2026-12-13T03:10:20.652257+00:00",
    "MELHORESPRECOS": "2026-12-11T22:40:24.800556+00:00",
    "MELHORESPROMOS30": "2026-12-12T23:10:30.702600+00:00",
-   "MELI2Z": "2026-12-10T12:40:24.869328+00:00",
    "MELI8R": "2026-12-16T00:30:20.735826+00:00",
    "MELI8T": "2026-12-13T12:40:19.424680+00:00",
    "MELIASC12": "2026-12-14T18:30:27.721236+00:00",
@@ -1141,7 +1159,7 @@
    "MERCADO": "2026-12-12T18:10:19.206291+00:00",
    "MEUDESCONTO": "2026-12-11T20:00:39.058513+00:00",
    "MIMOTOP": "2026-12-14T15:30:31.127510+00:00",
-   "MNIFLI": "2026-12-17T12:30:26.377493+00:00",
+   "MNIFLI": "2026-12-17T12:40:24.701135+00:00",
    "MODA1212": "2026-12-12T18:20:23.302938+00:00",
    "MODANOMELI": "2026-12-12T17:30:20.375097+00:00",
    "MUITOBARATO": "2026-12-11T16:10:24.169102+00:00",
@@ -1187,7 +1205,7 @@
    "TDMELI": "2026-12-10T18:40:25.098169+00:00",
    "TECHMELI": "2026-12-12T00:10:22.495764+00:00",
    "TECHMELIHJ": "2026-12-12T14:10:22.126800+00:00",
-   "TECHMELIMAIS": "2026-12-17T12:20:21.306693+00:00",
+   "TECHMELIMAIS": "2026-12-17T12:40:24.701135+00:00",
    "TECHPRACASA": "2026-12-13T18:30:27.761192+00:00",
    "TOPACHADO": "2026-12-14T15:40:24.251082+00:00",
    "TQMELI1": "2026-12-12T18:50:20.064828+00:00",
@@ -3261,6 +3279,10 @@
   "radar|281 91 amazon controle dualsense ps5|280|amazon": {
    "final": 281.91,
    "quando": "2026-12-14T01:20:28.900614+00:00"
+  },
+  "radar|3 acessivel amd expansivel fe16 ryzen vaio|2440|mercadolivre": {
+   "final": 2450.0,
+   "quando": "2026-12-17T12:40:36.539722+00:00"
   },
   "radar|375l b372pfmb duplex free frost geladeira gn inox|2200|shopee": {
    "final": 2207.0,
@@ -37195,6 +37217,23 @@
     }
    ]
   },
+  "256gb 5g 8gb a5 marrom oppo pro ram": {
+   "quando": "2026-12-17T12:40:31.444998+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-01",
+     "id": "pechinchou/218804",
+     "nome": "Smartphone OPPO A5 Pro 5G 256GB 8GB Física e 8GB RAM Virtual Bateria 5800 mAh Câ",
+     "preco": 1538.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/218804"
+    }
+   ]
+  },
   "256gb 5g 8gb g86 moto motorola ram vermelho": {
    "quando": "2026-12-14T12:11:07.131123+00:00",
    "regs": [
@@ -44307,6 +44346,281 @@
      "preco": 87.9,
      "qtd": null,
      "url": "https://t.me/pelandobr/34840"
+    }
+   ]
+  },
+  "3 acessivel amd expansivel fe16 ryzen vaio": {
+   "quando": "2026-12-17T12:40:34.660713+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-05-27",
+     "id": "cupons_desconto/65831",
+     "nome": "Notebook Vaio FE16 Ryzen 7-5825U 8GB SSD 512GB AMD Radeon Graphics Tela 16 WUXGA",
+     "preco": 2889.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/65831"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-07-18",
+     "id": "cupons_desconto/68210",
+     "nome": "Notebook Vaio FE16 Ryzen 7-5825U 8GB SSD 512GB AMD Radeon Graphics Tela 16 WUXGA",
+     "preco": 2799.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/68210"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-10-27",
+     "id": "cupons_desconto/72410",
+     "nome": "Notebook Vaio FE16 Ryzen 7-5825U 8GB SSD 512GB AMD Radeon Graphics Tela 16 WUXGA",
+     "preco": 2699.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/72410"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-11-20",
+     "id": "cupons_desconto/73870",
+     "nome": "Notebook Vaio FE16 Ryzen 7-5825U 16GB SSD 512GB AMD Radeon Graphics Tela IPS Ant",
+     "preco": 3799.05,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/73870"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-04-19",
+     "id": "cupons_desconto/78846",
+     "nome": "Notebook VAIO FE16 AMD Ryzen 7-5825U Linux 24GB RAM 512GB SSD 16 IPS WUXGA Antir",
+     "preco": 3999.99,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/78846"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-10-29",
+     "id": "pelandobr/80780",
+     "nome": "208 - Notebook VAIO FE16 com Tela 16 IPS WUXGA 1610, AMD Ryzen 7 5825U, 8GB RAM ",
+     "preco": 2699.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/80780"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-09-02",
+     "id": "pelandobr/93624",
+     "nome": "Notebook VAIO FE16 AMD Ryzen 5-5625U Linux 8GB RAM 256GB SSD 16 IPS WUXGA Antirr",
+     "preco": 2885.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/93624"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-02",
+     "id": "pelandobr/104024",
+     "nome": "Notebook VAIO FE16 AMD Ryzen 5 5625U 16GB 512GB Linux 16 - VJFE69F11X-B0711H",
+     "preco": 3311.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/104024"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-04",
+     "id": "pelandobr/104288",
+     "nome": "Notebook Vaio Fe16 Amd Ryzen 5-5625u WINDOWS 11 Home 16gb Ram 512gb SSD 16 - Cin",
+     "preco": 2622.42,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/104288"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-11-13",
+     "id": "pechinchou/159535",
+     "nome": "Notebook Vaio Fe16 Amd Ryzen 5-5625u Linux 8gb Ram 256gb Ssd Wi-fi 6 Tela 16 Ips",
+     "preco": 2573.1,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/159535"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-11-18",
+     "id": "pechinchou/160290",
+     "nome": "Notebook VAIO FE16 AMD Ryzen 5-5625U Windows 11 Home 32GB RAM 512GB SSD Wi-Fi 6 ",
+     "preco": 3371.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/160290"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-11-29",
+     "id": "pechinchou/163986",
+     "nome": "Notebook Vaio Fe16 Amd Ryzen 5-5625u Linux 8gb Ram 256gb Ssd Wi-fi 6 Tela 16 Ips",
+     "preco": 2492.1,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/163986"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-12-06",
+     "id": "pechinchou/165550",
+     "nome": "Notebook Vaio Fe16 Amd Ryzen 7 5825u Linux 8gb RAM 512gb Ssd Wi-Fi 6 Tela 16 Ips",
+     "preco": 2619.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/165550"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-12-12",
+     "id": "pechinchou/166504",
+     "nome": "Notebook Vaio Fe16 Amd Ryzen 7 5825u Linux 8gb RAM 512gb Ssd Wi-Fi 6 Tela 16 Ips",
+     "preco": 2599.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/166504"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-12-16",
+     "id": "pechinchou/167511",
+     "nome": "Notebook Vaio Fe16 Amd Ryzen 5-5625u Linux 8gb Ram 256gb Ssd Wi-fi 6 Tela 16 Ips",
+     "preco": 2339.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/167511"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-12-17",
+     "id": "pechinchou/167601",
+     "nome": "Notebook Vaio Fe16 Amd Ryzen 7 5825u Linux 8gb RAM 512gb Ssd Wi-Fi 6 Tela 16 Ips",
+     "preco": 2554.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/167601"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-01-08",
+     "id": "pechinchou/170859",
+     "nome": "Notebook VAIO FE16 AMD Ryzen 5-5625U Linux 12GB 512GB SSD Tela 16 IPS WUXGA Anti",
+     "preco": 2604.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/170859"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-01-16",
+     "id": "pechinchou/172342",
+     "nome": "Notebook Vaio Fe16 Amd Ryzen 7 5825u Linux 8gb RAM 512gb Ssd Wi-Fi 6 Tela 16 Ips",
+     "preco": 2519.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/172342"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-01-21",
+     "id": "pechinchou/173098",
+     "nome": "Notebook Vaio Fe16 Amd Ryzen 7 5825u Linux 8gb RAM 512gb Ssd Wi-Fi 6 Tela 16 Ips",
+     "preco": 2519.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/173098"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-01-22",
+     "id": "pechinchou/173322",
+     "nome": "Notebook Vaio Fe16 Amd Ryzen 7 5825u Linux 8gb RAM 512gb Ssd Wi-Fi 6 Tela 16 Ips",
+     "preco": 2519.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/173322"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-08-26",
+     "id": "pechinchou/217492",
+     "nome": "Notebook VAIO FE16 AMD Ryzen 5-5625U Linux 8GB RAM 256GB SSD 16 IPS WUXGA Antirr",
+     "preco": 2836.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/217492"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-03",
+     "id": "pechinchou/219441",
+     "nome": "Notebook VAIO FE16 AMD Ryzen 5-5625U Linux 8GB RAM 256GB SSD 16 IPS WUXGA Antirr",
+     "preco": 2894.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/219441"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-25",
+     "id": "pechinchou/223767",
+     "nome": "Notebook VAIO FE16 AMD Ryzen 5-5625U Linux 8GB RAM 256GB SSD 16 IPS WUXGA Antirr",
+     "preco": 2861.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/223767"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-22",
+     "id": "pechinchou/229438",
+     "nome": "Notebook VAIO FE16 AMD Ryzen 7-5825U Linux 16GB RAM 256GB M.2 NVMe 16 IPS Antirr",
+     "preco": 3461.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/229438"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-24",
+     "id": "pechinchou/240264",
+     "nome": "Notebook VAIO FE16 AMD Ryzen 3-7330U Linux 8GB RAM 256GB SSD 16 IPS Full HD Anti",
+     "preco": 2469.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/240264"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-27",
+     "id": "pechinchou/241606",
+     "nome": "Notebook Vaio Fe16 Amd Ryzen 7 5825u, Linux, 8gb Ram 256gb M.2 Nvme 16 Ips - Cin",
+     "preco": 2765.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/241606"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-27",
+     "id": "pechinchou/242307",
+     "nome": "Notebook Vaio Fe16 Amd Ryzen 7 5825u Linux 8gb Ram 512gb Ssd Wi-fi 6 Tela 16 Ips",
+     "preco": 2806.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/242307"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-03",
+     "id": "pechinchou/243759",
+     "nome": "Notebook VAIO FE16 AMD Ryzen 7 5825U, Linux, 8GB RAM 256GB M.2 NVMe 16 IPS - Cin",
+     "preco": 3161.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/243759"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-04",
+     "id": "pechinchou/244031",
+     "nome": "Notebook Vaio Fe16 Amd Ryzen 5-5625u WINDOWS 11 Home 16gb Ram 512gb SSD 16 Ips W",
+     "preco": 2622.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/244031"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-03",
+     "id": "gurudaspromos/53354",
+     "nome": "Notebook VAIO FE16, AMD Ryzen 5 5625U, 16GB RAM, 512GB SSD, Windows 11 Home, Tel",
+     "preco": 4371.93,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/53354"
     }
    ]
   },
@@ -90764,18 +91078,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pelandobr",
-   "data": "2026-12-11T17:30:36.013471+00:00",
-   "final": 169.0,
-   "link": "https://pelando.promo/vcUXf",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "Escova Elétrica Philips Colgate Bipack",
-   "normal": 202.81,
-   "nota": 55,
-   "post": "https://t.me/pelandobr/105167"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-11T17:30:36.523091+00:00",
    "final": 1915.0,
@@ -94411,6 +94713,18 @@
    "normal": 1462.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15463"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-17T12:40:31.445039+00:00",
+   "final": 1329.05,
+   "link": "https://tecno.click/4fq",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "OPPO A5 Pro 5G 256GB, 8GB RAM, Cor Marrom",
+   "normal": 1538.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15465"
   }
  ],
  "radar_vistos": {
@@ -94655,6 +94969,9 @@
    "cupons_desconto": "2026-12-17T00:51:16.209843+00:00",
    "pelandobr": "2026-12-16T21:50:20.958955+00:00"
   },
+  "256gb 5g 8gb a5 marrom oppo pro ram|1320": {
+   "achadosdotb": "2026-12-17T12:40:30.197636+00:00"
+  },
   "256gb 5g ai camera galaxy s26 samsung tripla|4000": {
    "achadosdotb": "2026-12-16T21:00:32.586412+00:00"
   },
@@ -94679,11 +94996,17 @@
   "2x 300g creatina|60": {
    "gurudaspromos": "2026-12-16T13:30:27.030934+00:00"
   },
+  "3 acessivel amd expansivel fe16 ryzen vaio|2440": {
+   "achadosdotb": "2026-12-17T12:40:31.446324+00:00"
+  },
   "3 assinatura bros bundle mario meses nintendo online|1600": {
    "pechinchou": "2026-12-16T14:20:36.345997+00:00"
   },
   "3 assinatura bros console mario meses nintendo nt000054nsw|1480": {
    "pechinchou": "2026-12-17T10:30:36.907809+00:00"
+  },
+  "3 ultimas|720": {
+   "gurudaspromos": "2026-12-17T12:40:36.542118+00:00"
   },
   "30 47g acido antissinais creme cuidado dia diario|40": {
    "pechinchou": "2026-12-17T12:00:31.406077+00:00"
@@ -94781,11 +95104,20 @@
   "4k 50 ai hd lg smart thinq tv|2120": {
    "achadosdotb": "2026-12-16T13:30:26.372108+00:00"
   },
+  "4k 50 experiencia imagem led mini pra sua|2340": {
+   "gurudaspromos": "2026-12-17T12:40:36.543198+00:00"
+  },
   "4k 55 55pug8100 78 allm ambilight atmos bluetooth|2500": {
    "pechinchou": "2026-12-17T01:30:32.062153+00:00"
   },
+  "4k 60 audio curtir dolby filmes imagem pra|2700": {
+   "gurudaspromos": "2026-12-17T12:40:36.541130+00:00"
+  },
   "4k 60 philco roku smart tv uhd|2500": {
    "gurudaspromos": "2026-12-17T12:30:42.403115+00:00"
+  },
+  "4k 65 artificial inteligencia recursos resolucao telao|3600": {
+   "gurudaspromos": "2026-12-17T12:40:36.542717+00:00"
   },
   "4k 65 google neo smart tv uhd vizzion|2940": {
    "pechinchou": "2026-12-16T13:51:25.148136+00:00"
@@ -94901,6 +95233,9 @@
   "aspirador k800 kabum pano passa pro robo smart|1400": {
    "gurudaspromos": "2026-12-16T14:51:26.889805+00:00"
   },
+  "audio buds3 fe fios fone galaxy liberdade qualidade|500": {
+   "gurudaspromos": "2026-12-17T12:40:36.541648+00:00"
+  },
   "audio explore fios imersivo ps5 pulse sem|720": {
    "achadosdotb": "2026-12-16T17:10:41.907742+00:00"
   },
@@ -94912,6 +95247,9 @@
   },
   "balance corrida fuelcell new rebel tenis v5|640": {
    "gurudaspromos": "2026-12-16T13:20:41.195473+00:00"
+  },
+  "base king m999 mode mouse redragon tri ultra|160": {
+   "achadosdotb": "2026-12-17T12:40:30.196838+00:00"
   },
   "basico lancamento logan macio masculino reserva tenis|160": {
    "pechinchou": "2026-12-17T00:30:27.781118+00:00"
@@ -94979,6 +95317,9 @@
   "deixar mais memoria notebook pra rapido seu|380": {
    "gurudaspromos": "2026-12-16T13:20:41.194483+00:00"
   },
+  "dessas precisa vc|1320": {
+   "gurudaspromos": "2026-12-17T12:40:36.543863+00:00"
+  },
   "discos leitor ps5 seu slim|600": {
    "gurudaspromos": "2026-12-16T13:20:41.195070+00:00"
   },
@@ -94997,6 +95338,9 @@
   "jogo neuhaus panelas|560": {
    "gurudaspromos": "2026-12-16T20:51:24.761610+00:00"
   },
+  "limpa louca menos muito trabalho|1680": {
+   "gurudaspromos": "2026-12-17T12:40:36.543551+00:00"
+  },
   "mario nintendo oled online switch wonder|1660": {
    "achadosdotb": "2026-12-16T23:00:28.868101+00:00"
   },
@@ -95007,31 +95351,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:30:34.031260+00:00"
+   "ultimo_ok": "2026-12-17T12:40:26.294780+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:30:28.867566+00:00"
+   "ultimo_ok": "2026-12-17T12:40:25.440859+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:30:37.555105+00:00"
+   "ultimo_ok": "2026-12-17T12:40:28.197382+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:30:38.000175+00:00"
+   "ultimo_ok": "2026-12-17T12:40:28.646629+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:30:38.429682+00:00"
+   "ultimo_ok": "2026-12-17T12:40:30.172011+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:30:37.213066+00:00"
+   "ultimo_ok": "2026-12-17T12:40:26.766891+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:30:31.049579+00:00"
+   "ultimo_ok": "2026-12-17T12:40:25.736107+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -95042,7 +95386,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-17T09:30:42-03:00",
+ "ultima_execucao": "2026-12-17T09:40:36-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -95522,9 +95866,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15161",
-   "achadosdotb/15162",
-   "achadosdotb/15163",
    "achadosdotb/15164",
    "achadosdotb/15165",
    "achadosdotb/15166",
@@ -95821,7 +96162,10 @@
    "achadosdotb/15460",
    "achadosdotb/15461",
    "achadosdotb/15462",
-   "achadosdotb/15463"
+   "achadosdotb/15463",
+   "achadosdotb/15464",
+   "achadosdotb/15465",
+   "achadosdotb/15466"
   ],
   "cupons_desconto": [
    "cupons_desconto/85073",
@@ -96126,14 +96470,6 @@
    "cupons_desconto/85372"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55083",
-   "gurudaspromos/55084",
-   "gurudaspromos/55085",
-   "gurudaspromos/55086",
-   "gurudaspromos/55087",
-   "gurudaspromos/55088",
-   "gurudaspromos/55089",
-   "gurudaspromos/55090",
    "gurudaspromos/55091",
    "gurudaspromos/55092",
    "gurudaspromos/55093",
@@ -96425,7 +96761,15 @@
    "gurudaspromos/55379",
    "gurudaspromos/55380",
    "gurudaspromos/55381",
-   "gurudaspromos/55382"
+   "gurudaspromos/55382",
+   "gurudaspromos/55383",
+   "gurudaspromos/55384",
+   "gurudaspromos/55385",
+   "gurudaspromos/55386",
+   "gurudaspromos/55387",
+   "gurudaspromos/55388",
+   "gurudaspromos/55389",
+   "gurudaspromos/55390"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -96896,7 +97240,6 @@
    "passageirodeprimeira/30177"
   ],
   "pechinchou": [
-   "pechinchou/246382",
    "pechinchou/246383",
    "pechinchou/246384",
    "pechinchou/246385",
@@ -97195,11 +97538,10 @@
    "pechinchou/246678",
    "pechinchou/246679",
    "pechinchou/246680",
-   "pechinchou/246681"
+   "pechinchou/246681",
+   "pechinchou/246682"
   ],
   "pelandobr": [
-   "pelandobr/105634",
-   "pelandobr/105635",
    "pelandobr/105636",
    "pelandobr/105637",
    "pelandobr/105638",
@@ -97497,7 +97839,9 @@
    "pelandobr/105930",
    "pelandobr/105931",
    "pelandobr/105932",
-   "pelandobr/105933"
+   "pelandobr/105933",
+   "pelandobr/105934",
+   "pelandobr/105935"
   ]
  }
 }
