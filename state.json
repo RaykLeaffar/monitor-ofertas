@@ -898,6 +898,7 @@
  },
  "cupons_vistos": {
   "aliexpress": {
+   "AEDEZ01": "2026-12-17T01:40:24.799555+00:00",
    "FF0332": "2026-12-14T14:30:42.818719+00:00",
    "IFPIPJWN": "2026-12-14T16:20:22.544424+00:00",
    "IFPQPOKL": "2026-12-13T18:00:29.051981+00:00",
@@ -62061,6 +62062,29 @@
     }
    ]
   },
+  "60 magnetico mecanico teclado": {
+   "quando": "2026-12-17T01:40:27.274023+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-02-03",
+     "id": "cupons_desconto/58059",
+     "nome": "Akko MonsGeek FUN60 max Teclado Mecânico Magnético 60% 8k argb",
+     "preco": 329.84,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/58059"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-11-02",
+     "id": "cupons_desconto/72679",
+     "nome": "Nacional Teclado Mecânico Akko MonsGeek FUN60 Pro Interruptor Magnético 60%",
+     "preco": 175.06,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/72679"
+    }
+   ]
+  },
   "600w ativa caixa hayonik potencia praticidade som": {
    "quando": "2026-12-07T20:20:28.351245+00:00",
    "regs": []
@@ -77452,6 +77476,29 @@
     }
    ]
   },
+  "bora celular esse trocar": {
+   "quando": "2026-12-17T01:40:27.888337+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2025-11-15",
+     "id": "gurudaspromos/12208",
+     "nome": "BORA TROCAR ESSE SEU CELULAR DE BOTÃO",
+     "preco": 2778.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/12208"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-17",
+     "id": "gurudaspromos/55364",
+     "nome": "BORA TROCAR ESSE CELULAR",
+     "preco": 1047.93,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55364"
+    }
+   ]
+  },
   "bora iphone": {
    "quando": "2026-12-15T12:10:23.449118+00:00",
    "regs": [
@@ -89843,30 +89890,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-11T15:50:25.954462+00:00",
-   "final": 569.0,
-   "link": "https://tecno.click/u67",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Monitor LG UltraGear G4 27 144Hz IPS FHD",
-   "normal": 569.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14641"
-  },
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-11T16:00:37.797712+00:00",
-   "final": 849.0,
-   "link": "https://tecno.click/axb",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "Smart TV 32 Philco com Roku por 40% OFF vale a pena",
-   "normal": 749.94,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14642"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-11T16:10:48.297114+00:00",
    "final": 249.56,
@@ -93490,6 +93513,30 @@
    "normal": 259.0,
    "nota": 55,
    "post": "https://t.me/pechinchou/246643"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-17T01:40:27.274062+00:00",
+   "final": 156.0,
+   "link": "https://tecno.click/po9",
+   "loja": "aliexpress",
+   "motivo": "sem histórico suficiente (2 promoções em 9 meses)",
+   "nome": "Teclado Mecânico Magnético 60% em Oferta",
+   "normal": 252.45,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15458"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-17T01:40:27.888367+00:00",
+   "final": 1047.93,
+   "link": "https://s.shopee.com.br/5q0qoV4Dws",
+   "loja": "shopee",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "BORA TROCAR ESSE CELULAR",
+   "normal": 2778.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55364"
   }
  ],
  "radar_vistos": {
@@ -93857,9 +93904,6 @@
   "4k 50 ai hd lg smart thinq tv|2120": {
    "achadosdotb": "2026-12-16T13:30:26.372108+00:00"
   },
-  "4k 50 hisense smart tv|2000": {
-   "gurudaspromos": "2026-12-16T01:40:21.244067+00:00"
-  },
   "4k 55 55pug8100 78 allm ambilight atmos bluetooth|2500": {
    "pechinchou": "2026-12-17T01:30:32.062153+00:00"
   },
@@ -93899,6 +93943,9 @@
   "5g fe galaxy imersiva s26 samsung tela|3000": {
    "achadosdotb": "2026-12-16T21:59:44.274234+00:00"
   },
+  "60 magnetico mecanico teclado|160": {
+   "achadosdotb": "2026-12-17T01:40:26.728094+00:00"
+  },
   "60w bassike bluetooth caixa ipx6 powerbank som|260": {
    "achadosdotb": "2026-12-16T17:10:41.905817+00:00"
   },
@@ -93910,6 +93957,9 @@
   },
   "8 aloe aparelho barbear carga gillette mach3 sensitive|40": {
    "pelandobr": "2026-12-16T20:21:42.703226+00:00"
+  },
+  "8 aluminio antiaderente ceramico ecoglide jogo panelas pecas|200": {
+   "pechinchou": "2026-12-17T01:40:27.279631+00:00"
   },
   "8 aparelho barbear carbono carga carvao gillette mach3|40": {
    "pechinchou": "2026-12-16T12:10:33.363023+00:00"
@@ -94010,6 +94060,9 @@
   "bocas cooktop eci04ep eos inducao quatro|760": {
    "gurudaspromos": "2026-12-16T16:30:30.984676+00:00"
   },
+  "bora celular esse trocar|1040": {
+   "gurudaspromos": "2026-12-17T01:40:27.280488+00:00"
+  },
   "buds cancelamento core fio fone galaxy inteligente interprete|180": {
    "pechinchou": "2026-12-16T20:30:26.600089+00:00"
   },
@@ -94021,9 +94074,6 @@
   },
   "cadeira ergonomica escritorio mesh nr17|260": {
    "gurudaspromos": "2026-12-16T19:30:29.109406+00:00"
-  },
-  "cadeira ergonomica fit gamer ray rgb|600": {
-   "achadosdotb": "2026-12-16T01:40:20.560563+00:00"
   },
   "camera externa full hd im5 intelbras sc seguranca|240": {
    "achadosdotb": "2026-12-16T13:20:41.191889+00:00"
@@ -94080,31 +94130,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T01:30:30.721420+00:00"
+   "ultimo_ok": "2026-12-17T01:40:25.774856+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T01:30:30.083890+00:00"
+   "ultimo_ok": "2026-12-17T01:40:25.296494+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T01:30:31.448778+00:00"
+   "ultimo_ok": "2026-12-17T01:40:26.292422+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T01:30:31.743546+00:00"
+   "ultimo_ok": "2026-12-17T01:40:26.483170+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T01:30:32.046380+00:00"
+   "ultimo_ok": "2026-12-17T01:40:26.707848+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T01:30:31.049023+00:00"
+   "ultimo_ok": "2026-12-17T01:40:26.009330+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T01:30:30.401063+00:00"
+   "ultimo_ok": "2026-12-17T01:40:25.527939+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -94115,7 +94165,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-16T22:30:32-03:00",
+ "ultima_execucao": "2026-12-16T22:40:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -94595,8 +94645,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15155",
-   "achadosdotb/15156",
    "achadosdotb/15157",
    "achadosdotb/15158",
    "achadosdotb/15159",
@@ -94894,7 +94942,9 @@
    "achadosdotb/15454",
    "achadosdotb/15455",
    "achadosdotb/15456",
-   "achadosdotb/15457"
+   "achadosdotb/15457",
+   "achadosdotb/15458",
+   "achadosdotb/15459"
   ],
   "cupons_desconto": [
    "cupons_desconto/85072",
@@ -95199,8 +95249,6 @@
    "cupons_desconto/85371"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55063",
-   "gurudaspromos/55064",
    "gurudaspromos/55065",
    "gurudaspromos/55066",
    "gurudaspromos/55067",
@@ -95498,7 +95546,9 @@
    "gurudaspromos/55359",
    "gurudaspromos/55360",
    "gurudaspromos/55361",
-   "gurudaspromos/55362"
+   "gurudaspromos/55362",
+   "gurudaspromos/55363",
+   "gurudaspromos/55364"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -95965,8 +96015,6 @@
    "passageirodeprimeira/30175"
   ],
   "pechinchou": [
-   "pechinchou/246348",
-   "pechinchou/246349",
    "pechinchou/246350",
    "pechinchou/246351",
    "pechinchou/246352",
@@ -96264,7 +96312,9 @@
    "pechinchou/246644",
    "pechinchou/246645",
    "pechinchou/246646",
-   "pechinchou/246647"
+   "pechinchou/246647",
+   "pechinchou/246648",
+   "pechinchou/246649"
   ],
   "pelandobr": [
    "pelandobr/105615",
