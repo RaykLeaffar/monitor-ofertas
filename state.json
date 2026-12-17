@@ -93536,10 +93536,6 @@
   "11 128gb 8gb caneta idea lenovo ram tab|1500": {
    "achadosdotb": "2026-12-16T17:00:39.333935+00:00"
   },
-  "11 16 210h 5 512gb 59mf 8gb acer|5560": {
-   "cupons_desconto": "2026-12-16T00:52:15.254862+00:00",
-   "pelandobr": "2026-12-15T22:10:23.640403+00:00"
-  },
   "110v 20kg eco lavadora lavamax suggar|540": {
    "achadosdotb": "2026-12-16T20:11:33.722145+00:00"
   },
@@ -93789,6 +93785,9 @@
   },
   "4 controle dualshock fio playstation sem|200": {
    "pechinchou": "2026-12-16T21:30:32.280497+00:00"
+  },
+  "4 controle dualshock fio ps4 sem|200": {
+   "achadosdotb": "2026-12-17T01:00:30.347188+00:00"
   },
   "40 b40cra bivolt britania full hd hdr10 roku|900": {
    "pechinchou": "2026-12-16T22:40:21.560708+00:00"
@@ -94061,31 +94060,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T00:50:18.525926+00:00"
+   "ultimo_ok": "2026-12-17T01:00:29.016136+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T00:50:18.069465+00:00"
+   "ultimo_ok": "2026-12-17T01:00:28.277244+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T00:50:18.949455+00:00"
+   "ultimo_ok": "2026-12-17T01:00:29.709533+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T00:50:19.159948+00:00"
+   "ultimo_ok": "2026-12-17T01:00:29.996843+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T00:50:19.416205+00:00"
+   "ultimo_ok": "2026-12-17T01:00:30.315205+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T00:50:18.752451+00:00"
+   "ultimo_ok": "2026-12-17T01:00:29.356839+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T00:50:18.301066+00:00"
+   "ultimo_ok": "2026-12-17T01:00:28.653947+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -94096,7 +94095,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-16T21:51:18-03:00",
+ "ultima_execucao": "2026-12-16T22:00:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -94576,8 +94575,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15151",
-   "achadosdotb/15152",
    "achadosdotb/15153",
    "achadosdotb/15154",
    "achadosdotb/15155",
@@ -94875,7 +94872,9 @@
    "achadosdotb/15450",
    "achadosdotb/15451",
    "achadosdotb/15452",
-   "achadosdotb/15453"
+   "achadosdotb/15453",
+   "achadosdotb/15454",
+   "achadosdotb/15455"
   ],
   "cupons_desconto": [
    "cupons_desconto/85072",
@@ -95180,7 +95179,6 @@
    "cupons_desconto/85371"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55058",
    "gurudaspromos/55059",
    "gurudaspromos/55060",
    "gurudaspromos/55061",
@@ -95479,7 +95477,8 @@
    "gurudaspromos/55354",
    "gurudaspromos/55355",
    "gurudaspromos/55356",
-   "gurudaspromos/55357"
+   "gurudaspromos/55357",
+   "gurudaspromos/55358"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -96248,7 +96247,6 @@
    "pechinchou/246642"
   ],
   "pelandobr": [
-   "pelandobr/105614",
    "pelandobr/105615",
    "pelandobr/105616",
    "pelandobr/105617",
@@ -96547,7 +96545,8 @@
    "pelandobr/105910",
    "pelandobr/105911",
    "pelandobr/105912",
-   "pelandobr/105913"
+   "pelandobr/105913",
+   "pelandobr/105914"
   ]
  }
 }
