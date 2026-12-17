@@ -923,7 +923,7 @@
    "AMAZON": "2026-12-10T19:40:22.647339+00:00",
    "BR5OFF": "2026-12-15T01:10:24.563679+00:00",
    "CASANATAL40": "2026-12-11T17:40:27.337304+00:00",
-   "CC15": "2026-12-14T21:00:33.049989+00:00",
+   "CC15": "2026-12-17T11:00:27.279002+00:00",
    "COLLECT20": "2026-12-10T22:10:24.021812+00:00",
    "CUPONS": "2026-12-12T18:00:31.273623+00:00",
    "CURTENATAL": "2026-12-12T15:30:27.704530+00:00",
@@ -93556,9 +93556,6 @@
   "01 2200w 8l afd air bi cesto dual|420": {
    "pechinchou": "2026-12-16T13:10:33.273935+00:00"
   },
-  "02 1400w 34 espelhado micro mo mondial ondas|480": {
-   "pechinchou": "2026-12-16T11:00:31.565381+00:00"
-  },
   "02 alimentos empire kitchenaid processador red vel|460": {
    "pelandobr": "2026-12-16T16:00:35.982698+00:00"
   },
@@ -93636,6 +93633,9 @@
   },
   "127220v 3 82030456070 ar climatizador economic gelo litros|320": {
    "cupons_desconto": "2026-12-16T22:51:21.622419+00:00"
+  },
+  "127v 15l 1800w air dupla fryer oven paf15b|580": {
+   "pechinchou": "2026-12-17T11:00:34.144981+00:00"
   },
   "127v 36l efficient electrolux inox micro ondas|680": {
    "gurudaspromos": "2026-12-16T12:40:37.739943+00:00"
@@ -94116,31 +94116,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T10:50:33.439163+00:00"
+   "ultimo_ok": "2026-12-17T11:00:30.283803+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T10:50:32.882594+00:00"
+   "ultimo_ok": "2026-12-17T11:00:28.062471+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T10:50:34.193251+00:00"
+   "ultimo_ok": "2026-12-17T11:00:33.448376+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T10:50:34.496403+00:00"
+   "ultimo_ok": "2026-12-17T11:00:33.774042+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T10:50:34.994297+00:00"
+   "ultimo_ok": "2026-12-17T11:00:34.115755+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T10:50:33.918194+00:00"
+   "ultimo_ok": "2026-12-17T11:00:30.653449+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T10:50:33.169854+00:00"
+   "ultimo_ok": "2026-12-17T11:00:28.355218+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -94151,7 +94151,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-17T07:51:43-03:00",
+ "ultima_execucao": "2026-12-17T08:00:34-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -96001,9 +96001,6 @@
    "passageirodeprimeira/30175"
   ],
   "pechinchou": [
-   "pechinchou/246360",
-   "pechinchou/246361",
-   "pechinchou/246362",
    "pechinchou/246363",
    "pechinchou/246364",
    "pechinchou/246365",
@@ -96300,10 +96297,12 @@
    "pechinchou/246656",
    "pechinchou/246657",
    "pechinchou/246658",
-   "pechinchou/246659"
+   "pechinchou/246659",
+   "pechinchou/246660",
+   "pechinchou/246661",
+   "pechinchou/246662"
   ],
   "pelandobr": [
-   "pelandobr/105619",
    "pelandobr/105620",
    "pelandobr/105621",
    "pelandobr/105622",
@@ -96602,7 +96601,8 @@
    "pelandobr/105915",
    "pelandobr/105916",
    "pelandobr/105917",
-   "pelandobr/105918"
+   "pelandobr/105918",
+   "pelandobr/105919"
   ]
  }
 }
