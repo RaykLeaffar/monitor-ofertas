@@ -1031,6 +1031,7 @@
    "PEGA10": "2026-12-17T00:40:18.718491+00:00",
    "PRESENTE10": "2026-12-16T13:40:21.087976+00:00",
    "PRIMPIROU": "2026-12-10T22:50:21.968682+00:00",
+   "RELOGIO300": "2026-12-17T15:10:31.901443+00:00",
    "TEL200": "2026-12-17T13:00:25.571071+00:00",
    "TEL50": "2026-12-16T12:30:25.025144+00:00",
    "TEL500": "2026-12-16T21:59:41.927403+00:00",
@@ -1042,7 +1043,7 @@
    "TOMA350": "2026-12-12T00:40:22.842545+00:00",
    "TOMA500": "2026-12-12T00:00:31.997093+00:00",
    "UD12": "2026-12-11T14:30:30.374787+00:00",
-   "WATCH8": "2026-12-11T16:10:24.169102+00:00"
+   "WATCH8": "2026-12-17T15:10:31.901443+00:00"
   },
   "mercadolivre": {
    "03MELI": "2026-12-11T16:40:41.905302+00:00",
@@ -1088,7 +1089,7 @@
    "DESCONTODOML30": "2026-12-14T22:20:20.993861+00:00",
    "ECONOMIZAMELI": "2026-12-16T17:50:29.232038+00:00",
    "EQUILIBRIOML": "2026-12-16T11:50:18.656283+00:00",
-   "ESPECIAL": "2026-12-16T16:40:23.231856+00:00",
+   "ESPECIAL": "2026-12-17T15:10:31.901443+00:00",
    "ESPORTES": "2026-12-11T03:00:29.268142+00:00",
    "EXCLUSIVONOMELI": "2026-12-14T17:10:24.029798+00:00",
    "F8MELI": "2026-12-11T14:10:22.414379+00:00",
@@ -1155,7 +1156,6 @@
    "NBKP10": "2026-12-16T16:00:31.806491+00:00",
    "NIVEA": "2026-12-13T16:20:20.678250+00:00",
    "NKMELI": "2026-12-13T22:40:20.369647+00:00",
-   "NOVO": "2026-12-10T15:10:23.584820+00:00",
    "OFERTAHOJE": "2026-12-12T23:40:18.912676+00:00",
    "OFERTANAMAO": "2026-12-14T14:00:40.676699+00:00",
    "OFERTAVIPML": "2026-12-11T01:50:27.051634+00:00",
@@ -65656,6 +65656,10 @@
     }
    ]
   },
+  "9 atinge corrida galaxy historico lte menor preco treinador watch": {
+   "quando": "2026-12-17T15:10:41.141681+00:00",
+   "regs": []
+  },
   "9 chega cupom galaxy livre lte mercado natal pro recebe watch": {
    "quando": "2026-12-15T14:30:30.885797+00:00",
    "regs": []
@@ -91851,18 +91855,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-11T22:11:50.783310+00:00",
-   "final": 188.24,
-   "link": "https://tecno.click/5lj",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Kit 2 Câmeras Woosh Full HD com Visão Noturna Colorida e PTZ",
-   "normal": 188.24,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14724"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-11T22:20:38.138289+00:00",
    "final": 205.0,
    "link": "https://tecno.click/hqw",
@@ -95496,6 +95488,18 @@
    "normal": 196.22,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15495"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-17T15:10:41.141729+00:00",
+   "final": 1589.1,
+   "link": "https://tecno.click/m5k",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Galaxy Watch 9 LTE com treinador de corrida atinge menor preço histórico",
+   "normal": 1589.1,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15501"
   }
  ],
  "radar_vistos": {
@@ -95782,6 +95786,9 @@
   "32 curtir favoritos filmes philco pra roku series|900": {
    "gurudaspromos": "2026-12-16T23:51:29.701048+00:00"
   },
+  "32gb 40mm bluetooth galaxy grafite samsung smartwatch watch8|880": {
+   "pechinchou": "2026-12-17T15:10:41.143883+00:00"
+  },
   "32gb 44mm bluetooth galaxy samsung smartwatch watch8|900": {
    "pelandobr": "2026-12-17T14:50:39.418670+00:00"
   },
@@ -95954,6 +95961,9 @@
   "80l efficient electrolux eletrico forno oe8el|1320": {
    "pelandobr": "2026-12-16T21:00:32.583259+00:00"
   },
+  "9 atinge corrida galaxy historico lte menor preco|1580": {
+   "achadosdotb": "2026-12-17T15:10:38.388227+00:00"
+  },
   "a57 galaxy relampago samsung smartphone|1680": {
    "cupons_desconto": "2026-12-16T18:51:50.631744+00:00"
   },
@@ -96105,31 +96115,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:00:36.134428+00:00"
+   "ultimo_ok": "2026-12-17T15:10:36.299017+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:00:32.555266+00:00"
+   "ultimo_ok": "2026-12-17T15:10:34.866674+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:00:42.156265+00:00"
+   "ultimo_ok": "2026-12-17T15:10:37.277898+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:00:42.446964+00:00"
+   "ultimo_ok": "2026-12-17T15:10:37.992473+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:00:42.727732+00:00"
+   "ultimo_ok": "2026-12-17T15:10:38.370114+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:00:38.261981+00:00"
+   "ultimo_ok": "2026-12-17T15:10:36.806376+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:00:35.660500+00:00"
+   "ultimo_ok": "2026-12-17T15:10:35.321835+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -96140,7 +96150,7 @@
  "telegram": {
   "offset": 617969575
  },
- "ultima_execucao": "2026-12-17T12:00:42-03:00",
+ "ultima_execucao": "2026-12-17T12:10:41-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -96646,9 +96656,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15197",
-   "achadosdotb/15198",
-   "achadosdotb/15199",
    "achadosdotb/15200",
    "achadosdotb/15201",
    "achadosdotb/15202",
@@ -96945,7 +96952,10 @@
    "achadosdotb/15496",
    "achadosdotb/15497",
    "achadosdotb/15498",
-   "achadosdotb/15499"
+   "achadosdotb/15499",
+   "achadosdotb/15500",
+   "achadosdotb/15501",
+   "achadosdotb/15502"
   ],
   "cupons_desconto": [
    "cupons_desconto/85085",
@@ -97250,10 +97260,6 @@
    "cupons_desconto/85384"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55127",
-   "gurudaspromos/55128",
-   "gurudaspromos/55129",
-   "gurudaspromos/55130",
    "gurudaspromos/55131",
    "gurudaspromos/55132",
    "gurudaspromos/55133",
@@ -97549,7 +97555,11 @@
    "gurudaspromos/55423",
    "gurudaspromos/55424",
    "gurudaspromos/55425",
-   "gurudaspromos/55426"
+   "gurudaspromos/55426",
+   "gurudaspromos/55427",
+   "gurudaspromos/55428",
+   "gurudaspromos/55429",
+   "gurudaspromos/55430"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -98033,8 +98043,6 @@
    "passageirodeprimeira/30182"
   ],
   "pechinchou": [
-   "pechinchou/246416",
-   "pechinchou/246417",
    "pechinchou/246418",
    "pechinchou/246419",
    "pechinchou/246420",
@@ -98332,10 +98340,11 @@
    "pechinchou/246712",
    "pechinchou/246713",
    "pechinchou/246714",
-   "pechinchou/246715"
+   "pechinchou/246715",
+   "pechinchou/246716",
+   "pechinchou/246717"
   ],
   "pelandobr": [
-   "pelandobr/105658",
    "pelandobr/105659",
    "pelandobr/105660",
    "pelandobr/105661",
@@ -98634,7 +98643,8 @@
    "pelandobr/105954",
    "pelandobr/105955",
    "pelandobr/105956",
-   "pelandobr/105957"
+   "pelandobr/105957",
+   "pelandobr/105958"
   ]
  }
 }
