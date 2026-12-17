@@ -93860,6 +93860,9 @@
   "4k 50 hisense smart tv|2000": {
    "gurudaspromos": "2026-12-16T01:40:21.244067+00:00"
   },
+  "4k 55 55pug8100 78 allm ambilight atmos bluetooth|2500": {
+   "pechinchou": "2026-12-17T01:30:32.062153+00:00"
+  },
   "4k 65 google neo smart tv uhd vizzion|2940": {
    "pechinchou": "2026-12-16T13:51:25.148136+00:00"
   },
@@ -94077,31 +94080,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T01:20:19.620608+00:00"
+   "ultimo_ok": "2026-12-17T01:30:30.721420+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T01:20:19.072542+00:00"
+   "ultimo_ok": "2026-12-17T01:30:30.083890+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T01:20:20.232829+00:00"
+   "ultimo_ok": "2026-12-17T01:30:31.448778+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T01:20:20.504446+00:00"
+   "ultimo_ok": "2026-12-17T01:30:31.743546+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T01:20:20.775413+00:00"
+   "ultimo_ok": "2026-12-17T01:30:32.046380+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T01:20:19.918866+00:00"
+   "ultimo_ok": "2026-12-17T01:30:31.049023+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T01:20:19.324679+00:00"
+   "ultimo_ok": "2026-12-17T01:30:30.401063+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -94112,7 +94115,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-16T22:21:25-03:00",
+ "ultima_execucao": "2026-12-16T22:30:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -95196,7 +95199,6 @@
    "cupons_desconto/85371"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55062",
    "gurudaspromos/55063",
    "gurudaspromos/55064",
    "gurudaspromos/55065",
@@ -95495,7 +95497,8 @@
    "gurudaspromos/55358",
    "gurudaspromos/55359",
    "gurudaspromos/55360",
-   "gurudaspromos/55361"
+   "gurudaspromos/55361",
+   "gurudaspromos/55362"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -95962,9 +95965,6 @@
    "passageirodeprimeira/30175"
   ],
   "pechinchou": [
-   "pechinchou/246345",
-   "pechinchou/246346",
-   "pechinchou/246347",
    "pechinchou/246348",
    "pechinchou/246349",
    "pechinchou/246350",
@@ -96261,7 +96261,10 @@
    "pechinchou/246641",
    "pechinchou/246642",
    "pechinchou/246643",
-   "pechinchou/246644"
+   "pechinchou/246644",
+   "pechinchou/246645",
+   "pechinchou/246646",
+   "pechinchou/246647"
   ],
   "pelandobr": [
    "pelandobr/105615",
