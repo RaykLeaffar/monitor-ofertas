@@ -952,7 +952,6 @@
    "YOPROQUINZE": "2026-12-16T13:50:21.492602+00:00"
   },
   "centauro": {
-   "ACHADO": "2026-12-10T00:10:22.903833+00:00",
    "MAIS15": "2026-12-16T16:40:23.231856+00:00",
    "TENISOFERTAS": "2026-12-15T18:20:19.474507+00:00",
    "TOMA10": "2026-12-16T18:30:25.248031+00:00",
@@ -93208,9 +93207,6 @@
   "127v 36l efficient electrolux inox micro ondas|680": {
    "gurudaspromos": "2026-12-16T12:40:37.739943+00:00"
   },
-  "127v 394l duplex free frost geladeira inverter midea|2180": {
-   "pelandobr": "2026-12-16T00:10:18.998655+00:00"
-  },
   "128 15 apple gb iphone|3500": {
    "pechinchou": "2026-12-16T16:30:30.983577+00:00"
   },
@@ -93426,6 +93422,9 @@
   },
   "40mm ai bt galaxy samsung watch8|1100": {
    "achadosdotb": "2026-12-16T13:30:26.372653+00:00"
+  },
+  "40mm galaxy samsung smartwatch watch9|1160": {
+   "pelandobr": "2026-12-17T00:10:33.097275+00:00"
   },
   "42 amazon desconto five fone fuxi gamer h7|220": {
    "achadosdotb": "2026-12-16T13:10:33.268874+00:00"
@@ -93668,31 +93667,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T00:00:30.827496+00:00"
+   "ultimo_ok": "2026-12-17T00:10:31.749623+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T00:00:30.075800+00:00"
+   "ultimo_ok": "2026-12-17T00:10:30.967254+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T00:00:31.424426+00:00"
+   "ultimo_ok": "2026-12-17T00:10:32.401782+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T00:00:31.806074+00:00"
+   "ultimo_ok": "2026-12-17T00:10:32.760299+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T00:00:32.147846+00:00"
+   "ultimo_ok": "2026-12-17T00:10:33.081342+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T00:00:31.138478+00:00"
+   "ultimo_ok": "2026-12-17T00:10:32.084943+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T00:00:30.499514+00:00"
+   "ultimo_ok": "2026-12-17T00:10:31.341687+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -93703,7 +93702,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-16T21:00:32-03:00",
+ "ultima_execucao": "2026-12-16T21:10:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -94183,7 +94182,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15145",
    "achadosdotb/15146",
    "achadosdotb/15147",
    "achadosdotb/15148",
@@ -94482,7 +94480,8 @@
    "achadosdotb/15444",
    "achadosdotb/15445",
    "achadosdotb/15446",
-   "achadosdotb/15447"
+   "achadosdotb/15447",
+   "achadosdotb/15448"
   ],
   "cupons_desconto": [
    "cupons_desconto/85069",
@@ -94787,7 +94786,6 @@
    "cupons_desconto/85368"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55049",
    "gurudaspromos/55050",
    "gurudaspromos/55051",
    "gurudaspromos/55052",
@@ -95086,7 +95084,8 @@
    "gurudaspromos/55345",
    "gurudaspromos/55346",
    "gurudaspromos/55347",
-   "gurudaspromos/55348"
+   "gurudaspromos/55348",
+   "gurudaspromos/55349"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -95855,7 +95854,6 @@
    "pechinchou/246632"
   ],
   "pelandobr": [
-   "pelandobr/105606",
    "pelandobr/105607",
    "pelandobr/105608",
    "pelandobr/105609",
@@ -96154,7 +96152,8 @@
    "pelandobr/105902",
    "pelandobr/105903",
    "pelandobr/105904",
-   "pelandobr/105905"
+   "pelandobr/105905",
+   "pelandobr/105906"
   ]
  }
 }
