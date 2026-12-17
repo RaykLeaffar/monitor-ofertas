@@ -14,7 +14,8 @@
   "pelandobr/105234|lava-loucas-14|2324": "2026-12-12T00:40:25.071917+00:00",
   "pelandobr/105302|lava-loucas-14|2324": "2026-12-12T17:20:24.013556+00:00",
   "viagem|melhoresdestinos/20639|montevideu": "2026-12-10T18:30:36.919320+00:00",
-  "viagem|melhoresdestinos/20727|peru-america-sul": "2026-12-16T15:10:25.930401+00:00"
+  "viagem|melhoresdestinos/20727|peru-america-sul": "2026-12-16T15:10:25.930401+00:00",
+  "viagem|melhoresdestinos/20740|peru-america-sul": "2026-12-17T13:30:54.439707+00:00"
  },
  "alertas": {
   "05e83a17f1": {
@@ -575,6 +576,25 @@
    "tipo": "radar",
    "ultimo": "2026-12-12T11:41:51.999508+00:00"
   },
+  "972ffaf477": {
+   "ativo_ate": "2026-12-17T19:20:44+00:00",
+   "chave": "viagem|melhoresdestinos/20740|peru-america-sul",
+   "chave_produto": "viagem|peru-america-sul|1145",
+   "destino": "lista",
+   "enviado": "2026-12-17T13:30:54.439683+00:00",
+   "ids": [
+    187
+   ],
+   "link": "https://melhores.la/VKGMmR",
+   "msg": "✈️ <b>Recife → Peru e outras capitais da América do Sul — R$ 1.145 por pessoa</b> (teto R$ 1.300)\nGatilho: ≤ teto de R$ 1.300\nTotal para 4: ~R$ 4.580\n📉 Recorde conhecido: sem histórico confiável do Recife (o monitor calibra)\n📅 A matéria cita datas em abril/agosto de 2027 ✅\n👥 Conferir 4 lugares nas datas.\n<i>Bolívia barato</i>\nFonte: @melhoresdestinos · <a href=\"https://t.me/melhoresdestinos/20740\">post</a> · <a href=\"https://melhores.la/VKGMmR\">matéria/oferta</a>",
+   "nome": "Recife → Peru e outras capitais da América do Sul",
+   "preco": 1145.0,
+   "rep": 0,
+   "rota": "peru-america-sul",
+   "status": "pendente",
+   "tipo": "viagem",
+   "ultimo": "2026-12-17T13:30:54.439699+00:00"
+  },
   "97b78a1bc0": {
    "ativo_ate": null,
    "chave": "radar|4k 65 alexa dolby hisense qled smart tv|2500|mercadolivre",
@@ -1100,7 +1120,7 @@
    "MELICOMPRAAI": "2026-12-15T13:10:22.440269+00:00",
    "MELICUPOM": "2026-12-11T17:40:27.337304+00:00",
    "MELIELSEVE": "2026-12-13T18:00:29.051981+00:00",
-   "MELIGARANTE35": "2026-12-16T13:40:21.087976+00:00",
+   "MELIGARANTE35": "2026-12-17T13:30:47.881442+00:00",
    "MELIGO": "2026-12-10T17:40:23.818842+00:00",
    "MELIHOJE": "2026-12-12T22:30:24.996151+00:00",
    "MELIJO": "2026-12-12T16:00:26.553605+00:00",
@@ -94918,6 +94938,9 @@
   "127v 15l 1800w air dupla fryer oven paf15b|580": {
    "pechinchou": "2026-12-17T11:00:34.144981+00:00"
   },
+  "127v 5 7l digital eletrica oster panela pressao|360": {
+   "pechinchou": "2026-12-17T13:30:52.378355+00:00"
+  },
   "128 15 apple gb iphone|3500": {
    "pechinchou": "2026-12-16T16:30:30.983577+00:00"
   },
@@ -94965,6 +94988,9 @@
   },
   "140m2 1500 6 cobertura fi intelbras roteador w6|200": {
    "achadosdotb": "2026-12-16T21:59:44.273460+00:00"
+  },
+  "144hz 1ms 32 fhd lg monitor ultragear|940": {
+   "achadosdotb": "2026-12-17T13:30:52.376220+00:00"
   },
   "14kg brastemp bwj14ab lavar maquina sensor smart|1640": {
    "pechinchou": "2026-12-16T23:21:21.056475+00:00"
@@ -95087,9 +95113,6 @@
   "29 masculino mizuno rider tenis wave|480": {
    "pechinchou": "2026-12-17T00:30:28.487949+00:00"
   },
-  "2x 300g creatina|60": {
-   "gurudaspromos": "2026-12-16T13:30:27.030934+00:00"
-  },
   "3 acessivel amd expansivel fe16 ryzen vaio|2440": {
    "achadosdotb": "2026-12-17T12:40:31.446324+00:00"
   },
@@ -95119,9 +95142,6 @@
   },
   "37 44 air ao excee max nike tenis|420": {
    "gurudaspromos": "2026-12-16T13:40:26.979158+00:00"
-  },
-  "37 6 adidas br runfalcon tenis|280": {
-   "pechinchou": "2026-12-16T13:30:26.373032+00:00"
   },
   "380l electrolux free frost geladeira|2740": {
    "gurudaspromos": "2026-12-17T13:10:40.161425+00:00"
@@ -95165,9 +95185,6 @@
   "40ml effaclar facial la posay roche serum|60": {
    "pelandobr": "2026-12-16T21:00:31.630328+00:00"
   },
-  "40mm ai bt galaxy samsung watch8|1100": {
-   "achadosdotb": "2026-12-16T13:30:26.372653+00:00"
-  },
   "40mm galaxy samsung smartwatch watch9|1160": {
    "pelandobr": "2026-12-17T00:10:33.097275+00:00"
   },
@@ -95185,9 +95202,6 @@
   },
   "4g celular dual flip p51 positivo sim|160": {
    "pelandobr": "2026-12-16T23:40:27.234012+00:00"
-  },
-  "4k 50 ai hd lg smart thinq tv|2120": {
-   "achadosdotb": "2026-12-16T13:30:26.372108+00:00"
   },
   "4k 50 experiencia imagem led mini pra sua|2340": {
    "gurudaspromos": "2026-12-17T12:40:36.543198+00:00"
@@ -95412,31 +95426,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T13:20:25.984386+00:00"
+   "ultimo_ok": "2026-12-17T13:30:50.847051+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T13:20:25.081701+00:00"
+   "ultimo_ok": "2026-12-17T13:30:48.432260+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T13:20:26.744976+00:00"
+   "ultimo_ok": "2026-12-17T13:30:51.449463+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T13:20:27.084985+00:00"
+   "ultimo_ok": "2026-12-17T13:30:52.095847+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T13:20:27.431303+00:00"
+   "ultimo_ok": "2026-12-17T13:30:52.353666+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T13:20:26.371803+00:00"
+   "ultimo_ok": "2026-12-17T13:30:51.160196+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T13:20:25.460078+00:00"
+   "ultimo_ok": "2026-12-17T13:30:49.661920+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -95447,7 +95461,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-17T10:21:34-03:00",
+ "ultima_execucao": "2026-12-17T10:30:54-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -95676,6 +95690,10 @@
     [
      "2026-12-16",
      986.0
+    ],
+    [
+     "2026-12-17",
+     1145.0
     ]
    ],
    "melhor": {
@@ -95685,10 +95703,10 @@
     "valor": 986.0
    },
    "ultimo": {
-    "link": "https://t.me/melhoresdestinos/20727",
+    "link": "https://t.me/melhoresdestinos/20740",
     "nome": "Recife → Peru e outras capitais da América do Sul",
-    "quando": "2026-12-16T15:10+00:00",
-    "valor": 986.0
+    "quando": "2026-12-17T13:30+00:00",
+    "valor": 1145.0
    }
   },
   "santiago": {
@@ -95768,6 +95786,10 @@
    "datas": "?",
    "quando": "2026-12-09T14:20:30.456408+00:00",
    "texto": "000 milhas na hora – milheiro a partir de r$ 13,07 \n o bonus e limitado a 300"
+  },
+  "https://melhores.la/VKGMmR": {
+   "datas": "sim",
+   "quando": "2026-12-17T13:30:53.650071+00:00"
   },
   "https://melhores.la/cLSlSQ": {
    "datas": "sim",
@@ -95935,8 +95957,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15174",
-   "achadosdotb/15175",
    "achadosdotb/15176",
    "achadosdotb/15177",
    "achadosdotb/15178",
@@ -96234,7 +96254,9 @@
    "achadosdotb/15473",
    "achadosdotb/15474",
    "achadosdotb/15475",
-   "achadosdotb/15476"
+   "achadosdotb/15476",
+   "achadosdotb/15477",
+   "achadosdotb/15478"
   ],
   "cupons_desconto": [
    "cupons_desconto/85078",
@@ -96539,7 +96561,6 @@
    "cupons_desconto/85377"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55098",
    "gurudaspromos/55099",
    "gurudaspromos/55100",
    "gurudaspromos/55101",
@@ -96838,7 +96859,8 @@
    "gurudaspromos/55394",
    "gurudaspromos/55395",
    "gurudaspromos/55396",
-   "gurudaspromos/55397"
+   "gurudaspromos/55397",
+   "gurudaspromos/55398"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -97055,7 +97077,8 @@
    "melhoresdestinos/20736",
    "melhoresdestinos/20737",
    "melhoresdestinos/20738",
-   "melhoresdestinos/20739"
+   "melhoresdestinos/20739",
+   "melhoresdestinos/20740"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -97313,10 +97336,6 @@
    "passageirodeprimeira/30179"
   ],
   "pechinchou": [
-   "pechinchou/246397",
-   "pechinchou/246398",
-   "pechinchou/246399",
-   "pechinchou/246400",
    "pechinchou/246401",
    "pechinchou/246402",
    "pechinchou/246403",
@@ -97612,11 +97631,13 @@
    "pechinchou/246693",
    "pechinchou/246694",
    "pechinchou/246695",
-   "pechinchou/246696"
+   "pechinchou/246696",
+   "pechinchou/246697",
+   "pechinchou/246698",
+   "pechinchou/246699",
+   "pechinchou/246700"
   ],
   "pelandobr": [
-   "pelandobr/105643",
-   "pelandobr/105644",
    "pelandobr/105645",
    "pelandobr/105646",
    "pelandobr/105647",
@@ -97914,7 +97935,9 @@
    "pelandobr/105939",
    "pelandobr/105940",
    "pelandobr/105941",
-   "pelandobr/105942"
+   "pelandobr/105942",
+   "pelandobr/105943",
+   "pelandobr/105944"
   ]
  }
 }
