@@ -941,7 +941,7 @@
   },
   "amazon": {
    "150OFF": "2026-12-11T16:20:21.854745+00:00",
-   "15MARVEL": "2026-12-17T18:50:20.269966+00:00",
+   "15MARVEL": "2026-12-17T23:40:19.139348+00:00",
    "15OFF": "2026-12-15T00:20:18.108894+00:00",
    "15OFF12DO12": "2026-12-11T13:00:34.481061+00:00",
    "15OFFBEBIDAS": "2026-12-12T18:00:31.273623+00:00",
@@ -98430,6 +98430,9 @@
   "4k 60 philco roku smart tv uhd|2500": {
    "gurudaspromos": "2026-12-17T12:30:42.403115+00:00"
   },
+  "4k 65 65u6qv app hisense led mini polegadas|3600": {
+   "pechinchou": "2026-12-17T23:40:21.572330+00:00"
+  },
   "4k 65 artificial inteligencia recursos resolucao telao|3600": {
    "gurudaspromos": "2026-12-17T12:40:36.542717+00:00"
   },
@@ -98699,31 +98702,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T23:30:31.393694+00:00"
+   "ultimo_ok": "2026-12-17T23:40:20.484458+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T23:30:30.800440+00:00"
+   "ultimo_ok": "2026-12-17T23:40:19.799297+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T23:30:32.039465+00:00"
+   "ultimo_ok": "2026-12-17T23:40:21.045255+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T23:30:32.316438+00:00"
+   "ultimo_ok": "2026-12-17T23:40:21.284593+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T23:30:32.650966+00:00"
+   "ultimo_ok": "2026-12-17T23:40:21.541492+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T23:30:31.710736+00:00"
+   "ultimo_ok": "2026-12-17T23:40:20.753713+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T23:30:31.089850+00:00"
+   "ultimo_ok": "2026-12-17T23:40:20.204216+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -98734,7 +98737,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-17T20:30:33-03:00",
+ "ultima_execucao": "2026-12-17T20:40:21-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -99872,8 +99875,6 @@
    "cupons_desconto/85396"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55223",
-   "gurudaspromos/55224",
    "gurudaspromos/55225",
    "gurudaspromos/55226",
    "gurudaspromos/55227",
@@ -100171,7 +100172,9 @@
    "gurudaspromos/55519",
    "gurudaspromos/55520",
    "gurudaspromos/55521",
-   "gurudaspromos/55522"
+   "gurudaspromos/55522",
+   "gurudaspromos/55523",
+   "gurudaspromos/55524"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -100672,7 +100675,6 @@
    "passageirodeprimeira/30193"
   ],
   "pechinchou": [
-   "pechinchou/246530",
    "pechinchou/246531",
    "pechinchou/246532",
    "pechinchou/246533",
@@ -100971,11 +100973,10 @@
    "pechinchou/246826",
    "pechinchou/246827",
    "pechinchou/246828",
-   "pechinchou/246829"
+   "pechinchou/246829",
+   "pechinchou/246830"
   ],
   "pelandobr": [
-   "pelandobr/105739",
-   "pelandobr/105740",
    "pelandobr/105741",
    "pelandobr/105742",
    "pelandobr/105743",
@@ -101273,7 +101274,9 @@
    "pelandobr/106035",
    "pelandobr/106036",
    "pelandobr/106037",
-   "pelandobr/106038"
+   "pelandobr/106038",
+   "pelandobr/106039",
+   "pelandobr/106040"
   ]
  }
 }
