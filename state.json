@@ -535,26 +535,6 @@
    "tipo": "radar",
    "ultimo": "2026-12-12T16:30:29.883676+00:00"
   },
-  "806343ce75": {
-   "ativo_ate": null,
-   "chave": "radar|1ms 24 fhd ips lg monitor tela|460|mercadolivre",
-   "chave_produto": "radar|1ms 24 fhd ips lg monitor tela|460|mercadolivre",
-   "destino": "radar",
-   "enviado": "2026-12-09T13:00:38.615217+00:00",
-   "ids": [
-    104
-   ],
-   "link": "https://meli.la/1JuzH7j",
-   "loja": "mercadolivre",
-   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>Monitor LG FHD, tela IPS 24, 1ms</b>\n<b>R$ 469,39</b> final\n📉 Menor em promoção: R$ 492 em 14/11/2026 (<a href=\"https://t.me/pechinchou/237138\">@pechinchou</a>) · típico em promoção: R$ 578,50\nHistórico: 18 promoções em 29 meses nos canais\nMercado Livre: R$ 469,39\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @gurudaspromos · <a href=\"https://t.me/gurudaspromos/54169\">post</a> · <a href=\"https://meli.la/1JuzH7j\">oferta</a>",
-   "nome": "Monitor LG FHD, tela IPS 24, 1ms",
-   "preco": 469.39,
-   "rep": 0,
-   "status": "enviado",
-   "termo": "Monitor LG FHD, tela IPS 24, 1ms",
-   "tipo": "radar",
-   "ultimo": "2026-12-09T13:00:38.615238+00:00"
-  },
   "8599345902": {
    "ativo_ate": null,
    "chave": "radar|11 asics excite gel tenis|200|centauro",
@@ -1024,7 +1004,7 @@
    "PEGA10": "2026-12-17T00:40:18.718491+00:00",
    "PRESENTE10": "2026-12-16T13:40:21.087976+00:00",
    "PRIMPIROU": "2026-12-10T22:50:21.968682+00:00",
-   "TEL200": "2026-12-16T23:10:18.281307+00:00",
+   "TEL200": "2026-12-17T13:00:25.571071+00:00",
    "TEL50": "2026-12-16T12:30:25.025144+00:00",
    "TEL500": "2026-12-16T21:59:41.927403+00:00",
    "TOMA100": "2026-12-15T14:00:25.421376+00:00",
@@ -1184,7 +1164,7 @@
    "TDMELI": "2026-12-10T18:40:25.098169+00:00",
    "TECHMELI": "2026-12-12T00:10:22.495764+00:00",
    "TECHMELIHJ": "2026-12-12T14:10:22.126800+00:00",
-   "TECHMELIMAIS": "2026-12-17T12:50:21.082408+00:00",
+   "TECHMELIMAIS": "2026-12-17T13:00:25.571071+00:00",
    "TECHPRACASA": "2026-12-13T18:30:27.761192+00:00",
    "TOPACHADO": "2026-12-14T15:40:24.251082+00:00",
    "TQMELI1": "2026-12-12T18:50:20.064828+00:00",
@@ -3230,10 +3210,6 @@
   "radar|16e beneficio custo|3040|amazon": {
    "final": 3035.0,
    "quando": "2026-12-12T12:50:27.138975+00:00"
-  },
-  "radar|1ms 24 fhd ips lg monitor tela|460|mercadolivre": {
-   "final": 469.39,
-   "quando": "2026-12-09T13:00:38.615248+00:00"
   },
   "radar|2 bolso camisetas cb pau pica reserva xadrez|80|mercadolivre": {
    "final": 83.0,
@@ -35164,6 +35140,29 @@
      "preco": 5414.0,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/54807"
+    }
+   ]
+  },
+  "256 cai cupom galaxy gb luiza magazine preco s25": {
+   "quando": "2026-12-17T13:00:39.058363+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-03-19",
+     "id": "cupons_desconto/78021",
+     "nome": "Samsung Galaxy S25 256 GB",
+     "preco": 3599.1,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/78021"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-13",
+     "id": "gurudaspromos/54838",
+     "nome": "12 GB DE RAM, 256 GB DE MEMÓRIA E CÂMERA TRIPLA O GALAXY S25 É UM PACOTE COMPLET",
+     "preco": 3628.8,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54838"
     }
    ]
   },
@@ -73555,6 +73554,92 @@
     }
    ]
   },
+  "asus ayw b650m ddr5 desempenho fi mae placa wi": {
+   "quando": "2026-12-17T13:00:33.245641+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2024-11-28",
+     "id": "cupons_desconto/54198",
+     "nome": "Placa Mãe Asus TUF Gaming B650M-E WIFI AMD AM5 B650 DDR5 - 90MB1FV0-M0EAY0",
+     "preco": 1025.09,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/54198"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2023-09-30",
+     "id": "pelandobr/50803",
+     "nome": "R$ 1299,90 Placa Mãe Asus TUF Gaming B650M-PLUS WIFI, Chipset B650, AMD AM5, mAT",
+     "preco": 1299.9,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/50803"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2024-08-01",
+     "id": "pelandobr/58770",
+     "nome": "R$ 1299,00 Placa Mãe Asus Para AMD AM5 B650M Tuf Gaming Plus 4xDDR5 mATX - 90MB1",
+     "preco": 1299.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/58770"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2024-08-12",
+     "id": "pelandobr/59321",
+     "nome": "R$ 1205,00 BR/SEM TAXA Placa Mãe Asus Para AMD AM5 B650M Tuf Gaming Plus 4xDDR5 ",
+     "preco": 1205.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/59321"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2024-09-29",
+     "id": "pelandobr/61728",
+     "nome": "R$ 999,99 PLACA MAE ASUS TUF GAMING B650M-E, DDR5, SOCKET AMD AM5, M-ATX, CHIPSE",
+     "preco": 999.99,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/61728"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-08-10",
+     "id": "pelandobr/77529",
+     "nome": "203 - Placa-mãe ASUS B650M-AYW AM5 mATX DDR5 Wi-Fi",
+     "preco": 989.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/77529"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-08-20",
+     "id": "pelandobr/92229",
+     "nome": "Placa-Mãe Asus B650M-AYW WIFI DDR5 mATX",
+     "preco": 640.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/92229"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-10-31",
+     "id": "pelandobr/99409",
+     "nome": "Placa Mãe Asus B650M AYW WIFI DDR5 AM5",
+     "preco": 671.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/99409"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-07",
+     "id": "pelandobr/100356",
+     "nome": "Placa Mãe Asus B650M AYW WIFI DDR5 mATX",
+     "preco": 629.99,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/100356"
+    }
+   ]
+  },
   "asus notebook s14 s3407ca vivobook": {
    "quando": "2026-12-07T00:20:33.411498+00:00",
    "regs": [
@@ -91093,31 +91178,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pelandobr",
-   "data": "2026-12-11T18:10:57.236640+00:00",
-   "final": 62.0,
-   "link": "https://pelando.promo/Tkarw",
-   "loja": "amazon",
-   "minimo": 59.0,
-   "motivo": "+5% do menor preço do histórico",
-   "nome": "Kit 2x Creatina 300g Max Titanium",
-   "normal": 71.84,
-   "nota": 65,
-   "post": "https://t.me/pelandobr/105174"
-  },
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-11T18:20:33.971411+00:00",
-   "final": 2140.0,
-   "link": "https://tecno.click/oud",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (2 promoções em 3 meses)",
-   "nome": "Galaxy Watch Ultra2 47mm LTE Titânio",
-   "normal": 4504.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14671"
-  },
-  {
    "canal": "pechinchou",
    "data": "2026-12-11T18:30:28.901522+00:00",
    "final": 399.0,
@@ -94740,6 +94800,31 @@
    "normal": 1393.0,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/55391"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-17T13:00:33.245687+00:00",
+   "final": 728.1,
+   "link": "https://tecno.click/00g",
+   "loja": "mercadolivre",
+   "minimo": 629.99,
+   "motivo": "+16% do menor preço do histórico",
+   "nome": "Placa-mãe Asus B650M-AYW Wi-Fi Desempenho DDR5",
+   "normal": 999.99,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15468"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-17T13:00:39.058395+00:00",
+   "final": 3299.0,
+   "link": "https://tecno.click/mx3",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (2 promoções em 9 meses)",
+   "nome": "Galaxy S25 256 GB cai de preço com cupom em oferta no Magazine Luiza",
+   "normal": 3613.95,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15470"
   }
  ],
  "radar_vistos": {
@@ -94836,6 +94921,9 @@
   "128 16 apple gb iphone ultramarino|4700": {
    "pechinchou": "2026-12-16T20:30:26.602764+00:00"
   },
+  "128gb 12mp 5000 50mp 5g 6 6gb 7|1180": {
+   "pechinchou": "2026-12-17T13:00:39.059346+00:00"
+  },
   "128gb 15 8gb asus celeron go notebook vivobook|2200": {
    "achadosdotb": "2026-12-16T20:11:33.721832+00:00"
   },
@@ -94869,9 +94957,6 @@
   "140m2 1500 6 cobertura fi intelbras roteador w6|200": {
    "achadosdotb": "2026-12-16T21:59:44.273460+00:00"
   },
-  "144hz 23 8 gamer gigabyte ips monitor|500": {
-   "achadosdotb": "2026-12-16T13:00:32.116495+00:00"
-  },
   "14kg brastemp bwj14ab lavar maquina sensor smart|1640": {
    "pechinchou": "2026-12-16T23:21:21.056475+00:00"
   },
@@ -94883,9 +94968,6 @@
   },
   "16 39 4 barato book fica galaxy gb|4100": {
    "achadosdotb": "2026-12-16T15:30:36.023859+00:00"
-  },
-  "165hz g5 monitor odyssey qhd samsung|900": {
-   "achadosdotb": "2026-12-16T13:00:33.691169+00:00"
   },
   "16gb 512gb acer gamer i7 intel nitro notebook|8460": {
    "pelandobr": "2026-12-17T00:00:32.171016+00:00"
@@ -94950,6 +95032,9 @@
   "220v 80w air climatizador flash mondial|260": {
    "gurudaspromos": "2026-12-16T14:30:31.570359+00:00"
   },
+  "23 260hz 8 asus full gamer hd ips|820": {
+   "achadosdotb": "2026-12-17T13:00:33.246785+00:00"
+  },
   "24 audio dolby fi hd hdmi philco ptv24g5yr2cp|760": {
    "pechinchou": "2026-12-16T19:40:48.149844+00:00"
   },
@@ -94958,6 +95043,9 @@
   },
   "256 air dourado gb iphone|5420": {
    "gurudaspromos": "2026-12-16T18:51:58.371102+00:00"
+  },
+  "256 cai cupom galaxy gb luiza magazine preco|3300": {
+   "achadosdotb": "2026-12-17T13:00:33.247581+00:00"
   },
   "256gb 4g 50mp bateria camera forte g17 motorola|980": {
    "achadosdotb": "2026-12-16T19:51:27.841244+00:00"
@@ -95017,9 +95105,6 @@
   "32l 900w brastemp gourmet menu micro ondas|540": {
    "achadosdotb": "2026-12-16T16:51:35.807809+00:00"
   },
-  "350w ambiente animar potencia pra qualquer|300": {
-   "gurudaspromos": "2026-12-16T13:00:37.337293+00:00"
-  },
   "37 44 air ao excee max nike tenis|420": {
    "gurudaspromos": "2026-12-16T13:40:26.979158+00:00"
   },
@@ -95031,9 +95116,6 @@
   },
   "394l duplex free frost geladeira inox inverter midea|2200": {
    "pechinchou": "2026-12-17T00:30:27.780158+00:00"
-  },
-  "394l duplex free frost geladeira inverter midea|2020": {
-   "pelandobr": "2026-12-16T13:00:32.113332+00:00"
   },
   "3d color creality i7 impressao multicolor rapida|3140": {
    "achadosdotb": "2026-12-16T19:10:27.785620+00:00"
@@ -95227,14 +95309,14 @@
   "aspirador k800 kabum pano passa pro robo smart|1400": {
    "gurudaspromos": "2026-12-16T14:51:26.889805+00:00"
   },
+  "asus ayw b650m ddr5 desempenho fi mae placa|720": {
+   "achadosdotb": "2026-12-17T13:00:30.123728+00:00"
+  },
   "audio buds3 fe fios fone galaxy liberdade qualidade|500": {
    "gurudaspromos": "2026-12-17T12:40:36.541648+00:00"
   },
   "audio explore fios imersivo ps5 pulse sem|720": {
    "achadosdotb": "2026-12-16T17:10:41.907742+00:00"
-  },
-  "auricular buds3 fe fone intra ouvido ruido samsung|540": {
-   "pechinchou": "2026-12-16T13:00:37.336930+00:00"
   },
   "balance corrida fuelcell new rebel tenis v5|640": {
    "gurudaspromos": "2026-12-16T13:20:41.195473+00:00"
@@ -95250,9 +95332,6 @@
   },
   "bebedouro espaco extra fruteira movel so tudo|220": {
    "gurudaspromos": "2026-12-16T17:10:41.913521+00:00"
-  },
-  "bem core i5 mandar nas pra tarefas tela|2900": {
-   "gurudaspromos": "2026-12-16T13:00:37.338002+00:00"
   },
   "bluetooth fit3 galaxy prata relogio samsung smartwatch|160": {
    "pelandobr": "2026-12-17T12:00:31.404687+00:00"
@@ -95302,9 +95381,6 @@
   "controle day edicao gears limitada microsoft mobile of|580": {
    "pelandobr": "2026-12-16T19:00:34.723926+00:00"
   },
-  "cozinha inducao moderna rapidez|1000": {
-   "gurudaspromos": "2026-12-16T13:00:37.338241+00:00"
-  },
   "deixar mais memoria notebook pra rapido seu|380": {
    "gurudaspromos": "2026-12-16T13:20:41.194483+00:00"
   },
@@ -95345,31 +95421,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:50:22.577461+00:00"
+   "ultimo_ok": "2026-12-17T13:00:28.661576+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:50:21.793998+00:00"
+   "ultimo_ok": "2026-12-17T13:00:26.771378+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:50:26.320679+00:00"
+   "ultimo_ok": "2026-12-17T13:00:29.385727+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:50:26.673967+00:00"
+   "ultimo_ok": "2026-12-17T13:00:29.807486+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:50:27.004723+00:00"
+   "ultimo_ok": "2026-12-17T13:00:30.100445+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:50:25.979416+00:00"
+   "ultimo_ok": "2026-12-17T13:00:29.016772+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T12:50:22.207873+00:00"
+   "ultimo_ok": "2026-12-17T13:00:27.103330+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -95380,7 +95456,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-17T09:51:46-03:00",
+ "ultima_execucao": "2026-12-17T10:00:39-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -95860,10 +95936,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15165",
-   "achadosdotb/15166",
-   "achadosdotb/15167",
-   "achadosdotb/15168",
    "achadosdotb/15169",
    "achadosdotb/15170",
    "achadosdotb/15171",
@@ -96159,7 +96231,11 @@
    "achadosdotb/15464",
    "achadosdotb/15465",
    "achadosdotb/15466",
-   "achadosdotb/15467"
+   "achadosdotb/15467",
+   "achadosdotb/15468",
+   "achadosdotb/15469",
+   "achadosdotb/15470",
+   "achadosdotb/15471"
   ],
   "cupons_desconto": [
    "cupons_desconto/85077",
@@ -96464,7 +96540,6 @@
    "cupons_desconto/85376"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55095",
    "gurudaspromos/55096",
    "gurudaspromos/55097",
    "gurudaspromos/55098",
@@ -96763,7 +96838,8 @@
    "gurudaspromos/55391",
    "gurudaspromos/55392",
    "gurudaspromos/55393",
-   "gurudaspromos/55394"
+   "gurudaspromos/55394",
+   "gurudaspromos/55395"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -97235,10 +97311,6 @@
    "passageirodeprimeira/30177"
   ],
   "pechinchou": [
-   "pechinchou/246387",
-   "pechinchou/246388",
-   "pechinchou/246389",
-   "pechinchou/246390",
    "pechinchou/246391",
    "pechinchou/246392",
    "pechinchou/246393",
@@ -97534,10 +97606,13 @@
    "pechinchou/246683",
    "pechinchou/246684",
    "pechinchou/246685",
-   "pechinchou/246686"
+   "pechinchou/246686",
+   "pechinchou/246687",
+   "pechinchou/246688",
+   "pechinchou/246689",
+   "pechinchou/246690"
   ],
   "pelandobr": [
-   "pelandobr/105638",
    "pelandobr/105639",
    "pelandobr/105640",
    "pelandobr/105641",
@@ -97836,7 +97911,8 @@
    "pelandobr/105934",
    "pelandobr/105935",
    "pelandobr/105936",
-   "pelandobr/105937"
+   "pelandobr/105937",
+   "pelandobr/105938"
   ]
  }
 }
