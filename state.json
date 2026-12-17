@@ -439,6 +439,26 @@
    "tipo": "radar",
    "ultimo": "2026-12-11T01:30:30.833205+00:00"
   },
+  "58432330a1": {
+   "ativo_ate": null,
+   "chave": "radar|1 3 90w aspirador bateria fio oasp630 oster|240|amazon",
+   "chave_produto": "radar|1 3 90w aspirador bateria fio oasp630 oster|240|amazon",
+   "destino": "radar",
+   "enviado": "2026-12-17T22:40:23.527991+00:00",
+   "ids": [
+    203
+   ],
+   "link": "https://pechin.co/99619",
+   "loja": "amazon",
+   "msg": "⚡ <b>RADAR · no menor preço do histórico</b>\n<b>Aspirador De Pó Vertical Oster Sem Fio 3 Em 1, Bateria, Azul, 90w, Oasp630</b>\n<b>R$ 237</b> final\n📉 Menor em promoção: R$ 237 em 09/12/2026 (<a href=\"https://t.me/pechinchou/244934\">@pechinchou</a>) · típico em promoção: R$ 244,25\nHistórico: 6 promoções em 7 meses nos canais\nAmazon: R$ 237 · pix (já no preço do post)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @pechinchou · <a href=\"https://t.me/pechinchou/246815\">post</a> · <a href=\"https://pechin.co/99619\">oferta</a>",
+   "nome": "Aspirador De Pó Vertical Oster Sem Fio 3 Em 1, Bateria, Azul, 90w, Oasp630",
+   "preco": 237.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Aspirador De Pó Vertical Oster Sem Fio 3 Em 1, Bateria, Azul, 90w, Oasp630",
+   "tipo": "radar",
+   "ultimo": "2026-12-17T22:40:23.528006+00:00"
+  },
   "703cee32af": {
    "ativo_ate": null,
    "chave": "milhas|melhoresdestinos/20726",
@@ -1008,7 +1028,6 @@
    "EPCOM5": "2026-12-14T15:40:24.251082+00:00",
    "FONE30": "2026-12-16T21:59:41.927403+00:00",
    "INFLU120": "2026-12-10T23:50:22.622117+00:00",
-   "INFLU220": "2026-12-10T22:30:30.992750+00:00",
    "INFLU320": "2026-12-11T16:50:29.056782+00:00",
    "KABUMESFRIOU100": "2026-12-17T15:00:30.389540+00:00",
    "LU100": "2026-12-15T02:00:28.135118+00:00",
@@ -1018,7 +1037,6 @@
    "LU300": "2026-12-17T17:10:25.882301+00:00",
    "LU350": "2026-12-16T17:00:28.197725+00:00",
    "LU50": "2026-12-17T19:00:26.536876+00:00",
-   "MAGALU": "2026-12-10T22:30:30.992750+00:00",
    "MAGALU300": "2026-12-14T21:20:23.180860+00:00",
    "MENOS100": "2026-12-11T22:50:22.965949+00:00",
    "MOTOROLA300": "2026-12-16T14:20:21.710964+00:00",
@@ -3184,6 +3202,10 @@
   "radar|01 mix principia serum|60|amazon": {
    "final": 69.5,
    "quando": "2026-12-13T16:20:25.600100+00:00"
+  },
+  "radar|1 3 90w aspirador bateria fio oasp630 oster|240|amazon": {
+   "final": 237.0,
+   "quando": "2026-12-17T22:40:23.528013+00:00"
   },
   "radar|1 5 aparador barbeador eletrico oneblade philips|80|mercadolivre": {
    "final": 83.0,
@@ -6773,8 +6795,17 @@
    ]
   },
   "1 3 90w aspirador bateria fio oasp630 oster po sem vertical": {
-   "quando": "2026-12-09T11:30:26.722200+00:00",
+   "quando": "2026-12-17T22:40:23.054027+00:00",
    "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-12-12",
+     "id": "cupons_desconto/85251",
+     "nome": "Aspirador De Pó Vertical Oster Sem Fio 3 Em 1, Bateria, Azul, 90w, Oasp630",
+     "preco": 237.49,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/85251"
+    },
     {
      "canal": "pechinchou",
      "data": "2026-05-23",
@@ -6801,6 +6832,24 @@
      "preco": 237.0,
      "qtd": null,
      "url": "https://t.me/pechinchou/244934"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-13",
+     "id": "pechinchou/245953",
+     "nome": "Aspirador De Pó Vertical Oster Sem Fio 3 Em 1, Bateria, Azul, 90w, Oasp630",
+     "preco": 237.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245953"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-17",
+     "id": "pechinchou/246815",
+     "nome": "Aspirador De Pó Vertical Oster Sem Fio 3 Em 1, Bateria, Azul, 90w, Oasp630",
+     "preco": 237.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/246815"
     },
     {
      "canal": "gurudaspromos",
@@ -98046,6 +98095,9 @@
   "1 199 44mm amazon galaxy prata watch8|1200": {
    "achadosdotb": "2026-12-17T16:50:58.702602+00:00"
   },
+  "1 3 90w aspirador bateria fio oasp630 oster|240": {
+   "pechinchou": "2026-12-17T22:40:21.957836+00:00"
+  },
   "1 5 aparador oneblade pelos pente philips|120": {
    "gurudaspromos": "2026-12-17T14:10:26.728846+00:00"
   },
@@ -98372,17 +98424,8 @@
   "4 controle dualshock fio ps4 sem|200": {
    "achadosdotb": "2026-12-17T01:00:30.347188+00:00"
   },
-  "40 b40cra bivolt britania full hd hdr10 roku|900": {
-   "pechinchou": "2026-12-16T22:40:21.560708+00:00"
-  },
   "40 br bridge brown cigar liso masculino oakley|260": {
    "pechinchou": "2026-12-17T01:10:24.829725+00:00"
-  },
-  "40 britania full hd hdr10 roku smart tv|900": {
-   "pelandobr": "2026-12-16T22:40:20.217193+00:00"
-  },
-  "40 britania full hd roku smart tv|900": {
-   "achadosdotb": "2026-12-16T22:40:20.218849+00:00"
   },
   "400ml hidratante locao milk nivea pele seca|20": {
    "pelandobr": "2026-12-17T21:20:37.004522+00:00"
@@ -98574,9 +98617,6 @@
   "anc f8 fone ouvido picun pro|300": {
    "pelandobr": "2026-12-17T16:40:33.172402+00:00"
   },
-  "antena internet mini roteador satelite starlink via|400": {
-   "achadosdotb": "2026-12-16T22:40:20.218102+00:00"
-  },
   "aqui cuponzinho salvou|160": {
    "gurudaspromos": "2026-12-17T21:50:36.420692+00:00"
   },
@@ -98710,31 +98750,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T22:30:23.676181+00:00"
+   "ultimo_ok": "2026-12-17T22:40:20.862331+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T22:30:23.066145+00:00"
+   "ultimo_ok": "2026-12-17T22:40:20.360582+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T22:30:24.247367+00:00"
+   "ultimo_ok": "2026-12-17T22:40:21.385403+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T22:30:24.484978+00:00"
+   "ultimo_ok": "2026-12-17T22:40:21.643429+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T22:30:24.737996+00:00"
+   "ultimo_ok": "2026-12-17T22:40:21.939381+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T22:30:23.978001+00:00"
+   "ultimo_ok": "2026-12-17T22:40:21.124613+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T22:30:23.343256+00:00"
+   "ultimo_ok": "2026-12-17T22:40:20.595528+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -98745,7 +98785,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-17T19:30:25-03:00",
+ "ultima_execucao": "2026-12-17T19:40:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -99883,7 +99923,6 @@
    "cupons_desconto/85393"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55216",
    "gurudaspromos/55217",
    "gurudaspromos/55218",
    "gurudaspromos/55219",
@@ -100182,7 +100221,8 @@
    "gurudaspromos/55512",
    "gurudaspromos/55513",
    "gurudaspromos/55514",
-   "gurudaspromos/55515"
+   "gurudaspromos/55515",
+   "gurudaspromos/55516"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -100682,9 +100722,6 @@
    "passageirodeprimeira/30193"
   ],
   "pechinchou": [
-   "pechinchou/246515",
-   "pechinchou/246516",
-   "pechinchou/246517",
    "pechinchou/246518",
    "pechinchou/246519",
    "pechinchou/246520",
@@ -100981,10 +101018,12 @@
    "pechinchou/246811",
    "pechinchou/246812",
    "pechinchou/246813",
-   "pechinchou/246814"
+   "pechinchou/246814",
+   "pechinchou/246815",
+   "pechinchou/246816",
+   "pechinchou/246817"
   ],
   "pelandobr": [
-   "pelandobr/105730",
    "pelandobr/105731",
    "pelandobr/105732",
    "pelandobr/105733",
@@ -101283,7 +101322,8 @@
    "pelandobr/106026",
    "pelandobr/106027",
    "pelandobr/106028",
-   "pelandobr/106029"
+   "pelandobr/106029",
+   "pelandobr/106030"
   ]
  }
 }
