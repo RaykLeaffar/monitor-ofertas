@@ -966,7 +966,6 @@
    "NATALFELIZ": "2026-12-10T19:40:22.647339+00:00",
    "PORTO15OFF": "2026-12-12T00:20:33.546156+00:00",
    "PRIME20FIRE": "2026-12-16T15:20:22.650556+00:00",
-   "PRIMEGAME5": "2026-12-10T17:30:27.967273+00:00",
    "SEUNATAL": "2026-12-12T16:40:27.926143+00:00",
    "SMICE20OFF": "2026-12-10T20:50:20.240730+00:00",
    "SONYGAMES20": "2026-12-14T00:00:26.582630+00:00",
@@ -1077,6 +1076,7 @@
    "CORREQUETEM": "2026-12-15T22:40:23.509280+00:00",
    "CSMELI": "2026-12-12T19:20:26.381147+00:00",
    "CUPOM": "2026-12-12T03:30:25.231607+00:00",
+   "CUPOMAQUI": "2026-12-17T17:30:22.097909+00:00",
    "CUPOMDISPONIVEL30": "2026-12-16T23:00:26.222844+00:00",
    "CUPOMESPECIAL30": "2026-12-14T14:00:40.676699+00:00",
    "CUPOMRELAMPAGO": "2026-12-17T16:40:21.266961+00:00",
@@ -1111,7 +1111,7 @@
    "JMLH18": "2026-12-16T19:20:23.366349+00:00",
    "KITSDEPRESENTE": "2026-12-15T23:40:22.334888+00:00",
    "KSMELI": "2026-12-12T20:30:24.510532+00:00",
-   "LEVEAGORA35": "2026-12-17T17:20:24.137964+00:00",
+   "LEVEAGORA35": "2026-12-17T17:30:22.097909+00:00",
    "LOOKDODIA": "2026-12-10T17:50:26.048415+00:00",
    "LYMELI": "2026-12-10T18:40:25.098169+00:00",
    "M26ELI": "2026-12-16T13:30:22.672210+00:00",
@@ -1174,7 +1174,7 @@
    "PLANO": "2026-12-11T00:20:29.532223+00:00",
    "PODE": "2026-12-12T18:40:23.140004+00:00",
    "POUPAAGORA": "2026-12-13T22:00:27.782522+00:00",
-   "POUPAAGORA35": "2026-12-17T17:20:24.137964+00:00",
+   "POUPAAGORA35": "2026-12-17T17:30:22.097909+00:00",
    "POUPAMAIS": "2026-12-12T00:40:22.842545+00:00",
    "PROMOFLASH18": "2026-12-11T17:00:28.829964+00:00",
    "QUEROOFF": "2026-12-17T15:00:30.389540+00:00",
@@ -95656,9 +95656,6 @@
   "01 8l afd air bi cesto duplo fryer|420": {
    "pechinchou": "2026-12-17T13:21:33.553103+00:00"
   },
-  "07 100w aiwa caixa partybox pb rgb som|700": {
-   "achadosdotb": "2026-12-16T17:21:32.029225+00:00"
-  },
   "1 15 16gb 2 4g 512gb 5g 8800mah|720": {
    "cupons_desconto": "2026-12-17T16:50:58.698879+00:00"
   },
@@ -95796,9 +95793,6 @@
   },
   "15 6 aoc capa fhd ips monitor portatil|480": {
    "achadosdotb": "2026-12-17T14:30:58.962110+00:00"
-  },
-  "1500w 220v 36l bfe41p britania eletrico forno regional|300": {
-   "pechinchou": "2026-12-16T17:21:32.034587+00:00"
   },
   "16 16gb 210h 5 5060 512gb acer core|6920": {
    "pelandobr": "2026-12-16T19:21:33.035802+00:00"
@@ -96018,14 +96012,8 @@
   "40mm galaxy samsung smartwatch watch9|1160": {
    "pelandobr": "2026-12-17T00:10:33.097275+00:00"
   },
-  "46 assar dourar eletrico embutir forno grelhar litros|1000": {
-   "pechinchou": "2026-12-16T17:30:25.216659+00:00"
-  },
   "467l duplex free frost geladeira hisense inox inverter|2400": {
    "pechinchou": "2026-12-16T23:21:21.054959+00:00"
-  },
-  "47 alexa amazon cupom echo extra off spot|480": {
-   "achadosdotb": "2026-12-16T17:21:32.030379+00:00"
   },
   "4g celular dual flip p51 positivo sim|160": {
    "pelandobr": "2026-12-16T23:40:27.234012+00:00"
@@ -96229,6 +96217,9 @@
   "buds core fio fone galaxy ouvido samsung sem|180": {
    "pelandobr": "2026-12-16T19:40:48.142553+00:00"
   },
+  "c214 cadeira gamer hela redragon|420": {
+   "achadosdotb": "2026-12-17T17:30:30.036610+00:00"
+  },
   "cadeira ergonomica escritorio mesh nr17|260": {
    "gurudaspromos": "2026-12-16T19:30:29.109406+00:00"
   },
@@ -96293,31 +96284,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T17:20:30.798108+00:00"
+   "ultimo_ok": "2026-12-17T17:30:27.078254+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T17:20:26.960339+00:00"
+   "ultimo_ok": "2026-12-17T17:30:23.235178+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T17:20:34.504924+00:00"
+   "ultimo_ok": "2026-12-17T17:30:28.725536+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T17:20:38.510448+00:00"
+   "ultimo_ok": "2026-12-17T17:30:29.529364+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T17:20:40.304094+00:00"
+   "ultimo_ok": "2026-12-17T17:30:30.017744+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T17:20:31.292734+00:00"
+   "ultimo_ok": "2026-12-17T17:30:28.359012+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T17:20:29.010792+00:00"
+   "ultimo_ok": "2026-12-17T17:30:24.747347+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -96328,7 +96319,7 @@
  "telegram": {
   "offset": 617969575
  },
- "ultima_execucao": "2026-12-17T14:21:09-03:00",
+ "ultima_execucao": "2026-12-17T14:30:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -96854,7 +96845,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15223",
    "achadosdotb/15224",
    "achadosdotb/15225",
    "achadosdotb/15226",
@@ -97153,7 +97143,8 @@
    "achadosdotb/15522",
    "achadosdotb/15523",
    "achadosdotb/15524",
-   "achadosdotb/15525"
+   "achadosdotb/15525",
+   "achadosdotb/15526"
   ],
   "cupons_desconto": [
    "cupons_desconto/85088",
@@ -97458,10 +97449,6 @@
    "cupons_desconto/85387"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55163",
-   "gurudaspromos/55164",
-   "gurudaspromos/55165",
-   "gurudaspromos/55166",
    "gurudaspromos/55167",
    "gurudaspromos/55168",
    "gurudaspromos/55169",
@@ -97757,7 +97744,11 @@
    "gurudaspromos/55459",
    "gurudaspromos/55460",
    "gurudaspromos/55461",
-   "gurudaspromos/55462"
+   "gurudaspromos/55462",
+   "gurudaspromos/55463",
+   "gurudaspromos/55464",
+   "gurudaspromos/55465",
+   "gurudaspromos/55466"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -98245,7 +98236,6 @@
    "passageirodeprimeira/30185"
   ],
   "pechinchou": [
-   "pechinchou/246445",
    "pechinchou/246446",
    "pechinchou/246447",
    "pechinchou/246448",
@@ -98544,10 +98534,10 @@
    "pechinchou/246741",
    "pechinchou/246742",
    "pechinchou/246743",
-   "pechinchou/246744"
+   "pechinchou/246744",
+   "pechinchou/246745"
   ],
   "pelandobr": [
-   "pelandobr/105680",
    "pelandobr/105681",
    "pelandobr/105682",
    "pelandobr/105683",
@@ -98846,7 +98836,8 @@
    "pelandobr/105976",
    "pelandobr/105977",
    "pelandobr/105978",
-   "pelandobr/105979"
+   "pelandobr/105979",
+   "pelandobr/105980"
   ]
  }
 }
