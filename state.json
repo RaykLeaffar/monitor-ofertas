@@ -927,6 +927,8 @@
    "IFPBDQ1L": "2026-12-17T13:10:30.008988+00:00",
    "IFPIPJWN": "2026-12-14T16:20:22.544424+00:00",
    "IFPQPOKL": "2026-12-13T18:00:29.051981+00:00",
+   "SNBR03": "2026-12-17T15:40:19.464816+00:00",
+   "SNBR07": "2026-12-17T15:40:19.464816+00:00",
    "SUPER1212": "2026-12-12T17:10:22.095455+00:00",
    "TDP1": "2026-12-13T00:20:25.682595+00:00",
    "TDP3": "2026-12-11T16:10:24.169102+00:00",
@@ -95977,6 +95979,9 @@
   "absurdo desse livre loja mercado oficial preco reserva|160": {
    "gurudaspromos": "2026-12-17T13:50:44.923062+00:00"
   },
+  "acabamento air fritadeira fryer inox paf12a philco|440": {
+   "pechinchou": "2026-12-17T15:40:32.346785+00:00"
+  },
   "acendimento automatico cozinha facilitar fogao inox pra|1020": {
    "gurudaspromos": "2026-12-16T16:51:40.240842+00:00"
   },
@@ -96119,31 +96124,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:30:29.006033+00:00"
+   "ultimo_ok": "2026-12-17T15:40:24.704775+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:30:25.147326+00:00"
+   "ultimo_ok": "2026-12-17T15:40:20.775746+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:30:33.800382+00:00"
+   "ultimo_ok": "2026-12-17T15:40:29.853593+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:30:35.998855+00:00"
+   "ultimo_ok": "2026-12-17T15:40:30.163628+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:30:37.116460+00:00"
+   "ultimo_ok": "2026-12-17T15:40:32.326989+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:30:29.517081+00:00"
+   "ultimo_ok": "2026-12-17T15:40:28.243951+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:30:26.382855+00:00"
+   "ultimo_ok": "2026-12-17T15:40:21.149288+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -96154,7 +96159,7 @@
  "telegram": {
   "offset": 617969575
  },
- "ultima_execucao": "2026-12-17T12:30:41-03:00",
+ "ultima_execucao": "2026-12-17T12:40:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -96680,9 +96685,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15203",
-   "achadosdotb/15204",
-   "achadosdotb/15205",
    "achadosdotb/15206",
    "achadosdotb/15207",
    "achadosdotb/15208",
@@ -96979,7 +96981,10 @@
    "achadosdotb/15502",
    "achadosdotb/15503",
    "achadosdotb/15504",
-   "achadosdotb/15505"
+   "achadosdotb/15505",
+   "achadosdotb/15506",
+   "achadosdotb/15507",
+   "achadosdotb/15508"
   ],
   "cupons_desconto": [
    "cupons_desconto/85085",
@@ -97284,7 +97289,6 @@
    "cupons_desconto/85384"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55133",
    "gurudaspromos/55134",
    "gurudaspromos/55135",
    "gurudaspromos/55136",
@@ -97583,7 +97587,8 @@
    "gurudaspromos/55429",
    "gurudaspromos/55430",
    "gurudaspromos/55431",
-   "gurudaspromos/55432"
+   "gurudaspromos/55432",
+   "gurudaspromos/55433"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -98069,9 +98074,6 @@
    "passageirodeprimeira/30183"
   ],
   "pechinchou": [
-   "pechinchou/246418",
-   "pechinchou/246419",
-   "pechinchou/246420",
    "pechinchou/246421",
    "pechinchou/246422",
    "pechinchou/246423",
@@ -98368,11 +98370,12 @@
    "pechinchou/246714",
    "pechinchou/246715",
    "pechinchou/246716",
-   "pechinchou/246717"
+   "pechinchou/246717",
+   "pechinchou/246718",
+   "pechinchou/246719",
+   "pechinchou/246720"
   ],
   "pelandobr": [
-   "pelandobr/105662",
-   "pelandobr/105663",
    "pelandobr/105664",
    "pelandobr/105665",
    "pelandobr/105666",
@@ -98670,7 +98673,9 @@
    "pelandobr/105958",
    "pelandobr/105959",
    "pelandobr/105960",
-   "pelandobr/105961"
+   "pelandobr/105961",
+   "pelandobr/105962",
+   "pelandobr/105963"
   ]
  }
 }
