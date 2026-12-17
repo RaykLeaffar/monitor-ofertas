@@ -7,7 +7,6 @@
   "2026-12-16-aviso-varredura": "2026-12-16T10:10:23.849357+00:00"
  },
  "alertados": {
-  "milhas|melhoresdestinos/20637": "2026-12-10T16:00:45.452455+00:00",
   "milhas|melhoresdestinos/20717": "2026-12-15T20:10:36.307098+00:00",
   "milhas|melhoresdestinos/20726": "2026-12-16T14:51:34.613423+00:00",
   "offer1577383462|lava-loucas-14|2310": "2026-12-13T05:41:20.582087+00:00",
@@ -1027,7 +1026,6 @@
    "MENOS100": "2026-12-11T22:50:22.965949+00:00",
    "MGSHOPGRA": "2026-12-10T22:20:33.014812+00:00",
    "MGSHOPGRA80": "2026-12-10T21:20:20.187782+00:00",
-   "MOTOROLA100": "2026-12-10T15:50:30.230314+00:00",
    "MOTOROLA300": "2026-12-16T14:20:21.710964+00:00",
    "PAYDAYELETRO300": "2026-12-12T14:20:24.093728+00:00",
    "PECHINCHOU200": "2026-12-13T19:20:22.035344+00:00",
@@ -1137,7 +1135,7 @@
    "MELIJO": "2026-12-12T16:00:26.553605+00:00",
    "MELILCMAIS": "2026-12-11T11:10:33.653953+00:00",
    "MELIMAIS": "2026-12-11T23:50:19.965704+00:00",
-   "MELIMAISTECH": "2026-12-16T23:20:17.560458+00:00",
+   "MELIMAISTECH": "2026-12-17T16:00:36.301247+00:00",
    "MELIMAYBELLINE": "2026-12-12T16:20:23.511495+00:00",
    "MELIOFF35": "2026-12-17T13:50:17.740695+00:00",
    "MELIRH": "2026-12-15T18:40:29.087438+00:00",
@@ -95515,9 +95513,6 @@
   "01 8l afd air bi cesto duplo fryer|420": {
    "pechinchou": "2026-12-17T13:21:33.553103+00:00"
   },
-  "02 alimentos empire kitchenaid processador red vel|460": {
-   "pelandobr": "2026-12-16T16:00:35.982698+00:00"
-  },
   "07 100w aiwa caixa partybox pb rgb som|700": {
    "achadosdotb": "2026-12-16T17:21:32.029225+00:00"
   },
@@ -95538,9 +95533,6 @@
   },
   "100 bluetooth caixa infinite som torre waaw|700": {
    "achadosdotb": "2026-12-17T00:40:22.183692+00:00"
-  },
-  "1000 3d barbeador cabecas eletrico philips serie|140": {
-   "pelandobr": "2026-12-16T15:51:27.328360+00:00"
   },
   "100hz 29 espaco fluidez hdr10 ips mais pra|920": {
    "gurudaspromos": "2026-12-17T13:40:32.313421+00:00"
@@ -95897,6 +95889,9 @@
   "4l eletrica inox midea panela pressao|260": {
    "pelandobr": "2026-12-16T16:10:35.215433+00:00"
   },
+  "5 6 8 capacidade litros pre programadas receitas|260": {
+   "gurudaspromos": "2026-12-17T16:00:45.933311+00:00"
+  },
   "5 7600x3d 96mb amd cache jogos performance ryzen|1560": {
    "achadosdotb": "2026-12-17T14:10:26.726147+00:00"
   },
@@ -95926,9 +95921,6 @@
   },
   "513l bivolt electrolux freezer hi550t horizontal inverter|2800": {
    "pechinchou": "2026-12-16T23:51:29.700356+00:00"
-  },
-  "53 a57 agressiva galaxy livre mercado queda relampago|1680": {
-   "achadosdotb": "2026-12-16T16:00:35.983712+00:00"
   },
   "55 aqui excelente meu polegadas povoooo preco|2020": {
    "gurudaspromos": "2026-12-17T14:20:52.188094+00:00"
@@ -96130,31 +96122,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:50:20.502919+00:00"
+   "ultimo_ok": "2026-12-17T16:00:40.405213+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:50:19.702232+00:00"
+   "ultimo_ok": "2026-12-17T16:00:38.336521+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:50:22.700670+00:00"
+   "ultimo_ok": "2026-12-17T16:00:41.352804+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:50:25.438757+00:00"
+   "ultimo_ok": "2026-12-17T16:00:43.391711+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:50:26.078468+00:00"
+   "ultimo_ok": "2026-12-17T16:00:45.907896+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:50:22.390031+00:00"
+   "ultimo_ok": "2026-12-17T16:00:40.847383+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T15:50:20.047356+00:00"
+   "ultimo_ok": "2026-12-17T16:00:39.874697+00:00"
   },
   "Buscapé": {
    "falhas": 1,
@@ -96165,7 +96157,7 @@
  "telegram": {
   "offset": 617969575
  },
- "ultima_execucao": "2026-12-17T12:50:26-03:00",
+ "ultima_execucao": "2026-12-17T13:00:45-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -97295,8 +97287,6 @@
    "cupons_desconto/85384"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55136",
-   "gurudaspromos/55137",
    "gurudaspromos/55138",
    "gurudaspromos/55139",
    "gurudaspromos/55140",
@@ -97594,7 +97584,9 @@
    "gurudaspromos/55432",
    "gurudaspromos/55433",
    "gurudaspromos/55434",
-   "gurudaspromos/55435"
+   "gurudaspromos/55435",
+   "gurudaspromos/55436",
+   "gurudaspromos/55437"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -98080,7 +98072,6 @@
    "passageirodeprimeira/30183"
   ],
   "pechinchou": [
-   "pechinchou/246423",
    "pechinchou/246424",
    "pechinchou/246425",
    "pechinchou/246426",
@@ -98379,10 +98370,10 @@
    "pechinchou/246719",
    "pechinchou/246720",
    "pechinchou/246721",
-   "pechinchou/246722"
+   "pechinchou/246722",
+   "pechinchou/246723"
   ],
   "pelandobr": [
-   "pelandobr/105665",
    "pelandobr/105666",
    "pelandobr/105667",
    "pelandobr/105668",
@@ -98681,7 +98672,8 @@
    "pelandobr/105961",
    "pelandobr/105962",
    "pelandobr/105963",
-   "pelandobr/105964"
+   "pelandobr/105964",
+   "pelandobr/105965"
   ]
  }
 }
