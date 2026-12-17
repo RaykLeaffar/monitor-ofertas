@@ -93123,9 +93123,6 @@
   "01 2200w 8l afd air bi cesto dual|420": {
    "pechinchou": "2026-12-16T13:10:33.273935+00:00"
   },
-  "01 facial fps60 principia protetor ps solar|60": {
-   "pelandobr": "2026-12-16T00:00:25.720208+00:00"
-  },
   "02 1400w 34 espelhado micro mo mondial ondas|480": {
    "pechinchou": "2026-12-16T11:00:31.565381+00:00"
   },
@@ -93285,6 +93282,9 @@
   },
   "169 2 26 99 ea fc fisico sports|160": {
    "achadosdotb": "2026-12-16T04:10:21.054602+00:00"
+  },
+  "16gb 512gb acer gamer i7 intel nitro notebook|8460": {
+   "pelandobr": "2026-12-17T00:00:32.171016+00:00"
   },
   "17 2 apple cosmico iphone laranja max pro|200": {
    "pechinchou": "2026-12-16T18:40:26.023502+00:00"
@@ -93668,31 +93668,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T23:50:20.900976+00:00"
+   "ultimo_ok": "2026-12-17T00:00:30.827496+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T23:50:20.311020+00:00"
+   "ultimo_ok": "2026-12-17T00:00:30.075800+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T23:50:21.502706+00:00"
+   "ultimo_ok": "2026-12-17T00:00:31.424426+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T23:50:21.786870+00:00"
+   "ultimo_ok": "2026-12-17T00:00:31.806074+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T23:50:22.056431+00:00"
+   "ultimo_ok": "2026-12-17T00:00:32.147846+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T23:50:21.217508+00:00"
+   "ultimo_ok": "2026-12-17T00:00:31.138478+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-16T23:50:20.583382+00:00"
+   "ultimo_ok": "2026-12-17T00:00:30.499514+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -93703,7 +93703,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-16T20:51:34-03:00",
+ "ultima_execucao": "2026-12-16T21:00:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -94787,7 +94787,6 @@
    "cupons_desconto/85368"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55048",
    "gurudaspromos/55049",
    "gurudaspromos/55050",
    "gurudaspromos/55051",
@@ -95086,7 +95085,8 @@
    "gurudaspromos/55344",
    "gurudaspromos/55345",
    "gurudaspromos/55346",
-   "gurudaspromos/55347"
+   "gurudaspromos/55347",
+   "gurudaspromos/55348"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -95553,8 +95553,6 @@
    "passageirodeprimeira/30175"
   ],
   "pechinchou": [
-   "pechinchou/246331",
-   "pechinchou/246332",
    "pechinchou/246333",
    "pechinchou/246334",
    "pechinchou/246335",
@@ -95852,11 +95850,11 @@
    "pechinchou/246627",
    "pechinchou/246628",
    "pechinchou/246629",
-   "pechinchou/246630"
+   "pechinchou/246630",
+   "pechinchou/246631",
+   "pechinchou/246632"
   ],
   "pelandobr": [
-   "pelandobr/105604",
-   "pelandobr/105605",
    "pelandobr/105606",
    "pelandobr/105607",
    "pelandobr/105608",
@@ -96154,7 +96152,9 @@
    "pelandobr/105900",
    "pelandobr/105901",
    "pelandobr/105902",
-   "pelandobr/105903"
+   "pelandobr/105903",
+   "pelandobr/105904",
+   "pelandobr/105905"
   ]
  }
 }
