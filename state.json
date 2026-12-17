@@ -1160,7 +1160,6 @@
    "OFERTAVIPML": "2026-12-11T01:50:27.051634+00:00",
    "OFFAQUI": "2026-12-16T16:10:28.991857+00:00",
    "OFFAQUIHOJE": "2026-12-12T17:00:35.684875+00:00",
-   "OFFHOJE": "2026-12-10T18:10:33.363139+00:00",
    "OPAECONOMIZEI": "2026-12-16T12:30:25.025144+00:00",
    "OQMELI": "2026-12-12T05:50:32.564380+00:00",
    "PARABABYS": "2026-12-15T18:20:19.474507+00:00",
@@ -96089,6 +96088,9 @@
   "2 3 bundle meses nintendo nso resort sports|4000": {
    "achadosdotb": "2026-12-17T00:30:27.779418+00:00"
   },
+  "2 348 48h 99 anc buds jbl tune|340": {
+   "achadosdotb": "2026-12-17T18:10:36.401863+00:00"
+  },
   "2 4k baterias camera drone dupla gps gt8|600": {
    "achadosdotb": "2026-12-16T20:51:24.123208+00:00"
   },
@@ -96255,9 +96257,6 @@
   },
   "40 britania full hd roku smart tv|900": {
    "achadosdotb": "2026-12-16T22:40:20.218849+00:00"
-  },
-  "4050 512gb 8gb acer i5 nitro notebook ram|4860": {
-   "pelandobr": "2026-12-16T18:00:54.891026+00:00"
   },
   "40ml effaclar facial la posay roche serum|60": {
    "pelandobr": "2026-12-16T21:00:31.630328+00:00"
@@ -96558,31 +96557,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T18:00:31.348173+00:00"
+   "ultimo_ok": "2026-12-17T18:10:27.561780+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T18:00:27.900616+00:00"
+   "ultimo_ok": "2026-12-17T18:10:22.963629+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T18:00:34.491798+00:00"
+   "ultimo_ok": "2026-12-17T18:10:33.824920+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T18:00:34.740313+00:00"
+   "ultimo_ok": "2026-12-17T18:10:36.075254+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T18:00:36.653841+00:00"
+   "ultimo_ok": "2026-12-17T18:10:36.384000+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T18:00:31.946136+00:00"
+   "ultimo_ok": "2026-12-17T18:10:30.709973+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T18:00:30.951014+00:00"
+   "ultimo_ok": "2026-12-17T18:10:24.132685+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -96593,7 +96592,7 @@
  "telegram": {
   "offset": 617969575
  },
- "ultima_execucao": "2026-12-17T15:00:36-03:00",
+ "ultima_execucao": "2026-12-17T15:10:36-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -97119,8 +97118,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15229",
-   "achadosdotb/15230",
    "achadosdotb/15231",
    "achadosdotb/15232",
    "achadosdotb/15233",
@@ -97418,7 +97415,9 @@
    "achadosdotb/15528",
    "achadosdotb/15529",
    "achadosdotb/15530",
-   "achadosdotb/15531"
+   "achadosdotb/15531",
+   "achadosdotb/15532",
+   "achadosdotb/15533"
   ],
   "cupons_desconto": [
    "cupons_desconto/85088",
@@ -97723,7 +97722,6 @@
    "cupons_desconto/85387"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55180",
    "gurudaspromos/55181",
    "gurudaspromos/55182",
    "gurudaspromos/55183",
@@ -98022,7 +98020,8 @@
    "gurudaspromos/55476",
    "gurudaspromos/55477",
    "gurudaspromos/55478",
-   "gurudaspromos/55479"
+   "gurudaspromos/55479",
+   "gurudaspromos/55480"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -98511,7 +98510,6 @@
    "passageirodeprimeira/30186"
   ],
   "pechinchou": [
-   "pechinchou/246458",
    "pechinchou/246459",
    "pechinchou/246460",
    "pechinchou/246461",
@@ -98810,11 +98808,10 @@
    "pechinchou/246754",
    "pechinchou/246755",
    "pechinchou/246756",
-   "pechinchou/246757"
+   "pechinchou/246757",
+   "pechinchou/246758"
   ],
   "pelandobr": [
-   "pelandobr/105686",
-   "pelandobr/105687",
    "pelandobr/105688",
    "pelandobr/105689",
    "pelandobr/105690",
@@ -99112,7 +99109,9 @@
    "pelandobr/105982",
    "pelandobr/105983",
    "pelandobr/105984",
-   "pelandobr/105985"
+   "pelandobr/105985",
+   "pelandobr/105986",
+   "pelandobr/105987"
   ]
  }
 }
