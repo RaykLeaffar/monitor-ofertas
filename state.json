@@ -995,7 +995,6 @@
    "VEMNATAL": "2026-12-15T13:50:20.304384+00:00"
   },
   "magalu": {
-   "15PCMDEC": "2026-12-10T16:40:20.786646+00:00",
    "ASUS200": "2026-12-11T22:40:24.800556+00:00",
    "ASUS500": "2026-12-11T21:50:21.699969+00:00",
    "CARTEIRA320": "2026-12-11T15:30:29.180957+00:00",
@@ -1080,6 +1079,7 @@
    "CUPOM": "2026-12-12T03:30:25.231607+00:00",
    "CUPOMDISPONIVEL30": "2026-12-16T23:00:26.222844+00:00",
    "CUPOMESPECIAL30": "2026-12-14T14:00:40.676699+00:00",
+   "CUPOMRELAMPAGO": "2026-12-17T16:40:21.266961+00:00",
    "CUPOMRELAMPAGO30": "2026-12-14T14:00:40.676699+00:00",
    "D4MELI": "2026-12-13T14:50:17.550224+00:00",
    "DATADUPLAMELI": "2026-12-12T23:10:30.702600+00:00",
@@ -1124,6 +1124,7 @@
    "MELI12": "2026-12-17T14:00:31.129698+00:00",
    "MELI8R": "2026-12-17T16:10:22.146725+00:00",
    "MELI8T": "2026-12-13T12:40:19.424680+00:00",
+   "MELIAF": "2026-12-17T16:40:21.266961+00:00",
    "MELIASC12": "2026-12-14T18:30:27.721236+00:00",
    "MELICOMPRAAI": "2026-12-15T13:10:22.440269+00:00",
    "MELICUPOM": "2026-12-11T17:40:27.337304+00:00",
@@ -1193,7 +1194,7 @@
    "TDMELI": "2026-12-10T18:40:25.098169+00:00",
    "TECHMELI": "2026-12-12T00:10:22.495764+00:00",
    "TECHMELIHJ": "2026-12-12T14:10:22.126800+00:00",
-   "TECHMELIMAIS": "2026-12-17T16:10:22.146725+00:00",
+   "TECHMELIMAIS": "2026-12-17T16:40:21.266961+00:00",
    "TECHPRACASA": "2026-12-13T18:30:27.761192+00:00",
    "TOPACHADO": "2026-12-14T15:40:24.251082+00:00",
    "TQMELI1": "2026-12-12T18:50:20.064828+00:00",
@@ -63770,6 +63771,20 @@
    "quando": "2026-12-07T20:20:28.351245+00:00",
    "regs": []
   },
+  "60w 8000mah bateria led levar lugar potencia pra qualquer rgb som": {
+   "quando": "2026-12-17T16:40:43.109492+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-17",
+     "id": "gurudaspromos/55447",
+     "nome": "60W DE POTÊNCIA, LED RGB E BATERIA DE 8000MAH PRA LEVAR O SOM PRA QUALQUER LUGAR",
+     "preco": 250.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55447"
+    }
+   ]
+  },
   "64gb g06 moto motorola": {
    "quando": "2026-12-06T19:10:51.746800+00:00",
    "regs": [
@@ -79508,6 +79523,20 @@
    "quando": "2026-12-07T19:00:51.166577+00:00",
    "regs": []
   },
+  "brushless encarar funcao impacto potencia pra reparos servicos": {
+   "quando": "2026-12-17T16:40:40.316751+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-17",
+     "id": "gurudaspromos/55446",
+     "nome": "POTÊNCIA BRUSHLESS E FUNÇÃO DE IMPACTO PRA ENCARAR OS SERVIÇOS E REPAROS",
+     "preco": 157.5,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55446"
+    }
+   ]
+  },
   "buds core galaxy samsung": {
    "quando": "2026-12-07T01:20:31.029864+00:00",
    "regs": [
@@ -91868,30 +91897,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-11T22:41:33.711825+00:00",
-   "final": 4109.0,
-   "link": "https://tecno.click/jko",
-   "loja": "magalu",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Samsung 70 Crystal UHD 4K com Xbox Cloud Gaming e TV Plus",
-   "normal": 4109.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14730"
-  },
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-11T22:41:34.462788+00:00",
-   "final": 327.82,
-   "link": "https://tecno.click/k97",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Teclado Mecânico Basike Tri-Mode RGB",
-   "normal": 327.82,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14731"
-  },
-  {
    "canal": "pelandobr",
    "data": "2026-12-11T22:50:25.771322+00:00",
    "final": 54.0,
@@ -95514,12 +95519,33 @@
    "normal": 937.8,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/55442"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-17T16:40:40.316781+00:00",
+   "final": 157.5,
+   "link": "https://meli.la/1KYxqjb",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "POTÊNCIA BRUSHLESS E FUNÇÃO DE IMPACTO PRA ENCARAR OS SERVIÇOS E REPAROS",
+   "normal": 157.5,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55446"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-17T16:40:43.109521+00:00",
+   "final": 250.0,
+   "link": "https://meli.la/2icwtqN",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "60W DE POTÊNCIA, LED RGB E BATERIA DE 8000MAH PRA LEVAR O SOM PRA QUALQUER LUGAR",
+   "normal": 250.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55447"
   }
  ],
  "radar_vistos": {
-  "000 12 127v 12fc1nbp 3 ar btu condicionado|1700": {
-   "pechinchou": "2026-12-16T16:40:38.512438+00:00"
-  },
   "000 12 220v ar btu condicionado frio hi|1640": {
    "pechinchou": "2026-12-17T11:51:46.338176+00:00"
   },
@@ -95608,7 +95634,7 @@
    "pechinchou": "2026-12-16T20:30:26.602764+00:00"
   },
   "128gb 12mp 5000 50mp 5g 6 6gb 7|1180": {
-   "pechinchou": "2026-12-17T13:00:39.059346+00:00"
+   "pechinchou": "2026-12-17T16:40:33.175556+00:00"
   },
   "128gb 12mp 50mp 5g 6 6gb 7 a36|1280": {
    "pechinchou": "2026-12-17T13:21:33.555102+00:00"
@@ -95769,9 +95795,6 @@
   },
   "256gb 5g desempenho galaxy ia s25 top|3300": {
    "achadosdotb": "2026-12-16T19:40:48.143382+00:00"
-  },
-  "260l cycle dc35a defrost duplex electrolux freezer geladeira|1860": {
-   "cupons_desconto": "2026-12-16T16:40:38.500123+00:00"
   },
   "267 90 amazon marvels ps5 wolverine|260": {
    "achadosdotb": "2026-12-16T23:10:20.674716+00:00"
@@ -95957,6 +95980,9 @@
   "60 magnetico mecanico teclado|160": {
    "achadosdotb": "2026-12-17T01:40:26.728094+00:00"
   },
+  "60w 8000mah bateria led levar lugar potencia pra|240": {
+   "gurudaspromos": "2026-12-17T16:40:40.317563+00:00"
+  },
   "60w bassike bluetooth caixa ipx6 powerbank som|260": {
    "achadosdotb": "2026-12-16T17:10:41.905817+00:00"
   },
@@ -96020,6 +96046,9 @@
   "amoled cardiaco fit3 galaxy monitor smartwatch tela|160": {
    "achadosdotb": "2026-12-17T12:10:29.131026+00:00"
   },
+  "anc f8 fone ouvido picun pro|300": {
+   "pelandobr": "2026-12-17T16:40:33.172402+00:00"
+  },
   "android compativel consoles controle ios nano pc smart|360": {
    "pelandobr": "2026-12-16T18:40:26.016052+00:00"
   },
@@ -96071,6 +96100,9 @@
   "bros jogo mario nintendo super switch wonder|220": {
    "cupons_desconto": "2026-12-17T14:00:36.477426+00:00"
   },
+  "brushless encarar funcao impacto potencia pra reparos servicos|160": {
+   "gurudaspromos": "2026-12-17T16:40:33.176447+00:00"
+  },
   "buds cancelamento core fio fone galaxy inteligente interprete|180": {
    "pechinchou": "2026-12-16T20:30:26.600089+00:00"
   },
@@ -96085,9 +96117,6 @@
   },
   "chegou verao|60": {
    "gurudaspromos": "2026-12-16T18:21:29.733209+00:00"
-  },
-  "chinelo masculino mizuno slide wave|220": {
-   "cupons_desconto": "2026-12-16T16:40:36.879947+00:00"
   },
   "collection hearts iii kingdom ps5|300": {
    "achadosdotb": "2026-12-17T01:21:24.552424+00:00"
@@ -96141,31 +96170,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T16:30:31.407373+00:00"
+   "ultimo_ok": "2026-12-17T16:40:27.722806+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T16:30:28.397363+00:00"
+   "ultimo_ok": "2026-12-17T16:40:24.634856+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T16:30:37.582487+00:00"
+   "ultimo_ok": "2026-12-17T16:40:30.052339+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T16:30:38.076691+00:00"
+   "ultimo_ok": "2026-12-17T16:40:30.444452+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T16:30:39.420419+00:00"
+   "ultimo_ok": "2026-12-17T16:40:33.138810+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T16:30:34.502111+00:00"
+   "ultimo_ok": "2026-12-17T16:40:28.160046+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T16:30:28.896712+00:00"
+   "ultimo_ok": "2026-12-17T16:40:27.271282+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -96176,7 +96205,7 @@
  "telegram": {
   "offset": 617969575
  },
- "ultima_execucao": "2026-12-17T13:30:39-03:00",
+ "ultima_execucao": "2026-12-17T13:40:43-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -96702,8 +96731,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15213",
-   "achadosdotb/15214",
    "achadosdotb/15215",
    "achadosdotb/15216",
    "achadosdotb/15217",
@@ -97001,7 +97028,9 @@
    "achadosdotb/15512",
    "achadosdotb/15513",
    "achadosdotb/15514",
-   "achadosdotb/15515"
+   "achadosdotb/15515",
+   "achadosdotb/15516",
+   "achadosdotb/15517"
   ],
   "cupons_desconto": [
    "cupons_desconto/85085",
@@ -97306,9 +97335,6 @@
    "cupons_desconto/85384"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55146",
-   "gurudaspromos/55147",
-   "gurudaspromos/55148",
    "gurudaspromos/55149",
    "gurudaspromos/55150",
    "gurudaspromos/55151",
@@ -97605,7 +97631,10 @@
    "gurudaspromos/55442",
    "gurudaspromos/55443",
    "gurudaspromos/55444",
-   "gurudaspromos/55445"
+   "gurudaspromos/55445",
+   "gurudaspromos/55446",
+   "gurudaspromos/55447",
+   "gurudaspromos/55448"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -98088,10 +98117,10 @@
    "passageirodeprimeira/30180",
    "passageirodeprimeira/30181",
    "passageirodeprimeira/30182",
-   "passageirodeprimeira/30183"
+   "passageirodeprimeira/30183",
+   "passageirodeprimeira/30184"
   ],
   "pechinchou": [
-   "pechinchou/246432",
    "pechinchou/246433",
    "pechinchou/246434",
    "pechinchou/246435",
@@ -98390,11 +98419,10 @@
    "pechinchou/246728",
    "pechinchou/246729",
    "pechinchou/246730",
-   "pechinchou/246731"
+   "pechinchou/246731",
+   "pechinchou/246732"
   ],
   "pelandobr": [
-   "pelandobr/105671",
-   "pelandobr/105672",
    "pelandobr/105673",
    "pelandobr/105674",
    "pelandobr/105675",
@@ -98692,7 +98720,9 @@
    "pelandobr/105967",
    "pelandobr/105968",
    "pelandobr/105969",
-   "pelandobr/105970"
+   "pelandobr/105970",
+   "pelandobr/105971",
+   "pelandobr/105972"
   ]
  }
 }
