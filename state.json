@@ -944,6 +944,7 @@
   "aliexpress": {
    "AEDEZ01": "2026-12-17T01:40:24.799555+00:00",
    "AEDEZ03": "2026-12-17T18:00:25.204805+00:00",
+   "BRYAM80": "2026-12-17T21:40:27.939512+00:00",
    "FF0332": "2026-12-14T14:30:42.818719+00:00",
    "IFPBDQ1L": "2026-12-17T13:10:30.008988+00:00",
    "IFPIPJWN": "2026-12-14T16:20:22.544424+00:00",
@@ -1051,7 +1052,7 @@
    "RELOGIO300": "2026-12-17T15:10:31.901443+00:00",
    "TEL200": "2026-12-17T13:00:25.571071+00:00",
    "TEL50": "2026-12-16T12:30:25.025144+00:00",
-   "TEL500": "2026-12-16T21:59:41.927403+00:00",
+   "TEL500": "2026-12-17T21:40:27.939512+00:00",
    "TOMA100": "2026-12-15T14:00:25.421376+00:00",
    "TOMA150": "2026-12-17T14:20:21.261431+00:00",
    "TOMA200": "2026-12-17T15:30:24.181067+00:00",
@@ -33760,6 +33761,20 @@
      "preco": 256.0,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/54386"
+    }
+   ]
+  },
+  "20 essentials graphic moletom nature puma": {
+   "quando": "2026-12-17T21:40:33.825376+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-17",
+     "id": "gurudaspromos/55507",
+     "nome": "Moletom Puma Essentials Nature 20 Graphic",
+     "preco": 199.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55507"
     }
    ]
   },
@@ -94076,18 +94091,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-12T02:20:25.729450+00:00",
-   "final": 152.1,
-   "link": "https://tecno.click/fiv",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "The Adventures Of Elliot - PS5 Mídia Física Oferta",
-   "normal": 152.1,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14764"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-12T03:40:47.287761+00:00",
    "final": 1401.07,
    "link": "https://tecno.click/fpo",
@@ -97721,6 +97724,18 @@
    "normal": 2228.55,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15566"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-17T21:40:33.825403+00:00",
+   "final": 199.0,
+   "link": "https://meli.la/2ERBKAm",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Moletom Puma Essentials Nature 20 Graphic",
+   "normal": 199.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55507"
   }
  ],
  "radar_vistos": {
@@ -97943,6 +97958,9 @@
   "2 endless fantasy granblue ragnarok relink switch|260": {
    "achadosdotb": "2026-12-17T01:10:24.827739+00:00"
   },
+  "20 essentials graphic moletom nature puma|200": {
+   "gurudaspromos": "2026-12-17T21:40:33.057224+00:00"
+  },
   "200w 20khz 35hz 36h 39000mah 4 5 909|960": {
    "pechinchou": "2026-12-16T23:21:21.057343+00:00"
   },
@@ -98061,9 +98079,6 @@
   },
   "4 automatico bocas clarice delicato fogao gas inox|480": {
    "pelandobr": "2026-12-16T23:51:29.699801+00:00"
-  },
-  "4 controle dualshock fio playstation sem|200": {
-   "pechinchou": "2026-12-16T21:30:32.280497+00:00"
   },
   "4 controle dualshock fio ps4 sem|200": {
    "achadosdotb": "2026-12-17T01:00:30.347188+00:00"
@@ -98397,31 +98412,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T21:30:30.040054+00:00"
+   "ultimo_ok": "2026-12-17T21:40:29.141565+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T21:30:29.558730+00:00"
+   "ultimo_ok": "2026-12-17T21:40:28.588959+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T21:30:30.568998+00:00"
+   "ultimo_ok": "2026-12-17T21:40:29.816118+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T21:30:30.849650+00:00"
+   "ultimo_ok": "2026-12-17T21:40:32.702135+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T21:30:31.122303+00:00"
+   "ultimo_ok": "2026-12-17T21:40:33.019497+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T21:30:30.311573+00:00"
+   "ultimo_ok": "2026-12-17T21:40:29.461629+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T21:30:29.774829+00:00"
+   "ultimo_ok": "2026-12-17T21:40:28.853770+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -98432,7 +98447,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-17T18:30:31-03:00",
+ "ultima_execucao": "2026-12-17T18:40:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -98966,8 +98981,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15268",
-   "achadosdotb/15269",
    "achadosdotb/15270",
    "achadosdotb/15271",
    "achadosdotb/15272",
@@ -99265,7 +99278,9 @@
    "achadosdotb/15567",
    "achadosdotb/15568",
    "achadosdotb/15569",
-   "achadosdotb/15570"
+   "achadosdotb/15570",
+   "achadosdotb/15571",
+   "achadosdotb/15572"
   ],
   "cupons_desconto": [
    "cupons_desconto/85094",
@@ -99570,7 +99585,6 @@
    "cupons_desconto/85393"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55207",
    "gurudaspromos/55208",
    "gurudaspromos/55209",
    "gurudaspromos/55210",
@@ -99869,7 +99883,8 @@
    "gurudaspromos/55503",
    "gurudaspromos/55504",
    "gurudaspromos/55505",
-   "gurudaspromos/55506"
+   "gurudaspromos/55506",
+   "gurudaspromos/55507"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -100095,7 +100110,8 @@
    "melhoresdestinos/20745",
    "melhoresdestinos/20746",
    "melhoresdestinos/20747",
-   "melhoresdestinos/20748"
+   "melhoresdestinos/20748",
+   "melhoresdestinos/20749"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -100366,8 +100382,6 @@
    "passageirodeprimeira/30192"
   ],
   "pechinchou": [
-   "pechinchou/246503",
-   "pechinchou/246504",
    "pechinchou/246505",
    "pechinchou/246506",
    "pechinchou/246507",
@@ -100665,10 +100679,11 @@
    "pechinchou/246799",
    "pechinchou/246800",
    "pechinchou/246801",
-   "pechinchou/246802"
+   "pechinchou/246802",
+   "pechinchou/246803",
+   "pechinchou/246804"
   ],
   "pelandobr": [
-   "pelandobr/105721",
    "pelandobr/105722",
    "pelandobr/105723",
    "pelandobr/105724",
@@ -100967,7 +100982,8 @@
    "pelandobr/106017",
    "pelandobr/106018",
    "pelandobr/106019",
-   "pelandobr/106020"
+   "pelandobr/106020",
+   "pelandobr/106021"
   ]
  }
 }
