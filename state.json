@@ -948,7 +948,7 @@
    "AMAZON": "2026-12-10T19:40:22.647339+00:00",
    "BR5OFF": "2026-12-15T01:10:24.563679+00:00",
    "CASANATAL40": "2026-12-11T17:40:27.337304+00:00",
-   "CC15": "2026-12-17T11:00:27.279002+00:00",
+   "CC15": "2026-12-17T16:30:26.928318+00:00",
    "COLLECT20": "2026-12-10T22:10:24.021812+00:00",
    "CUPONS": "2026-12-12T18:00:31.273623+00:00",
    "CURTENATAL": "2026-12-12T15:30:27.704530+00:00",
@@ -1040,7 +1040,7 @@
    "TOMA150": "2026-12-17T14:20:21.261431+00:00",
    "TOMA200": "2026-12-17T15:30:24.181067+00:00",
    "TOMA250": "2026-12-12T15:10:20.601926+00:00",
-   "TOMA300": "2026-12-15T20:40:30.951768+00:00",
+   "TOMA300": "2026-12-17T16:30:26.928318+00:00",
    "TOMA350": "2026-12-12T00:40:22.842545+00:00",
    "TOMA500": "2026-12-12T00:00:31.997093+00:00",
    "UD12": "2026-12-11T14:30:30.374787+00:00",
@@ -95604,9 +95604,6 @@
   "127v 50 bancada dako eletrico forno grill litros|400": {
    "pechinchou": "2026-12-17T16:10:30.370265+00:00"
   },
-  "128 15 apple gb iphone|3500": {
-   "pechinchou": "2026-12-16T16:30:30.983577+00:00"
-  },
   "128 16 apple gb iphone ultramarino|4700": {
    "pechinchou": "2026-12-16T20:30:26.602764+00:00"
   },
@@ -95633,9 +95630,6 @@
   },
   "12gb 256gb 5g galaxy prata ram s25|3300": {
    "achadosdotb": "2026-12-16T23:10:20.675572+00:00"
-  },
-  "12kg automatica consul hasta lavar maquina|1360": {
-   "pechinchou": "2026-12-16T16:30:30.983132+00:00"
   },
   "12l 1500w aspirador electrolux funcao inox sopro|300": {
    "achadosdotb": "2026-12-16T18:51:58.370023+00:00"
@@ -96068,9 +96062,6 @@
   "boa frente horas passar pc pra|420": {
    "gurudaspromos": "2026-12-17T14:40:30.461893+00:00"
   },
-  "bocas cooktop eci04ep eos inducao quatro|760": {
-   "gurudaspromos": "2026-12-16T16:30:30.984676+00:00"
-  },
   "bom dako|200": {
    "gurudaspromos": "2026-12-17T14:20:53.245015+00:00"
   },
@@ -96119,14 +96110,14 @@
   "disney eletrica escova infantil oral princess|100": {
    "pelandobr": "2026-12-17T12:51:41.177990+00:00"
   },
-  "fio mecanico mouse office redragon sem teclado|180": {
-   "achadosdotb": "2026-12-16T16:30:30.982675+00:00"
-  },
   "flyer mesh puma runner tenis|180": {
    "gurudaspromos": "2026-12-16T19:40:48.150233+00:00"
   },
   "gamer jbl microfone quantum stream usb|380": {
    "pelandobr": "2026-12-17T12:21:35.551114+00:00"
+  },
+  "go jogos legion lenovo poderoso portatil|5420": {
+   "achadosdotb": "2026-12-17T16:30:39.436568+00:00"
   },
   "jogo marvels ps5 wolverine|160": {
    "cupons_desconto": "2026-12-17T14:20:47.252421+00:00"
@@ -96150,31 +96141,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T16:20:23.961326+00:00"
+   "ultimo_ok": "2026-12-17T16:30:31.407373+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T16:20:19.524824+00:00"
+   "ultimo_ok": "2026-12-17T16:30:28.397363+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T16:20:27.169896+00:00"
+   "ultimo_ok": "2026-12-17T16:30:37.582487+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T16:20:27.443034+00:00"
+   "ultimo_ok": "2026-12-17T16:30:38.076691+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T16:20:29.728159+00:00"
+   "ultimo_ok": "2026-12-17T16:30:39.420419+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T16:20:26.806162+00:00"
+   "ultimo_ok": "2026-12-17T16:30:34.502111+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T16:20:20.561951+00:00"
+   "ultimo_ok": "2026-12-17T16:30:28.896712+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -96185,7 +96176,7 @@
  "telegram": {
   "offset": 617969575
  },
- "ultima_execucao": "2026-12-17T13:20:52-03:00",
+ "ultima_execucao": "2026-12-17T13:30:39-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -96711,8 +96702,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15211",
-   "achadosdotb/15212",
    "achadosdotb/15213",
    "achadosdotb/15214",
    "achadosdotb/15215",
@@ -97010,7 +96999,9 @@
    "achadosdotb/15510",
    "achadosdotb/15511",
    "achadosdotb/15512",
-   "achadosdotb/15513"
+   "achadosdotb/15513",
+   "achadosdotb/15514",
+   "achadosdotb/15515"
   ],
   "cupons_desconto": [
    "cupons_desconto/85085",
@@ -97315,7 +97306,6 @@
    "cupons_desconto/85384"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55145",
    "gurudaspromos/55146",
    "gurudaspromos/55147",
    "gurudaspromos/55148",
@@ -97614,7 +97604,8 @@
    "gurudaspromos/55441",
    "gurudaspromos/55442",
    "gurudaspromos/55443",
-   "gurudaspromos/55444"
+   "gurudaspromos/55444",
+   "gurudaspromos/55445"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -98100,9 +98091,6 @@
    "passageirodeprimeira/30183"
   ],
   "pechinchou": [
-   "pechinchou/246429",
-   "pechinchou/246430",
-   "pechinchou/246431",
    "pechinchou/246432",
    "pechinchou/246433",
    "pechinchou/246434",
@@ -98399,10 +98387,12 @@
    "pechinchou/246725",
    "pechinchou/246726",
    "pechinchou/246727",
-   "pechinchou/246728"
+   "pechinchou/246728",
+   "pechinchou/246729",
+   "pechinchou/246730",
+   "pechinchou/246731"
   ],
   "pelandobr": [
-   "pelandobr/105670",
    "pelandobr/105671",
    "pelandobr/105672",
    "pelandobr/105673",
@@ -98701,7 +98691,8 @@
    "pelandobr/105966",
    "pelandobr/105967",
    "pelandobr/105968",
-   "pelandobr/105969"
+   "pelandobr/105969",
+   "pelandobr/105970"
   ]
  }
 }
