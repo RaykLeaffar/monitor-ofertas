@@ -49156,6 +49156,20 @@
     }
    ]
   },
+  "4 44 cool mizuno ride tenis": {
+   "quando": "2026-12-17T11:40:26.102052+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-17",
+     "id": "pelandobr/105925",
+     "nome": "Tênis Mizuno Cool Ride 4 Preto - 44",
+     "preco": 146.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/105925"
+    }
+   ]
+  },
   "4 5 60h anc bluetooth h3 headphone hi qcy res": {
    "quando": "2026-12-12T22:10:56.265845+00:00",
    "regs": []
@@ -90117,18 +90131,6 @@
  "radar_quase": [
   {
    "canal": "gurudaspromos",
-   "data": "2026-12-11T16:10:48.297114+00:00",
-   "final": 249.56,
-   "link": "https://meli.la/1oZ2iYC",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "ATÉ O VENTILADOR JÁ TEM BLUETOOTH",
-   "normal": 249.56,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54531"
-  },
-  {
-   "canal": "gurudaspromos",
    "data": "2026-12-11T16:41:12.400482+00:00",
    "final": 5997.98,
    "link": "https://meli.la/1c1kHk9",
@@ -93763,6 +93765,18 @@
    "normal": 2778.0,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/55364"
+  },
+  {
+   "canal": "pelandobr",
+   "data": "2026-12-17T11:40:26.102083+00:00",
+   "final": 146.0,
+   "link": "https://pelando.promo/20eco",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Tênis Mizuno Cool Ride 4 Preto - 44",
+   "normal": 146.0,
+   "nota": 55,
+   "post": "https://t.me/pelandobr/105925"
   }
  ],
  "radar_vistos": {
@@ -94067,6 +94081,9 @@
   "3d color creality i7 impressao multicolor rapida|3140": {
    "achadosdotb": "2026-12-16T19:10:27.785620+00:00"
   },
+  "4 44 cool mizuno ride tenis|140": {
+   "pelandobr": "2026-12-17T11:40:25.068247+00:00"
+  },
   "4 automatico bocas clarice delicato fogao gas inox|480": {
    "pelandobr": "2026-12-16T23:51:29.699801+00:00"
   },
@@ -94341,31 +94358,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T11:30:28.822920+00:00"
+   "ultimo_ok": "2026-12-17T11:40:22.834634+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T11:30:27.883346+00:00"
+   "ultimo_ok": "2026-12-17T11:40:19.157675+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T11:30:30.950757+00:00"
+   "ultimo_ok": "2026-12-17T11:40:23.872940+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T11:30:31.312351+00:00"
+   "ultimo_ok": "2026-12-17T11:40:24.241764+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T11:30:31.662948+00:00"
+   "ultimo_ok": "2026-12-17T11:40:25.056403+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T11:30:30.496505+00:00"
+   "ultimo_ok": "2026-12-17T11:40:23.367946+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T11:30:28.321714+00:00"
+   "ultimo_ok": "2026-12-17T11:40:20.857512+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -94376,7 +94393,7 @@
  "telegram": {
   "offset": 617969571
  },
- "ultima_execucao": "2026-12-17T08:30:35-03:00",
+ "ultima_execucao": "2026-12-17T08:40:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -95460,8 +95477,6 @@
    "cupons_desconto/85372"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55072",
-   "gurudaspromos/55073",
    "gurudaspromos/55074",
    "gurudaspromos/55075",
    "gurudaspromos/55076",
@@ -95759,7 +95774,9 @@
    "gurudaspromos/55368",
    "gurudaspromos/55369",
    "gurudaspromos/55370",
-   "gurudaspromos/55371"
+   "gurudaspromos/55371",
+   "gurudaspromos/55372",
+   "gurudaspromos/55373"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -96228,8 +96245,6 @@
    "passageirodeprimeira/30176"
   ],
   "pechinchou": [
-   "pechinchou/246368",
-   "pechinchou/246369",
    "pechinchou/246370",
    "pechinchou/246371",
    "pechinchou/246372",
@@ -96527,10 +96542,11 @@
    "pechinchou/246664",
    "pechinchou/246665",
    "pechinchou/246666",
-   "pechinchou/246667"
+   "pechinchou/246667",
+   "pechinchou/246668",
+   "pechinchou/246669"
   ],
   "pelandobr": [
-   "pelandobr/105625",
    "pelandobr/105626",
    "pelandobr/105627",
    "pelandobr/105628",
@@ -96829,7 +96845,8 @@
    "pelandobr/105921",
    "pelandobr/105922",
    "pelandobr/105923",
-   "pelandobr/105924"
+   "pelandobr/105924",
+   "pelandobr/105925"
   ]
  }
 }
