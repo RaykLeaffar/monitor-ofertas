@@ -948,7 +948,6 @@
    "BARBALIUS10": "2026-12-15T23:30:20.942691+00:00",
    "BDMEL18": "2026-12-16T19:30:21.263216+00:00",
    "BKMELI": "2026-12-17T18:20:26.506447+00:00",
-   "BOAESCOLHAMELI": "2026-12-11T21:40:27.011221+00:00",
    "BOASFESTAS": "2026-12-16T20:40:17.204493+00:00",
    "BSJMEL1": "2026-12-16T15:30:28.710159+00:00",
    "BTMELI": "2026-12-12T21:50:20.586451+00:00",
@@ -100691,9 +100690,6 @@
   "20 aparelho floralis jantar pecas tramontina|220": {
    "gurudaspromos": "2026-12-18T00:00:27.967900+00:00"
   },
-  "20 essentials graphic moletom nature puma|200": {
-   "gurudaspromos": "2026-12-17T21:40:33.057224+00:00"
-  },
   "200 5 core despenca g2i hp livre mercado|3800": {
    "achadosdotb": "2026-12-18T18:30:59.212930+00:00"
   },
@@ -101031,31 +101027,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:30:30.701914+00:00"
+   "ultimo_ok": "2026-12-18T21:40:48.072477+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:30:30.057353+00:00"
+   "ultimo_ok": "2026-12-18T21:40:47.439020+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:30:31.375144+00:00"
+   "ultimo_ok": "2026-12-18T21:40:48.740124+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:30:31.678093+00:00"
+   "ultimo_ok": "2026-12-18T21:40:49.032026+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:30:32.013998+00:00"
+   "ultimo_ok": "2026-12-18T21:40:49.396171+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:30:31.058556+00:00"
+   "ultimo_ok": "2026-12-18T21:40:48.388826+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:30:30.360231+00:00"
+   "ultimo_ok": "2026-12-18T21:40:47.751905+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -101066,7 +101062,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T18:30:32-03:00",
+ "ultima_execucao": "2026-12-18T18:40:49-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -102208,7 +102204,6 @@
    "cupons_desconto/85420"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55374",
    "gurudaspromos/55375",
    "gurudaspromos/55376",
    "gurudaspromos/55377",
@@ -102507,7 +102502,8 @@
    "gurudaspromos/55670",
    "gurudaspromos/55671",
    "gurudaspromos/55672",
-   "gurudaspromos/55673"
+   "gurudaspromos/55673",
+   "gurudaspromos/55674"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -103350,7 +103346,6 @@
    "pechinchou/247013"
   ],
   "pelandobr": [
-   "pelandobr/105857",
    "pelandobr/105858",
    "pelandobr/105859",
    "pelandobr/105860",
@@ -103649,7 +103644,8 @@
    "pelandobr/106153",
    "pelandobr/106154",
    "pelandobr/106155",
-   "pelandobr/106156"
+   "pelandobr/106156",
+   "pelandobr/106157"
   ]
  }
 }
