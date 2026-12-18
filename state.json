@@ -1063,7 +1063,6 @@
    "EQUILIBRIOML": "2026-12-16T11:50:18.656283+00:00",
    "ESPECIAL": "2026-12-18T11:30:43.236006+00:00",
    "EXCLUSIVONOMELI": "2026-12-14T17:10:24.029798+00:00",
-   "F8MELI": "2026-12-11T14:10:22.414379+00:00",
    "FAVORITO15": "2026-12-11T20:40:33.737034+00:00",
    "FERRAMENTAS": "2026-12-12T12:50:23.773660+00:00",
    "FORTUNATAL": "2026-12-14T13:50:23.729271+00:00",
@@ -89119,6 +89118,20 @@
     }
    ]
   },
+  "esportivo ocasiao pra qualquer usar visual": {
+   "quando": "2026-12-18T14:10:35.155239+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-18",
+     "id": "gurudaspromos/55584",
+     "nome": "VISUAL ESPORTIVO PRA USAR EM QUALQUER OCASIÃO",
+     "preco": 196.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55584"
+    }
+   ]
+  },
   "esportivo rotina versatilidade visual": {
    "quando": "2026-12-07T17:50:27.084341+00:00",
    "regs": [
@@ -95906,18 +95919,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pechinchou",
-   "data": "2026-12-12T15:30:30.301986+00:00",
-   "final": 123.0,
-   "link": "https://pechin.co/133144",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Tênis Carina Jr Bdp Puma",
-   "normal": 123.0,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/245694"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-12T15:40:43.100496+00:00",
    "final": 314.0,
@@ -99553,6 +99554,18 @@
    "normal": 1599.0,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/55581"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-18T14:10:35.155264+00:00",
+   "final": 196.0,
+   "link": "https://meli.la/2pMXdTv",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "VISUAL ESPORTIVO PRA USAR EM QUALQUER OCASIÃO",
+   "normal": 196.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55584"
   }
  ],
  "radar_vistos": {
@@ -99594,9 +99607,6 @@
   },
   "1 49 agressiva air iphone livre mercado off|6840": {
    "achadosdotb": "2026-12-18T14:00:37.824338+00:00"
-  },
-  "1 5 aparador oneblade pelos pente philips|120": {
-   "gurudaspromos": "2026-12-17T14:10:26.728846+00:00"
   },
   "1 91 bluetooth ip68 relogio smartwatch unissex|180": {
    "pelandobr": "2026-12-18T13:21:12.522667+00:00"
@@ -99935,9 +99945,6 @@
   "5 6 8 capacidade litros pre programadas receitas|260": {
    "gurudaspromos": "2026-12-17T16:00:45.933311+00:00"
   },
-  "5 7600x3d 96mb amd cache jogos performance ryzen|1560": {
-   "achadosdotb": "2026-12-17T14:10:26.726147+00:00"
-  },
   "5 alexa compacta echo potente show som tela|620": {
    "achadosdotb": "2026-12-17T18:00:36.678039+00:00"
   },
@@ -100143,6 +100150,12 @@
   "ergonomico lift logitech mouse vertical|240": {
    "achadosdotb": "2026-12-17T20:10:24.096476+00:00"
   },
+  "esportivo ocasiao pra qualquer usar visual|200": {
+   "gurudaspromos": "2026-12-18T14:10:31.615537+00:00"
+  },
+  "esse explorar hora mundo|380": {
+   "gurudaspromos": "2026-12-18T14:10:35.156231+00:00"
+  },
   "fio g321 gamer headset logitech sem|300": {
    "achadosdotb": "2026-12-17T22:00:23.699463+00:00"
   },
@@ -100174,31 +100187,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T14:00:36.034838+00:00"
+   "ultimo_ok": "2026-12-18T14:10:28.973473+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T14:00:34.456031+00:00"
+   "ultimo_ok": "2026-12-18T14:10:28.083635+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T14:00:37.076043+00:00"
+   "ultimo_ok": "2026-12-18T14:10:30.794339+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T14:00:37.387655+00:00"
+   "ultimo_ok": "2026-12-18T14:10:31.145404+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T14:00:37.804562+00:00"
+   "ultimo_ok": "2026-12-18T14:10:31.575490+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T14:00:36.674725+00:00"
+   "ultimo_ok": "2026-12-18T14:10:29.440175+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T14:00:34.803751+00:00"
+   "ultimo_ok": "2026-12-18T14:10:28.529977+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -100209,7 +100222,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T11:00:44-03:00",
+ "ultima_execucao": "2026-12-18T11:10:35-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -101347,10 +101360,6 @@
    "cupons_desconto/85406"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55282",
-   "gurudaspromos/55283",
-   "gurudaspromos/55284",
-   "gurudaspromos/55285",
    "gurudaspromos/55286",
    "gurudaspromos/55287",
    "gurudaspromos/55288",
@@ -101646,7 +101655,11 @@
    "gurudaspromos/55578",
    "gurudaspromos/55579",
    "gurudaspromos/55580",
-   "gurudaspromos/55581"
+   "gurudaspromos/55581",
+   "gurudaspromos/55582",
+   "gurudaspromos/55583",
+   "gurudaspromos/55584",
+   "gurudaspromos/55585"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -102159,8 +102172,6 @@
    "passageirodeprimeira/30198"
   ],
   "pechinchou": [
-   "pechinchou/246613",
-   "pechinchou/246614",
    "pechinchou/246615",
    "pechinchou/246616",
    "pechinchou/246617",
@@ -102458,10 +102469,11 @@
    "pechinchou/246909",
    "pechinchou/246910",
    "pechinchou/246911",
-   "pechinchou/246912"
+   "pechinchou/246912",
+   "pechinchou/246913",
+   "pechinchou/246914"
   ],
   "pelandobr": [
-   "pelandobr/105787",
    "pelandobr/105788",
    "pelandobr/105789",
    "pelandobr/105790",
@@ -102760,7 +102772,8 @@
    "pelandobr/106083",
    "pelandobr/106084",
    "pelandobr/106085",
-   "pelandobr/106086"
+   "pelandobr/106086",
+   "pelandobr/106087"
   ]
  }
 }
