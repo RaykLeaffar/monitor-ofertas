@@ -1011,7 +1011,6 @@
    "TOMA300": "2026-12-17T19:10:18.294368+00:00",
    "TOMA350": "2026-12-12T00:40:22.842545+00:00",
    "TOMA500": "2026-12-12T00:00:31.997093+00:00",
-   "UD12": "2026-12-11T14:30:30.374787+00:00",
    "WATCH8": "2026-12-17T19:40:19.439384+00:00"
   },
   "mercadolivre": {
@@ -1055,7 +1054,7 @@
    "DATADUPLA": "2026-12-18T00:20:17.575929+00:00",
    "DATADUPLAMELI": "2026-12-12T23:10:30.702600+00:00",
    "DESCONTA": "2026-12-17T13:20:24.155832+00:00",
-   "DESCONTABF300": "2026-12-15T12:10:16.701512+00:00",
+   "DESCONTABF300": "2026-12-18T14:30:32.900859+00:00",
    "DESCONTACO": "2026-12-18T12:50:23.652232+00:00",
    "DESCONTODOML30": "2026-12-14T22:20:20.993861+00:00",
    "ECONOMIANACOMPRA25": "2026-12-17T19:30:23.146296+00:00",
@@ -1095,12 +1094,13 @@
    "MELICOMPRAAI": "2026-12-15T13:10:22.440269+00:00",
    "MELICUPOM": "2026-12-11T17:40:27.337304+00:00",
    "MELIELSEVE": "2026-12-18T14:20:39.635108+00:00",
-   "MELIGARANTE35": "2026-12-17T13:30:47.881442+00:00",
+   "MELIGARANTE35": "2026-12-18T14:30:32.900859+00:00",
    "MELIHOJE": "2026-12-12T22:30:24.996151+00:00",
    "MELIJAB": "2026-12-18T12:40:25.679446+00:00",
    "MELIJO": "2026-12-12T16:00:26.553605+00:00",
    "MELIMAIS": "2026-12-11T23:50:19.965704+00:00",
    "MELIMAISTECH": "2026-12-17T16:00:36.301247+00:00",
+   "MELIMAISTEMTEC": "2026-12-18T14:30:32.900859+00:00",
    "MELIMAISTEMTECH": "2026-12-18T12:10:17.652480+00:00",
    "MELIMAYBELLINE": "2026-12-12T16:20:23.511495+00:00",
    "MELIOFF35": "2026-12-17T13:50:17.740695+00:00",
@@ -1179,7 +1179,6 @@
   },
   "netshoes": {
    "25JBL": "2026-12-14T13:00:35.088941+00:00",
-   "BELEZA": "2026-12-11T14:30:30.374787+00:00",
    "CUPOMVALIDO": "2026-12-12T23:50:23.050420+00:00",
    "DATADUPLA": "2026-12-13T16:00:30.093991+00:00",
    "FUT20": "2026-12-14T01:20:24.434388+00:00",
@@ -37053,7 +37052,7 @@
    "regs": []
   },
   "256 49 air desconto gb iphone livre mercado tem": {
-   "quando": "2026-12-12T17:40:53.203070+00:00",
+   "quando": "2026-12-18T14:30:41.911314+00:00",
    "regs": [
     {
      "canal": "gurudaspromos",
@@ -85640,6 +85639,20 @@
     }
    ]
   },
+  "correr gosta nike nos pes pra quem": {
+   "quando": "2026-12-18T14:30:43.040030+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-18",
+     "id": "gurudaspromos/55592",
+     "nome": "PRA QUEM GOSTA DE CORRER COM NIKE NOS PÉS",
+     "preco": 359.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55592"
+    }
+   ]
+  },
   "corrida goya masculino mizuno tenis": {
    "quando": "2026-12-10T16:00:44.058141+00:00",
    "regs": [
@@ -95933,30 +95946,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pechinchou",
-   "data": "2026-12-12T15:50:25.035628+00:00",
-   "final": 104.0,
-   "link": "https://pechin.co/162622",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Camiseta Calvin Klein Masculino Cm6pc01tc333",
-   "normal": 104.0,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/245705"
-  },
-  {
-   "canal": "gurudaspromos",
-   "data": "2026-12-12T15:50:25.630148+00:00",
-   "final": 123.75,
-   "link": "https://meli.la/2HfCSjc",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "Tênis Carina Jr Bdp Puma Somente 34",
-   "normal": 123.0,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54694"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-12T16:11:49.364241+00:00",
    "final": 208.3,
@@ -99580,6 +99569,30 @@
    "normal": 5224.0,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/55587"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-18T14:30:41.911363+00:00",
+   "final": 5224.0,
+   "link": "https://tecno.click/un3",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "iPhone Air 256 GB tem desconto de 49% no Mercado Livre",
+   "normal": 6569.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15617"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-18T14:30:43.040063+00:00",
+   "final": 359.0,
+   "link": "https://meli.la/22QRY21",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "PRA QUEM GOSTA DE CORRER COM NIKE NOS PÉS",
+   "normal": 359.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55592"
   }
  ],
  "radar_vistos": {
@@ -99603,6 +99616,9 @@
   },
   "09tw2rurck00 220v 9000 ar btus condicionado eco frio|1400": {
    "cupons_desconto": "2026-12-17T20:51:16.991417+00:00"
+  },
+  "1 110w 2 20khz 40hz arc bluetooth cinema|720": {
+   "pechinchou": "2026-12-18T14:30:41.912867+00:00"
   },
   "1 127v 5 5l 700w capacidade ebs30 electrolux|220": {
    "cupons_desconto": "2026-12-18T00:40:27.569869+00:00"
@@ -99828,6 +99844,9 @@
   },
   "250 38 55 barata cupom mais qled sai|2220": {
    "achadosdotb": "2026-12-17T21:20:38.543721+00:00"
+  },
+  "256 49 air desconto gb iphone livre mercado|5220": {
+   "achadosdotb": "2026-12-18T14:30:38.954353+00:00"
   },
   "256 air autorizado claro distribuidor dourado esim gb|5220": {
    "pechinchou": "2026-12-18T13:10:35.296351+00:00"
@@ -100152,6 +100171,9 @@
   "conecte estilo organize praticidade se sua vida|940": {
    "gurudaspromos": "2026-12-17T16:20:45.703948+00:00"
   },
+  "correr gosta nike nos pes pra quem|360": {
+   "gurudaspromos": "2026-12-18T14:30:41.919179+00:00"
+  },
   "defy masculino nike run tenis|260": {
    "pelandobr": "2026-12-17T17:40:47.056345+00:00"
   },
@@ -100198,31 +100220,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T14:20:45.421641+00:00"
+   "ultimo_ok": "2026-12-18T14:30:36.823309+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T14:20:42.889710+00:00"
+   "ultimo_ok": "2026-12-18T14:30:34.108145+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T14:20:49.080094+00:00"
+   "ultimo_ok": "2026-12-18T14:30:38.259223+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T14:20:49.388569+00:00"
+   "ultimo_ok": "2026-12-18T14:30:38.592558+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T14:20:49.862224+00:00"
+   "ultimo_ok": "2026-12-18T14:30:38.918397+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T14:20:45.981657+00:00"
+   "ultimo_ok": "2026-12-18T14:30:37.859485+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T14:20:43.678688+00:00"
+   "ultimo_ok": "2026-12-18T14:30:34.531860+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -100233,7 +100255,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T11:21:27-03:00",
+ "ultima_execucao": "2026-12-18T11:30:43-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -100767,7 +100789,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15315",
    "achadosdotb/15316",
    "achadosdotb/15317",
    "achadosdotb/15318",
@@ -101066,7 +101087,8 @@
    "achadosdotb/15613",
    "achadosdotb/15614",
    "achadosdotb/15615",
-   "achadosdotb/15616"
+   "achadosdotb/15616",
+   "achadosdotb/15617"
   ],
   "cupons_desconto": [
    "cupons_desconto/85107",
@@ -101371,10 +101393,6 @@
    "cupons_desconto/85406"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55289",
-   "gurudaspromos/55290",
-   "gurudaspromos/55291",
-   "gurudaspromos/55292",
    "gurudaspromos/55293",
    "gurudaspromos/55294",
    "gurudaspromos/55295",
@@ -101670,7 +101688,11 @@
    "gurudaspromos/55585",
    "gurudaspromos/55586",
    "gurudaspromos/55587",
-   "gurudaspromos/55588"
+   "gurudaspromos/55588",
+   "gurudaspromos/55589",
+   "gurudaspromos/55590",
+   "gurudaspromos/55591",
+   "gurudaspromos/55592"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -102184,11 +102206,6 @@
    "passageirodeprimeira/30198"
   ],
   "pechinchou": [
-   "pechinchou/246618",
-   "pechinchou/246619",
-   "pechinchou/246620",
-   "pechinchou/246621",
-   "pechinchou/246622",
    "pechinchou/246623",
    "pechinchou/246624",
    "pechinchou/246625",
@@ -102483,11 +102500,14 @@
    "pechinchou/246914",
    "pechinchou/246915",
    "pechinchou/246916",
-   "pechinchou/246917"
+   "pechinchou/246917",
+   "pechinchou/246918",
+   "pechinchou/246919",
+   "pechinchou/246920",
+   "pechinchou/246921",
+   "pechinchou/246922"
   ],
   "pelandobr": [
-   "pelandobr/105790",
-   "pelandobr/105791",
    "pelandobr/105792",
    "pelandobr/105793",
    "pelandobr/105794",
@@ -102785,7 +102805,9 @@
    "pelandobr/106086",
    "pelandobr/106087",
    "pelandobr/106088",
-   "pelandobr/106089"
+   "pelandobr/106089",
+   "pelandobr/106090",
+   "pelandobr/106091"
   ]
  }
 }
