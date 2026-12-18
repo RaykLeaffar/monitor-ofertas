@@ -918,6 +918,7 @@
   },
   "kabum": {
    "ALEXACOMTELA": "2026-12-11T19:40:21.131799+00:00",
+   "HYPERX10": "2026-12-18T18:40:27.962217+00:00",
    "IMITABALEIA": "2026-12-11T19:20:23.801746+00:00",
    "SEMUVAPASSA": "2026-12-17T14:00:31.129698+00:00",
    "TIOLOGAN": "2026-12-17T14:20:21.261431+00:00",
@@ -1160,7 +1161,6 @@
    "FADA1ZAF": "2026-12-12T13:20:23.671465+00:00",
    "L1NDTPANETT0N310OFF": "2026-12-12T11:10:22.712741+00:00",
    "LOV1T010OFF": "2026-12-12T17:00:35.684875+00:00",
-   "LOVI1212": "2026-12-11T18:40:24.700670+00:00",
    "N4T4LM41SF3L1Z": "2026-12-16T14:00:32.795662+00:00",
    "NASH0COMPENSAF": "2026-12-13T03:20:19.683777+00:00",
    "PR3S3NT3D3Z3MBR0": "2026-12-14T13:30:27.938753+00:00",
@@ -50578,6 +50578,23 @@
     }
    ]
   },
+  "32l cadeira caixa mesa termica": {
+   "quando": "2026-12-18T18:40:39.914377+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-18",
+     "id": "gurudaspromos/55647",
+     "nome": "Caixa Termica 32L Com Mesa E Cadeira",
+     "preco": 331.0,
+     "qtd": [
+      32000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/55647"
+    }
+   ]
+  },
   "33 desconto galaxy imbativel livre mercado s12 tab tem ultra": {
    "quando": "2026-12-14T15:11:00.853504+00:00",
    "regs": [
@@ -96095,18 +96112,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-12T17:50:24.139606+00:00",
-   "final": 2929.0,
-   "link": "https://tecno.click/rsc",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Acer Aspire Go 15 com Core i5 fica 48% mais barato no Mercado Livre",
-   "normal": 2929.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14879"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-12T18:11:29.152384+00:00",
    "final": 4681.0,
    "link": "https://tecno.click/12o",
@@ -99741,6 +99746,18 @@
    "normal": 336.0,
    "nota": 55,
    "post": "https://t.me/pelandobr/106126"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-18T18:40:39.914419+00:00",
+   "final": 331.0,
+   "link": "https://meli.la/2jgHxQi",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Caixa Termica 32L Com Mesa E Cadeira",
+   "normal": 331.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55647"
   }
  ],
  "radar_vistos": {
@@ -99831,11 +99848,11 @@
   "12 70 edge fusion gb motorola ram|1940": {
    "cupons_desconto": "2026-12-17T22:51:10.648231+00:00"
   },
+  "12000 2 4 8r2e7aa bluetooth core dongle dpi|180": {
+   "cupons_desconto": "2026-12-18T18:40:37.484079+00:00"
+  },
   "12000btus 12fc air ar condicionado frio inverter prime|1620": {
    "pechinchou": "2026-12-18T03:40:28.565648+00:00"
-  },
-  "120hz 22 fhd lg monitor va|400": {
-   "achadosdotb": "2026-12-17T18:40:38.666904+00:00"
   },
   "120hz 27 fhd gamer ips monitor samsung|580": {
    "achadosdotb": "2026-12-18T15:00:40.153056+00:00"
@@ -99902,6 +99919,9 @@
   },
   "1500w 2 4 capacidade litros potencia pra praticidade|200": {
    "gurudaspromos": "2026-12-17T20:51:16.997858+00:00"
+  },
+  "16 256 apple gb iphone max pro titanio|9000": {
+   "cupons_desconto": "2026-12-18T18:40:37.484708+00:00"
   },
   "16 256 curadoria gb iphone maior pela plus|5700": {
    "achadosdotb": "2026-12-18T14:40:35.791322+00:00"
@@ -100032,6 +100052,9 @@
   "300w ba basike bluetooth caixa ipx6 portatil rad134|1120": {
    "achadosdotb": "2026-12-17T21:20:40.668370+00:00"
   },
+  "32l cadeira caixa mesa termica|340": {
+   "gurudaspromos": "2026-12-18T18:40:37.494735+00:00"
+  },
   "360 camera colorido e27 im6 intelbras noturno visao|200": {
    "achadosdotb": "2026-12-18T13:10:33.926955+00:00"
   },
@@ -100107,6 +100130,9 @@
   "4k alexa fire stick streaming tv|320": {
    "achadosdotb": "2026-12-17T21:10:29.249760+00:00"
   },
+  "5 auto grand gta playstation theft vi|360": {
+   "cupons_desconto": "2026-12-18T18:40:37.486317+00:00"
+  },
   "5 auto grand gta playstation theft vi|380": {
    "pechinchou": "2026-12-18T12:50:44.525797+00:00"
   },
@@ -100175,9 +100201,6 @@
   },
   "8 aloe aparelho barbear carga gillette mach3 sensitive|40": {
    "pechinchou": "2026-12-18T11:30:47.700391+00:00"
-  },
-  "abnt2 g213 gamer layout logitech teclado|360": {
-   "cupons_desconto": "2026-12-17T18:40:38.663631+00:00"
   },
   "acabamento air fritadeira fryer inox philco|440": {
    "pelandobr": "2026-12-17T20:10:23.029424+00:00"
@@ -100275,9 +100298,6 @@
   "e900wt eksa fone gamer ouvido|220": {
    "pelandobr": "2026-12-17T22:20:47.177338+00:00"
   },
-  "ecotank epson impressora l1350|860": {
-   "gurudaspromos": "2026-12-17T18:40:38.667962+00:00"
-  },
   "ergonomico lift logitech mouse vertical|240": {
    "achadosdotb": "2026-12-17T20:10:24.096476+00:00"
   },
@@ -100289,6 +100309,9 @@
   },
   "esse g67 motorola olha|1160": {
    "gurudaspromos": "2026-12-18T17:20:48.679633+00:00"
+  },
+  "filmes google imagem levar nivel outro pra qled|1680": {
+   "gurudaspromos": "2026-12-18T18:40:39.915260+00:00"
   },
   "filtrinho precinho|280": {
    "gurudaspromos": "2026-12-18T15:00:44.619431+00:00"
@@ -100318,31 +100341,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T18:30:54.164066+00:00"
+   "ultimo_ok": "2026-12-18T18:40:30.585660+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T18:30:51.339742+00:00"
+   "ultimo_ok": "2026-12-18T18:40:29.119271+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T18:30:57.765372+00:00"
+   "ultimo_ok": "2026-12-18T18:40:32.824359+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T18:30:58.198328+00:00"
+   "ultimo_ok": "2026-12-18T18:40:34.840181+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T18:30:59.191815+00:00"
+   "ultimo_ok": "2026-12-18T18:40:37.449968+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T18:30:54.627398+00:00"
+   "ultimo_ok": "2026-12-18T18:40:32.211327+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T18:30:51.790792+00:00"
+   "ultimo_ok": "2026-12-18T18:40:29.482951+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -100353,7 +100376,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T15:30:59-03:00",
+ "ultima_execucao": "2026-12-18T15:40:39-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -101193,10 +101216,6 @@
    "achadosdotb/15660"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85114",
-   "cupons_desconto/85115",
-   "cupons_desconto/85116",
-   "cupons_desconto/85117",
    "cupons_desconto/85118",
    "cupons_desconto/85119",
    "cupons_desconto/85120",
@@ -101492,11 +101511,13 @@
    "cupons_desconto/85410",
    "cupons_desconto/85411",
    "cupons_desconto/85412",
-   "cupons_desconto/85413"
+   "cupons_desconto/85413",
+   "cupons_desconto/85414",
+   "cupons_desconto/85415",
+   "cupons_desconto/85416",
+   "cupons_desconto/85417"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55347",
-   "gurudaspromos/55348",
    "gurudaspromos/55349",
    "gurudaspromos/55350",
    "gurudaspromos/55351",
@@ -101794,7 +101815,9 @@
    "gurudaspromos/55643",
    "gurudaspromos/55644",
    "gurudaspromos/55645",
-   "gurudaspromos/55646"
+   "gurudaspromos/55646",
+   "gurudaspromos/55647",
+   "gurudaspromos/55648"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -102318,12 +102341,10 @@
    "passageirodeprimeira/30204",
    "passageirodeprimeira/30205",
    "passageirodeprimeira/30206",
-   "passageirodeprimeira/30207"
+   "passageirodeprimeira/30207",
+   "passageirodeprimeira/30208"
   ],
   "pechinchou": [
-   "pechinchou/246681",
-   "pechinchou/246682",
-   "pechinchou/246683",
    "pechinchou/246684",
    "pechinchou/246685",
    "pechinchou/246686",
@@ -102620,10 +102641,12 @@
    "pechinchou/246978",
    "pechinchou/246979",
    "pechinchou/246980",
-   "pechinchou/246981"
+   "pechinchou/246981",
+   "pechinchou/246982",
+   "pechinchou/246983",
+   "pechinchou/246984"
   ],
   "pelandobr": [
-   "pelandobr/105828",
    "pelandobr/105829",
    "pelandobr/105830",
    "pelandobr/105831",
@@ -102922,7 +102945,8 @@
    "pelandobr/106124",
    "pelandobr/106125",
    "pelandobr/106126",
-   "pelandobr/106127"
+   "pelandobr/106127",
+   "pelandobr/106128"
   ]
  }
 }
