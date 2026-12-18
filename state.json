@@ -1179,7 +1179,7 @@
    "SUPERCUPOM": "2026-12-17T14:50:17.720682+00:00",
    "SUPERDESCONTO": "2026-12-12T13:00:29.965593+00:00",
    "SUPERMERCADO": "2026-12-16T16:10:28.991857+00:00",
-   "SUPERPROMO35": "2026-12-15T23:40:22.334888+00:00",
+   "SUPERPROMO35": "2026-12-18T00:00:25.746165+00:00",
    "TECHMELI": "2026-12-12T00:10:22.495764+00:00",
    "TECHMELIHJ": "2026-12-12T14:10:22.126800+00:00",
    "TECHMELIMAIS": "2026-12-17T17:50:30.183074+00:00",
@@ -33779,6 +33779,20 @@
   "20 51 71 aco inoxidavel laminas oneblade philips qp220": {
    "quando": "2026-12-07T11:20:25.309500+00:00",
    "regs": []
+  },
+  "20 aparelho floralis jantar pecas tramontina": {
+   "quando": "2026-12-18T00:00:29.157031+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-17",
+     "id": "gurudaspromos/55526",
+     "nome": "Aparelho de Jantar 20 Pecas Tramontina Floralis",
+     "preco": 215.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55526"
+    }
+   ]
   },
   "20 aparelho jantar lavinia pecas tramontina": {
    "quando": "2026-12-10T17:40:54.183705+00:00",
@@ -94396,18 +94410,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-12T05:50:35.993062+00:00",
-   "final": 245.0,
-   "link": "https://tecno.click/bkh",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Projetor Pctop PC2000 2000lm Preto por R$245",
-   "normal": 245.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14796"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-12T11:41:50.124087+00:00",
    "final": 1746.25,
@@ -98043,6 +98045,18 @@
    "normal": 4.71,
    "nota": 55,
    "post": "https://t.me/pelandobr/106029"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-18T00:00:29.157060+00:00",
+   "final": 215.0,
+   "link": "https://meli.la/14pPFTi",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Aparelho de Jantar 20 Pecas Tramontina Floralis",
+   "normal": 215.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55526"
   }
  ],
  "radar_vistos": {
@@ -98256,6 +98270,9 @@
   "2 endless fantasy granblue ragnarok relink switch|260": {
    "achadosdotb": "2026-12-17T01:10:24.827739+00:00"
   },
+  "20 aparelho floralis jantar pecas tramontina|220": {
+   "gurudaspromos": "2026-12-18T00:00:27.967900+00:00"
+  },
   "20 essentials graphic moletom nature puma|200": {
    "gurudaspromos": "2026-12-17T21:40:33.057224+00:00"
   },
@@ -98339,9 +98356,6 @@
   "32 bluetooth efl fi hd smart tv wi|860": {
    "pechinchou": "2026-12-17T13:50:40.520279+00:00"
   },
-  "32 curtir favoritos filmes philco pra roku series|900": {
-   "gurudaspromos": "2026-12-16T23:51:29.701048+00:00"
-  },
   "320l duplex free frost geladeira prata|2280": {
    "pelandobr": "2026-12-17T16:10:30.366060+00:00"
   },
@@ -98377,9 +98391,6 @@
   },
   "4 44 cool mizuno ride tenis|140": {
    "pelandobr": "2026-12-17T11:40:25.068247+00:00"
-  },
-  "4 automatico bocas clarice delicato fogao gas inox|480": {
-   "pelandobr": "2026-12-16T23:51:29.699801+00:00"
   },
   "4 controle dualshock fio ps4 sem|200": {
    "achadosdotb": "2026-12-17T01:00:30.347188+00:00"
@@ -98470,9 +98481,6 @@
   },
   "50mp 5g a36 amoled camera galaxy samsung super|1240": {
    "achadosdotb": "2026-12-17T15:00:42.769151+00:00"
-  },
-  "513l bivolt electrolux freezer hi550t horizontal inverter|2800": {
-   "pechinchou": "2026-12-16T23:51:29.700356+00:00"
   },
   "55 aqui excelente meu polegadas povoooo preco|2020": {
    "gurudaspromos": "2026-12-17T14:20:52.188094+00:00"
@@ -98698,31 +98706,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T23:50:21.404014+00:00"
+   "ultimo_ok": "2026-12-18T00:00:26.899803+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T23:50:20.878934+00:00"
+   "ultimo_ok": "2026-12-18T00:00:26.408607+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T23:50:22.111329+00:00"
+   "ultimo_ok": "2026-12-18T00:00:27.491042+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T23:50:22.329318+00:00"
+   "ultimo_ok": "2026-12-18T00:00:27.726167+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T23:50:22.556758+00:00"
+   "ultimo_ok": "2026-12-18T00:00:27.944489+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T23:50:21.834539+00:00"
+   "ultimo_ok": "2026-12-18T00:00:27.251981+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-17T23:50:21.152138+00:00"
+   "ultimo_ok": "2026-12-18T00:00:26.669208+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -98733,7 +98741,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-17T20:50:41-03:00",
+ "ultima_execucao": "2026-12-17T21:00:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -99871,7 +99879,6 @@
    "cupons_desconto/85396"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55226",
    "gurudaspromos/55227",
    "gurudaspromos/55228",
    "gurudaspromos/55229",
@@ -100170,7 +100177,8 @@
    "gurudaspromos/55522",
    "gurudaspromos/55523",
    "gurudaspromos/55524",
-   "gurudaspromos/55525"
+   "gurudaspromos/55525",
+   "gurudaspromos/55526"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -100671,8 +100679,6 @@
    "passageirodeprimeira/30193"
   ],
   "pechinchou": [
-   "pechinchou/246531",
-   "pechinchou/246532",
    "pechinchou/246533",
    "pechinchou/246534",
    "pechinchou/246535",
@@ -100970,10 +100976,11 @@
    "pechinchou/246827",
    "pechinchou/246828",
    "pechinchou/246829",
-   "pechinchou/246830"
+   "pechinchou/246830",
+   "pechinchou/246831",
+   "pechinchou/246832"
   ],
   "pelandobr": [
-   "pelandobr/105743",
    "pelandobr/105744",
    "pelandobr/105745",
    "pelandobr/105746",
@@ -101272,7 +101279,8 @@
    "pelandobr/106039",
    "pelandobr/106040",
    "pelandobr/106041",
-   "pelandobr/106042"
+   "pelandobr/106042",
+   "pelandobr/106043"
   ]
  }
 }
