@@ -100276,6 +100276,9 @@
   "cadeira conforto ergonomica hora mais presidente trabalhar|620": {
    "gurudaspromos": "2026-12-18T12:40:34.323388+00:00"
   },
+  "cadeira escritorio fortt paris presidente rodinha|220": {
+   "pechinchou": "2026-12-18T19:10:26.868689+00:00"
+  },
   "cancelamento fone imersivo ldac p31i ruido soundcore|280": {
    "achadosdotb": "2026-12-17T21:30:31.158873+00:00"
   },
@@ -100337,31 +100340,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:00:32.677727+00:00"
+   "ultimo_ok": "2026-12-18T19:10:22.985727+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:00:31.894546+00:00"
+   "ultimo_ok": "2026-12-18T19:10:22.303799+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:00:35.969160+00:00"
+   "ultimo_ok": "2026-12-18T19:10:26.241182+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:00:36.316270+00:00"
+   "ultimo_ok": "2026-12-18T19:10:26.550843+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:00:39.864457+00:00"
+   "ultimo_ok": "2026-12-18T19:10:26.846731+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:00:35.710978+00:00"
+   "ultimo_ok": "2026-12-18T19:10:24.938805+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:00:32.268839+00:00"
+   "ultimo_ok": "2026-12-18T19:10:22.635504+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -100372,7 +100375,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T16:00:45-03:00",
+ "ultima_execucao": "2026-12-18T16:10:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -100514,10 +100517,10 @@
     "valor": 1056.0
    },
    "ultimo": {
-    "link": "https://t.me/melhoresdestinos/20763",
+    "link": "https://t.me/melhoresdestinos/20765",
     "nome": "Recife/Nordeste → Europa",
-    "quando": "2026-12-18T18:20+00:00",
-    "valor": 3250.0
+    "quando": "2026-12-18T19:10+00:00",
+    "valor": 3451.0
    }
   },
   "montevideu": {
@@ -100910,7 +100913,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15360",
    "achadosdotb/15361",
    "achadosdotb/15362",
    "achadosdotb/15363",
@@ -101209,7 +101211,8 @@
    "achadosdotb/15658",
    "achadosdotb/15659",
    "achadosdotb/15660",
-   "achadosdotb/15661"
+   "achadosdotb/15661",
+   "achadosdotb/15662"
   ],
   "cupons_desconto": [
    "cupons_desconto/85118",
@@ -101514,8 +101517,6 @@
    "cupons_desconto/85417"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55350",
-   "gurudaspromos/55351",
    "gurudaspromos/55352",
    "gurudaspromos/55353",
    "gurudaspromos/55354",
@@ -101813,7 +101814,9 @@
    "gurudaspromos/55646",
    "gurudaspromos/55647",
    "gurudaspromos/55648",
-   "gurudaspromos/55649"
+   "gurudaspromos/55649",
+   "gurudaspromos/55650",
+   "gurudaspromos/55651"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -102055,7 +102058,8 @@
    "melhoresdestinos/20761",
    "melhoresdestinos/20762",
    "melhoresdestinos/20763",
-   "melhoresdestinos/20764"
+   "melhoresdestinos/20764",
+   "melhoresdestinos/20765"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -102343,8 +102347,6 @@
    "passageirodeprimeira/30209"
   ],
   "pechinchou": [
-   "pechinchou/246689",
-   "pechinchou/246690",
    "pechinchou/246691",
    "pechinchou/246692",
    "pechinchou/246693",
@@ -102642,10 +102644,11 @@
    "pechinchou/246986",
    "pechinchou/246987",
    "pechinchou/246988",
-   "pechinchou/246989"
+   "pechinchou/246989",
+   "pechinchou/246990",
+   "pechinchou/246991"
   ],
   "pelandobr": [
-   "pelandobr/105833",
    "pelandobr/105834",
    "pelandobr/105835",
    "pelandobr/105836",
@@ -102944,7 +102947,8 @@
    "pelandobr/106129",
    "pelandobr/106130",
    "pelandobr/106131",
-   "pelandobr/106132"
+   "pelandobr/106132",
+   "pelandobr/106133"
   ]
  }
 }
