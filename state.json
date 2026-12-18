@@ -99966,6 +99966,9 @@
    "cupons_desconto": "2026-12-17T16:50:58.694077+00:00",
    "pechinchou": "2026-12-17T12:00:31.406077+00:00"
   },
+  "300 360 camera completa lens seguranca wap|180": {
+   "achadosdotb": "2026-12-18T16:00:33.683207+00:00"
+  },
   "300w ba basike bluetooth caixa ipx6 portatil rad134|1120": {
    "achadosdotb": "2026-12-17T21:20:40.668370+00:00"
   },
@@ -100279,31 +100282,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T15:50:41.509788+00:00"
+   "ultimo_ok": "2026-12-18T16:00:28.669528+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T15:50:40.897037+00:00"
+   "ultimo_ok": "2026-12-18T16:00:27.978397+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T15:50:42.279162+00:00"
+   "ultimo_ok": "2026-12-18T16:00:30.182400+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T15:50:42.546243+00:00"
+   "ultimo_ok": "2026-12-18T16:00:30.419681+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T15:50:42.876956+00:00"
+   "ultimo_ok": "2026-12-18T16:00:33.659269+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T15:50:41.952723+00:00"
+   "ultimo_ok": "2026-12-18T16:00:29.789629+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T15:50:41.157957+00:00"
+   "ultimo_ok": "2026-12-18T16:00:28.247196+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -100314,7 +100317,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T12:51:00-03:00",
+ "ultima_execucao": "2026-12-18T13:00:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -100848,8 +100851,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15331",
-   "achadosdotb/15332",
    "achadosdotb/15333",
    "achadosdotb/15334",
    "achadosdotb/15335",
@@ -101147,7 +101148,9 @@
    "achadosdotb/15629",
    "achadosdotb/15630",
    "achadosdotb/15631",
-   "achadosdotb/15632"
+   "achadosdotb/15632",
+   "achadosdotb/15633",
+   "achadosdotb/15634"
   ],
   "cupons_desconto": [
    "cupons_desconto/85109",
@@ -101452,7 +101455,6 @@
    "cupons_desconto/85408"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55309",
    "gurudaspromos/55310",
    "gurudaspromos/55311",
    "gurudaspromos/55312",
@@ -101751,7 +101753,8 @@
    "gurudaspromos/55605",
    "gurudaspromos/55606",
    "gurudaspromos/55607",
-   "gurudaspromos/55608"
+   "gurudaspromos/55608",
+   "gurudaspromos/55609"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -102268,7 +102271,6 @@
    "passageirodeprimeira/30200"
   ],
   "pechinchou": [
-   "pechinchou/246646",
    "pechinchou/246647",
    "pechinchou/246648",
    "pechinchou/246649",
@@ -102567,10 +102569,10 @@
    "pechinchou/246942",
    "pechinchou/246943",
    "pechinchou/246945",
-   "pechinchou/246946"
+   "pechinchou/246946",
+   "pechinchou/246947"
   ],
   "pelandobr": [
-   "pelandobr/105803",
    "pelandobr/105804",
    "pelandobr/105805",
    "pelandobr/105806",
@@ -102869,7 +102871,8 @@
    "pelandobr/106099",
    "pelandobr/106100",
    "pelandobr/106101",
-   "pelandobr/106102"
+   "pelandobr/106102",
+   "pelandobr/106103"
   ]
  }
 }
