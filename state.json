@@ -100607,9 +100607,6 @@
   "128gb 5g cobalto fe galaxy s26|3000": {
    "achadosdotb": "2026-12-17T22:10:29.149057+00:00"
   },
-  "12gb 256gb 3 6 60 9 ai boost|2900": {
-   "pechinchou": "2026-12-17T20:40:21.182109+00:00"
-  },
   "12gb 256gb 5g 6 65 cam duel dupla|2720": {
    "cupons_desconto": "2026-12-18T14:50:28.329587+00:00"
   },
@@ -101046,31 +101043,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T20:31:11.833403+00:00"
+   "ultimo_ok": "2026-12-18T20:40:30.727615+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T20:31:11.159341+00:00"
+   "ultimo_ok": "2026-12-18T20:40:30.268014+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T20:31:12.500027+00:00"
+   "ultimo_ok": "2026-12-18T20:40:31.234312+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T20:31:12.834368+00:00"
+   "ultimo_ok": "2026-12-18T20:40:31.449080+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T20:31:13.149947+00:00"
+   "ultimo_ok": "2026-12-18T20:40:31.674010+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T20:31:12.169402+00:00"
+   "ultimo_ok": "2026-12-18T20:40:31.023995+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T20:31:11.468174+00:00"
+   "ultimo_ok": "2026-12-18T20:40:30.493428+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -101081,7 +101078,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T17:31:13-03:00",
+ "ultima_execucao": "2026-12-18T17:40:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -101619,7 +101616,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15374",
    "achadosdotb/15375",
    "achadosdotb/15376",
    "achadosdotb/15377",
@@ -101918,7 +101914,8 @@
    "achadosdotb/15672",
    "achadosdotb/15673",
    "achadosdotb/15674",
-   "achadosdotb/15675"
+   "achadosdotb/15675",
+   "achadosdotb/15676"
   ],
   "cupons_desconto": [
    "cupons_desconto/85118",
@@ -102223,9 +102220,6 @@
    "cupons_desconto/85417"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55365",
-   "gurudaspromos/55366",
-   "gurudaspromos/55367",
    "gurudaspromos/55368",
    "gurudaspromos/55369",
    "gurudaspromos/55370",
@@ -102522,7 +102516,10 @@
    "gurudaspromos/55661",
    "gurudaspromos/55662",
    "gurudaspromos/55663",
-   "gurudaspromos/55664"
+   "gurudaspromos/55664",
+   "gurudaspromos/55665",
+   "gurudaspromos/55666",
+   "gurudaspromos/55667"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -103361,7 +103358,6 @@
    "pechinchou/247001"
   ],
   "pelandobr": [
-   "pelandobr/105848",
    "pelandobr/105849",
    "pelandobr/105850",
    "pelandobr/105851",
@@ -103660,7 +103656,8 @@
    "pelandobr/106144",
    "pelandobr/106145",
    "pelandobr/106146",
-   "pelandobr/106147"
+   "pelandobr/106147",
+   "pelandobr/106148"
   ]
  }
 }
