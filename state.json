@@ -862,7 +862,7 @@
    "MODAPRIMEFEM": "2026-12-15T15:50:17.747273+00:00",
    "PORTO15OFF": "2026-12-12T00:20:33.546156+00:00",
    "PRIME20FIRE": "2026-12-18T01:50:18.446790+00:00",
-   "PRIMEELETRO": "2026-12-18T17:20:20.813849+00:00",
+   "PRIMEELETRO": "2026-12-18T21:10:24.854766+00:00",
    "SEUNATAL": "2026-12-12T16:40:27.926143+00:00",
    "SONYGAMES20": "2026-12-14T00:00:26.582630+00:00",
    "TAVALENDO20": "2026-12-18T18:20:25.093268+00:00",
@@ -1028,7 +1028,7 @@
    "MELIVO": "2026-12-16T19:10:18.529718+00:00",
    "MELIWD": "2026-12-12T12:50:23.773660+00:00",
    "MERCADO": "2026-12-12T18:10:19.206291+00:00",
-   "MIMOTOP": "2026-12-14T15:30:31.127510+00:00",
+   "MIMOTOP": "2026-12-18T21:10:24.854766+00:00",
    "MNIFLI": "2026-12-17T12:40:24.701135+00:00",
    "MODA1212": "2026-12-12T18:20:23.302938+00:00",
    "MODANOMELI": "2026-12-12T17:30:20.375097+00:00",
@@ -1083,7 +1083,7 @@
    "VANTAGEMMELI": "2026-12-14T14:00:40.676699+00:00",
    "VEMAGORA": "2026-12-15T18:40:29.087438+00:00",
    "VERAO20": "2026-12-11T21:20:35.210943+00:00",
-   "VOLTAAQUI": "2026-12-18T14:00:32.293581+00:00",
+   "VOLTAAQUI": "2026-12-18T21:10:24.854766+00:00",
    "VSUIKEN": "2026-12-18T20:20:23.035653+00:00",
    "VWMELI": "2026-12-18T12:40:25.679446+00:00",
    "W9MELI": "2026-12-13T15:00:33.583179+00:00",
@@ -100507,6 +100507,9 @@
   "05 eletrica energia gk ma512w145 midea titanio|1420": {
    "pechinchou": "2026-12-18T12:30:32.327151+00:00"
   },
+  "1 110 43amoled android aurafit compativel esportivos full|160": {
+   "pechinchou": "2026-12-18T21:10:26.825119+00:00"
+  },
   "1 110w 2 20khz 40hz arc bluetooth cinema|720": {
    "pechinchou": "2026-12-18T14:30:41.912867+00:00"
   },
@@ -101048,31 +101051,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:00:33.568361+00:00"
+   "ultimo_ok": "2026-12-18T21:10:25.838984+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:00:32.946860+00:00"
+   "ultimo_ok": "2026-12-18T21:10:25.384782+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:00:34.182593+00:00"
+   "ultimo_ok": "2026-12-18T21:10:26.364937+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:00:34.477617+00:00"
+   "ultimo_ok": "2026-12-18T21:10:26.586449+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:00:34.767384+00:00"
+   "ultimo_ok": "2026-12-18T21:10:26.801703+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:00:33.867112+00:00"
+   "ultimo_ok": "2026-12-18T21:10:26.102748+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:00:33.268121+00:00"
+   "ultimo_ok": "2026-12-18T21:10:25.586629+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -101083,7 +101086,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T18:00:35-03:00",
+ "ultima_execucao": "2026-12-18T18:10:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -102225,7 +102228,6 @@
    "cupons_desconto/85420"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55371",
    "gurudaspromos/55372",
    "gurudaspromos/55373",
    "gurudaspromos/55374",
@@ -102524,7 +102526,8 @@
    "gurudaspromos/55667",
    "gurudaspromos/55668",
    "gurudaspromos/55669",
-   "gurudaspromos/55670"
+   "gurudaspromos/55670",
+   "gurudaspromos/55671"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -103060,15 +103063,10 @@
    "passageirodeprimeira/30211",
    "passageirodeprimeira/30212",
    "passageirodeprimeira/30213",
-   "passageirodeprimeira/30214"
+   "passageirodeprimeira/30214",
+   "passageirodeprimeira/30215"
   ],
   "pechinchou": [
-   "pechinchou/246703",
-   "pechinchou/246704",
-   "pechinchou/246705",
-   "pechinchou/246706",
-   "pechinchou/246707",
-   "pechinchou/246708",
    "pechinchou/246709",
    "pechinchou/246710",
    "pechinchou/246711",
@@ -103362,10 +103360,15 @@
    "pechinchou/247000",
    "pechinchou/247001",
    "pechinchou/247002",
-   "pechinchou/247003"
+   "pechinchou/247003",
+   "pechinchou/247004",
+   "pechinchou/247005",
+   "pechinchou/247006",
+   "pechinchou/247007",
+   "pechinchou/247008",
+   "pechinchou/247009"
   ],
   "pelandobr": [
-   "pelandobr/105853",
    "pelandobr/105854",
    "pelandobr/105855",
    "pelandobr/105856",
@@ -103664,7 +103667,8 @@
    "pelandobr/106149",
    "pelandobr/106150",
    "pelandobr/106151",
-   "pelandobr/106152"
+   "pelandobr/106152",
+   "pelandobr/106153"
   ]
  }
 }
