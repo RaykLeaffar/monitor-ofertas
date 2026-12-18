@@ -1006,7 +1006,6 @@
    "GARANTENOML": "2026-12-12T19:00:29.049339+00:00",
    "GARANTIDO": "2026-12-12T11:40:24.656262+00:00",
    "GARIMPEI": "2026-12-15T23:40:22.334888+00:00",
-   "GBMELI": "2026-12-11T19:00:28.502089+00:00",
    "GSBMELI": "2026-12-17T19:20:23.504362+00:00",
    "GVMEL1": "2026-12-18T15:40:23.878945+00:00",
    "JMELIL18": "2026-12-16T16:00:31.806491+00:00",
@@ -1106,6 +1105,7 @@
    "VEMAGORA": "2026-12-15T18:40:29.087438+00:00",
    "VERAO20": "2026-12-11T21:20:35.210943+00:00",
    "VOLTAAQUI": "2026-12-18T14:00:32.293581+00:00",
+   "VSUIKEN": "2026-12-18T19:00:30.288990+00:00",
    "VWMELI": "2026-12-18T12:40:25.679446+00:00",
    "W9MELI": "2026-12-13T15:00:33.583179+00:00",
    "XEMELI": "2026-12-15T15:40:24.871277+00:00",
@@ -88407,6 +88407,38 @@
     }
    ]
   },
+  "escritorio horizon reserva social tenis": {
+   "quando": "2026-12-18T19:00:45.352419+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-18",
+     "id": "pelandobr/106132",
+     "nome": "Tênis Reserva Horizon Social Escritório",
+     "preco": 192.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/106132"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-16",
+     "id": "pechinchou/222079",
+     "nome": "Tênis Reserva Go Horizon Social Elegante Escritório Trabalho",
+     "preco": 165.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/222079"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-02",
+     "id": "pechinchou/224920",
+     "nome": "Tênis Reserva Go Horizon Social Elegante Escritório Trabalho",
+     "preco": 166.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/224920"
+    }
+   ]
+  },
   "espaco grande pequeno praticidade": {
    "quando": "2026-12-05T17:00:33.321970+00:00",
    "regs": [
@@ -96087,18 +96119,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-12T18:11:29.152384+00:00",
-   "final": 4681.0,
-   "link": "https://tecno.click/12o",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (2 promoções em 0 meses)",
-   "nome": "Smart TV LG 75 4K Nano AI com Magic WebOS",
-   "normal": 4358.5,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14884"
-  },
-  {
    "canal": "pelandobr",
    "data": "2026-12-12T18:20:27.140527+00:00",
    "final": 2499.0,
@@ -99734,6 +99754,18 @@
    "normal": 331.0,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/55647"
+  },
+  {
+   "canal": "pelandobr",
+   "data": "2026-12-18T19:00:45.352456+00:00",
+   "final": 192.0,
+   "link": "https://pelando.promo/Rr8Cx",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (2 promoções em 1 meses)",
+   "nome": "Tênis Reserva Horizon Social Escritório",
+   "normal": 165.5,
+   "nota": 55,
+   "post": "https://t.me/pelandobr/106132"
   }
  ],
  "radar_vistos": {
@@ -99742,12 +99774,6 @@
   },
   "0 3 adidas camurca couro court masculino tenis|160": {
    "cupons_desconto": "2026-12-18T00:50:49.762575+00:00"
-  },
-  "000 220v 30 ar btu condicionado frio inverter|3600": {
-   "pelandobr": "2026-12-17T18:50:53.927276+00:00"
-  },
-  "01 8l afd air bi cesto dual duplo|220": {
-   "pechinchou": "2026-12-17T19:00:34.309538+00:00"
   },
   "05 eletrica energia gk ma512w145 midea titanio|1420": {
    "pechinchou": "2026-12-18T12:30:32.327151+00:00"
@@ -99793,9 +99819,6 @@
   },
   "10 9kg care efficient electrolux lavadora lavagem led09|1360": {
    "pechinchou": "2026-12-17T23:30:32.691008+00:00"
-  },
-  "1000w 370 amplificada bluetooth ca caixa lenoxx som|240": {
-   "pechinchou": "2026-12-17T18:51:05.727536+00:00"
   },
   "100hz 34 monitor s5 samsung ultrawide viewfinity wqhd|1260": {
    "gurudaspromos": "2026-12-18T12:40:31.898519+00:00"
@@ -99911,6 +99934,9 @@
   "165hz 5g desempenho extremo motorola signature tela|4220": {
    "achadosdotb": "2026-12-17T19:10:30.522722+00:00"
   },
+  "18 antiaderentes ceramica compativel conjunto conjuntos destacavel frigideira|280": {
+   "pechinchou": "2026-12-18T19:00:45.353859+00:00"
+  },
   "1800w 220v 5l eletrica fritadeira grand oleo sem|260": {
    "pelandobr": "2026-12-17T21:10:29.248783+00:00"
   },
@@ -99922,9 +99948,6 @@
   },
   "1tb 90 919 lexar nm610 nvme pro shopee|920": {
    "achadosdotb": "2026-12-18T13:30:31.287784+00:00"
-  },
-  "2 220v bocas cooktop electrolux ic30 inducao touch|380": {
-   "pechinchou": "2026-12-17T18:51:02.518058+00:00"
   },
   "2 256gb 5g 70 buds edge moto motorola|3040": {
    "pechinchou": "2026-12-18T01:11:02.233792+00:00"
@@ -99938,14 +99961,8 @@
   "2 3800w luminaria poste potente sensor solar|160": {
    "pechinchou": "2026-12-18T17:30:33.371306+00:00"
   },
-  "2 400ml extrasseca hidratante locao milk nivea pele|20": {
-   "pechinchou": "2026-12-17T18:50:53.930546+00:00"
-  },
   "2 47l eletrico embutir forno multifuncoes pfe47a philco|900": {
    "pechinchou": "2026-12-18T11:00:33.961703+00:00"
-  },
-  "2 48h anc bateria flex ip54 jbl tune|400": {
-   "achadosdotb": "2026-12-17T19:00:34.302040+00:00"
   },
   "2 bundle man miles morales ps5 spider|240": {
    "achadosdotb": "2026-12-18T18:20:56.362715+00:00"
@@ -100093,9 +100110,6 @@
   },
   "4k 55 55un85cbpsa ai bwz lg nano smart|2280": {
    "pechinchou": "2026-12-17T23:00:52.948739+00:00"
-  },
-  "4k 55 antirreflexo inteligente qled toshiba|2160": {
-   "achadosdotb": "2026-12-17T18:50:53.928028+00:00"
   },
   "4k 65 65u6qv app hisense led mini polegadas|3600": {
    "pechinchou": "2026-12-17T23:40:21.572330+00:00"
@@ -100280,6 +100294,9 @@
   "ergonomico lift logitech mouse vertical|240": {
    "achadosdotb": "2026-12-17T20:10:24.096476+00:00"
   },
+  "escritorio horizon reserva social tenis|200": {
+   "pelandobr": "2026-12-18T19:00:39.899606+00:00"
+  },
   "esportivo ocasiao pra qualquer usar visual|200": {
    "gurudaspromos": "2026-12-18T14:10:31.615537+00:00"
   },
@@ -100320,31 +100337,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T18:50:27.587134+00:00"
+   "ultimo_ok": "2026-12-18T19:00:32.677727+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T18:50:23.992785+00:00"
+   "ultimo_ok": "2026-12-18T19:00:31.894546+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T18:50:28.334373+00:00"
+   "ultimo_ok": "2026-12-18T19:00:35.969160+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T18:50:28.624422+00:00"
+   "ultimo_ok": "2026-12-18T19:00:36.316270+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T18:50:28.871395+00:00"
+   "ultimo_ok": "2026-12-18T19:00:39.864457+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T18:50:27.920272+00:00"
+   "ultimo_ok": "2026-12-18T19:00:35.710978+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T18:50:24.979774+00:00"
+   "ultimo_ok": "2026-12-18T19:00:32.268839+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -100355,7 +100372,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T15:50:46-03:00",
+ "ultima_execucao": "2026-12-18T16:00:45-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -101497,7 +101514,6 @@
    "cupons_desconto/85417"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55349",
    "gurudaspromos/55350",
    "gurudaspromos/55351",
    "gurudaspromos/55352",
@@ -101796,7 +101812,8 @@
    "gurudaspromos/55645",
    "gurudaspromos/55646",
    "gurudaspromos/55647",
-   "gurudaspromos/55648"
+   "gurudaspromos/55648",
+   "gurudaspromos/55649"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -102037,7 +102054,8 @@
    "melhoresdestinos/20760",
    "melhoresdestinos/20761",
    "melhoresdestinos/20762",
-   "melhoresdestinos/20763"
+   "melhoresdestinos/20763",
+   "melhoresdestinos/20764"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29927",
@@ -102325,10 +102343,6 @@
    "passageirodeprimeira/30209"
   ],
   "pechinchou": [
-   "pechinchou/246685",
-   "pechinchou/246686",
-   "pechinchou/246687",
-   "pechinchou/246688",
    "pechinchou/246689",
    "pechinchou/246690",
    "pechinchou/246691",
@@ -102624,11 +102638,13 @@
    "pechinchou/246982",
    "pechinchou/246983",
    "pechinchou/246984",
-   "pechinchou/246985"
+   "pechinchou/246985",
+   "pechinchou/246986",
+   "pechinchou/246987",
+   "pechinchou/246988",
+   "pechinchou/246989"
   ],
   "pelandobr": [
-   "pelandobr/105831",
-   "pelandobr/105832",
    "pelandobr/105833",
    "pelandobr/105834",
    "pelandobr/105835",
@@ -102926,7 +102942,9 @@
    "pelandobr/106127",
    "pelandobr/106128",
    "pelandobr/106129",
-   "pelandobr/106130"
+   "pelandobr/106130",
+   "pelandobr/106131",
+   "pelandobr/106132"
   ]
  }
 }
