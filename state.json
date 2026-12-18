@@ -1208,7 +1208,6 @@
    "DATADUPLA": "2026-12-13T16:00:30.093991+00:00",
    "FUT20": "2026-12-14T01:20:24.434388+00:00",
    "LIVE": "2026-12-11T21:50:21.699969+00:00",
-   "PARCEIRONETS": "2026-12-11T00:10:21.098075+00:00",
    "PECHINCHOU": "2026-12-16T12:30:25.025144+00:00",
    "PROMOBIT": "2026-12-14T13:40:23.109804+00:00"
   },
@@ -98225,9 +98224,6 @@
   "165hz 5g desempenho extremo motorola signature tela|4220": {
    "achadosdotb": "2026-12-17T19:10:30.522722+00:00"
   },
-  "16gb 512gb acer gamer i7 intel nitro notebook|8460": {
-   "pelandobr": "2026-12-17T00:00:32.171016+00:00"
-  },
   "1800w 220v 5l eletrica fritadeira grand oleo sem|260": {
    "pelandobr": "2026-12-17T21:10:29.248783+00:00"
   },
@@ -98706,31 +98702,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T00:00:26.899803+00:00"
+   "ultimo_ok": "2026-12-18T00:10:19.579116+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T00:00:26.408607+00:00"
+   "ultimo_ok": "2026-12-18T00:10:18.891600+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T00:00:27.491042+00:00"
+   "ultimo_ok": "2026-12-18T00:10:20.290606+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T00:00:27.726167+00:00"
+   "ultimo_ok": "2026-12-18T00:10:20.527354+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T00:00:27.944489+00:00"
+   "ultimo_ok": "2026-12-18T00:10:20.809078+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T00:00:27.251981+00:00"
+   "ultimo_ok": "2026-12-18T00:10:20.012988+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T00:00:26.669208+00:00"
+   "ultimo_ok": "2026-12-18T00:10:19.150821+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -98741,7 +98737,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-17T21:00:29-03:00",
+ "ultima_execucao": "2026-12-17T21:10:21-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -99879,7 +99875,6 @@
    "cupons_desconto/85396"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55227",
    "gurudaspromos/55228",
    "gurudaspromos/55229",
    "gurudaspromos/55230",
@@ -100178,7 +100173,8 @@
    "gurudaspromos/55523",
    "gurudaspromos/55524",
    "gurudaspromos/55525",
-   "gurudaspromos/55526"
+   "gurudaspromos/55526",
+   "gurudaspromos/55527"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -100981,8 +100977,6 @@
    "pechinchou/246832"
   ],
   "pelandobr": [
-   "pelandobr/105744",
-   "pelandobr/105745",
    "pelandobr/105746",
    "pelandobr/105747",
    "pelandobr/105748",
@@ -101280,7 +101274,9 @@
    "pelandobr/106040",
    "pelandobr/106041",
    "pelandobr/106042",
-   "pelandobr/106043"
+   "pelandobr/106043",
+   "pelandobr/106044",
+   "pelandobr/106045"
   ]
  }
 }
