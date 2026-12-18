@@ -857,7 +857,6 @@
    "SNBR07": "2026-12-17T15:40:19.464816+00:00",
    "SUPER1212": "2026-12-12T17:10:22.095455+00:00",
    "TDP1": "2026-12-13T00:20:25.682595+00:00",
-   "TDP5": "2026-12-11T23:00:31.831782+00:00",
    "TDP8": "2026-12-13T22:50:21.640653+00:00"
   },
   "amazon": {
@@ -999,7 +998,6 @@
    "FERRAMENTAS": "2026-12-12T12:50:23.773660+00:00",
    "FORTUNATAL": "2026-12-14T13:50:23.729271+00:00",
    "FORTUNAVERAO20": "2026-12-18T12:40:25.679446+00:00",
-   "GAMESELLER11": "2026-12-11T23:00:31.831782+00:00",
    "GAMESELLER12": "2026-12-12T21:30:27.451768+00:00",
    "GARANTENOML": "2026-12-12T19:00:29.049339+00:00",
    "GARANTIDO": "2026-12-12T11:40:24.656262+00:00",
@@ -9060,6 +9058,47 @@
      "preco": 173.0,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/54795"
+    }
+   ]
+  },
+  "100 2x 300g creatina max titanium": {
+   "quando": "2026-12-18T23:00:31.749286+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-06-30",
+     "id": "gurudaspromos/31237",
+     "nome": "Kit com 2x Creatina 100% Max Titanium 300g",
+     "preco": 72.59,
+     "qtd": [
+      0.6,
+      "kg"
+     ],
+     "url": "https://t.me/gurudaspromos/31237"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-07-19",
+     "id": "gurudaspromos/33372",
+     "nome": "Kit com 2x Creatina 100% Pura Max Titanium 300g",
+     "preco": 76.0,
+     "qtd": [
+      0.6,
+      "kg"
+     ],
+     "url": "https://t.me/gurudaspromos/33372"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-18",
+     "id": "gurudaspromos/55688",
+     "nome": "Kit com 2x Creatina 100% Max Titanium 300g",
+     "preco": 68.4,
+     "qtd": [
+      0.6,
+      "kg"
+     ],
+     "url": "https://t.me/gurudaspromos/55688"
     }
    ]
   },
@@ -97220,18 +97259,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-12T19:00:32.803714+00:00",
-   "final": 833.67,
-   "link": "https://tecno.click/6va",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "Caixa de Som Basike 300W Bluetooth IPX6 26000mAh",
-   "normal": 994.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14894"
-  },
-  {
    "canal": "cupons_desconto",
    "data": "2026-12-12T19:11:01.958884+00:00",
    "final": 196.64,
@@ -100867,6 +100894,18 @@
    "normal": 80.0,
    "nota": 55,
    "post": "https://t.me/pechinchou/247019"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-18T23:00:31.749318+00:00",
+   "final": 68.4,
+   "link": "https://www.amazon.com.br/dp/B08T6KMBXK?linkCode=sl1&tag=gurudaspro0b8-20",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (2 promoções em 1 meses)",
+   "nome": "Kit com 2x Creatina 100% Max Titanium 300g",
+   "normal": 74.3,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55688"
   }
  ],
  "radar_vistos": {
@@ -100918,6 +100957,9 @@
   "10 9kg care efficient electrolux lavadora lavagem led09|1360": {
    "pechinchou": "2026-12-17T23:30:32.691008+00:00"
   },
+  "100 2x 300g creatina max titanium|60": {
+   "gurudaspromos": "2026-12-18T23:00:30.899075+00:00"
+  },
   "100hz 34 monitor s5 samsung ultrawide viewfinity wqhd|1260": {
    "gurudaspromos": "2026-12-18T12:40:31.898519+00:00"
   },
@@ -100941,9 +100983,6 @@
   },
   "12 12700kf 20 i7 intel nucleos processador threads|1200": {
    "pelandobr": "2026-12-18T19:21:14.987260+00:00"
-  },
-  "12 70 edge fusion gb motorola ram|1940": {
-   "cupons_desconto": "2026-12-17T22:51:10.648231+00:00"
   },
   "120 4k 55 55p7l aipq bluetooth google hdr10|2300": {
    "pechinchou": "2026-12-18T21:30:32.036884+00:00"
@@ -101379,31 +101418,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T22:50:23.735580+00:00"
+   "ultimo_ok": "2026-12-18T23:00:29.415332+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T22:50:23.153898+00:00"
+   "ultimo_ok": "2026-12-18T23:00:28.815029+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T22:50:24.240441+00:00"
+   "ultimo_ok": "2026-12-18T23:00:30.163464+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T22:50:24.463217+00:00"
+   "ultimo_ok": "2026-12-18T23:00:30.451799+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T22:50:24.719874+00:00"
+   "ultimo_ok": "2026-12-18T23:00:30.874450+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T22:50:23.986545+00:00"
+   "ultimo_ok": "2026-12-18T23:00:29.857250+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T22:50:23.476989+00:00"
+   "ultimo_ok": "2026-12-18T23:00:29.100678+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -101414,7 +101453,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T19:50:41-03:00",
+ "ultima_execucao": "2026-12-18T20:00:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -102556,7 +102595,6 @@
    "cupons_desconto/85423"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55388",
    "gurudaspromos/55389",
    "gurudaspromos/55390",
    "gurudaspromos/55391",
@@ -102855,7 +102893,8 @@
    "gurudaspromos/55684",
    "gurudaspromos/55685",
    "gurudaspromos/55686",
-   "gurudaspromos/55687"
+   "gurudaspromos/55687",
+   "gurudaspromos/55688"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -103401,8 +103440,6 @@
    "passageirodeprimeira/30219"
   ],
   "pechinchou": [
-   "pechinchou/246722",
-   "pechinchou/246723",
    "pechinchou/246724",
    "pechinchou/246725",
    "pechinchou/246726",
@@ -103700,10 +103737,11 @@
    "pechinchou/247019",
    "pechinchou/247020",
    "pechinchou/247021",
-   "pechinchou/247022"
+   "pechinchou/247022",
+   "pechinchou/247023",
+   "pechinchou/247024"
   ],
   "pelandobr": [
-   "pelandobr/105869",
    "pelandobr/105870",
    "pelandobr/105871",
    "pelandobr/105872",
@@ -104002,7 +104040,8 @@
    "pelandobr/106165",
    "pelandobr/106166",
    "pelandobr/106167",
-   "pelandobr/106168"
+   "pelandobr/106168",
+   "pelandobr/106169"
   ]
  }
 }
