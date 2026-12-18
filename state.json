@@ -69220,6 +69220,20 @@
     }
    ]
   },
+  "80h ate bateria": {
+   "quando": "2026-12-18T19:48:48.403602+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-18",
+     "id": "gurudaspromos/55658",
+     "nome": "ATÉ 80h DE BATERIA",
+     "preco": 189.05,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55658"
+    }
+   ]
+  },
   "80mm cupom fiscal impressora nao termica": {
    "quando": "2026-12-06T23:00:33.537372+00:00",
    "regs": [
@@ -96375,19 +96389,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pelandobr",
-   "data": "2026-12-12T18:41:04.423451+00:00",
-   "final": 239.0,
-   "link": "https://pelando.promo/5DI8l",
-   "loja": "mercadolivre",
-   "minimo": 199.49,
-   "motivo": "+20% do menor preço do histórico",
-   "nome": "Tênis Masculino Fresh Foam Arishi New Balance",
-   "normal": 240.5,
-   "nota": 55,
-   "post": "https://t.me/pelandobr/105314"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-12T18:41:04.967598+00:00",
    "final": 3699.0,
@@ -100023,6 +100024,18 @@
    "normal": 2778.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15665"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-18T19:48:48.403632+00:00",
+   "final": 189.05,
+   "link": "https://s.shopee.com.br/8AYXK2asnE",
+   "loja": "shopee",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "ATÉ 80h DE BATERIA",
+   "normal": 189.05,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55658"
   }
  ],
  "radar_vistos": {
@@ -100115,9 +100128,6 @@
   },
   "120hz 27 fhd gamer ips monitor samsung|580": {
    "achadosdotb": "2026-12-18T15:00:40.153056+00:00"
-  },
-  "120hz 4k 55 hdr10 p7l qled smart tcl|2240": {
-   "pelandobr": "2026-12-17T19:46:37.307974+00:00"
   },
   "120w 80w basike bluetooth caixa estereo pico portatil|280": {
    "pechinchou": "2026-12-18T01:40:21.649876+00:00"
@@ -100452,6 +100462,9 @@
   "8 aloe aparelho barbear carga gillette mach3 sensitive|40": {
    "pechinchou": "2026-12-18T11:30:47.700391+00:00"
   },
+  "80h ate bateria|180": {
+   "gurudaspromos": "2026-12-18T19:48:47.891298+00:00"
+  },
   "acabamento air fritadeira fryer inox philco|440": {
    "pelandobr": "2026-12-17T20:10:23.029424+00:00"
   },
@@ -100511,6 +100524,9 @@
   },
   "black elegante midnight oficial ps5 slim tampas|320": {
    "achadosdotb": "2026-12-18T16:20:57.328529+00:00"
+  },
+  "bluetooth buds champagne fone loop microfone moto ouvido|500": {
+   "pelandobr": "2026-12-18T19:48:47.890547+00:00"
   },
   "bluetooth buds core fone galaxy ouvido samsung|160": {
    "pelandobr": "2026-12-18T17:40:22.116402+00:00"
@@ -100597,31 +100613,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:40:27.472616+00:00"
+   "ultimo_ok": "2026-12-18T19:48:46.352222+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:40:26.223866+00:00"
+   "ultimo_ok": "2026-12-18T19:48:45.729358+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:40:28.457384+00:00"
+   "ultimo_ok": "2026-12-18T19:48:47.278964+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:40:28.737567+00:00"
+   "ultimo_ok": "2026-12-18T19:48:47.601595+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:40:30.043022+00:00"
+   "ultimo_ok": "2026-12-18T19:48:47.870879+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:40:28.004152+00:00"
+   "ultimo_ok": "2026-12-18T19:48:46.900288+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:40:27.075227+00:00"
+   "ultimo_ok": "2026-12-18T19:48:45.957015+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -100632,7 +100648,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T16:40:30-03:00",
+ "ultima_execucao": "2026-12-18T16:48:48-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -101170,7 +101186,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15367",
    "achadosdotb/15368",
    "achadosdotb/15369",
    "achadosdotb/15370",
@@ -101469,7 +101484,8 @@
    "achadosdotb/15665",
    "achadosdotb/15666",
    "achadosdotb/15667",
-   "achadosdotb/15668"
+   "achadosdotb/15668",
+   "achadosdotb/15669"
   ],
   "cupons_desconto": [
    "cupons_desconto/85118",
@@ -101774,8 +101790,6 @@
    "cupons_desconto/85417"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55358",
-   "gurudaspromos/55359",
    "gurudaspromos/55360",
    "gurudaspromos/55361",
    "gurudaspromos/55362",
@@ -102073,7 +102087,9 @@
    "gurudaspromos/55654",
    "gurudaspromos/55655",
    "gurudaspromos/55656",
-   "gurudaspromos/55657"
+   "gurudaspromos/55657",
+   "gurudaspromos/55658",
+   "gurudaspromos/55659"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -102603,7 +102619,8 @@
    "passageirodeprimeira/30207",
    "passageirodeprimeira/30208",
    "passageirodeprimeira/30209",
-   "passageirodeprimeira/30210"
+   "passageirodeprimeira/30210",
+   "passageirodeprimeira/30211"
   ],
   "pechinchou": [
    "pechinchou/246698",
@@ -102908,8 +102925,6 @@
    "pechinchou/246998"
   ],
   "pelandobr": [
-   "pelandobr/105839",
-   "pelandobr/105840",
    "pelandobr/105841",
    "pelandobr/105842",
    "pelandobr/105843",
@@ -103207,7 +103222,9 @@
    "pelandobr/106135",
    "pelandobr/106136",
    "pelandobr/106137",
-   "pelandobr/106138"
+   "pelandobr/106138",
+   "pelandobr/106139",
+   "pelandobr/106140"
   ]
  }
 }
