@@ -1159,6 +1159,7 @@
    "TECHMELIHJ": "2026-12-12T14:10:22.126800+00:00",
    "TECHMELIMAIS": "2026-12-17T17:50:30.183074+00:00",
    "TECHPRACASA": "2026-12-13T18:30:27.761192+00:00",
+   "TNMEL1": "2026-12-18T12:30:25.771920+00:00",
    "TOPACHADO": "2026-12-14T15:40:24.251082+00:00",
    "TQMELI1": "2026-12-12T18:50:20.064828+00:00",
    "TTMELI": "2026-12-12T05:40:23.588621+00:00",
@@ -1169,6 +1170,7 @@
    "VEMAGORA": "2026-12-15T18:40:29.087438+00:00",
    "VERAO20": "2026-12-11T21:20:35.210943+00:00",
    "VIDASAUDAVEL": "2026-12-11T12:40:25.295783+00:00",
+   "VWMELI": "2026-12-18T12:30:25.771920+00:00",
    "W9MELI": "2026-12-13T15:00:33.583179+00:00",
    "X0MELI": "2026-12-11T13:10:23.941037+00:00",
    "XEMELI": "2026-12-15T15:40:24.871277+00:00",
@@ -80500,6 +80502,20 @@
    "quando": "2026-12-06T19:10:50.754031+00:00",
    "regs": []
   },
+  "boa celular epoca pra trocar": {
+   "quando": "2026-12-18T12:30:32.995909+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-18",
+     "id": "gurudaspromos/55555",
+     "nome": "ÉPOCA BOA PRA TROCAR DE CELULAR",
+     "preco": 1181.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55555"
+    }
+   ]
+  },
   "boa estudar opcao pra trabalhar": {
    "quando": "2026-12-15T14:30:32.792726+00:00",
    "regs": [
@@ -95050,18 +95066,6 @@
  "radar_quase": [
   {
    "canal": "gurudaspromos",
-   "data": "2026-12-12T12:50:26.700073+00:00",
-   "final": 260.0,
-   "link": "https://meli.la/25fc9vM",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "PRA LAVAR TUDO",
-   "normal": 260.0,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54637"
-  },
-  {
-   "canal": "gurudaspromos",
    "data": "2026-12-12T13:00:34.859174+00:00",
    "final": 1804.05,
    "link": "https://link.amazon/B05fZrfzr",
@@ -98695,6 +98699,18 @@
    "normal": 331.25,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/55549"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-18T12:30:32.995937+00:00",
+   "final": 1181.0,
+   "link": "https://meli.la/2U7niD6",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "ÉPOCA BOA PRA TROCAR DE CELULAR",
+   "normal": 1181.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55555"
   }
  ],
  "radar_vistos": {
@@ -98715,6 +98731,9 @@
   },
   "01 8l afd air bi cesto duplo fryer|420": {
    "pechinchou": "2026-12-17T13:21:33.553103+00:00"
+  },
+  "05 eletrica energia gk ma512w145 midea titanio|1420": {
+   "pechinchou": "2026-12-18T12:30:32.327151+00:00"
   },
   "09tw2rurck00 220v 9000 ar btus condicionado eco frio|1400": {
    "cupons_desconto": "2026-12-17T20:51:16.991417+00:00"
@@ -98812,9 +98831,6 @@
   "128gb 4g bateria g17 incrivel moto motorola rosa|780": {
    "achadosdotb": "2026-12-17T13:21:33.552591+00:00"
   },
-  "128gb 50mp 5g a27 amoled armazenamento camera galaxy|1180": {
-   "gurudaspromos": "2026-12-17T12:21:35.557316+00:00"
-  },
   "128gb 5g 6500mah a6t bateria oppo|1000": {
    "achadosdotb": "2026-12-17T20:10:23.031626+00:00"
   },
@@ -98865,6 +98881,9 @@
   },
   "199 3 4k 65 qled smart toshiba tv|3200": {
    "achadosdotb": "2026-12-17T16:10:30.367369+00:00"
+  },
+  "1tb 5 armazenamento disco leitor playstation seu slim|4740": {
+   "gurudaspromos": "2026-12-18T12:30:32.328822+00:00"
   },
   "2 220v bocas cooktop electrolux ic30 inducao touch|380": {
    "pechinchou": "2026-12-17T18:51:02.518058+00:00"
@@ -98938,6 +98957,9 @@
   "256gb 4g 5100mah 8gb a60 bateria oppo ram|1300": {
    "achadosdotb": "2026-12-17T16:20:45.701133+00:00"
   },
+  "256gb 5g 6 67 8gb a5 oppo ram|1420": {
+   "achadosdotb": "2026-12-18T12:30:32.326018+00:00"
+  },
   "256gb 5g 8gb a5 marrom oppo pro ram|1320": {
    "achadosdotb": "2026-12-17T12:40:30.197636+00:00"
   },
@@ -98955,6 +98977,9 @@
   },
   "3 4 4ghz 5700x 6ghz 7 am4 amd|1000": {
    "pelandobr": "2026-12-17T16:50:58.700861+00:00"
+  },
+  "3 40mm digital fit galaxy grafite r390 relogio|160": {
+   "pechinchou": "2026-12-18T12:30:32.328249+00:00"
   },
   "3 40mm fit galaxy grafite samsung smartwatch|160": {
    "pelandobr": "2026-12-18T11:30:47.699532+00:00"
@@ -99086,11 +99111,11 @@
   "5 bivolt bocas cooktop itatiaia vidro|300": {
    "pelandobr": "2026-12-17T13:21:33.551020+00:00"
   },
-  "50 50s42r full hd led roku semp smart|1700": {
-   "pechinchou": "2026-12-17T12:21:35.554671+00:00"
-  },
   "50 50v45ss ai audio fhd hg inteligencia multicanal|1800": {
    "pechinchou": "2026-12-18T00:20:38.187592+00:00"
+  },
+  "50 full hd imperdivel roku semp smart tv|1780": {
+   "achadosdotb": "2026-12-18T12:30:32.326795+00:00"
   },
   "50ml 60 face facial fps nivea protetor solar|40": {
    "pechinchou": "2026-12-17T22:10:30.133101+00:00"
@@ -99180,6 +99205,9 @@
   "agua consul filtrada geladinha hora purificador qualquer refrigerado|480": {
    "gurudaspromos": "2026-12-17T18:20:57.061342+00:00"
   },
+  "agua galao geladinha precisar purificada sem|500": {
+   "gurudaspromos": "2026-12-18T12:30:32.996868+00:00"
+  },
   "alexa dot echo geracao mais recente|540": {
    "achadosdotb": "2026-12-17T14:30:58.960965+00:00"
   },
@@ -99228,6 +99256,9 @@
   "bluetooth buds core esportivo fone samsung|160": {
    "pelandobr": "2026-12-17T16:20:45.699449+00:00"
   },
+  "boa celular epoca pra trocar|1180": {
+   "gurudaspromos": "2026-12-18T12:30:32.329209+00:00"
+  },
   "boa frente horas passar pc pra|420": {
    "gurudaspromos": "2026-12-17T14:40:30.461893+00:00"
   },
@@ -99260,9 +99291,6 @@
   },
   "classico curte elegante lacoste polo pra quem visual|200": {
    "gurudaspromos": "2026-12-17T16:50:58.711899+00:00"
-  },
-  "con diversao esse joy mais nintendo par switch|520": {
-   "gurudaspromos": "2026-12-17T12:21:37.798030+00:00"
   },
   "conecte estilo organize praticidade se sua vida|940": {
    "gurudaspromos": "2026-12-17T16:20:45.703948+00:00"
@@ -99297,9 +99325,6 @@
   "g635 gamer headset logitech mac one p2 pc|220": {
    "pelandobr": "2026-12-17T19:20:54.271715+00:00"
   },
-  "gamer jbl microfone quantum stream usb|380": {
-   "pelandobr": "2026-12-17T12:21:35.551114+00:00"
-  },
   "go jogos legion lenovo poderoso portatil|5420": {
    "achadosdotb": "2026-12-17T16:30:39.436568+00:00"
   },
@@ -99319,31 +99344,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T12:20:26.815454+00:00"
+   "ultimo_ok": "2026-12-18T12:30:30.830288+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T12:20:25.940578+00:00"
+   "ultimo_ok": "2026-12-18T12:30:26.438140+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T12:20:27.643813+00:00"
+   "ultimo_ok": "2026-12-18T12:30:31.789388+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T12:20:27.992238+00:00"
+   "ultimo_ok": "2026-12-18T12:30:32.056675+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T12:20:28.303677+00:00"
+   "ultimo_ok": "2026-12-18T12:30:32.302450+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T12:20:27.243922+00:00"
+   "ultimo_ok": "2026-12-18T12:30:31.312892+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T12:20:26.434147+00:00"
+   "ultimo_ok": "2026-12-18T12:30:28.197734+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -99354,7 +99379,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T09:20:47-03:00",
+ "ultima_execucao": "2026-12-18T09:30:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -99888,9 +99913,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15292",
-   "achadosdotb/15293",
-   "achadosdotb/15294",
    "achadosdotb/15295",
    "achadosdotb/15296",
    "achadosdotb/15297",
@@ -100187,7 +100209,10 @@
    "achadosdotb/15591",
    "achadosdotb/15592",
    "achadosdotb/15593",
-   "achadosdotb/15594"
+   "achadosdotb/15594",
+   "achadosdotb/15595",
+   "achadosdotb/15596",
+   "achadosdotb/15597"
   ],
   "cupons_desconto": [
    "cupons_desconto/85104",
@@ -100492,10 +100517,6 @@
    "cupons_desconto/85403"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55254",
-   "gurudaspromos/55255",
-   "gurudaspromos/55256",
-   "gurudaspromos/55257",
    "gurudaspromos/55258",
    "gurudaspromos/55259",
    "gurudaspromos/55260",
@@ -100791,7 +100812,11 @@
    "gurudaspromos/55550",
    "gurudaspromos/55551",
    "gurudaspromos/55552",
-   "gurudaspromos/55553"
+   "gurudaspromos/55553",
+   "gurudaspromos/55554",
+   "gurudaspromos/55555",
+   "gurudaspromos/55556",
+   "gurudaspromos/55557"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -101298,9 +101323,6 @@
    "passageirodeprimeira/30196"
   ],
   "pechinchou": [
-   "pechinchou/246586",
-   "pechinchou/246587",
-   "pechinchou/246588",
    "pechinchou/246589",
    "pechinchou/246590",
    "pechinchou/246591",
@@ -101597,10 +101619,12 @@
    "pechinchou/246882",
    "pechinchou/246883",
    "pechinchou/246884",
-   "pechinchou/246885"
+   "pechinchou/246885",
+   "pechinchou/246886",
+   "pechinchou/246887",
+   "pechinchou/246888"
   ],
   "pelandobr": [
-   "pelandobr/105771",
    "pelandobr/105772",
    "pelandobr/105773",
    "pelandobr/105774",
@@ -101899,7 +101923,8 @@
    "pelandobr/106067",
    "pelandobr/106068",
    "pelandobr/106069",
-   "pelandobr/106070"
+   "pelandobr/106070",
+   "pelandobr/106071"
   ]
  }
 }
