@@ -954,6 +954,7 @@
   "mercadolivre": {
    "0HMELI": "2026-12-14T12:50:22.929088+00:00",
    "10OFFPERFUMES": "2026-12-15T22:20:18.541453+00:00",
+   "20BELEZA": "2026-12-18T22:10:26.472417+00:00",
    "57MELI": "2026-12-12T21:00:33.613219+00:00",
    "5RMELI": "2026-12-15T13:40:30.455539+00:00",
    "A9MELI": "2026-12-14T17:30:29.158340+00:00",
@@ -1143,9 +1144,7 @@
    "ULT1M0D0D14": "2026-12-12T18:30:24.345703+00:00"
   }
  },
- "ignorados": {
-  "radar|0 03ms 240hz 27 lg monitor oled qhd|3140|mercadolivre": "2026-12-18T22:10:23.159892+00:00"
- },
+ "ignorados": {},
  "inicio": "2026-12-03",
  "milheiro": {
   "azul": {
@@ -100750,9 +100749,6 @@
   "128gb 50mp 5g 6 8 g67 motorola tela|1160": {
    "achadosdotb": "2026-12-18T16:30:36.523221+00:00"
   },
-  "128gb 5g cobalto fe galaxy s26|3000": {
-   "achadosdotb": "2026-12-17T22:10:29.149057+00:00"
-  },
   "12gb 256gb 5g 6 65 cam duel dupla|2720": {
    "cupons_desconto": "2026-12-18T14:50:28.329587+00:00"
   },
@@ -100807,9 +100803,6 @@
   },
   "2 256gb nintendo resort sports switch|3700": {
    "achadosdotb": "2026-12-18T20:50:57.210226+00:00"
-  },
-  "2 3 4ghz 5 bluetooth bt eksa fone|200": {
-   "pelandobr": "2026-12-17T22:10:29.146954+00:00"
   },
   "2 3800w luminaria poste potente sensor solar|160": {
    "pechinchou": "2026-12-18T17:30:33.371306+00:00"
@@ -101154,31 +101147,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T22:00:45.104947+00:00"
+   "ultimo_ok": "2026-12-18T22:10:28.236609+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T22:00:44.467299+00:00"
+   "ultimo_ok": "2026-12-18T22:10:27.428711+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T22:00:45.988527+00:00"
+   "ultimo_ok": "2026-12-18T22:10:28.924261+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T22:00:46.304281+00:00"
+   "ultimo_ok": "2026-12-18T22:10:29.242763+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T22:00:46.619458+00:00"
+   "ultimo_ok": "2026-12-18T22:10:29.678209+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T22:00:45.656841+00:00"
+   "ultimo_ok": "2026-12-18T22:10:28.543963+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T22:00:44.795520+00:00"
+   "ultimo_ok": "2026-12-18T22:10:27.861180+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -101189,7 +101182,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T19:00:48-03:00",
+ "ultima_execucao": "2026-12-18T19:10:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -102331,8 +102324,6 @@
    "cupons_desconto/85420"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55379",
-   "gurudaspromos/55380",
    "gurudaspromos/55381",
    "gurudaspromos/55382",
    "gurudaspromos/55383",
@@ -102630,7 +102621,9 @@
    "gurudaspromos/55675",
    "gurudaspromos/55676",
    "gurudaspromos/55677",
-   "gurudaspromos/55678"
+   "gurudaspromos/55678",
+   "gurudaspromos/55679",
+   "gurudaspromos/55680"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -103169,11 +103162,10 @@
    "passageirodeprimeira/30213",
    "passageirodeprimeira/30214",
    "passageirodeprimeira/30215",
-   "passageirodeprimeira/30216"
+   "passageirodeprimeira/30216",
+   "passageirodeprimeira/30217"
   ],
   "pechinchou": [
-   "pechinchou/246715",
-   "pechinchou/246716",
    "pechinchou/246717",
    "pechinchou/246718",
    "pechinchou/246719",
@@ -103471,11 +103463,11 @@
    "pechinchou/247012",
    "pechinchou/247013",
    "pechinchou/247014",
-   "pechinchou/247015"
+   "pechinchou/247015",
+   "pechinchou/247016",
+   "pechinchou/247017"
   ],
   "pelandobr": [
-   "pelandobr/105861",
-   "pelandobr/105862",
    "pelandobr/105863",
    "pelandobr/105864",
    "pelandobr/105865",
@@ -103773,7 +103765,9 @@
    "pelandobr/106157",
    "pelandobr/106158",
    "pelandobr/106159",
-   "pelandobr/106160"
+   "pelandobr/106160",
+   "pelandobr/106161",
+   "pelandobr/106162"
   ]
  }
 }
