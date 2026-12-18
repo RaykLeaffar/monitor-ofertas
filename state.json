@@ -974,7 +974,6 @@
    "ELETROPORT10": "2026-12-15T15:50:17.747273+00:00",
    "ELO20PRIME": "2026-12-15T02:10:22.727863+00:00",
    "FIRETVHD25": "2026-12-14T20:30:35.350790+00:00",
-   "GAMEAWARDS10": "2026-12-11T01:10:19.650402+00:00",
    "GAMEAWARDS20": "2026-12-11T01:30:26.929024+00:00",
    "GAMES30": "2026-12-12T14:00:30.388816+00:00",
    "LIMPA15": "2026-12-17T22:10:26.037220+00:00",
@@ -1048,7 +1047,7 @@
    "TEL500": "2026-12-17T22:10:26.037220+00:00",
    "TOMA100": "2026-12-15T14:00:25.421376+00:00",
    "TOMA150": "2026-12-17T14:20:21.261431+00:00",
-   "TOMA200": "2026-12-17T15:30:24.181067+00:00",
+   "TOMA200": "2026-12-18T01:10:59.348596+00:00",
    "TOMA250": "2026-12-12T15:10:20.601926+00:00",
    "TOMA300": "2026-12-17T19:10:18.294368+00:00",
    "TOMA350": "2026-12-12T00:40:22.842545+00:00",
@@ -98776,6 +98775,9 @@
   "2 220v bocas cooktop electrolux ic30 inducao touch|380": {
    "pechinchou": "2026-12-17T18:51:02.518058+00:00"
   },
+  "2 256gb 5g 70 buds edge moto motorola|3040": {
+   "pechinchou": "2026-12-18T01:11:02.233792+00:00"
+  },
   "2 256gb 5g 70 buds edge moto motorola|3080": {
    "achadosdotb": "2026-12-17T15:30:41.960516+00:00"
   },
@@ -98799,9 +98801,6 @@
   },
   "2 adidas masculino response runner tenis|220": {
    "pechinchou": "2026-12-17T13:40:25.404145+00:00"
-  },
-  "2 endless fantasy granblue ragnarok relink switch|260": {
-   "achadosdotb": "2026-12-17T01:10:24.827739+00:00"
   },
   "20 aparelho floralis jantar pecas tramontina|220": {
    "gurudaspromos": "2026-12-18T00:00:27.967900+00:00"
@@ -98911,9 +98910,6 @@
   },
   "4 44 cool mizuno ride tenis|140": {
    "pelandobr": "2026-12-17T11:40:25.068247+00:00"
-  },
-  "40 br bridge brown cigar liso masculino oakley|260": {
-   "pechinchou": "2026-12-17T01:10:24.829725+00:00"
   },
   "400ml hidratante locao milk nivea pele seca|20": {
    "pelandobr": "2026-12-17T21:20:37.004522+00:00"
@@ -99223,31 +99219,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T01:00:36.874637+00:00"
+   "ultimo_ok": "2026-12-18T01:11:00.781876+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T01:00:35.607288+00:00"
+   "ultimo_ok": "2026-12-18T01:11:00.158834+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T01:00:37.657621+00:00"
+   "ultimo_ok": "2026-12-18T01:11:01.233243+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T01:00:37.903092+00:00"
+   "ultimo_ok": "2026-12-18T01:11:01.515259+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T01:00:38.413364+00:00"
+   "ultimo_ok": "2026-12-18T01:11:02.216328+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T01:00:37.257666+00:00"
+   "ultimo_ok": "2026-12-18T01:11:01.014850+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T01:00:35.945332+00:00"
+   "ultimo_ok": "2026-12-18T01:11:00.377508+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -99258,7 +99254,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-17T22:00:38-03:00",
+ "ultima_execucao": "2026-12-17T22:11:02-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -100396,7 +100392,6 @@
    "cupons_desconto/85399"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55236",
    "gurudaspromos/55237",
    "gurudaspromos/55238",
    "gurudaspromos/55239",
@@ -100695,7 +100690,8 @@
    "gurudaspromos/55532",
    "gurudaspromos/55533",
    "gurudaspromos/55534",
-   "gurudaspromos/55535"
+   "gurudaspromos/55535",
+   "gurudaspromos/55536"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -101196,7 +101192,6 @@
    "passageirodeprimeira/30193"
   ],
   "pechinchou": [
-   "pechinchou/246540",
    "pechinchou/246541",
    "pechinchou/246542",
    "pechinchou/246543",
@@ -101495,7 +101490,8 @@
    "pechinchou/246836",
    "pechinchou/246837",
    "pechinchou/246838",
-   "pechinchou/246839"
+   "pechinchou/246839",
+   "pechinchou/246840"
   ],
   "pelandobr": [
    "pelandobr/105752",
