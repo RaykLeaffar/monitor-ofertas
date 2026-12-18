@@ -1012,7 +1012,6 @@
    "LIQUIDA": "2026-12-18T18:10:44.820694+00:00",
    "M26ELI": "2026-12-16T13:30:22.672210+00:00",
    "MAISDESCONTO": "2026-12-14T22:20:20.993861+00:00",
-   "MAISOFERTAS30": "2026-12-11T23:40:19.181636+00:00",
    "MAISOFERTAS35": "2026-12-12T21:00:33.613219+00:00",
    "MELHORESOFERTAS": "2026-12-13T03:10:20.652257+00:00",
    "MELHORESPROMOS30": "2026-12-12T23:10:30.702600+00:00",
@@ -101384,9 +101383,6 @@
   "10 128gb 4gb capa positivo ram tab teclado|820": {
    "gurudaspromos": "2026-12-18T17:30:33.372587+00:00"
   },
-  "10 9kg care efficient electrolux lavadora lavagem led09|1360": {
-   "pechinchou": "2026-12-17T23:30:32.691008+00:00"
-  },
   "100 2x 300g creatina max titanium|60": {
    "gurudaspromos": "2026-12-18T23:00:30.899075+00:00"
   },
@@ -101646,9 +101642,6 @@
   "4k 50 ai lg pro smart tv uhd|2160": {
    "gurudaspromos": "2026-12-18T12:50:44.528414+00:00"
   },
-  "4k 65 65u6qv app hisense led mini polegadas|3600": {
-   "pechinchou": "2026-12-17T23:40:21.572330+00:00"
-  },
   "4k 65 ambilight philips polegadas smart tv|3120": {
    "achadosdotb": "2026-12-18T19:30:30.827615+00:00"
   },
@@ -101735,9 +101728,6 @@
   },
   "acompanhar atividades direto notificacoes pra pulso suas|180": {
    "gurudaspromos": "2026-12-18T15:51:00.269247+00:00"
-  },
-  "acs4630 aoc audio caixa gamers imersivo som|200": {
-   "achadosdotb": "2026-12-17T23:30:32.684123+00:00"
   },
   "adidas conforto curte dia estilo lightblaze pra quem|280": {
    "gurudaspromos": "2026-12-18T13:10:35.297398+00:00"
@@ -101854,31 +101844,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T23:30:29.081344+00:00"
+   "ultimo_ok": "2026-12-18T23:40:25.574821+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T23:30:28.571361+00:00"
+   "ultimo_ok": "2026-12-18T23:40:25.033199+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T23:30:29.659455+00:00"
+   "ultimo_ok": "2026-12-18T23:40:26.105566+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T23:30:29.881475+00:00"
+   "ultimo_ok": "2026-12-18T23:40:26.319468+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T23:30:30.115731+00:00"
+   "ultimo_ok": "2026-12-18T23:40:26.570883+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T23:30:29.328658+00:00"
+   "ultimo_ok": "2026-12-18T23:40:25.834951+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T23:30:28.798045+00:00"
+   "ultimo_ok": "2026-12-18T23:40:25.328446+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -101889,7 +101879,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T20:30:30-03:00",
+ "ultima_execucao": "2026-12-18T20:40:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -103031,7 +103021,6 @@
    "cupons_desconto/85423"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55395",
    "gurudaspromos/55396",
    "gurudaspromos/55397",
    "gurudaspromos/55398",
@@ -103330,7 +103319,8 @@
    "gurudaspromos/55691",
    "gurudaspromos/55692",
    "gurudaspromos/55693",
-   "gurudaspromos/55694"
+   "gurudaspromos/55694",
+   "gurudaspromos/55695"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -103877,7 +103867,6 @@
    "passageirodeprimeira/30219"
   ],
   "pechinchou": [
-   "pechinchou/246730",
    "pechinchou/246731",
    "pechinchou/246732",
    "pechinchou/246733",
@@ -104176,11 +104165,10 @@
    "pechinchou/247027",
    "pechinchou/247028",
    "pechinchou/247029",
-   "pechinchou/247030"
+   "pechinchou/247030",
+   "pechinchou/247031"
   ],
   "pelandobr": [
-   "pelandobr/105872",
-   "pelandobr/105873",
    "pelandobr/105874",
    "pelandobr/105875",
    "pelandobr/105876",
@@ -104478,7 +104466,9 @@
    "pelandobr/106168",
    "pelandobr/106169",
    "pelandobr/106170",
-   "pelandobr/106171"
+   "pelandobr/106171",
+   "pelandobr/106172",
+   "pelandobr/106173"
   ]
  }
 }
