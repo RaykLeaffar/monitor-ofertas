@@ -1033,7 +1033,7 @@
    "MELIJO": "2026-12-12T16:00:26.553605+00:00",
    "MELIMAIS": "2026-12-18T17:20:20.813849+00:00",
    "MELIMAISTECH": "2026-12-18T18:00:33.914172+00:00",
-   "MELIMAISTEMTEC": "2026-12-18T18:10:44.820694+00:00",
+   "MELIMAISTEMTEC": "2026-12-18T19:30:25.054318+00:00",
    "MELIMAISTEMTECH": "2026-12-18T12:10:17.652480+00:00",
    "MELIMAYBELLINE": "2026-12-12T16:20:23.511495+00:00",
    "MELIOFF35": "2026-12-17T13:50:17.740695+00:00",
@@ -1041,7 +1041,6 @@
    "MELIRO": "2026-12-14T17:30:29.158340+00:00",
    "MELIS0": "2026-12-13T21:20:24.994652+00:00",
    "MELISUPERCLUB": "2026-12-13T20:40:20.468594+00:00",
-   "MELIVIP35": "2026-12-11T19:30:39.794254+00:00",
    "MELIVO": "2026-12-16T19:10:18.529718+00:00",
    "MELIWD": "2026-12-12T12:50:23.773660+00:00",
    "MERCADO": "2026-12-12T18:10:19.206291+00:00",
@@ -60759,7 +60758,7 @@
    ]
   },
   "4k 65 ambilight philips polegadas smart tv": {
-   "quando": "2026-12-08T19:10:59.855662+00:00",
+   "quando": "2026-12-18T19:30:36.519526+00:00",
    "regs": [
     {
      "canal": "pechinchou",
@@ -60796,6 +60795,15 @@
      "preco": 2678.0,
      "qtd": null,
      "url": "https://t.me/pechinchou/244656"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-08",
+     "id": "pechinchou/244879",
+     "nome": "Smart TV 65 polegadas Philips 4K Ambilight 65PUG8100/78 Titan OS HDR10+ Dolby At",
+     "preco": 2698.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/244879"
     }
    ]
   },
@@ -95915,6 +95923,47 @@
     }
    ]
   },
+  "precinho pumamata": {
+   "quando": "2026-12-18T19:30:40.894492+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-05-06",
+     "id": "gurudaspromos/26179",
+     "nome": "PRECINHO NA PUMAMATA",
+     "preco": 174.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/26179"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-05-25",
+     "id": "gurudaspromos/27649",
+     "nome": "MEIAS PUMAMATA NO PRECINHO",
+     "preco": 52.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/27649"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-10-13",
+     "id": "gurudaspromos/45432",
+     "nome": "PRECINHO NA PUMAMATA PRO DIA A DIA",
+     "preco": 165.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/45432"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-18",
+     "id": "gurudaspromos/55657",
+     "nome": "PUMAMATA NO PRECINHO",
+     "preco": 80.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55657"
+    }
+   ]
+  },
   "puma run tenis wired": {
    "quando": "2026-12-07T18:50:25.795060+00:00",
    "regs": [
@@ -96324,18 +96373,6 @@
  },
  "radar_normal": {},
  "radar_quase": [
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-12T18:30:27.787893+00:00",
-   "final": 657.39,
-   "link": "https://tecno.click/0rz",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "É MAIS MEMÓRIA Smartphone 256GB",
-   "normal": 657.39,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14888"
-  },
   {
    "canal": "pelandobr",
    "data": "2026-12-12T18:41:04.423451+00:00",
@@ -99972,6 +100009,19 @@
    "normal": 204.0,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/55653"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-18T19:30:36.519580+00:00",
+   "final": 3127.08,
+   "link": "https://tecno.click/qvf",
+   "loja": "magalu",
+   "minimo": 2678.0,
+   "motivo": "+17% do menor preço do histórico",
+   "nome": "Smart TV Philips 65 polegadas 4K Ambilight",
+   "normal": 2778.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15665"
   }
  ],
  "radar_vistos": {
@@ -100323,6 +100373,9 @@
   "4k 65 65u6qv app hisense led mini polegadas|3600": {
    "pechinchou": "2026-12-17T23:40:21.572330+00:00"
   },
+  "4k 65 ambilight philips polegadas smart tv|3120": {
+   "achadosdotb": "2026-12-18T19:30:30.827615+00:00"
+  },
   "4k 75 75q6qvv hisense qled sistema smart tv|3700": {
    "pechinchou": "2026-12-17T20:20:23.987321+00:00"
   },
@@ -100539,6 +100592,9 @@
   "menos pagando pegar pra prefere que saco voce|60": {
    "gurudaspromos": "2026-12-18T13:10:41.037717+00:00"
   },
+  "precinho pumamata|80": {
+   "gurudaspromos": "2026-12-18T19:30:36.526072+00:00"
+  },
   "puma tenis voltra|440": {
    "cupons_desconto": "2026-12-18T10:40:18.595059+00:00"
   }
@@ -100546,31 +100602,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:20:42.051533+00:00"
+   "ultimo_ok": "2026-12-18T19:30:28.895117+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:20:39.265194+00:00"
+   "ultimo_ok": "2026-12-18T19:30:27.267403+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:20:48.147554+00:00"
+   "ultimo_ok": "2026-12-18T19:30:29.791059+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:20:49.933633+00:00"
+   "ultimo_ok": "2026-12-18T19:30:30.079366+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:20:51.842642+00:00"
+   "ultimo_ok": "2026-12-18T19:30:30.809151+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:20:43.607311+00:00"
+   "ultimo_ok": "2026-12-18T19:30:29.420499+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T19:20:40.125182+00:00"
+   "ultimo_ok": "2026-12-18T19:30:28.112044+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -100581,7 +100637,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T16:21:24-03:00",
+ "ultima_execucao": "2026-12-18T16:30:40-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -101119,7 +101175,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15363",
    "achadosdotb/15364",
    "achadosdotb/15365",
    "achadosdotb/15366",
@@ -101418,7 +101473,8 @@
    "achadosdotb/15661",
    "achadosdotb/15662",
    "achadosdotb/15663",
-   "achadosdotb/15664"
+   "achadosdotb/15664",
+   "achadosdotb/15665"
   ],
   "cupons_desconto": [
    "cupons_desconto/85118",
@@ -101723,8 +101779,6 @@
    "cupons_desconto/85417"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55356",
-   "gurudaspromos/55357",
    "gurudaspromos/55358",
    "gurudaspromos/55359",
    "gurudaspromos/55360",
@@ -102022,7 +102076,9 @@
    "gurudaspromos/55652",
    "gurudaspromos/55653",
    "gurudaspromos/55654",
-   "gurudaspromos/55655"
+   "gurudaspromos/55655",
+   "gurudaspromos/55656",
+   "gurudaspromos/55657"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -102550,11 +102606,10 @@
    "passageirodeprimeira/30206",
    "passageirodeprimeira/30207",
    "passageirodeprimeira/30208",
-   "passageirodeprimeira/30209"
+   "passageirodeprimeira/30209",
+   "passageirodeprimeira/30210"
   ],
   "pechinchou": [
-   "pechinchou/246692",
-   "pechinchou/246693",
    "pechinchou/246694",
    "pechinchou/246695",
    "pechinchou/246696",
@@ -102852,10 +102907,11 @@
    "pechinchou/246989",
    "pechinchou/246990",
    "pechinchou/246991",
-   "pechinchou/246992"
+   "pechinchou/246992",
+   "pechinchou/246993",
+   "pechinchou/246994"
   ],
   "pelandobr": [
-   "pelandobr/105836",
    "pelandobr/105837",
    "pelandobr/105838",
    "pelandobr/105839",
@@ -103154,7 +103210,8 @@
    "pelandobr/106132",
    "pelandobr/106133",
    "pelandobr/106134",
-   "pelandobr/106135"
+   "pelandobr/106135",
+   "pelandobr/106136"
   ]
  }
 }
