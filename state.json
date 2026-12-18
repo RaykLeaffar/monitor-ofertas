@@ -1016,7 +1016,7 @@
    "MELIJO": "2026-12-12T16:00:26.553605+00:00",
    "MELIMAIS": "2026-12-18T17:20:20.813849+00:00",
    "MELIMAISTECH": "2026-12-18T18:00:33.914172+00:00",
-   "MELIMAISTEMTEC": "2026-12-18T19:30:25.054318+00:00",
+   "MELIMAISTEMTEC": "2026-12-18T21:30:29.256334+00:00",
    "MELIMAISTEMTECH": "2026-12-18T12:10:17.652480+00:00",
    "MELIMAYBELLINE": "2026-12-12T16:20:23.511495+00:00",
    "MELIOFF35": "2026-12-17T13:50:17.740695+00:00",
@@ -100571,6 +100571,9 @@
   "12 70 edge fusion gb motorola ram|1940": {
    "cupons_desconto": "2026-12-17T22:51:10.648231+00:00"
   },
+  "120 4k 55 55p7l aipq bluetooth google hdr10|2300": {
+   "pechinchou": "2026-12-18T21:30:32.036884+00:00"
+  },
   "12000 2 4 8r2e7aa bluetooth core dongle dpi|180": {
    "cupons_desconto": "2026-12-18T18:40:37.484079+00:00"
   },
@@ -100793,9 +100796,6 @@
   "44mm bt galaxy samsung smartwatch watch8|860": {
    "pelandobr": "2026-12-18T20:50:57.207655+00:00"
   },
-  "494l free frost geladeira inverter panasonic|3600": {
-   "achadosdotb": "2026-12-17T21:30:31.154200+00:00"
-  },
   "4gb 6 68 desbloqueado ram smartphone tela|740": {
    "achadosdotb": "2026-12-18T16:30:36.523699+00:00"
   },
@@ -100976,9 +100976,6 @@
   "cadeira escritorio fortt paris presidente rodinha|220": {
    "pechinchou": "2026-12-18T19:10:26.868689+00:00"
   },
-  "cancelamento fone imersivo ldac p31i ruido soundcore|280": {
-   "achadosdotb": "2026-12-17T21:30:31.158873+00:00"
-  },
   "caneta mesmo tablet teclado|1620": {
    "gurudaspromos": "2026-12-18T17:50:48.386965+00:00"
   },
@@ -101034,31 +101031,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:20:28.417829+00:00"
+   "ultimo_ok": "2026-12-18T21:30:30.701914+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:20:27.728505+00:00"
+   "ultimo_ok": "2026-12-18T21:30:30.057353+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:20:31.990805+00:00"
+   "ultimo_ok": "2026-12-18T21:30:31.375144+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:20:32.304350+00:00"
+   "ultimo_ok": "2026-12-18T21:30:31.678093+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:20:32.604810+00:00"
+   "ultimo_ok": "2026-12-18T21:30:32.013998+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:20:28.734457+00:00"
+   "ultimo_ok": "2026-12-18T21:30:31.058556+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T21:20:28.077071+00:00"
+   "ultimo_ok": "2026-12-18T21:30:30.360231+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -101069,7 +101066,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T18:20:59-03:00",
+ "ultima_execucao": "2026-12-18T18:30:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -102211,7 +102208,6 @@
    "cupons_desconto/85420"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55373",
    "gurudaspromos/55374",
    "gurudaspromos/55375",
    "gurudaspromos/55376",
@@ -102510,7 +102506,8 @@
    "gurudaspromos/55669",
    "gurudaspromos/55670",
    "gurudaspromos/55671",
-   "gurudaspromos/55672"
+   "gurudaspromos/55672",
+   "gurudaspromos/55673"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -103051,8 +103048,6 @@
    "passageirodeprimeira/30215"
   ],
   "pechinchou": [
-   "pechinchou/246711",
-   "pechinchou/246712",
    "pechinchou/246713",
    "pechinchou/246714",
    "pechinchou/246715",
@@ -103350,10 +103345,11 @@
    "pechinchou/247008",
    "pechinchou/247009",
    "pechinchou/247010",
-   "pechinchou/247011"
+   "pechinchou/247011",
+   "pechinchou/247012",
+   "pechinchou/247013"
   ],
   "pelandobr": [
-   "pelandobr/105856",
    "pelandobr/105857",
    "pelandobr/105858",
    "pelandobr/105859",
@@ -103652,7 +103648,8 @@
    "pelandobr/106152",
    "pelandobr/106153",
    "pelandobr/106154",
-   "pelandobr/106155"
+   "pelandobr/106155",
+   "pelandobr/106156"
   ]
  }
 }
