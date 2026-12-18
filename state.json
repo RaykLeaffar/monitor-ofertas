@@ -1041,7 +1041,7 @@
    "MELIVO": "2026-12-16T19:10:18.529718+00:00",
    "MELIWD": "2026-12-12T12:50:23.773660+00:00",
    "MERCADO": "2026-12-12T18:10:19.206291+00:00",
-   "MIMOTOP": "2026-12-18T21:10:24.854766+00:00",
+   "MIMOTOP": "2026-12-18T23:30:27.899491+00:00",
    "MNIFLI": "2026-12-17T12:40:24.701135+00:00",
    "MODA1212": "2026-12-12T18:20:23.302938+00:00",
    "MODANOMELI": "2026-12-12T17:30:20.375097+00:00",
@@ -1772,10 +1772,10 @@
    "dia": {
     "data": "2026-12-18",
     "min": {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/caixa-de-som-bluetooth/caixa-de-som-bluetooth-jbl-boombox-4",
-     "preco": 1950.0,
-     "quando": "2026-12-18T20:20-03:00"
+     "fonte": "@pechinchou",
+     "link": "https://t.me/pechinchou/247030",
+     "preco": 1916.0,
+     "quando": "2026-12-18T20:30-03:00"
     }
    },
    "min": {
@@ -1785,12 +1785,6 @@
     "quando": "2026-12-08T13:40-03:00"
    },
    "ultimos": [
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1583709740",
-     "preco": 2113.65,
-     "quando": "2026-12-18T19:20-03:00"
-    },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1578989747",
@@ -1964,6 +1958,12 @@
      "link": "https://www.buscape.com.br/lead?oid=1578884273",
      "preco": 2879.1,
      "quando": "2026-12-18T20:20-03:00"
+    },
+    {
+     "fonte": "@pechinchou",
+     "link": "https://t.me/pechinchou/247030",
+     "preco": 1916.0,
+     "quando": "2026-12-18T20:30-03:00"
     }
    ]
   },
@@ -3073,6 +3073,16 @@
    "teto": 2400.0,
    "tipo": "item",
    "valor": 2418.53
+  },
+  {
+   "data": "2026-12-18",
+   "fonte": "@pechinchou",
+   "link": "https://s.shopee.com.br/30mzRxdWQj",
+   "nome": "JBL Boombox 4",
+   "nota": null,
+   "teto": 1750.0,
+   "tipo": "item",
+   "valor": 1916.0
   }
  ],
  "radar_alertados": {
@@ -101844,31 +101854,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T23:20:28.978111+00:00"
+   "ultimo_ok": "2026-12-18T23:30:29.081344+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T23:20:28.499838+00:00"
+   "ultimo_ok": "2026-12-18T23:30:28.571361+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T23:20:29.495756+00:00"
+   "ultimo_ok": "2026-12-18T23:30:29.659455+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T23:20:29.794632+00:00"
+   "ultimo_ok": "2026-12-18T23:30:29.881475+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T23:20:30.025891+00:00"
+   "ultimo_ok": "2026-12-18T23:30:30.115731+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T23:20:29.244554+00:00"
+   "ultimo_ok": "2026-12-18T23:30:29.328658+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T23:20:28.725190+00:00"
+   "ultimo_ok": "2026-12-18T23:30:28.798045+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -101879,7 +101889,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T20:20:49-03:00",
+ "ultima_execucao": "2026-12-18T20:30:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -102417,7 +102427,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15388",
    "achadosdotb/15389",
    "achadosdotb/15390",
    "achadosdotb/15391",
@@ -102716,7 +102725,8 @@
    "achadosdotb/15685",
    "achadosdotb/15686",
    "achadosdotb/15687",
-   "achadosdotb/15688"
+   "achadosdotb/15688",
+   "achadosdotb/15689"
   ],
   "cupons_desconto": [
    "cupons_desconto/85124",
@@ -103021,9 +103031,6 @@
    "cupons_desconto/85423"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55392",
-   "gurudaspromos/55393",
-   "gurudaspromos/55394",
    "gurudaspromos/55395",
    "gurudaspromos/55396",
    "gurudaspromos/55397",
@@ -103320,7 +103327,10 @@
    "gurudaspromos/55688",
    "gurudaspromos/55689",
    "gurudaspromos/55690",
-   "gurudaspromos/55691"
+   "gurudaspromos/55691",
+   "gurudaspromos/55692",
+   "gurudaspromos/55693",
+   "gurudaspromos/55694"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -103867,7 +103877,6 @@
    "passageirodeprimeira/30219"
   ],
   "pechinchou": [
-   "pechinchou/246729",
    "pechinchou/246730",
    "pechinchou/246731",
    "pechinchou/246732",
@@ -104166,10 +104175,10 @@
    "pechinchou/247026",
    "pechinchou/247027",
    "pechinchou/247028",
-   "pechinchou/247029"
+   "pechinchou/247029",
+   "pechinchou/247030"
   ],
   "pelandobr": [
-   "pelandobr/105871",
    "pelandobr/105872",
    "pelandobr/105873",
    "pelandobr/105874",
@@ -104468,7 +104477,8 @@
    "pelandobr/106167",
    "pelandobr/106168",
    "pelandobr/106169",
-   "pelandobr/106170"
+   "pelandobr/106170",
+   "pelandobr/106171"
   ]
  }
 }
