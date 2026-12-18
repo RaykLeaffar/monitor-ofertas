@@ -980,6 +980,7 @@
    "MODAPRIMEFEM": "2026-12-15T15:50:17.747273+00:00",
    "PORTO15OFF": "2026-12-12T00:20:33.546156+00:00",
    "PRIME20FIRE": "2026-12-18T01:50:18.446790+00:00",
+   "PRIMEELETRO": "2026-12-18T11:30:43.236006+00:00",
    "SEUNATAL": "2026-12-12T16:40:27.926143+00:00",
    "SONYGAMES20": "2026-12-14T00:00:26.582630+00:00",
    "TAVALENDO20": "2026-12-15T12:40:20.815563+00:00",
@@ -1099,7 +1100,7 @@
    "ECONOMIANACOMPRA25": "2026-12-17T19:30:23.146296+00:00",
    "ECONOMIZAMELI": "2026-12-16T17:50:29.232038+00:00",
    "EQUILIBRIOML": "2026-12-16T11:50:18.656283+00:00",
-   "ESPECIAL": "2026-12-17T15:10:31.901443+00:00",
+   "ESPECIAL": "2026-12-18T11:30:43.236006+00:00",
    "EXCLUSIVONOMELI": "2026-12-14T17:10:24.029798+00:00",
    "F8MELI": "2026-12-11T14:10:22.414379+00:00",
    "FAVORITO15": "2026-12-11T20:40:33.737034+00:00",
@@ -1200,7 +1201,6 @@
    "TQMELI1": "2026-12-12T18:50:20.064828+00:00",
    "TTMELI": "2026-12-12T05:40:23.588621+00:00",
    "TUDODEBOM25": "2026-12-15T13:10:22.440269+00:00",
-   "VALEAPENANOML": "2026-12-11T11:30:25.288326+00:00",
    "VALEHOJEMELI": "2026-12-15T13:40:30.455539+00:00",
    "VALEPROMOS": "2026-12-15T14:50:21.547357+00:00",
    "VANTAGEMMELI": "2026-12-14T14:00:40.676699+00:00",
@@ -98719,9 +98719,6 @@
   "100hz 29 espaco fluidez hdr10 ips mais pra|920": {
    "gurudaspromos": "2026-12-17T13:40:32.313421+00:00"
   },
-  "100ml 200ml fps30 nivea protetor solar|40": {
-   "pelandobr": "2026-12-17T11:30:31.687032+00:00"
-  },
   "1025 25 300hz led mini monitor qd tcl|1020": {
    "achadosdotb": "2026-12-17T20:20:23.986975+00:00"
   },
@@ -98923,11 +98920,11 @@
   "26 43 4k ai lg nano smart tv|1720": {
    "achadosdotb": "2026-12-17T17:10:34.338854+00:00"
   },
-  "27 ea edicao fc fisica ps5 sports|240": {
-   "achadosdotb": "2026-12-17T11:30:35.795133+00:00"
-  },
   "3 4 4ghz 5700x 6ghz 7 am4 amd|1000": {
    "pelandobr": "2026-12-17T16:50:58.700861+00:00"
+  },
+  "3 40mm fit galaxy grafite samsung smartwatch|160": {
+   "pelandobr": "2026-12-18T11:30:47.699532+00:00"
   },
   "3 40w 5 agua bateria bluetooth caixa duraca|600": {
    "pechinchou": "2026-12-17T22:00:25.164819+00:00"
@@ -99117,6 +99114,9 @@
   "8 900 galaxy magalu menos natal sai watch|880": {
    "achadosdotb": "2026-12-17T19:40:23.706205+00:00"
   },
+  "8 aloe aparelho barbear carga gillette mach3 sensitive|40": {
+   "pechinchou": "2026-12-18T11:30:47.700391+00:00"
+  },
   "8 capacidade comida cubas duas litros mais muito|480": {
    "gurudaspromos": "2026-12-17T13:50:49.592276+00:00"
   },
@@ -99292,31 +99292,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T11:20:28.654844+00:00"
+   "ultimo_ok": "2026-12-18T11:30:44.685418+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T11:20:27.876459+00:00"
+   "ultimo_ok": "2026-12-18T11:30:43.995153+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T11:20:29.630155+00:00"
+   "ultimo_ok": "2026-12-18T11:30:47.186846+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T11:20:31.341565+00:00"
+   "ultimo_ok": "2026-12-18T11:30:47.443711+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T11:20:31.779976+00:00"
+   "ultimo_ok": "2026-12-18T11:30:47.678153+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T11:20:29.179441+00:00"
+   "ultimo_ok": "2026-12-18T11:30:44.924734+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T11:20:28.260296+00:00"
+   "ultimo_ok": "2026-12-18T11:30:44.344197+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -99327,7 +99327,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T08:20:49-03:00",
+ "ultima_execucao": "2026-12-18T08:30:47-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -100163,7 +100163,6 @@
    "achadosdotb/15588"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85102",
    "cupons_desconto/85103",
    "cupons_desconto/85104",
    "cupons_desconto/85105",
@@ -100462,12 +100461,10 @@
    "cupons_desconto/85398",
    "cupons_desconto/85399",
    "cupons_desconto/85400",
-   "cupons_desconto/85401"
+   "cupons_desconto/85401",
+   "cupons_desconto/85402"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55244",
-   "gurudaspromos/55245",
-   "gurudaspromos/55246",
    "gurudaspromos/55247",
    "gurudaspromos/55248",
    "gurudaspromos/55249",
@@ -100764,7 +100761,10 @@
    "gurudaspromos/55540",
    "gurudaspromos/55541",
    "gurudaspromos/55542",
-   "gurudaspromos/55543"
+   "gurudaspromos/55543",
+   "gurudaspromos/55544",
+   "gurudaspromos/55545",
+   "gurudaspromos/55546"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -101267,9 +101267,6 @@
    "passageirodeprimeira/30194"
   ],
   "pechinchou": [
-   "pechinchou/246572",
-   "pechinchou/246573",
-   "pechinchou/246574",
    "pechinchou/246575",
    "pechinchou/246576",
    "pechinchou/246577",
@@ -101566,10 +101563,12 @@
    "pechinchou/246868",
    "pechinchou/246869",
    "pechinchou/246870",
-   "pechinchou/246871"
+   "pechinchou/246871",
+   "pechinchou/246872",
+   "pechinchou/246873",
+   "pechinchou/246874"
   ],
   "pelandobr": [
-   "pelandobr/105761",
    "pelandobr/105762",
    "pelandobr/105763",
    "pelandobr/105764",
@@ -101868,7 +101867,8 @@
    "pelandobr/106057",
    "pelandobr/106058",
    "pelandobr/106059",
-   "pelandobr/106060"
+   "pelandobr/106060",
+   "pelandobr/106061"
   ]
  }
 }
