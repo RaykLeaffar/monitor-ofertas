@@ -999,7 +999,6 @@
    "15OFFWATCH": "2026-12-11T21:20:35.210943+00:00",
    "57MELI": "2026-12-12T21:00:33.613219+00:00",
    "5RMELI": "2026-12-15T13:40:30.455539+00:00",
-   "75MAIS1125MELI": "2026-12-11T17:10:33.015471+00:00",
    "A9MELI": "2026-12-14T17:30:29.158340+00:00",
    "ACABANDO": "2026-12-12T11:40:24.656262+00:00",
    "ACHEINOMELI": "2026-12-18T12:10:17.652480+00:00",
@@ -99880,9 +99879,6 @@
   "200ml control derma liquido nivea sabonete|40": {
    "pelandobr": "2026-12-17T22:30:24.754187+00:00"
   },
-  "2026 4k 65 65p7l google qled smart tcl|2840": {
-   "pechinchou": "2026-12-17T17:10:34.339490+00:00"
-  },
   "20v bcd702c1 black decker furadeira parafusadeira|280": {
    "pechinchou": "2026-12-17T17:20:58.535472+00:00"
   },
@@ -99927,9 +99923,6 @@
   },
   "256gb air apple iphone|5220": {
    "gurudaspromos": "2026-12-18T14:50:33.400322+00:00"
-  },
-  "26 43 4k ai lg nano smart tv|1720": {
-   "achadosdotb": "2026-12-17T17:10:34.338854+00:00"
   },
   "3 40mm digital fit galaxy grafite r390 relogio|160": {
    "pechinchou": "2026-12-18T12:30:32.328249+00:00"
@@ -100096,9 +100089,6 @@
   "8 aloe aparelho barbear carga gillette mach3 sensitive|40": {
    "pechinchou": "2026-12-18T11:30:47.700391+00:00"
   },
-  "9060 balance black esportivo new premium tenis unissex|200": {
-   "pechinchou": "2026-12-17T17:10:34.340399+00:00"
-  },
   "abnt2 g213 gamer layout logitech teclado|360": {
    "cupons_desconto": "2026-12-17T18:40:38.663631+00:00"
   },
@@ -100241,31 +100231,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T17:00:36.129938+00:00"
+   "ultimo_ok": "2026-12-18T17:10:28.971774+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T17:00:34.381549+00:00"
+   "ultimo_ok": "2026-12-18T17:10:27.594389+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T17:00:38.229140+00:00"
+   "ultimo_ok": "2026-12-18T17:10:31.201618+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T17:00:40.605088+00:00"
+   "ultimo_ok": "2026-12-18T17:10:31.646040+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T17:00:42.239000+00:00"
+   "ultimo_ok": "2026-12-18T17:10:35.105517+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T17:00:36.617376+00:00"
+   "ultimo_ok": "2026-12-18T17:10:29.433281+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T17:00:35.521371+00:00"
+   "ultimo_ok": "2026-12-18T17:10:28.304544+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -100276,7 +100266,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T14:00:42-03:00",
+ "ultima_execucao": "2026-12-18T14:10:35-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -101414,7 +101404,6 @@
    "cupons_desconto/85411"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55324",
    "gurudaspromos/55325",
    "gurudaspromos/55326",
    "gurudaspromos/55327",
@@ -101713,7 +101702,8 @@
    "gurudaspromos/55620",
    "gurudaspromos/55621",
    "gurudaspromos/55622",
-   "gurudaspromos/55623"
+   "gurudaspromos/55623",
+   "gurudaspromos/55624"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -102229,10 +102219,10 @@
    "passageirodeprimeira/30199",
    "passageirodeprimeira/30200",
    "passageirodeprimeira/30201",
-   "passageirodeprimeira/30202"
+   "passageirodeprimeira/30202",
+   "passageirodeprimeira/30203"
   ],
   "pechinchou": [
-   "pechinchou/246653",
    "pechinchou/246654",
    "pechinchou/246655",
    "pechinchou/246656",
@@ -102531,11 +102521,10 @@
    "pechinchou/246950",
    "pechinchou/246951",
    "pechinchou/246952",
-   "pechinchou/246953"
+   "pechinchou/246953",
+   "pechinchou/246954"
   ],
   "pelandobr": [
-   "pelandobr/105814",
-   "pelandobr/105815",
    "pelandobr/105816",
    "pelandobr/105817",
    "pelandobr/105818",
@@ -102833,7 +102822,9 @@
    "pelandobr/106110",
    "pelandobr/106111",
    "pelandobr/106112",
-   "pelandobr/106113"
+   "pelandobr/106113",
+   "pelandobr/106114",
+   "pelandobr/106115"
   ]
  }
 }
