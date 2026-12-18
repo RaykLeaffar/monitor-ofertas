@@ -1221,6 +1221,7 @@
    "CUPOMVALIDO": "2026-12-12T23:50:23.050420+00:00",
    "DATADUPLA": "2026-12-13T16:00:30.093991+00:00",
    "FUT20": "2026-12-14T01:20:24.434388+00:00",
+   "GANHE30": "2026-12-18T10:40:15.692206+00:00",
    "LIVE": "2026-12-11T21:50:21.699969+00:00",
    "PECHINCHOU": "2026-12-16T12:30:25.025144+00:00",
    "PROMOBIT": "2026-12-14T13:40:23.109804+00:00"
@@ -94995,22 +94996,24 @@
      "url": "https://t.me/gurudaspromos/52424"
     }
    ]
+  },
+  "puma tenis voltra": {
+   "quando": "2026-12-18T10:40:19.171872+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-12-18",
+     "id": "cupons_desconto/85400",
+     "nome": "Tênis Puma Voltra",
+     "preco": 446.49,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/85400"
+    }
+   ]
   }
  },
  "radar_normal": {},
  "radar_quase": [
-  {
-   "canal": "pechinchou",
-   "data": "2026-12-12T12:40:42.377335+00:00",
-   "final": 1571.0,
-   "link": "https://s.shopee.com.br/30mzRxdWQj",
-   "loja": "shopee",
-   "motivo": "sem histórico suficiente (16 promoções em 1 meses)",
-   "nome": "Smart Tv Toshiba 50 Qled Full Hd 60hz Vidaa com Wi-fi Dual Band e Bluetooth 50V45SS Bivolt",
-   "normal": 1697.0,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/245619"
-  },
   {
    "canal": "pechinchou",
    "data": "2026-12-12T12:40:42.996576+00:00",
@@ -98646,6 +98649,18 @@
    "normal": 25.01,
    "nota": 55,
    "post": "https://t.me/pechinchou/246860"
+  },
+  {
+   "canal": "cupons_desconto",
+   "data": "2026-12-18T10:40:19.171909+00:00",
+   "final": 446.49,
+   "link": "https://promoby.me/mx2w6nmohy",
+   "loja": "netshoes",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Tênis Puma Voltra",
+   "normal": 446.49,
+   "nota": 55,
+   "post": "https://t.me/cupons_desconto/85400"
   }
  ],
  "radar_vistos": {
@@ -99265,36 +99280,39 @@
   },
   "masculino puma rs surge tenis|360": {
    "pelandobr": "2026-12-17T12:10:25.182936+00:00"
+  },
+  "puma tenis voltra|440": {
+   "cupons_desconto": "2026-12-18T10:40:18.595059+00:00"
   }
  },
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T10:30:41.585327+00:00"
+   "ultimo_ok": "2026-12-18T10:40:16.891777+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T10:30:40.709089+00:00"
+   "ultimo_ok": "2026-12-18T10:40:16.269370+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T10:30:42.586739+00:00"
+   "ultimo_ok": "2026-12-18T10:40:18.050377+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T10:30:42.929092+00:00"
+   "ultimo_ok": "2026-12-18T10:40:18.283119+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T10:30:43.272382+00:00"
+   "ultimo_ok": "2026-12-18T10:40:18.581757+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T10:30:42.141495+00:00"
+   "ultimo_ok": "2026-12-18T10:40:17.791247+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T10:30:41.179533+00:00"
+   "ultimo_ok": "2026-12-18T10:40:16.606574+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -99305,7 +99323,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T07:30:45-03:00",
+ "ultima_execucao": "2026-12-18T07:40:19-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -100141,7 +100159,6 @@
    "achadosdotb/15588"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85100",
    "cupons_desconto/85101",
    "cupons_desconto/85102",
    "cupons_desconto/85103",
@@ -100440,7 +100457,8 @@
    "cupons_desconto/85396",
    "cupons_desconto/85397",
    "cupons_desconto/85398",
-   "cupons_desconto/85399"
+   "cupons_desconto/85399",
+   "cupons_desconto/85400"
   ],
   "gurudaspromos": [
    "gurudaspromos/55242",
@@ -101243,7 +101261,6 @@
    "passageirodeprimeira/30193"
   ],
   "pechinchou": [
-   "pechinchou/246562",
    "pechinchou/246563",
    "pechinchou/246564",
    "pechinchou/246565",
@@ -101542,10 +101559,10 @@
    "pechinchou/246858",
    "pechinchou/246859",
    "pechinchou/246860",
-   "pechinchou/246861"
+   "pechinchou/246861",
+   "pechinchou/246862"
   ],
   "pelandobr": [
-   "pelandobr/105753",
    "pelandobr/105754",
    "pelandobr/105755",
    "pelandobr/105756",
@@ -101844,7 +101861,8 @@
    "pelandobr/106049",
    "pelandobr/106050",
    "pelandobr/106051",
-   "pelandobr/106052"
+   "pelandobr/106052",
+   "pelandobr/106053"
   ]
  }
 }
