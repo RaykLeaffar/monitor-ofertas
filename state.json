@@ -974,7 +974,6 @@
    "ELETROPORT10": "2026-12-15T15:50:17.747273+00:00",
    "ELO20PRIME": "2026-12-15T02:10:22.727863+00:00",
    "FIRETVHD25": "2026-12-14T20:30:35.350790+00:00",
-   "GAMEAWARDS20": "2026-12-11T01:30:26.929024+00:00",
    "GAMES30": "2026-12-12T14:00:30.388816+00:00",
    "LIMPA15": "2026-12-17T22:10:26.037220+00:00",
    "LIMPEZA20": "2026-12-16T12:00:25.437955+00:00",
@@ -1118,7 +1117,6 @@
    "GBMELI": "2026-12-11T19:00:28.502089+00:00",
    "GSBMELI": "2026-12-17T19:20:23.504362+00:00",
    "HORADABRINCADEIRA": "2026-12-11T12:20:23.483882+00:00",
-   "HORADAPROMO": "2026-12-11T01:30:26.929024+00:00",
    "JMELIL18": "2026-12-16T16:00:31.806491+00:00",
    "JMLH18": "2026-12-16T19:20:23.366349+00:00",
    "KITSDEPRESENTE": "2026-12-17T18:30:33.800793+00:00",
@@ -98937,9 +98935,6 @@
   "4k 50 experiencia imagem led mini pra sua|2340": {
    "gurudaspromos": "2026-12-17T12:40:36.543198+00:00"
   },
-  "4k 55 55pug8100 78 allm ambilight atmos bluetooth|2500": {
-   "pechinchou": "2026-12-17T01:30:32.062153+00:00"
-  },
   "4k 55 55un85cbpsa ai bwz lg nano smart|2280": {
    "pechinchou": "2026-12-17T23:00:52.948739+00:00"
   },
@@ -99166,9 +99161,6 @@
   "classico curte elegante lacoste polo pra quem visual|200": {
    "gurudaspromos": "2026-12-17T16:50:58.711899+00:00"
   },
-  "collection hearts iii kingdom ps5|300": {
-   "achadosdotb": "2026-12-17T01:21:24.552424+00:00"
-  },
   "con diversao esse joy mais nintendo par switch|520": {
    "gurudaspromos": "2026-12-17T12:21:37.798030+00:00"
   },
@@ -99227,31 +99219,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T01:20:29.176367+00:00"
+   "ultimo_ok": "2026-12-18T01:30:47.911665+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T01:20:28.460149+00:00"
+   "ultimo_ok": "2026-12-18T01:30:47.197963+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T01:20:30.846955+00:00"
+   "ultimo_ok": "2026-12-18T01:30:48.620117+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T01:20:31.608928+00:00"
+   "ultimo_ok": "2026-12-18T01:30:48.937259+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T01:20:33.250009+00:00"
+   "ultimo_ok": "2026-12-18T01:30:49.268346+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T01:20:30.450126+00:00"
+   "ultimo_ok": "2026-12-18T01:30:48.257170+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T01:20:28.797500+00:00"
+   "ultimo_ok": "2026-12-18T01:30:47.535320+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -99262,7 +99254,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-17T22:20:59-03:00",
+ "ultima_execucao": "2026-12-17T22:30:49-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -100400,7 +100392,6 @@
    "cupons_desconto/85399"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55238",
    "gurudaspromos/55239",
    "gurudaspromos/55240",
    "gurudaspromos/55241",
@@ -100699,7 +100690,8 @@
    "gurudaspromos/55534",
    "gurudaspromos/55535",
    "gurudaspromos/55536",
-   "gurudaspromos/55537"
+   "gurudaspromos/55537",
+   "gurudaspromos/55538"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
