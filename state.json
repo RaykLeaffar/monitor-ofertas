@@ -1100,7 +1100,7 @@
    "MELIJO": "2026-12-12T16:00:26.553605+00:00",
    "MELIMAIS": "2026-12-11T23:50:19.965704+00:00",
    "MELIMAISTECH": "2026-12-17T16:00:36.301247+00:00",
-   "MELIMAISTEMTEC": "2026-12-18T15:00:32.630021+00:00",
+   "MELIMAISTEMTEC": "2026-12-18T15:10:21.857111+00:00",
    "MELIMAISTEMTECH": "2026-12-18T12:10:17.652480+00:00",
    "MELIMAYBELLINE": "2026-12-12T16:20:23.511495+00:00",
    "MELIOFF35": "2026-12-17T13:50:17.740695+00:00",
@@ -21255,6 +21255,10 @@
      "url": "https://t.me/gurudaspromos/54448"
     }
    ]
+  },
+  "12x 2 60 900 amazon ate cai menos motorola razr": {
+   "quando": "2026-12-18T15:10:34.613846+00:00",
+   "regs": []
   },
   "12x 60 amazon ate cair juros motorola preco razr sai sem volta": {
    "quando": "2026-12-09T14:50:30.346956+00:00",
@@ -95982,18 +95986,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "cupons_desconto",
-   "data": "2026-12-12T16:50:28.888568+00:00",
-   "final": 2798.76,
-   "link": "https://promoby.me/qwxwdc0vtd",
-   "loja": "magalu",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "Lava-louças 15 Serviços Brastemp Branca com Smart Sensor - BLF61AB",
-   "normal": 2999.0,
-   "nota": 55,
-   "post": "https://t.me/cupons_desconto/85255"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-12T17:00:39.563029+00:00",
    "final": 158.94,
@@ -99629,6 +99621,18 @@
    "normal": 282.9,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/55597"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-18T15:10:34.613875+00:00",
+   "final": 2898.0,
+   "link": "https://tecno.click/8z3",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Motorola Razr 60 cai para menos de R$ 2.900 em até 12x na Amazon",
+   "normal": 2898.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15627"
   }
  ],
  "radar_vistos": {
@@ -99664,6 +99668,9 @@
   },
   "1 199 44mm amazon galaxy prata watch8|1200": {
    "achadosdotb": "2026-12-17T16:50:58.702602+00:00"
+  },
+  "1 2 bluetooth cinema hdmi jbl soundbar|720": {
+   "achadosdotb": "2026-12-18T15:10:32.621673+00:00"
   },
   "1 3 90w aspirador bateria fio oasp630 oster|240": {
    "pechinchou": "2026-12-17T22:40:21.957836+00:00"
@@ -99772,6 +99779,9 @@
   },
   "12gb 512gb 5g 60 boost edge motorola neo|2240": {
    "achadosdotb": "2026-12-18T13:50:45.843318+00:00"
+  },
+  "12x 2 60 900 amazon ate cai menos|2900": {
+   "achadosdotb": "2026-12-18T15:10:32.622523+00:00"
   },
   "130 200w bluetooth caixa jbl partybox portatil som|1600": {
    "pelandobr": "2026-12-17T15:50:26.454974+00:00"
@@ -100249,31 +100259,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T15:00:34.621064+00:00"
+   "ultimo_ok": "2026-12-18T15:10:25.151319+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T15:00:33.392124+00:00"
+   "ultimo_ok": "2026-12-18T15:10:22.511002+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T15:00:37.419176+00:00"
+   "ultimo_ok": "2026-12-18T15:10:29.524241+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T15:00:37.736738+00:00"
+   "ultimo_ok": "2026-12-18T15:10:32.351469+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T15:00:40.132706+00:00"
+   "ultimo_ok": "2026-12-18T15:10:32.602601+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T15:00:35.041675+00:00"
+   "ultimo_ok": "2026-12-18T15:10:26.487896+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-18T15:00:33.768885+00:00"
+   "ultimo_ok": "2026-12-18T15:10:23.057427+00:00"
   },
   "Buscapé": {
    "falhas": 1,
@@ -100284,7 +100294,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T12:00:47-03:00",
+ "ultima_execucao": "2026-12-18T12:10:34-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -100818,9 +100828,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15324",
-   "achadosdotb/15325",
-   "achadosdotb/15326",
    "achadosdotb/15327",
    "achadosdotb/15328",
    "achadosdotb/15329",
@@ -101117,7 +101124,10 @@
    "achadosdotb/15622",
    "achadosdotb/15623",
    "achadosdotb/15624",
-   "achadosdotb/15625"
+   "achadosdotb/15625",
+   "achadosdotb/15626",
+   "achadosdotb/15627",
+   "achadosdotb/15628"
   ],
   "cupons_desconto": [
    "cupons_desconto/85109",
@@ -102236,8 +102246,6 @@
    "passageirodeprimeira/30199"
   ],
   "pechinchou": [
-   "pechinchou/246630",
-   "pechinchou/246631",
    "pechinchou/246632",
    "pechinchou/246633",
    "pechinchou/246634",
@@ -102535,11 +102543,11 @@
    "pechinchou/246926",
    "pechinchou/246927",
    "pechinchou/246928",
-   "pechinchou/246929"
+   "pechinchou/246929",
+   "pechinchou/246930",
+   "pechinchou/246931"
   ],
   "pelandobr": [
-   "pelandobr/105796",
-   "pelandobr/105797",
    "pelandobr/105798",
    "pelandobr/105799",
    "pelandobr/105800",
@@ -102837,7 +102845,9 @@
    "pelandobr/106092",
    "pelandobr/106093",
    "pelandobr/106094",
-   "pelandobr/106095"
+   "pelandobr/106095",
+   "pelandobr/106096",
+   "pelandobr/106097"
   ]
  }
 }
