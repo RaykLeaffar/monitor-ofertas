@@ -1029,7 +1029,6 @@
    "SUPERCUPOM": "2026-12-17T14:50:17.720682+00:00",
    "SUPERMERCADO": "2026-12-16T16:10:28.991857+00:00",
    "SUPERPROMO35": "2026-12-18T00:00:25.746165+00:00",
-   "TECHMELIHJ": "2026-12-12T14:10:22.126800+00:00",
    "TECHMELIMAIS": "2026-12-17T17:50:30.183074+00:00",
    "TECHPRACASA": "2026-12-13T18:30:27.761192+00:00",
    "TEMOFERTA": "2026-12-18T13:10:29.406854+00:00",
@@ -13255,8 +13254,26 @@
    ]
   },
   "12000 220v ar btus condicionado fi frio hisense inverter r32 split wi": {
-   "quando": "2026-12-13T16:50:26.588950+00:00",
+   "quando": "2026-12-19T14:10:34.787541+00:00",
    "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-12-14",
+     "id": "cupons_desconto/85294",
+     "nome": "Hisense Ar Condicionado Split Inverter 12000 BTUs Frio R32 Wi-Fi Branco 220V",
+     "preco": 1598.75,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/85294"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-12-14",
+     "id": "cupons_desconto/85319",
+     "nome": "Hisense Ar Condicionado Split Inverter 12000 BTUs Frio R32 Wi-Fi Branco 220V",
+     "preco": 1692.25,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/85319"
+    },
     {
      "canal": "pelandobr",
      "data": "2026-12-04",
@@ -13283,6 +13300,33 @@
      "preco": 1598.0,
      "qtd": null,
      "url": "https://t.me/pelandobr/105423"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-14",
+     "id": "pelandobr/105603",
+     "nome": "Hisense Ar Condicionado Split Inverter 12000 BTUs, Frio, R32, Wi-Fi, Branco, 220",
+     "preco": 1590.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/105603"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-16",
+     "id": "pelandobr/105862",
+     "nome": "Ar Condicionado Split Hisense 12000 BTUs Frio Wi-Fi",
+     "preco": 1687.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/105862"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-19",
+     "id": "pelandobr/106214",
+     "nome": "Hisense Ar Condicionado Split Inverter 12000 BTUs, Frio, R32, Wi-Fi, Branco, 220",
+     "preco": 1650.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/106214"
     },
     {
      "canal": "pechinchou",
@@ -13355,6 +13399,33 @@
      "preco": 1598.0,
      "qtd": null,
      "url": "https://t.me/pechinchou/245858"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-14",
+     "id": "pechinchou/246151",
+     "nome": "Hisense Ar Condicionado Split Inverter 12000 Btus, Frio, R32, Wi-fi, Branco, 220",
+     "preco": 1590.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/246151"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-16",
+     "id": "pechinchou/246572",
+     "nome": "Regional Hisense Ar Condicionado Split Inverter 12000 Btus, Frio, R32, Wi-fi, Br",
+     "preco": 1687.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/246572"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-19",
+     "id": "pechinchou/247085",
+     "nome": "Hisense Ar Condicionado Split Inverter 12000 Btus, Frio, R32, Wi-fi, Branco, 220",
+     "preco": 1650.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/247085"
     },
     {
      "canal": "gurudaspromos",
@@ -98082,18 +98153,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-12T23:30:29.349296+00:00",
-   "final": 477.82,
-   "link": "https://tecno.click/p0z",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "Controle Xbox Forza Horizon 6 - Oferta Imperdível",
-   "normal": 569.76,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14955"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-12T23:50:26.243498+00:00",
    "final": 776.99,
    "link": "https://tecno.click/jsk",
@@ -101726,6 +101785,19 @@
    "normal": 208.9,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/55733"
+  },
+  {
+   "canal": "pelandobr",
+   "data": "2026-12-19T14:10:34.787614+00:00",
+   "final": 1650.0,
+   "link": "https://pelando.promo/uCzhk",
+   "loja": "amazon",
+   "minimo": 1369.0,
+   "motivo": "+21% do menor preço do histórico",
+   "nome": "Hisense Ar Condicionado Split Inverter 12000 BTUs, Frio, R32, Wi-Fi, Branco, 220V",
+   "normal": 1598.75,
+   "nota": 55,
+   "post": "https://t.me/pelandobr/106214"
   }
  ],
  "radar_vistos": {
@@ -101799,7 +101871,8 @@
    "cupons_desconto": "2026-12-18T18:40:37.484079+00:00"
   },
   "12000 220v ar btus condicionado fi frio hisense|1640": {
-   "pechinchou": "2026-12-19T13:10:25.598448+00:00"
+   "pechinchou": "2026-12-19T13:10:25.598448+00:00",
+   "pelandobr": "2026-12-19T14:10:31.196684+00:00"
   },
   "120hz 27 fhd gamer ips monitor samsung|580": {
    "achadosdotb": "2026-12-18T15:00:40.153056+00:00"
@@ -101972,9 +102045,6 @@
   },
   "256gb air apple iphone|5220": {
    "gurudaspromos": "2026-12-18T14:50:33.400322+00:00"
-  },
-  "3 bros bundle mario meses nintendo online super|1600": {
-   "gurudaspromos": "2026-12-18T14:00:42.226840+00:00"
   },
   "300 360 camera completa lens seguranca wap|180": {
    "achadosdotb": "2026-12-18T16:00:33.683207+00:00"
@@ -102159,9 +102229,6 @@
   "escritorio horizon reserva social tenis|200": {
    "pelandobr": "2026-12-18T19:00:39.899606+00:00"
   },
-  "esportivo ocasiao pra qualquer usar visual|200": {
-   "gurudaspromos": "2026-12-18T14:10:31.615537+00:00"
-  },
   "esse explorar hora mundo|380": {
    "gurudaspromos": "2026-12-18T14:10:35.156231+00:00"
   },
@@ -102190,31 +102257,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T14:00:32.488835+00:00"
+   "ultimo_ok": "2026-12-19T14:10:27.705764+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T14:00:31.637530+00:00"
+   "ultimo_ok": "2026-12-19T14:10:25.822052+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T14:00:35.404237+00:00"
+   "ultimo_ok": "2026-12-19T14:10:30.280574+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T14:00:37.920458+00:00"
+   "ultimo_ok": "2026-12-19T14:10:30.575151+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T14:00:38.286369+00:00"
+   "ultimo_ok": "2026-12-19T14:10:31.179725+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T14:00:34.214172+00:00"
+   "ultimo_ok": "2026-12-19T14:10:29.868762+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T14:00:32.003813+00:00"
+   "ultimo_ok": "2026-12-19T14:10:27.307717+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -102225,7 +102292,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-19T11:00:38-03:00",
+ "ultima_execucao": "2026-12-19T11:10:34-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -103367,7 +103434,6 @@
    "cupons_desconto/85430"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55451",
    "gurudaspromos/55452",
    "gurudaspromos/55453",
    "gurudaspromos/55454",
@@ -103666,7 +103732,8 @@
    "gurudaspromos/55747",
    "gurudaspromos/55748",
    "gurudaspromos/55749",
-   "gurudaspromos/55750"
+   "gurudaspromos/55750",
+   "gurudaspromos/55751"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -104519,8 +104586,6 @@
    "pechinchou/247097"
   ],
   "pelandobr": [
-   "pelandobr/105914",
-   "pelandobr/105915",
    "pelandobr/105916",
    "pelandobr/105917",
    "pelandobr/105918",
@@ -104818,7 +104883,9 @@
    "pelandobr/106210",
    "pelandobr/106211",
    "pelandobr/106212",
-   "pelandobr/106213"
+   "pelandobr/106213",
+   "pelandobr/106214",
+   "pelandobr/106215"
   ]
  }
 }
