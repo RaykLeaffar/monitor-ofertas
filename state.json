@@ -499,6 +499,26 @@
    "tipo": "radar",
    "ultimo": "2026-12-12T18:20:28.616145+00:00"
   },
+  "97d06219ed": {
+   "ativo_ate": null,
+   "chave": "radar|amadeirada ambarada armani baunilha beauty fougere fragrancia giorgio|360|amazon",
+   "chave_produto": "radar|amadeirada ambarada armani baunilha beauty fougere fragrancia giorgio|360|amazon",
+   "destino": "radar",
+   "enviado": "2026-12-19T23:30:29.212662+00:00",
+   "ids": [
+    207
+   ],
+   "link": "https://pechin.co/142241",
+   "loja": "amazon",
+   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>Armani Beauty, Stronger With You Parfum, Giorgio Armani Perfume Masculino, Fragrância Fougère Ambarada e Amadeirada com Notas de Baunilha Pi</b>\n<b>R$ 358</b> final\n📉 Menor em promoção: R$ 379,02 em 26/11/2026 (<a href=\"https://t.me/gurudaspromos/52184\">@gurudaspromos</a>) · típico em promoção: R$ 448\nHistórico: 4 promoções em 10 meses nos canais\nAmazon: R$ 358 · pix (já no preço do post)\n⚠️ perfume: só comprar se for vendido e entregue pela Amazon (falsificação)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @pechinchou · <a href=\"https://t.me/pechinchou/247198\">post</a> · <a href=\"https://pechin.co/142241\">oferta</a>",
+   "nome": "Armani Beauty, Stronger With You Parfum, Giorgio Armani Perfume Masculino, Fragrância Fougère Ambarada e Amadeirada com Notas de Baunilha Pi",
+   "preco": 358.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Armani Beauty, Stronger With You Parfum, Giorgio Armani Perfume Masculino, Fragrância Fougère Ambarada e Amadeirada com Notas de Baunilha Pi",
+   "tipo": "radar",
+   "ultimo": "2026-12-19T23:30:29.212679+00:00"
+  },
   "9ca0f17e89": {
    "ativo_ate": null,
    "chave": "milhas|melhoresdestinos/20717",
@@ -3125,6 +3145,10 @@
   "radar|50l dupla eletrico forno pfe52b philco resistencia|300|shopee": {
    "final": 294.0,
    "quando": "2026-12-12T16:30:29.883683+00:00"
+  },
+  "radar|amadeirada ambarada armani baunilha beauty fougere fragrancia giorgio|360|amazon": {
+   "final": 358.0,
+   "quando": "2026-12-19T23:30:29.212687+00:00"
   },
   "radar|amoled cardiaco fit3 galaxy monitor smartwatch tela|160|mercadolivre": {
    "final": 152.1,
@@ -79138,6 +79162,56 @@
     }
    ]
   },
+  "amadeirada ambarada armani baunilha beauty fougere fragrancia giorgio masculino notas parfum perfume pi stronger with yo": {
+   "quando": "2026-12-19T23:30:28.703874+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-02-09",
+     "id": "pechinchou/176520",
+     "nome": "Armani Beauty, Stronger With You Parfum, Giorgio Armani Perfume Masculino, Fragr",
+     "preco": 547.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/176520"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-08",
+     "id": "pechinchou/226145",
+     "nome": "Armani Beauty, Stronger With You Parfum, Giorgio Armani Perfume Masculino, Fragr",
+     "preco": 498.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/226145"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-05",
+     "id": "pechinchou/233385",
+     "nome": "Armani Beauty, Stronger With You Parfum, Giorgio Armani Perfume Masculino, Fragr",
+     "preco": 398.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/233385"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-19",
+     "id": "pechinchou/247198",
+     "nome": "Armani Beauty, Stronger With You Parfum, Giorgio Armani Perfume Masculino, Fragr",
+     "preco": 358.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/247198"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-26",
+     "id": "gurudaspromos/52184",
+     "nome": "Armani Beauty, Stronger With You Parfum,",
+     "preco": 379.02,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/52184"
+    }
+   ]
+  },
   "ambarado azzaro baunilha especiado fougere fragrancia gengibre intensa magnetica masculino most parfum perfume the verme": {
    "quando": "2026-12-15T17:40:29.345321+00:00",
    "regs": [
@@ -106150,6 +106224,9 @@
   "alexa assistente dot echo inteligente som vibrante|380": {
    "achadosdotb": "2026-12-19T03:00:36.997435+00:00"
   },
+  "amadeirada ambarada armani baunilha beauty fougere fragrancia giorgio|360": {
+   "pechinchou": "2026-12-19T23:30:27.276648+00:00"
+  },
   "amazon casa compacto dot echo espetacular geracao ideal|520": {
    "pechinchou": "2026-12-19T18:20:47.668136+00:00"
   },
@@ -106235,31 +106312,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T23:20:25.800221+00:00"
+   "ultimo_ok": "2026-12-19T23:30:25.606674+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T23:20:25.095034+00:00"
+   "ultimo_ok": "2026-12-19T23:30:24.943205+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T23:20:26.645672+00:00"
+   "ultimo_ok": "2026-12-19T23:30:26.491011+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T23:20:27.059708+00:00"
+   "ultimo_ok": "2026-12-19T23:30:26.808961+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T23:20:27.465773+00:00"
+   "ultimo_ok": "2026-12-19T23:30:27.248074+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T23:20:26.219770+00:00"
+   "ultimo_ok": "2026-12-19T23:30:26.107234+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T23:20:25.461235+00:00"
+   "ultimo_ok": "2026-12-19T23:30:25.318340+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -106270,7 +106347,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-19T20:20:49-03:00",
+ "ultima_execucao": "2026-12-19T20:30:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -107412,7 +107489,6 @@
    "cupons_desconto/85446"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55524",
    "gurudaspromos/55525",
    "gurudaspromos/55526",
    "gurudaspromos/55527",
@@ -107711,7 +107787,8 @@
    "gurudaspromos/55820",
    "gurudaspromos/55821",
    "gurudaspromos/55822",
-   "gurudaspromos/55823"
+   "gurudaspromos/55823",
+   "gurudaspromos/55824"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -108267,9 +108344,6 @@
    "passageirodeprimeira/30228"
   ],
   "pechinchou": [
-   "pechinchou/246895",
-   "pechinchou/246896",
-   "pechinchou/246897",
    "pechinchou/246898",
    "pechinchou/246899",
    "pechinchou/246900",
@@ -108566,7 +108640,10 @@
    "pechinchou/247192",
    "pechinchou/247193",
    "pechinchou/247194",
-   "pechinchou/247195"
+   "pechinchou/247195",
+   "pechinchou/247196",
+   "pechinchou/247197",
+   "pechinchou/247198"
   ],
   "pelandobr": [
    "pelandobr/105946",
