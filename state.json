@@ -833,7 +833,6 @@
    "ELETROPORT10": "2026-12-15T15:50:17.747273+00:00",
    "ELO20PRIME": "2026-12-15T02:10:22.727863+00:00",
    "FIRETVHD25": "2026-12-14T20:30:35.350790+00:00",
-   "GAMES30": "2026-12-12T14:00:30.388816+00:00",
    "LIMPA15": "2026-12-17T22:10:26.037220+00:00",
    "LIMPEZA20": "2026-12-16T12:00:25.437955+00:00",
    "MODAPRIME20": "2026-12-17T11:10:22.722960+00:00",
@@ -897,7 +896,7 @@
    "RELOGIO300": "2026-12-19T02:20:27.524732+00:00",
    "TEL200": "2026-12-18T23:09:47.190062+00:00",
    "TEL50": "2026-12-16T12:30:25.025144+00:00",
-   "TEL500": "2026-12-18T22:00:43.765371+00:00",
+   "TEL500": "2026-12-19T14:00:30.898299+00:00",
    "TOMA100": "2026-12-15T14:00:25.421376+00:00",
    "TOMA150": "2026-12-17T14:20:21.261431+00:00",
    "TOMA200": "2026-12-18T01:10:59.348596+00:00",
@@ -943,7 +942,7 @@
    "DESCONTABF300": "2026-12-19T13:20:42.275499+00:00",
    "DESCONTACO": "2026-12-18T18:30:50.221405+00:00",
    "DESCONTODOML30": "2026-12-14T22:20:20.993861+00:00",
-   "DHIEBAK": "2026-12-19T13:30:28.212856+00:00",
+   "DHIEBAK": "2026-12-19T14:00:30.898299+00:00",
    "ECONOMIANACOMPRA25": "2026-12-17T19:30:23.146296+00:00",
    "ECONOMIZAMELI": "2026-12-16T17:50:29.232038+00:00",
    "EQUILIBRIOML": "2026-12-16T11:50:18.656283+00:00",
@@ -101757,9 +101756,6 @@
   "1 3 aspirador bivolt mop philco po robo|300": {
    "gurudaspromos": "2026-12-19T12:30:28.132394+00:00"
   },
-  "1 49 agressiva air iphone livre mercado off|6840": {
-   "achadosdotb": "2026-12-18T14:00:37.824338+00:00"
-  },
   "1 5 agua classe compacto consul cpc31ab filtragem|260": {
    "pechinchou": "2026-12-18T14:50:29.957134+00:00"
   },
@@ -101829,6 +101825,9 @@
   "128gb 12mp 5000 50mp 5g 6 6gb 7|1180": {
    "pechinchou": "2026-12-18T15:51:00.266970+00:00"
   },
+  "128gb 12mp 5g 6 7 8gb cam cobalto|3000": {
+   "pechinchou": "2026-12-19T14:00:38.312534+00:00"
+  },
   "128gb 4g 4gb 6 7 8mp a05 camera|240": {
    "cupons_desconto": "2026-12-19T00:50:26.083604+00:00"
   },
@@ -101858,9 +101857,6 @@
   },
   "12gb 5070 asus blackwell dlss4 gddr7 geforce nvidia|6200": {
    "cupons_desconto": "2026-12-19T12:40:26.833881+00:00"
-  },
-  "12gb 512gb 5g 60 boost edge motorola neo|2240": {
-   "achadosdotb": "2026-12-18T13:50:45.843318+00:00"
   },
   "12l 220v air fritadeira fryer pfr2200p philco pt|420": {
    "pechinchou": "2026-12-19T13:50:42.385939+00:00"
@@ -102040,9 +102036,6 @@
   "500gb confiabilidade gen4 kingston nv3 nvme ssd velocidade|700": {
    "achadosdotb": "2026-12-18T16:40:32.698197+00:00"
   },
-  "50ml azzaro most parfum perfume the wanted|380": {
-   "gurudaspromos": "2026-12-18T13:50:49.371958+00:00"
-  },
   "512gb a17 espacial fi ipad mini pro wi|6720": {
    "achadosdotb": "2026-12-18T18:10:53.183009+00:00"
   },
@@ -102087,9 +102080,6 @@
   },
   "adulto asics bermuda gg jacquard racket vestido|100": {
    "pelandobr": "2026-12-18T17:20:43.275046+00:00"
-  },
-  "ai ar calor condicionado garantir hora inverter|1700": {
-   "gurudaspromos": "2026-12-18T13:50:49.371024+00:00"
   },
   "air dako essa fryer olha|200": {
    "gurudaspromos": "2026-12-19T12:20:51.618651+00:00"
@@ -102200,31 +102190,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T13:50:25.892614+00:00"
+   "ultimo_ok": "2026-12-19T14:00:32.488835+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T13:50:23.294868+00:00"
+   "ultimo_ok": "2026-12-19T14:00:31.637530+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T13:50:26.789326+00:00"
+   "ultimo_ok": "2026-12-19T14:00:35.404237+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T13:50:27.045961+00:00"
+   "ultimo_ok": "2026-12-19T14:00:37.920458+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T13:50:27.337681+00:00"
+   "ultimo_ok": "2026-12-19T14:00:38.286369+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T13:50:26.302207+00:00"
+   "ultimo_ok": "2026-12-19T14:00:34.214172+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T13:50:25.560891+00:00"
+   "ultimo_ok": "2026-12-19T14:00:32.003813+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -102235,7 +102225,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-19T10:50:42-03:00",
+ "ultima_execucao": "2026-12-19T11:00:38-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -103377,7 +103367,6 @@
    "cupons_desconto/85430"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55450",
    "gurudaspromos/55451",
    "gurudaspromos/55452",
    "gurudaspromos/55453",
@@ -103676,7 +103665,8 @@
    "gurudaspromos/55746",
    "gurudaspromos/55747",
    "gurudaspromos/55748",
-   "gurudaspromos/55749"
+   "gurudaspromos/55749",
+   "gurudaspromos/55750"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -104227,8 +104217,6 @@
    "passageirodeprimeira/30221"
   ],
   "pechinchou": [
-   "pechinchou/246795",
-   "pechinchou/246796",
    "pechinchou/246797",
    "pechinchou/246798",
    "pechinchou/246799",
@@ -104526,7 +104514,9 @@
    "pechinchou/247092",
    "pechinchou/247093",
    "pechinchou/247094",
-   "pechinchou/247095"
+   "pechinchou/247095",
+   "pechinchou/247096",
+   "pechinchou/247097"
   ],
   "pelandobr": [
    "pelandobr/105914",
