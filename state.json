@@ -52234,6 +52234,10 @@
    "quando": "2026-12-09T20:40:54.408411+00:00",
    "regs": []
   },
+  "398 53 cadeira gamer overlord weishi": {
+   "quando": "2026-12-19T12:00:33.501699+00:00",
+   "regs": []
+  },
   "3atm agua aurafit g12 gps resistente smartwatch": {
    "quando": "2026-12-09T02:50:28.214737+00:00",
    "regs": [
@@ -97691,19 +97695,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-12T21:40:50.337899+00:00",
-   "final": 1954.0,
-   "link": "https://tecno.click/y8d",
-   "loja": "amazon",
-   "minimo": 1609.0,
-   "motivo": "+21% do menor preço do histórico",
-   "nome": "Ar Condicionado LG AI Smart Inverter 12000 BTUs Frio",
-   "normal": 1869.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14931"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-12T21:50:23.020790+00:00",
    "final": 355.99,
    "link": "https://tecno.click/qxp",
@@ -101336,6 +101327,18 @@
    "normal": 189.9,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15710"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-19T12:00:33.501730+00:00",
+   "final": 398.53,
+   "link": "https://tecno.click/0om",
+   "loja": "shopee",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Cadeira Gamer OverLord Preto WeiShi - R$398,53",
+   "normal": 398.53,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15716"
   }
  ],
  "radar_vistos": {
@@ -101547,11 +101550,11 @@
   "2 cv700b fans gabinete gamer mancer|240": {
    "achadosdotb": "2026-12-18T12:40:30.678674+00:00"
   },
+  "20 eco kg lavadora lavamax roupas suggar|540": {
+   "pechinchou": "2026-12-19T12:00:33.505031+00:00"
+  },
   "200 5 core despenca g2i hp livre mercado|3800": {
    "achadosdotb": "2026-12-18T18:30:59.212930+00:00"
-  },
-  "2000w 9 capacidade litros maiores porcoes potencia pra|280": {
-   "gurudaspromos": "2026-12-18T11:50:48.979352+00:00"
   },
   "220v 32 9000 ai ar btu condicionado eco|1660": {
    "pelandobr": "2026-12-18T13:40:27.199084+00:00"
@@ -101609,6 +101612,9 @@
   },
   "379 black controle dualsense midnight ps5 shopee|380": {
    "achadosdotb": "2026-12-18T13:40:27.203154+00:00"
+  },
+  "398 53 cadeira gamer overlord weishi|400": {
+   "achadosdotb": "2026-12-19T12:00:32.288910+00:00"
   },
   "3d ajustavel cadeira dr ergo mesh office|680": {
    "achadosdotb": "2026-12-18T13:40:27.204735+00:00"
@@ -101842,31 +101848,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T11:50:23.296331+00:00"
+   "ultimo_ok": "2026-12-19T12:00:30.807165+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T11:50:22.724505+00:00"
+   "ultimo_ok": "2026-12-19T12:00:30.120167+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T11:50:24.159014+00:00"
+   "ultimo_ok": "2026-12-19T12:00:31.595657+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T11:50:24.530247+00:00"
+   "ultimo_ok": "2026-12-19T12:00:31.894353+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T11:50:24.853007+00:00"
+   "ultimo_ok": "2026-12-19T12:00:32.265423+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T11:50:23.699865+00:00"
+   "ultimo_ok": "2026-12-19T12:00:31.173586+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T11:50:23.007005+00:00"
+   "ultimo_ok": "2026-12-19T12:00:30.415286+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -101877,7 +101883,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-19T08:50:38-03:00",
+ "ultima_execucao": "2026-12-19T09:00:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -102415,9 +102421,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15416",
-   "achadosdotb/15417",
-   "achadosdotb/15418",
    "achadosdotb/15419",
    "achadosdotb/15420",
    "achadosdotb/15421",
@@ -102714,7 +102717,10 @@
    "achadosdotb/15712",
    "achadosdotb/15713",
    "achadosdotb/15714",
-   "achadosdotb/15715"
+   "achadosdotb/15715",
+   "achadosdotb/15716",
+   "achadosdotb/15717",
+   "achadosdotb/15718"
   ],
   "cupons_desconto": [
    "cupons_desconto/85127",
@@ -103019,8 +103025,6 @@
    "cupons_desconto/85426"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55416",
-   "gurudaspromos/55417",
    "gurudaspromos/55418",
    "gurudaspromos/55419",
    "gurudaspromos/55420",
@@ -103318,7 +103322,9 @@
    "gurudaspromos/55712",
    "gurudaspromos/55713",
    "gurudaspromos/55714",
-   "gurudaspromos/55715"
+   "gurudaspromos/55715",
+   "gurudaspromos/55716",
+   "gurudaspromos/55717"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -103865,8 +103871,6 @@
    "passageirodeprimeira/30219"
   ],
   "pechinchou": [
-   "pechinchou/246760",
-   "pechinchou/246761",
    "pechinchou/246762",
    "pechinchou/246763",
    "pechinchou/246764",
@@ -104164,11 +104168,11 @@
    "pechinchou/247057",
    "pechinchou/247058",
    "pechinchou/247059",
-   "pechinchou/247060"
+   "pechinchou/247060",
+   "pechinchou/247061",
+   "pechinchou/247062"
   ],
   "pelandobr": [
-   "pelandobr/105898",
-   "pelandobr/105899",
    "pelandobr/105900",
    "pelandobr/105901",
    "pelandobr/105902",
@@ -104466,7 +104470,9 @@
    "pelandobr/106194",
    "pelandobr/106195",
    "pelandobr/106196",
-   "pelandobr/106197"
+   "pelandobr/106197",
+   "pelandobr/106198",
+   "pelandobr/106199"
   ]
  }
 }
