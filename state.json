@@ -1099,7 +1099,6 @@
    "CH3G0U01212": "2026-12-12T13:10:22.333281+00:00",
    "F1MD34NOSH0P33": "2026-12-12T16:20:23.511495+00:00",
    "FADA1ZAF": "2026-12-12T13:20:23.671465+00:00",
-   "L1NDTPANETT0N310OFF": "2026-12-12T11:10:22.712741+00:00",
    "LOV1T010OFF": "2026-12-12T17:00:35.684875+00:00",
    "N4T4LM41SF3L1Z": "2026-12-16T14:00:32.795662+00:00",
    "NASH0COMPENSAF": "2026-12-13T03:20:19.683777+00:00",
@@ -101538,9 +101537,6 @@
   "2 3800w luminaria poste potente sensor solar|160": {
    "pechinchou": "2026-12-18T17:30:33.371306+00:00"
   },
-  "2 47l eletrico embutir forno multifuncoes pfe47a philco|900": {
-   "pechinchou": "2026-12-18T11:00:33.961703+00:00"
-  },
   "2 auricular beam fio fone intra jbl ouvido|240": {
    "pelandobr": "2026-12-18T20:00:46.024734+00:00"
   },
@@ -101651,9 +101647,6 @@
   },
   "4k 50 50pug7300 atmos bluetooth dolby fi hdmi|1740": {
    "pechinchou": "2026-12-18T12:50:44.526593+00:00"
-  },
-  "4k 50 50un85cbpsa ai bwz lg nano smart|2180": {
-   "pechinchou": "2026-12-18T11:00:33.961067+00:00"
   },
   "4k 50 ai lg pro smart tv uhd|2160": {
    "gurudaspromos": "2026-12-18T12:50:44.528414+00:00"
@@ -101857,31 +101850,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T11:00:29.663546+00:00"
+   "ultimo_ok": "2026-12-19T11:10:22.974872+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T11:00:28.955041+00:00"
+   "ultimo_ok": "2026-12-19T11:10:20.423889+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T11:00:31.087035+00:00"
+   "ultimo_ok": "2026-12-19T11:10:23.596083+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T11:00:31.721692+00:00"
+   "ultimo_ok": "2026-12-19T11:10:23.889167+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T11:00:32.161173+00:00"
+   "ultimo_ok": "2026-12-19T11:10:25.143090+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T11:00:30.730487+00:00"
+   "ultimo_ok": "2026-12-19T11:10:23.328806+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T11:00:29.312933+00:00"
+   "ultimo_ok": "2026-12-19T11:10:22.016433+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -101892,7 +101885,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-19T08:00:32-03:00",
+ "ultima_execucao": "2026-12-19T08:10:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -103034,7 +103027,6 @@
    "cupons_desconto/85426"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55412",
    "gurudaspromos/55413",
    "gurudaspromos/55414",
    "gurudaspromos/55415",
@@ -103333,7 +103325,8 @@
    "gurudaspromos/55708",
    "gurudaspromos/55709",
    "gurudaspromos/55710",
-   "gurudaspromos/55711"
+   "gurudaspromos/55711",
+   "gurudaspromos/55712"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -104182,8 +104175,6 @@
    "pechinchou/247055"
   ],
   "pelandobr": [
-   "pelandobr/105891",
-   "pelandobr/105892",
    "pelandobr/105893",
    "pelandobr/105894",
    "pelandobr/105895",
@@ -104481,7 +104472,9 @@
    "pelandobr/106187",
    "pelandobr/106188",
    "pelandobr/106189",
-   "pelandobr/106190"
+   "pelandobr/106190",
+   "pelandobr/106191",
+   "pelandobr/106192"
   ]
  }
 }
