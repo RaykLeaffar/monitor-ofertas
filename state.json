@@ -101448,6 +101448,9 @@
   "12gb 256gb 5g 6 65 cam duel dupla|2720": {
    "cupons_desconto": "2026-12-18T14:50:28.329587+00:00"
   },
+  "12gb 256gb 5g camera celular galaxy quadrupla ram|4340": {
+   "pelandobr": "2026-12-19T00:30:46.366673+00:00"
+  },
   "12gb 256gb 5g camera claro galaxy s25 samsung|3500": {
    "pechinchou": "2026-12-18T14:21:19.261967+00:00"
   },
@@ -101834,31 +101837,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T00:20:25.317451+00:00"
+   "ultimo_ok": "2026-12-19T00:30:45.490924+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T00:20:24.777869+00:00"
+   "ultimo_ok": "2026-12-19T00:30:45.065275+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T00:20:25.960959+00:00"
+   "ultimo_ok": "2026-12-19T00:30:45.930291+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T00:20:26.199797+00:00"
+   "ultimo_ok": "2026-12-19T00:30:46.126399+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T00:20:26.443338+00:00"
+   "ultimo_ok": "2026-12-19T00:30:46.345799+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T00:20:25.598342+00:00"
+   "ultimo_ok": "2026-12-19T00:30:45.721542+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T00:20:25.036122+00:00"
+   "ultimo_ok": "2026-12-19T00:30:45.274110+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -101869,7 +101872,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T21:20:47-03:00",
+ "ultima_execucao": "2026-12-18T21:30:46-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -104159,8 +104162,6 @@
    "pechinchou/247039"
   ],
   "pelandobr": [
-   "pelandobr/105880",
-   "pelandobr/105881",
    "pelandobr/105882",
    "pelandobr/105883",
    "pelandobr/105884",
@@ -104458,7 +104459,9 @@
    "pelandobr/106176",
    "pelandobr/106177",
    "pelandobr/106178",
-   "pelandobr/106179"
+   "pelandobr/106179",
+   "pelandobr/106180",
+   "pelandobr/106181"
   ]
  }
 }
