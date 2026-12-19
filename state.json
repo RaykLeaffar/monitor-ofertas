@@ -994,7 +994,7 @@
    "MELICOMPRAAI": "2026-12-15T13:10:22.440269+00:00",
    "MELIELSEVE": "2026-12-18T14:20:39.635108+00:00",
    "MELIGARANTE35": "2026-12-18T18:00:33.914172+00:00",
-   "MELIGARANTEHOJE": "2026-12-19T16:40:33.002746+00:00",
+   "MELIGARANTEHOJE": "2026-12-19T17:00:30.278600+00:00",
    "MELIHOJE": "2026-12-12T22:30:24.996151+00:00",
    "MELIJAB": "2026-12-18T12:40:25.679446+00:00",
    "MELIMAIS": "2026-12-18T17:20:20.813849+00:00",
@@ -1021,7 +1021,6 @@
    "OFERTANAMAO": "2026-12-14T14:00:40.676699+00:00",
    "OFERTANATAL": "2026-12-19T01:50:31.943186+00:00",
    "OFFAQUI": "2026-12-16T16:10:28.991857+00:00",
-   "OFFAQUIHOJE": "2026-12-12T17:00:35.684875+00:00",
    "OPAECONOMIZEI": "2026-12-16T12:30:25.025144+00:00",
    "PAGUEMENOS": "2026-12-17T20:30:30.223112+00:00",
    "PARABABYS": "2026-12-15T18:20:19.474507+00:00",
@@ -1090,7 +1089,6 @@
    "BORACOMPR4RAF": "2026-12-12T22:10:27.697902+00:00",
    "BR1ND3F3L1Z": "2026-12-16T15:10:20.739204+00:00",
    "CH0COT0N3SH0": "2026-12-14T19:10:32.665688+00:00",
-   "LOV1T010OFF": "2026-12-12T17:00:35.684875+00:00",
    "N4T4LM41SF3L1Z": "2026-12-16T14:00:32.795662+00:00",
    "NASH0COMPENSAF": "2026-12-13T03:20:19.683777+00:00",
    "PR3S3NT3D3Z3MBR0": "2026-12-14T13:30:27.938753+00:00",
@@ -25823,6 +25821,47 @@
   "15 256gb 3 32gb acer aspire core go i5 linux ram ssd": {
    "quando": "2026-12-12T17:30:23.239222+00:00",
    "regs": []
+  },
+  "15 256gb 8gb acer aspire go i3 linux notebook ssd": {
+   "quando": "2026-12-19T17:00:40.189013+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-02-05",
+     "id": "cupons_desconto/76849",
+     "nome": "Notebook Acer Aspire Go 15 I3-1305U 8GB SSD 256GB Intel UHD Graphics Tela 15.3 W",
+     "preco": 2299.4,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/76849"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-11-27",
+     "id": "pechinchou/162400",
+     "nome": "Notebook Acer Aspire Go 15 Ag15-51p-37dq Intel Core I3-1305u 15.3 8gb 256gb Ssd ",
+     "preco": 1949.9,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/162400"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-05",
+     "id": "gurudaspromos/53687",
+     "nome": "Notebook Acer Aspire Go 15",
+     "preco": 4059.61,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/53687"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-14",
+     "id": "gurudaspromos/54944",
+     "nome": "Notebook Acer Aspire Go 15",
+     "preco": 3656.8,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54944"
+    }
+   ]
   },
   "15 256gb acer aspire go i3 notebook ssd": {
    "quando": "2026-12-10T04:20:24.876087+00:00",
@@ -103597,6 +103636,9 @@
   "10 128gb 4gb capa positivo ram tab teclado|820": {
    "gurudaspromos": "2026-12-18T17:30:33.372587+00:00"
   },
+  "10 aluminio antiaderente jogo max panelas pecas revestimento|360": {
+   "pechinchou": "2026-12-19T17:00:40.190178+00:00"
+  },
   "100 2x 300g creatina max titanium|60": {
    "gurudaspromos": "2026-12-18T23:00:30.899075+00:00"
   },
@@ -103705,6 +103747,9 @@
   },
   "144hz 27 gamer ips lg monitor ultragear|620": {
    "achadosdotb": "2026-12-19T16:00:35.377843+00:00"
+  },
+  "15 256gb 8gb acer aspire go i3 linux|2900": {
+   "achadosdotb": "2026-12-19T17:00:36.050294+00:00"
   },
   "15 bar brew bvstem7201 cafeteira compacta espresso oster|800": {
    "pelandobr": "2026-12-18T22:40:29.921821+00:00"
@@ -103838,6 +103883,9 @@
   },
   "4k 5 6 apple baixou brastemp galaxy geladeira|240": {
    "cupons_desconto": "2026-12-18T18:00:45.364845+00:00"
+  },
+  "4k 50 ai hd lg smart thinq tv|2120": {
+   "achadosdotb": "2026-12-19T17:00:36.049254+00:00"
   },
   "4k 65 ambilight philips polegadas smart tv|3120": {
    "achadosdotb": "2026-12-18T19:30:30.827615+00:00"
@@ -104002,31 +104050,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T16:50:25.342658+00:00"
+   "ultimo_ok": "2026-12-19T17:00:31.830317+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T16:50:24.729671+00:00"
+   "ultimo_ok": "2026-12-19T17:00:31.017225+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T16:50:26.169037+00:00"
+   "ultimo_ok": "2026-12-19T17:00:35.162241+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T16:50:26.479670+00:00"
+   "ultimo_ok": "2026-12-19T17:00:35.501361+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T16:50:26.806031+00:00"
+   "ultimo_ok": "2026-12-19T17:00:36.020769+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T16:50:25.823190+00:00"
+   "ultimo_ok": "2026-12-19T17:00:32.290178+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T16:50:25.020507+00:00"
+   "ultimo_ok": "2026-12-19T17:00:31.372109+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -104037,7 +104085,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-19T13:50:41-03:00",
+ "ultima_execucao": "2026-12-19T14:00:40-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -104575,8 +104623,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15440",
-   "achadosdotb/15441",
    "achadosdotb/15442",
    "achadosdotb/15443",
    "achadosdotb/15444",
@@ -104874,7 +104920,9 @@
    "achadosdotb/15736",
    "achadosdotb/15737",
    "achadosdotb/15738",
-   "achadosdotb/15739"
+   "achadosdotb/15739",
+   "achadosdotb/15740",
+   "achadosdotb/15741"
   ],
   "cupons_desconto": [
    "cupons_desconto/85137",
@@ -105179,7 +105227,6 @@
    "cupons_desconto/85436"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55474",
    "gurudaspromos/55475",
    "gurudaspromos/55476",
    "gurudaspromos/55477",
@@ -105478,7 +105525,8 @@
    "gurudaspromos/55770",
    "gurudaspromos/55771",
    "gurudaspromos/55772",
-   "gurudaspromos/55773"
+   "gurudaspromos/55773",
+   "gurudaspromos/55774"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -106029,7 +106077,6 @@
    "passageirodeprimeira/30221"
   ],
   "pechinchou": [
-   "pechinchou/246827",
    "pechinchou/246828",
    "pechinchou/246829",
    "pechinchou/246830",
@@ -106328,10 +106375,10 @@
    "pechinchou/247124",
    "pechinchou/247125",
    "pechinchou/247126",
-   "pechinchou/247127"
+   "pechinchou/247127",
+   "pechinchou/247128"
   ],
   "pelandobr": [
-   "pelandobr/105929",
    "pelandobr/105930",
    "pelandobr/105931",
    "pelandobr/105932",
@@ -106630,7 +106677,8 @@
    "pelandobr/106225",
    "pelandobr/106226",
    "pelandobr/106227",
-   "pelandobr/106228"
+   "pelandobr/106228",
+   "pelandobr/106229"
   ]
  }
 }
