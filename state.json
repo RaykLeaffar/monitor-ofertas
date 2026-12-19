@@ -828,7 +828,7 @@
    "ELETROPORT10": "2026-12-19T18:20:26.504844+00:00",
    "ELO20PRIME": "2026-12-15T02:10:22.727863+00:00",
    "FIRETVHD25": "2026-12-14T20:30:35.350790+00:00",
-   "LIMPA15": "2026-12-17T22:10:26.037220+00:00",
+   "LIMPA15": "2026-12-19T19:00:34.174712+00:00",
    "LIMPEZA20": "2026-12-16T12:00:25.437955+00:00",
    "MODAPRIME20": "2026-12-17T11:10:22.722960+00:00",
    "MODAPRIMEFEM": "2026-12-15T15:50:17.747273+00:00",
@@ -944,7 +944,6 @@
    "FORTUNATAL": "2026-12-14T13:50:23.729271+00:00",
    "FORTUNAVERAO20": "2026-12-18T12:40:25.679446+00:00",
    "GAMESELLER12": "2026-12-12T21:30:27.451768+00:00",
-   "GARANTENOML": "2026-12-12T19:00:29.049339+00:00",
    "GARANTIDO": "2026-12-19T18:10:30.500350+00:00",
    "GARIMPEI": "2026-12-15T23:40:22.334888+00:00",
    "GSBMELI": "2026-12-17T19:20:23.504362+00:00",
@@ -104251,9 +104250,6 @@
   "60 completo fps livre mercado pele principia sensivel|80": {
    "pechinchou": "2026-12-18T22:30:35.809040+00:00"
   },
-  "64gb bros mario nintendo oled super switch wonder|1700": {
-   "achadosdotb": "2026-12-18T18:50:46.525808+00:00"
-  },
   "8 atinge chega fold galaxy ja menor natal|9180": {
    "achadosdotb": "2026-12-18T20:50:57.208813+00:00"
   },
@@ -104341,9 +104337,6 @@
   "criancada diversao garantida pra|280": {
    "gurudaspromos": "2026-12-19T12:40:30.062943+00:00"
   },
-  "escritorio horizon reserva social tenis|200": {
-   "pelandobr": "2026-12-18T19:00:39.899606+00:00"
-  },
   "esse jogo lindo olha panelas que|200": {
    "gurudaspromos": "2026-12-19T12:50:51.005726+00:00"
   },
@@ -104366,31 +104359,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T18:50:22.738253+00:00"
+   "ultimo_ok": "2026-12-19T19:00:38.149422+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T18:50:21.948202+00:00"
+   "ultimo_ok": "2026-12-19T19:00:36.878367+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T18:50:23.885024+00:00"
+   "ultimo_ok": "2026-12-19T19:00:39.108827+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T18:50:25.400944+00:00"
+   "ultimo_ok": "2026-12-19T19:00:40.150221+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T18:50:25.753253+00:00"
+   "ultimo_ok": "2026-12-19T19:00:40.416077+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T18:50:23.164785+00:00"
+   "ultimo_ok": "2026-12-19T19:00:38.700110+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T18:50:22.389832+00:00"
+   "ultimo_ok": "2026-12-19T19:00:37.229571+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -104401,7 +104394,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-19T15:50:45-03:00",
+ "ultima_execucao": "2026-12-19T16:00:40-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -105543,8 +105536,6 @@
    "cupons_desconto/85440"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55492",
-   "gurudaspromos/55493",
    "gurudaspromos/55494",
    "gurudaspromos/55495",
    "gurudaspromos/55496",
@@ -105842,7 +105833,9 @@
    "gurudaspromos/55788",
    "gurudaspromos/55789",
    "gurudaspromos/55790",
-   "gurudaspromos/55791"
+   "gurudaspromos/55791",
+   "gurudaspromos/55792",
+   "gurudaspromos/55793"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -106396,8 +106389,6 @@
    "passageirodeprimeira/30224"
   ],
   "pechinchou": [
-   "pechinchou/246855",
-   "pechinchou/246856",
    "pechinchou/246857",
    "pechinchou/246858",
    "pechinchou/246859",
@@ -106695,7 +106686,9 @@
    "pechinchou/247152",
    "pechinchou/247153",
    "pechinchou/247154",
-   "pechinchou/247155"
+   "pechinchou/247155",
+   "pechinchou/247156",
+   "pechinchou/247157"
   ],
   "pelandobr": [
    "pelandobr/105935",
