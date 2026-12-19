@@ -842,7 +842,7 @@
    "15MARVEL": "2026-12-17T23:40:19.139348+00:00",
    "15OFF": "2026-12-18T16:10:47.581870+00:00",
    "15OFFBEBIDAS": "2026-12-12T18:00:31.273623+00:00",
-   "20OFFAPP": "2026-12-18T01:20:26.638807+00:00",
+   "20OFFAPP": "2026-12-19T02:05:32.311140+00:00",
    "30NOVODOT": "2026-12-18T21:00:32.221596+00:00",
    "5DURACELL": "2026-12-18T19:40:25.587790+00:00",
    "ACESSORIOS10": "2026-12-14T01:20:24.434388+00:00",
@@ -922,7 +922,7 @@
    "TOMA150": "2026-12-17T14:20:21.261431+00:00",
    "TOMA200": "2026-12-18T01:10:59.348596+00:00",
    "TOMA250": "2026-12-12T15:10:20.601926+00:00",
-   "TOMA300": "2026-12-18T14:50:23.278781+00:00",
+   "TOMA300": "2026-12-19T02:05:32.311140+00:00",
    "WATCH8": "2026-12-19T01:50:31.943186+00:00"
   },
   "mercadolivre": {
@@ -101589,9 +101589,6 @@
   "41 5g 70 amazon desconto edge swarovski|3300": {
    "achadosdotb": "2026-12-18T22:40:29.926903+00:00"
   },
-  "43 4k 55 led mini qled smart tv|4140": {
-   "gurudaspromos": "2026-12-18T02:00:34.951743+00:00"
-  },
   "432l electrolux free frost geladeira inox look tf70s|2460": {
    "pelandobr": "2026-12-18T14:50:28.329881+00:00"
   },
@@ -101657,6 +101654,9 @@
   },
   "5g fe galaxy imersiva s26 samsung tela|3000": {
    "achadosdotb": "2026-12-18T22:00:48.706431+00:00"
+  },
+  "5g inovacao motorola potencia signature|4220": {
+   "achadosdotb": "2026-12-19T02:05:35.305101+00:00"
   },
   "6 cores jada puma tenis|180": {
    "gurudaspromos": "2026-12-18T19:21:14.990078+00:00"
@@ -101806,31 +101806,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T02:00:29.652485+00:00"
+   "ultimo_ok": "2026-12-19T02:05:33.830942+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T02:00:29.203491+00:00"
+   "ultimo_ok": "2026-12-19T02:05:33.060120+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T02:00:30.247116+00:00"
+   "ultimo_ok": "2026-12-19T02:05:34.591736+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T02:00:30.478166+00:00"
+   "ultimo_ok": "2026-12-19T02:05:34.969530+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T02:00:30.829437+00:00"
+   "ultimo_ok": "2026-12-19T02:05:35.288499+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T02:00:29.973549+00:00"
+   "ultimo_ok": "2026-12-19T02:05:34.280673+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T02:00:29.408656+00:00"
+   "ultimo_ok": "2026-12-19T02:05:33.474717+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -101841,7 +101841,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T23:00:31-03:00",
+ "ultima_execucao": "2026-12-18T23:05:35-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -102379,8 +102379,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15393",
-   "achadosdotb/15394",
    "achadosdotb/15395",
    "achadosdotb/15396",
    "achadosdotb/15397",
@@ -102678,7 +102676,9 @@
    "achadosdotb/15690",
    "achadosdotb/15691",
    "achadosdotb/15692",
-   "achadosdotb/15693"
+   "achadosdotb/15693",
+   "achadosdotb/15694",
+   "achadosdotb/15695"
   ],
   "cupons_desconto": [
    "cupons_desconto/85127",
