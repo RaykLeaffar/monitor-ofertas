@@ -101331,9 +101331,6 @@
   }
  ],
  "radar_vistos": {
-  "0 3 adidas camurca couro court masculino tenis|160": {
-   "cupons_desconto": "2026-12-18T00:50:49.762575+00:00"
-  },
   "02 lh praia principia protetor solar trio|80": {
    "pechinchou": "2026-12-18T22:30:36.617714+00:00"
   },
@@ -101512,6 +101509,9 @@
   "2 256gb nintendo resort sports switch|3700": {
    "achadosdotb": "2026-12-18T20:50:57.210226+00:00"
   },
+  "2 3 bundle meses nintendo nso resort sports|3600": {
+   "achadosdotb": "2026-12-19T01:00:54.592096+00:00"
+  },
   "2 3800w luminaria poste potente sensor solar|160": {
    "pechinchou": "2026-12-18T17:30:33.371306+00:00"
   },
@@ -101532,9 +101532,6 @@
   },
   "2000w 9 capacidade litros maiores porcoes potencia pra|280": {
    "gurudaspromos": "2026-12-18T11:50:48.979352+00:00"
-  },
-  "200ml 70 fps nivea protetor solar|20": {
-   "pelandobr": "2026-12-18T00:50:50.426973+00:00"
   },
   "220v 32 9000 ai ar btu condicionado eco|1660": {
    "pelandobr": "2026-12-18T13:40:27.199084+00:00"
@@ -101834,31 +101831,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T00:50:24.503505+00:00"
+   "ultimo_ok": "2026-12-19T01:00:53.323948+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T00:50:24.013486+00:00"
+   "ultimo_ok": "2026-12-19T01:00:52.575970+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T00:50:25.013712+00:00"
+   "ultimo_ok": "2026-12-19T01:00:53.976401+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T00:50:25.296862+00:00"
+   "ultimo_ok": "2026-12-19T01:00:54.266825+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T00:50:25.532554+00:00"
+   "ultimo_ok": "2026-12-19T01:00:54.572643+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T00:50:24.746815+00:00"
+   "ultimo_ok": "2026-12-19T01:00:53.635171+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T00:50:24.237962+00:00"
+   "ultimo_ok": "2026-12-19T01:00:52.882182+00:00"
   },
   "Buscapé": {
    "falhas": 1,
@@ -101869,7 +101866,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T21:50:26-03:00",
+ "ultima_execucao": "2026-12-18T22:00:55-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -102407,7 +102404,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15389",
    "achadosdotb/15390",
    "achadosdotb/15391",
    "achadosdotb/15392",
@@ -102706,7 +102702,8 @@
    "achadosdotb/15686",
    "achadosdotb/15687",
    "achadosdotb/15688",
-   "achadosdotb/15689"
+   "achadosdotb/15689",
+   "achadosdotb/15690"
   ],
   "cupons_desconto": [
    "cupons_desconto/85127",
@@ -103011,7 +103008,6 @@
    "cupons_desconto/85426"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55405",
    "gurudaspromos/55406",
    "gurudaspromos/55407",
    "gurudaspromos/55408",
@@ -103310,7 +103306,8 @@
    "gurudaspromos/55701",
    "gurudaspromos/55702",
    "gurudaspromos/55703",
-   "gurudaspromos/55704"
+   "gurudaspromos/55704",
+   "gurudaspromos/55705"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -103857,7 +103854,6 @@
    "passageirodeprimeira/30219"
   ],
   "pechinchou": [
-   "pechinchou/246741",
    "pechinchou/246742",
    "pechinchou/246743",
    "pechinchou/246744",
@@ -104156,10 +104152,10 @@
    "pechinchou/247038",
    "pechinchou/247039",
    "pechinchou/247040",
-   "pechinchou/247041"
+   "pechinchou/247041",
+   "pechinchou/247042"
   ],
   "pelandobr": [
-   "pelandobr/105885",
    "pelandobr/105886",
    "pelandobr/105887",
    "pelandobr/105888",
@@ -104458,7 +104454,8 @@
    "pelandobr/106181",
    "pelandobr/106182",
    "pelandobr/106183",
-   "pelandobr/106184"
+   "pelandobr/106184",
+   "pelandobr/106185"
   ]
  }
 }
