@@ -10586,6 +10586,10 @@
     }
    ]
   },
+  "100hz 29 desconto lg livre mercado monitor polegadas ultrawide": {
+   "quando": "2026-12-19T20:48:25.186168+00:00",
+   "regs": []
+  },
   "100hz 29 espaco fluidez hdr10 ips mais pra tela ter ultrawide": {
    "quando": "2026-12-17T13:40:33.652099+00:00",
    "regs": [
@@ -101581,18 +101585,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-13T12:50:21.679802+00:00",
-   "final": 1034.1,
-   "link": "https://tecno.click/1do",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Smartphone 5G com Super AMOLED e 3 Câmeras",
-   "normal": 1034.1,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14999"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-13T12:50:22.279275+00:00",
    "final": 962.1,
    "link": "https://tecno.click/37g",
@@ -105227,6 +105219,18 @@
    "normal": 83.0,
    "nota": 55,
    "post": "https://t.me/cupons_desconto/85443"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-19T20:48:25.186199+00:00",
+   "final": 919.08,
+   "link": "https://tecno.click/8ey",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Desconto de 29% no Monitor LG Ultrawide 29 polegadas 100Hz no Mercado Livre",
+   "normal": 919.08,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15771"
   }
  ],
  "radar_vistos": {
@@ -105289,6 +105293,9 @@
   },
   "100 2x 300g creatina max titanium|60": {
    "gurudaspromos": "2026-12-18T23:00:30.899075+00:00"
+  },
+  "100hz 29 desconto lg livre mercado monitor polegadas|920": {
+   "achadosdotb": "2026-12-19T20:48:24.519782+00:00"
   },
   "100ml eau legend montblanc toilette|360": {
    "pechinchou": "2026-12-19T14:21:05.314817+00:00"
@@ -105686,31 +105693,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T20:40:28.474190+00:00"
+   "ultimo_ok": "2026-12-19T20:48:23.439833+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T20:40:27.888679+00:00"
+   "ultimo_ok": "2026-12-19T20:48:22.920777+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T20:40:29.050339+00:00"
+   "ultimo_ok": "2026-12-19T20:48:24.066508+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T20:40:29.342198+00:00"
+   "ultimo_ok": "2026-12-19T20:48:24.282279+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T20:40:29.637184+00:00"
+   "ultimo_ok": "2026-12-19T20:48:24.502021+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T20:40:28.766328+00:00"
+   "ultimo_ok": "2026-12-19T20:48:23.697536+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T20:40:28.170091+00:00"
+   "ultimo_ok": "2026-12-19T20:48:23.176964+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -105721,7 +105728,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-19T17:40:30-03:00",
+ "ultima_execucao": "2026-12-19T17:48:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -106259,7 +106266,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15471",
    "achadosdotb/15472",
    "achadosdotb/15473",
    "achadosdotb/15474",
@@ -106558,7 +106564,8 @@
    "achadosdotb/15767",
    "achadosdotb/15768",
    "achadosdotb/15769",
-   "achadosdotb/15770"
+   "achadosdotb/15770",
+   "achadosdotb/15771"
   ],
   "cupons_desconto": [
    "cupons_desconto/85144",
@@ -106863,7 +106870,6 @@
    "cupons_desconto/85443"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55507",
    "gurudaspromos/55508",
    "gurudaspromos/55509",
    "gurudaspromos/55510",
@@ -107162,7 +107168,8 @@
    "gurudaspromos/55803",
    "gurudaspromos/55804",
    "gurudaspromos/55805",
-   "gurudaspromos/55806"
+   "gurudaspromos/55806",
+   "gurudaspromos/55807"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -107718,8 +107725,6 @@
    "passageirodeprimeira/30226"
   ],
   "pechinchou": [
-   "pechinchou/246872",
-   "pechinchou/246873",
    "pechinchou/246874",
    "pechinchou/246875",
    "pechinchou/246876",
@@ -108017,7 +108022,9 @@
    "pechinchou/247169",
    "pechinchou/247170",
    "pechinchou/247171",
-   "pechinchou/247172"
+   "pechinchou/247172",
+   "pechinchou/247173",
+   "pechinchou/247174"
   ],
   "pelandobr": [
    "pelandobr/105937",
