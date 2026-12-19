@@ -934,7 +934,6 @@
    "BKMELI": "2026-12-17T18:20:26.506447+00:00",
    "BOASFESTAS": "2026-12-16T20:40:17.204493+00:00",
    "BSJMEL1": "2026-12-16T15:30:28.710159+00:00",
-   "CCMELI": "2026-12-12T23:40:18.912676+00:00",
    "CHEGUEIML30": "2026-12-18T13:00:33.000980+00:00",
    "COMPRAS": "2026-12-19T22:30:25.779345+00:00",
    "CONFEREAPROMO": "2026-12-13T22:00:27.782522+00:00",
@@ -1005,7 +1004,6 @@
    "NBKP10": "2026-12-16T16:00:31.806491+00:00",
    "NIVEA": "2026-12-13T16:20:20.678250+00:00",
    "NKMELI": "2026-12-13T22:40:20.369647+00:00",
-   "OFERTAHOJE": "2026-12-12T23:40:18.912676+00:00",
    "OFERTANAMAO": "2026-12-14T14:00:40.676699+00:00",
    "OFERTANATAL": "2026-12-19T01:50:31.943186+00:00",
    "OFFAQUI": "2026-12-16T16:10:28.991857+00:00",
@@ -106312,31 +106310,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T23:36:39.182112+00:00"
+   "ultimo_ok": "2026-12-19T23:40:22.556691+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T23:36:38.406362+00:00"
+   "ultimo_ok": "2026-12-19T23:40:21.929793+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T23:36:40.282053+00:00"
+   "ultimo_ok": "2026-12-19T23:40:23.128965+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T23:36:40.592744+00:00"
+   "ultimo_ok": "2026-12-19T23:40:23.396644+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T23:36:40.908097+00:00"
+   "ultimo_ok": "2026-12-19T23:40:23.747392+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T23:36:39.950680+00:00"
+   "ultimo_ok": "2026-12-19T23:40:22.838149+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T23:36:38.751644+00:00"
+   "ultimo_ok": "2026-12-19T23:40:22.291195+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -106347,7 +106345,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-19T20:36:41-03:00",
+ "ultima_execucao": "2026-12-19T20:40:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -107489,7 +107487,6 @@
    "cupons_desconto/85446"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55525",
    "gurudaspromos/55526",
    "gurudaspromos/55527",
    "gurudaspromos/55528",
@@ -107788,7 +107785,8 @@
    "gurudaspromos/55821",
    "gurudaspromos/55822",
    "gurudaspromos/55823",
-   "gurudaspromos/55824"
+   "gurudaspromos/55824",
+   "gurudaspromos/55825"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
