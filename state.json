@@ -870,6 +870,7 @@
    "EPCOM5": "2026-12-14T15:40:24.251082+00:00",
    "FAVORITOS": "2026-12-18T13:00:33.000980+00:00",
    "FONE30": "2026-12-16T21:59:41.927403+00:00",
+   "FULLGIFT": "2026-12-19T20:40:27.245450+00:00",
    "INFLU300": "2026-12-18T20:50:25.087165+00:00",
    "KABUMESFRIOU100": "2026-12-17T15:00:30.389540+00:00",
    "LU100": "2026-12-15T02:00:28.135118+00:00",
@@ -969,7 +970,7 @@
    "MELICOMPRAAI": "2026-12-15T13:10:22.440269+00:00",
    "MELIELSEVE": "2026-12-18T14:20:39.635108+00:00",
    "MELIGARANTE35": "2026-12-18T18:00:33.914172+00:00",
-   "MELIGARANTEHOJE": "2026-12-19T20:30:38.110244+00:00",
+   "MELIGARANTEHOJE": "2026-12-19T20:40:27.245450+00:00",
    "MELIHOJE": "2026-12-12T22:30:24.996151+00:00",
    "MELIJAB": "2026-12-18T12:40:25.679446+00:00",
    "MELIMAIS": "2026-12-18T17:20:20.813849+00:00",
@@ -74156,6 +74157,20 @@
     }
    ]
   },
+  "academia caven leve macio masculino parcelado puma tenis": {
+   "quando": "2026-12-19T20:40:30.472387+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-12-19",
+     "id": "cupons_desconto/85443",
+     "nome": "Parcelado Tênis Puma Academia Macio Leve Caven Masculino Promoção Puma",
+     "preco": 83.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/85443"
+    }
+   ]
+  },
   "academia corrida creation mizuno tenis wave": {
    "quando": "2026-12-11T00:30:30.916624+00:00",
    "regs": [
@@ -101565,19 +101580,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-13T12:11:43.089831+00:00",
-   "final": 5414.0,
-   "link": "https://meli.la/25hdu82",
-   "loja": "mercadolivre",
-   "minimo": 5039.0,
-   "motivo": "+7% do menor preço do histórico",
-   "nome": "iPhone Air 256 GB Dourado Claro",
-   "normal": 5399.0,
-   "nota": 65,
-   "post": "https://t.me/gurudaspromos/54807"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-13T12:50:21.679802+00:00",
    "final": 1034.1,
@@ -105213,6 +105215,18 @@
    "normal": 1094.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15768"
+  },
+  {
+   "canal": "cupons_desconto",
+   "data": "2026-12-19T20:40:30.472413+00:00",
+   "final": 83.0,
+   "link": "https://promoby.me/rx45y4p5fr",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Parcelado Tênis Puma Academia Macio Leve Caven Masculino Promoção Puma",
+   "normal": 83.0,
+   "nota": 55,
+   "post": "https://t.me/cupons_desconto/85443"
   }
  ],
  "radar_vistos": {
@@ -105512,6 +105526,9 @@
   "398 53 cadeira gamer overlord weishi|400": {
    "achadosdotb": "2026-12-19T12:00:32.288910+00:00"
   },
+  "3s bluetooth fio grafite logitech master mouse mx|420": {
+   "achadosdotb": "2026-12-19T20:40:30.474349+00:00"
+  },
   "4 bivolt bocas cooktop essencial fogao itatiaia|280": {
    "pechinchou": "2026-12-19T20:20:52.500964+00:00"
   },
@@ -105557,9 +105574,6 @@
   "5g inovacao motorola potencia signature|4220": {
    "achadosdotb": "2026-12-19T02:05:35.305101+00:00"
   },
-  "60 box compacto iluminado magegee mk suave|160": {
-   "achadosdotb": "2026-12-18T20:31:13.174596+00:00"
-  },
   "60 completo fps livre mercado pele principia sensivel|80": {
    "pechinchou": "2026-12-18T22:30:35.809040+00:00"
   },
@@ -105574,6 +105588,9 @@
   },
   "a620am asus ddr5 gaming mae placa plus tuf|520": {
    "pelandobr": "2026-12-19T16:10:29.731376+00:00"
+  },
+  "academia caven leve macio masculino parcelado puma tenis|80": {
+   "cupons_desconto": "2026-12-19T20:40:29.672791+00:00"
   },
   "adidas adizero drive masculino rc tenis|600": {
    "pelandobr": "2026-12-19T14:51:11.637755+00:00"
@@ -105669,31 +105686,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T20:30:39.540476+00:00"
+   "ultimo_ok": "2026-12-19T20:40:28.474190+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T20:30:38.780043+00:00"
+   "ultimo_ok": "2026-12-19T20:40:27.888679+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T20:30:40.312873+00:00"
+   "ultimo_ok": "2026-12-19T20:40:29.050339+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T20:30:40.673317+00:00"
+   "ultimo_ok": "2026-12-19T20:40:29.342198+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T20:30:40.999924+00:00"
+   "ultimo_ok": "2026-12-19T20:40:29.637184+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T20:30:39.875344+00:00"
+   "ultimo_ok": "2026-12-19T20:40:28.766328+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T20:30:39.167762+00:00"
+   "ultimo_ok": "2026-12-19T20:40:28.170091+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -105704,7 +105721,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-19T17:30:41-03:00",
+ "ultima_execucao": "2026-12-19T17:40:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -106242,7 +106259,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15470",
    "achadosdotb/15471",
    "achadosdotb/15472",
    "achadosdotb/15473",
@@ -106541,12 +106557,10 @@
    "achadosdotb/15766",
    "achadosdotb/15767",
    "achadosdotb/15768",
-   "achadosdotb/15769"
+   "achadosdotb/15769",
+   "achadosdotb/15770"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85141",
-   "cupons_desconto/85142",
-   "cupons_desconto/85143",
    "cupons_desconto/85144",
    "cupons_desconto/85145",
    "cupons_desconto/85146",
@@ -106843,7 +106857,10 @@
    "cupons_desconto/85437",
    "cupons_desconto/85438",
    "cupons_desconto/85439",
-   "cupons_desconto/85440"
+   "cupons_desconto/85440",
+   "cupons_desconto/85441",
+   "cupons_desconto/85442",
+   "cupons_desconto/85443"
   ],
   "gurudaspromos": [
    "gurudaspromos/55507",
@@ -107701,8 +107718,6 @@
    "passageirodeprimeira/30226"
   ],
   "pechinchou": [
-   "pechinchou/246870",
-   "pechinchou/246871",
    "pechinchou/246872",
    "pechinchou/246873",
    "pechinchou/246874",
@@ -108000,10 +108015,11 @@
    "pechinchou/247167",
    "pechinchou/247168",
    "pechinchou/247169",
-   "pechinchou/247170"
+   "pechinchou/247170",
+   "pechinchou/247171",
+   "pechinchou/247172"
   ],
   "pelandobr": [
-   "pelandobr/105936",
    "pelandobr/105937",
    "pelandobr/105938",
    "pelandobr/105939",
@@ -108302,7 +108318,8 @@
    "pelandobr/106232",
    "pelandobr/106233",
    "pelandobr/106234",
-   "pelandobr/106235"
+   "pelandobr/106235",
+   "pelandobr/106236"
   ]
  }
 }
