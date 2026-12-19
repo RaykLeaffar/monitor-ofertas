@@ -30486,6 +30486,10 @@
    "quando": "2026-12-06T18:30:28.488175+00:00",
    "regs": []
   },
+  "19 hdmi led monitor vga viewpro": {
+   "quando": "2026-12-19T09:00:27.318056+00:00",
+   "regs": []
+  },
   "191 3650mb 80 cusu m2 nvme ssd": {
    "quando": "2026-12-10T00:50:21.930518+00:00",
    "regs": []
@@ -97690,18 +97694,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-12T21:20:24.256716+00:00",
-   "final": 1299.0,
-   "link": "https://tecno.click/bog",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (2 promoções em 12 meses)",
-   "nome": "Caixa de Som LG XBOOM XL7T 250W - Potência e Autonomia",
-   "normal": 1570.5,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/14924"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-12T21:40:50.337899+00:00",
    "final": 1954.0,
    "link": "https://tecno.click/y8d",
@@ -101335,6 +101327,18 @@
    "normal": 2698.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15708"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-19T09:00:27.318087+00:00",
+   "final": 189.9,
+   "link": "https://tecno.click/ozq",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Monitor 19 ViewPro LED HDMI/VGA - Preto",
+   "normal": 189.9,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15710"
   }
  ],
  "radar_vistos": {
@@ -101509,6 +101513,9 @@
   },
   "18kg consul lavar maquina|1920": {
    "gurudaspromos": "2026-12-18T15:30:31.341341+00:00"
+  },
+  "19 hdmi led monitor vga viewpro|180": {
+   "achadosdotb": "2026-12-19T09:00:26.729092+00:00"
   },
   "1tb 48mp air camera design iphone ultrafino|6300": {
    "achadosdotb": "2026-12-19T02:40:24.448516+00:00"
@@ -101856,31 +101863,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T08:50:22.927396+00:00"
+   "ultimo_ok": "2026-12-19T09:00:25.457289+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T08:50:22.008539+00:00"
+   "ultimo_ok": "2026-12-19T09:00:24.744124+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T08:50:23.566267+00:00"
+   "ultimo_ok": "2026-12-19T09:00:26.081048+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T08:50:23.971727+00:00"
+   "ultimo_ok": "2026-12-19T09:00:26.460838+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T08:50:24.328965+00:00"
+   "ultimo_ok": "2026-12-19T09:00:26.715525+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T08:50:23.299778+00:00"
+   "ultimo_ok": "2026-12-19T09:00:25.715461+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T08:50:22.410372+00:00"
+   "ultimo_ok": "2026-12-19T09:00:25.148121+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -101891,7 +101898,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-19T05:50:40-03:00",
+ "ultima_execucao": "2026-12-19T06:00:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -102429,7 +102436,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15409",
    "achadosdotb/15411",
    "achadosdotb/15412",
    "achadosdotb/15413",
@@ -102728,7 +102734,8 @@
    "achadosdotb/15706",
    "achadosdotb/15707",
    "achadosdotb/15708",
-   "achadosdotb/15709"
+   "achadosdotb/15709",
+   "achadosdotb/15710"
   ],
   "cupons_desconto": [
    "cupons_desconto/85127",
