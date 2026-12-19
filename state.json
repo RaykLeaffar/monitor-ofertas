@@ -877,7 +877,7 @@
    "LU150": "2026-12-17T23:30:30.100967+00:00",
    "LU200": "2026-12-15T02:00:28.135118+00:00",
    "LU250": "2026-12-19T02:30:38.738963+00:00",
-   "LU300": "2026-12-17T17:10:25.882301+00:00",
+   "LU300": "2026-12-19T23:00:30.610359+00:00",
    "LU350": "2026-12-16T17:00:28.197725+00:00",
    "LU50": "2026-12-18T01:20:26.638807+00:00",
    "MAGALU300": "2026-12-14T21:20:23.180860+00:00",
@@ -966,7 +966,7 @@
    "MELICOMPRAAI": "2026-12-15T13:10:22.440269+00:00",
    "MELIELSEVE": "2026-12-18T14:20:39.635108+00:00",
    "MELIGARANTE35": "2026-12-18T18:00:33.914172+00:00",
-   "MELIGARANTEHOJE": "2026-12-19T20:50:20.395128+00:00",
+   "MELIGARANTEHOJE": "2026-12-19T23:00:30.610359+00:00",
    "MELIJAB": "2026-12-18T12:40:25.679446+00:00",
    "MELIMAIS": "2026-12-18T17:20:20.813849+00:00",
    "MELIMAISTECH": "2026-12-18T18:00:33.914172+00:00",
@@ -86596,6 +86596,10 @@
     }
    ]
   },
+  "bluetooth caixa casa churrasco som usb": {
+   "quando": "2026-12-19T23:00:34.635064+00:00",
+   "regs": []
+  },
   "bluetooth caixa jyx karaoke led som t25 woofer": {
    "quando": "2026-12-06T22:00:32.270810+00:00",
    "regs": []
@@ -102127,18 +102131,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pechinchou",
-   "data": "2026-12-13T15:00:38.231239+00:00",
-   "final": 169.0,
-   "link": "https://pechin.co/162757",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Camisa Masculina Manga Longa Slim Com Linho Hering Adulto",
-   "normal": 169.0,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/245924"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-13T15:11:05.323595+00:00",
    "final": 564.15,
@@ -105774,6 +105766,18 @@
    "normal": 2186.6,
    "nota": 55,
    "post": "https://t.me/pechinchou/247193"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-19T23:00:34.635095+00:00",
+   "final": 392.35,
+   "link": "https://tecno.click/ihb",
+   "loja": "shopee",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Caixa de Som Bluetooth USB para Casa e Churrasco",
+   "normal": 392.35,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15776"
   }
  ],
  "radar_vistos": {
@@ -105827,9 +105831,6 @@
   },
   "10 colgate eletrica escova philips sonicpro|120": {
    "pelandobr": "2026-12-19T19:40:28.740370+00:00"
-  },
-  "100 2x 300g creatina max titanium|60": {
-   "gurudaspromos": "2026-12-18T23:00:30.899075+00:00"
   },
   "100hz 29 desconto lg livre mercado monitor polegadas|920": {
    "achadosdotb": "2026-12-19T20:48:24.519782+00:00"
@@ -105969,6 +105970,9 @@
   },
   "16 5700x 7 8 nucleos processador ryzen threads|1000": {
    "pelandobr": "2026-12-19T12:50:48.987836+00:00"
+  },
+  "16 acer aspire go notebook touch|4200": {
+   "achadosdotb": "2026-12-19T23:00:34.636370+00:00"
   },
   "165hz 27 gamer monitor qhd samsung|860": {
    "achadosdotb": "2026-12-19T20:50:41.436796+00:00"
@@ -106174,6 +106178,9 @@
   "base king m999 mode mouse redragon tri ultra|160": {
    "achadosdotb": "2026-12-19T15:00:49.849832+00:00"
   },
+  "bluetooth caixa casa churrasco som usb|400": {
+   "achadosdotb": "2026-12-19T23:00:32.918697+00:00"
+  },
   "brown gamer mecanico redragon switch teclado valheim|180": {
    "achadosdotb": "2026-12-19T19:20:50.413852+00:00"
   },
@@ -106232,31 +106239,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T22:50:27.746019+00:00"
+   "ultimo_ok": "2026-12-19T23:00:31.626420+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T22:50:26.879306+00:00"
+   "ultimo_ok": "2026-12-19T23:00:31.097053+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T22:50:28.453588+00:00"
+   "ultimo_ok": "2026-12-19T23:00:32.349427+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T22:50:28.796932+00:00"
+   "ultimo_ok": "2026-12-19T23:00:32.624385+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T22:50:29.140134+00:00"
+   "ultimo_ok": "2026-12-19T23:00:32.890358+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T22:50:28.106979+00:00"
+   "ultimo_ok": "2026-12-19T23:00:31.973617+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T22:50:27.369992+00:00"
+   "ultimo_ok": "2026-12-19T23:00:31.339679+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -106267,7 +106274,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-19T19:50:59-03:00",
+ "ultima_execucao": "2026-12-19T20:00:34-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -106805,8 +106812,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15476",
-   "achadosdotb/15477",
    "achadosdotb/15478",
    "achadosdotb/15479",
    "achadosdotb/15480",
@@ -107104,7 +107109,9 @@
    "achadosdotb/15772",
    "achadosdotb/15773",
    "achadosdotb/15774",
-   "achadosdotb/15775"
+   "achadosdotb/15775",
+   "achadosdotb/15776",
+   "achadosdotb/15777"
   ],
   "cupons_desconto": [
    "cupons_desconto/85147",
@@ -107409,7 +107416,6 @@
    "cupons_desconto/85446"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55521",
    "gurudaspromos/55522",
    "gurudaspromos/55523",
    "gurudaspromos/55524",
@@ -107708,7 +107714,8 @@
    "gurudaspromos/55817",
    "gurudaspromos/55818",
    "gurudaspromos/55819",
-   "gurudaspromos/55820"
+   "gurudaspromos/55820",
+   "gurudaspromos/55821"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -108264,7 +108271,6 @@
    "passageirodeprimeira/30228"
   ],
   "pechinchou": [
-   "pechinchou/246894",
    "pechinchou/246895",
    "pechinchou/246896",
    "pechinchou/246897",
@@ -108563,7 +108569,8 @@
    "pechinchou/247191",
    "pechinchou/247192",
    "pechinchou/247193",
-   "pechinchou/247194"
+   "pechinchou/247194",
+   "pechinchou/247195"
   ],
   "pelandobr": [
    "pelandobr/105944",
