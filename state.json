@@ -745,6 +745,26 @@
    "tipo": "radar",
    "ultimo": "2026-12-12T00:30:26.687234+00:00"
   },
+  "f163645f26": {
+   "ativo_ate": null,
+   "chave": "radar|144hz 27 gamer ips lg monitor ultragear|620|mercadolivre",
+   "chave_produto": "radar|144hz 27 gamer ips lg monitor ultragear|620|mercadolivre",
+   "destino": "radar",
+   "enviado": "2026-12-19T16:00:43.025447+00:00",
+   "ids": [
+    206
+   ],
+   "link": "https://tecno.click/8lg",
+   "loja": "mercadolivre",
+   "msg": "⚡ <b>RADAR · no menor preço do histórico</b>\n<b>Monitor Gamer LG UltraGear 27 144Hz IPS</b>\n<b>R$ 620</b> final\n📉 Menor em promoção: R$ 619,92 em 16/10/2026 (<a href=\"https://t.me/gurudaspromos/45876\">@gurudaspromos</a>) · típico em promoção: R$ 676,87\nHistórico: 8 promoções em 11 meses nos canais\nMercado Livre: R$ 620 · cupom MELIGARANTEHOJE (já no preço do post) · pix (já no preço do post)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @achadosdotb · <a href=\"https://t.me/achadosdotb/15735\">post</a> · <a href=\"https://tecno.click/8lg\">oferta</a>",
+   "nome": "Monitor Gamer LG UltraGear 27 144Hz IPS",
+   "preco": 620.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Monitor Gamer LG UltraGear 27 144Hz IPS",
+   "tipo": "radar",
+   "ultimo": "2026-12-19T16:00:43.025465+00:00"
+  },
   "f8eb0b4de3": {
    "ativo_ate": null,
    "chave": "radar|12gb 16 256gb 5g dual ram realme sim|1840|mercadolivre",
@@ -897,7 +917,7 @@
    "TEL500": "2026-12-19T14:00:30.898299+00:00",
    "TOMA100": "2026-12-15T14:00:25.421376+00:00",
    "TOMA150": "2026-12-17T14:20:21.261431+00:00",
-   "TOMA200": "2026-12-18T01:10:59.348596+00:00",
+   "TOMA200": "2026-12-19T16:00:26.318635+00:00",
    "TOMA300": "2026-12-19T02:05:32.311140+00:00",
    "WATCH8": "2026-12-19T01:50:31.943186+00:00"
   },
@@ -974,9 +994,9 @@
    "MELICOMPRAAI": "2026-12-15T13:10:22.440269+00:00",
    "MELIELSEVE": "2026-12-18T14:20:39.635108+00:00",
    "MELIGARANTE35": "2026-12-18T18:00:33.914172+00:00",
+   "MELIGARANTEHOJE": "2026-12-19T16:00:26.318635+00:00",
    "MELIHOJE": "2026-12-12T22:30:24.996151+00:00",
    "MELIJAB": "2026-12-18T12:40:25.679446+00:00",
-   "MELIJO": "2026-12-12T16:00:26.553605+00:00",
    "MELIMAIS": "2026-12-18T17:20:20.813849+00:00",
    "MELIMAISTECH": "2026-12-18T18:00:33.914172+00:00",
    "MELIMAISTEMTEC": "2026-12-18T23:50:27.445803+00:00",
@@ -3086,6 +3106,10 @@
   "radar|144hz 24 full hd lg monitor|420|mercadolivre": {
    "final": 429.32,
    "quando": "2026-12-12T11:41:51.999515+00:00"
+  },
+  "radar|144hz 27 gamer ips lg monitor ultragear|620|mercadolivre": {
+   "final": 620.0,
+   "quando": "2026-12-19T16:00:43.025472+00:00"
   },
   "radar|16 256 apple gb iphone plus|5700|amazon": {
    "final": 5699.0,
@@ -25434,7 +25458,7 @@
    ]
   },
   "144hz 27 gamer ips lg monitor ultragear": {
-   "quando": "2026-12-11T04:00:32.803911+00:00",
+   "quando": "2026-12-19T16:00:42.529169+00:00",
    "regs": [
     {
      "canal": "cupons_desconto",
@@ -25456,15 +25480,6 @@
     },
     {
      "canal": "pelandobr",
-     "data": "2026-11-05",
-     "id": "pelandobr/100021",
-     "nome": "LG Ultragear Monitor Gamer 27 IPS 144Hz Nativo 1ms MBR Full HD 1920x1080 HDR10 N",
-     "preco": 590.49,
-     "qtd": null,
-     "url": "https://t.me/pelandobr/100021"
-    },
-    {
-     "canal": "pelandobr",
      "data": "2026-12-04",
      "id": "pelandobr/104294",
      "nome": "Monitor Gamer LG UltraGear 27 IPS 144Hz Full HD",
@@ -25480,6 +25495,15 @@
      "preco": 684.74,
      "qtd": null,
      "url": "https://t.me/pelandobr/104410"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-19",
+     "id": "pelandobr/106220",
+     "nome": "Lg Ultragear Monitor Gamer 27 Ips, 144hz Nativo, 1ms mbr, Full Hd 1920x1080",
+     "preco": 620.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/106220"
     },
     {
      "canal": "pechinchou",
@@ -103624,9 +103648,6 @@
   "128 15 apple gb iphone|3500": {
    "pechinchou": "2026-12-19T11:20:47.311029+00:00"
   },
-  "128gb 12mp 5000 50mp 5g 6 6gb 7|1180": {
-   "pechinchou": "2026-12-18T15:51:00.266970+00:00"
-  },
   "128gb 12mp 5g 6 7 8gb cam cobalto|3000": {
    "pechinchou": "2026-12-19T14:00:38.312534+00:00"
   },
@@ -103636,11 +103657,11 @@
   "128gb 4gb a17 galaxy ram samsung|760": {
    "achadosdotb": "2026-12-19T15:30:35.090148+00:00"
   },
-  "128gb 5000mah 5g a27 amoled galaxy samsung super|1180": {
-   "achadosdotb": "2026-12-18T15:51:00.265191+00:00"
-  },
   "128gb 50mp 5g 6 8 g67 motorola tela|1160": {
    "achadosdotb": "2026-12-18T16:30:36.523221+00:00"
+  },
+  "128gb 5g 6 6gb 7 a27 amoled galaxy|1160": {
+   "pechinchou": "2026-12-19T16:00:43.027455+00:00"
   },
   "128gb galaxy lite s10 tab|2500": {
    "achadosdotb": "2026-12-19T02:00:30.851248+00:00"
@@ -103671,6 +103692,9 @@
   },
   "144hz 24 full gamer hd ips lg monitor|480": {
    "achadosdotb": "2026-12-18T18:00:45.372480+00:00"
+  },
+  "144hz 27 gamer ips lg monitor ultragear|620": {
+   "achadosdotb": "2026-12-19T16:00:35.377843+00:00"
   },
   "15 bar brew bvstem7201 cafeteira compacta espresso oster|800": {
    "pelandobr": "2026-12-18T22:40:29.921821+00:00"
@@ -103718,6 +103742,9 @@
   "1tb 48mp air camera design iphone ultrafino|6300": {
    "achadosdotb": "2026-12-19T02:40:24.448516+00:00"
   },
+  "2 256gb 5g 70 buds edge moto motorola|3040": {
+   "achadosdotb": "2026-12-19T16:00:43.026234+00:00"
+  },
   "2 256gb nintendo resort sports switch|3700": {
    "achadosdotb": "2026-12-18T20:50:57.210226+00:00"
   },
@@ -103763,11 +103790,11 @@
   "256gb 5g desempenho galaxy ia s25 top|3300": {
    "achadosdotb": "2026-12-18T19:40:30.081047+00:00"
   },
+  "260l cycle defrost electrolux geladeira|2220": {
+   "gurudaspromos": "2026-12-19T16:00:43.027780+00:00"
+  },
   "3 6 casal demobile gavetas guarda portas roupa|1020": {
    "gurudaspromos": "2026-12-19T14:40:30.246476+00:00"
-  },
-  "300 360 camera completa lens seguranca wap|180": {
-   "achadosdotb": "2026-12-18T16:00:33.683207+00:00"
   },
   "31 amazon bundle desconto mario nintendo oled super|1660": {
    "achadosdotb": "2026-12-18T19:21:14.988094+00:00"
@@ -103867,9 +103894,6 @@
   },
   "960gb armazenamento kingston rapido sa400 silencioso ssd|1060": {
    "achadosdotb": "2026-12-19T14:21:05.313632+00:00"
-  },
-  "acompanhar atividades direto notificacoes pra pulso suas|180": {
-   "gurudaspromos": "2026-12-18T15:51:00.269247+00:00"
   },
   "adidas adizero drive masculino rc tenis|600": {
    "pelandobr": "2026-12-19T14:51:11.637755+00:00"
@@ -103977,31 +104001,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T15:50:27.313485+00:00"
+   "ultimo_ok": "2026-12-19T16:00:28.866693+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T15:50:26.410667+00:00"
+   "ultimo_ok": "2026-12-19T16:00:27.055519+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T15:50:28.206716+00:00"
+   "ultimo_ok": "2026-12-19T16:00:34.736546+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T15:50:28.597255+00:00"
+   "ultimo_ok": "2026-12-19T16:00:35.102286+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T15:50:28.974909+00:00"
+   "ultimo_ok": "2026-12-19T16:00:35.359487+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T15:50:27.781460+00:00"
+   "ultimo_ok": "2026-12-19T16:00:29.328560+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T15:50:26.842832+00:00"
+   "ultimo_ok": "2026-12-19T16:00:28.329284+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -104012,7 +104036,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-19T12:50:55-03:00",
+ "ultima_execucao": "2026-12-19T13:00:43-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -104550,8 +104574,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15435",
-   "achadosdotb/15436",
    "achadosdotb/15437",
    "achadosdotb/15438",
    "achadosdotb/15439",
@@ -104849,7 +104871,9 @@
    "achadosdotb/15731",
    "achadosdotb/15732",
    "achadosdotb/15733",
-   "achadosdotb/15734"
+   "achadosdotb/15734",
+   "achadosdotb/15735",
+   "achadosdotb/15736"
   ],
   "cupons_desconto": [
    "cupons_desconto/85134",
@@ -105154,9 +105178,6 @@
    "cupons_desconto/85433"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55464",
-   "gurudaspromos/55465",
-   "gurudaspromos/55466",
    "gurudaspromos/55467",
    "gurudaspromos/55468",
    "gurudaspromos/55469",
@@ -105453,7 +105474,10 @@
    "gurudaspromos/55760",
    "gurudaspromos/55761",
    "gurudaspromos/55762",
-   "gurudaspromos/55763"
+   "gurudaspromos/55763",
+   "gurudaspromos/55764",
+   "gurudaspromos/55765",
+   "gurudaspromos/55766"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -106004,9 +106028,6 @@
    "passageirodeprimeira/30221"
   ],
   "pechinchou": [
-   "pechinchou/246817",
-   "pechinchou/246818",
-   "pechinchou/246819",
    "pechinchou/246820",
    "pechinchou/246821",
    "pechinchou/246822",
@@ -106303,10 +106324,12 @@
    "pechinchou/247114",
    "pechinchou/247115",
    "pechinchou/247116",
-   "pechinchou/247117"
+   "pechinchou/247117",
+   "pechinchou/247118",
+   "pechinchou/247119",
+   "pechinchou/247120"
   ],
   "pelandobr": [
-   "pelandobr/105921",
    "pelandobr/105922",
    "pelandobr/105923",
    "pelandobr/105924",
@@ -106605,7 +106628,8 @@
    "pelandobr/106217",
    "pelandobr/106218",
    "pelandobr/106219",
-   "pelandobr/106220"
+   "pelandobr/106220",
+   "pelandobr/106221"
   ]
  }
 }
