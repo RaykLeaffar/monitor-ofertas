@@ -834,7 +834,6 @@
    "PALMEIRAS": "2026-12-18T20:31:10.435578+00:00",
    "SNBR03": "2026-12-18T18:10:44.820694+00:00",
    "SNBR07": "2026-12-17T15:40:19.464816+00:00",
-   "SUPER1212": "2026-12-12T17:10:22.095455+00:00",
    "TDP1": "2026-12-13T00:20:25.682595+00:00",
    "TDP8": "2026-12-13T22:50:21.640653+00:00"
   },
@@ -994,7 +993,7 @@
    "MELICOMPRAAI": "2026-12-15T13:10:22.440269+00:00",
    "MELIELSEVE": "2026-12-18T14:20:39.635108+00:00",
    "MELIGARANTE35": "2026-12-18T18:00:33.914172+00:00",
-   "MELIGARANTEHOJE": "2026-12-19T17:00:30.278600+00:00",
+   "MELIGARANTEHOJE": "2026-12-19T17:10:23.014982+00:00",
    "MELIHOJE": "2026-12-12T22:30:24.996151+00:00",
    "MELIJAB": "2026-12-18T12:40:25.679446+00:00",
    "MELIMAIS": "2026-12-18T17:20:20.813849+00:00",
@@ -103875,6 +103874,9 @@
   "41 5g 70 amazon desconto edge swarovski|3300": {
    "achadosdotb": "2026-12-18T22:40:29.926903+00:00"
   },
+  "43 audio dolby led philco ptv43va4regb roku smart|1500": {
+   "pechinchou": "2026-12-19T17:10:31.856053+00:00"
+  },
   "43 audio dolby led philco roku smart tv|1500": {
    "achadosdotb": "2026-12-19T02:20:45.158665+00:00"
   },
@@ -104050,31 +104052,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T17:00:31.830317+00:00"
+   "ultimo_ok": "2026-12-19T17:10:27.481206+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T17:00:31.017225+00:00"
+   "ultimo_ok": "2026-12-19T17:10:23.678754+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T17:00:35.162241+00:00"
+   "ultimo_ok": "2026-12-19T17:10:30.240411+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T17:00:35.501361+00:00"
+   "ultimo_ok": "2026-12-19T17:10:31.068781+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T17:00:36.020769+00:00"
+   "ultimo_ok": "2026-12-19T17:10:31.825218+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T17:00:32.290178+00:00"
+   "ultimo_ok": "2026-12-19T17:10:27.847209+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T17:00:31.372109+00:00"
+   "ultimo_ok": "2026-12-19T17:10:27.168415+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -104085,7 +104087,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-19T14:00:40-03:00",
+ "ultima_execucao": "2026-12-19T14:10:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -105227,7 +105229,6 @@
    "cupons_desconto/85436"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55475",
    "gurudaspromos/55476",
    "gurudaspromos/55477",
    "gurudaspromos/55478",
@@ -105526,7 +105527,8 @@
    "gurudaspromos/55771",
    "gurudaspromos/55772",
    "gurudaspromos/55773",
-   "gurudaspromos/55774"
+   "gurudaspromos/55774",
+   "gurudaspromos/55775"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -106074,10 +106076,10 @@
    "passageirodeprimeira/30218",
    "passageirodeprimeira/30219",
    "passageirodeprimeira/30220",
-   "passageirodeprimeira/30221"
+   "passageirodeprimeira/30221",
+   "passageirodeprimeira/30222"
   ],
   "pechinchou": [
-   "pechinchou/246828",
    "pechinchou/246829",
    "pechinchou/246830",
    "pechinchou/246831",
@@ -106376,7 +106378,8 @@
    "pechinchou/247125",
    "pechinchou/247126",
    "pechinchou/247127",
-   "pechinchou/247128"
+   "pechinchou/247128",
+   "pechinchou/247129"
   ],
   "pelandobr": [
    "pelandobr/105930",
