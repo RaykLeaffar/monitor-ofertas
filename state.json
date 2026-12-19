@@ -342,26 +342,6 @@
    "tipo": "radar",
    "ultimo": "2026-12-12T15:11:04.802624+00:00"
   },
-  "53d46f0a46": {
-   "ativo_ate": null,
-   "chave": "radar|281 91 amazon controle dualsense ps5|280|amazon",
-   "chave_produto": "radar|281 91 amazon controle dualsense ps5|280|amazon",
-   "destino": "radar",
-   "enviado": "2026-12-11T01:30:30.833172+00:00",
-   "ids": [
-    120
-   ],
-   "link": "https://tecno.click/4px",
-   "loja": "amazon",
-   "msg": "⚡ <b>RADAR · 2% acima do menor do histórico</b>\n<b>Controle DualSense PS5 na Amazon por R$ 281,91</b>\n<b>R$ 281,91</b> final\n📉 Menor em promoção: R$ 275,40 em 07/06/2024 (<a href=\"https://t.me/pechinchou/93348\">@pechinchou</a>) · típico em promoção: R$ 353\nHistórico: 23 promoções em 37 meses nos canais\nAmazon: R$ 281,91 · cupom GAMEAWARDS20 (já no preço do post)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @achadosdotb · <a href=\"https://t.me/achadosdotb/14554\">post</a> · <a href=\"https://tecno.click/4px\">oferta</a>",
-   "nome": "Controle DualSense PS5 na Amazon por R$ 281,91",
-   "preco": 281.91,
-   "rep": 0,
-   "status": "enviado",
-   "termo": "Controle DualSense PS5 na Amazon por R$ 281,91",
-   "tipo": "radar",
-   "ultimo": "2026-12-11T01:30:30.833205+00:00"
-  },
   "58432330a1": {
    "ativo_ate": null,
    "chave": "radar|1 3 90w aspirador bateria fio oasp630 oster|240|amazon",
@@ -101409,9 +101389,6 @@
   "120hz 27 fhd gamer ips monitor samsung|580": {
    "achadosdotb": "2026-12-18T15:00:40.153056+00:00"
   },
-  "120w 80w basike bluetooth caixa estereo pico portatil|280": {
-   "pechinchou": "2026-12-18T01:40:21.649876+00:00"
-  },
   "127v 1400w agua aspirador philco po|220": {
    "pelandobr": "2026-12-18T22:40:29.922199+00:00"
   },
@@ -101819,31 +101796,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T01:30:23.920780+00:00"
+   "ultimo_ok": "2026-12-19T01:40:21.157464+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T01:30:23.336869+00:00"
+   "ultimo_ok": "2026-12-19T01:40:20.628046+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T01:30:24.577842+00:00"
+   "ultimo_ok": "2026-12-19T01:40:21.647524+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T01:30:24.886406+00:00"
+   "ultimo_ok": "2026-12-19T01:40:21.893290+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T01:30:25.236496+00:00"
+   "ultimo_ok": "2026-12-19T01:40:22.205319+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T01:30:24.210853+00:00"
+   "ultimo_ok": "2026-12-19T01:40:21.414580+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-19T01:30:23.579731+00:00"
+   "ultimo_ok": "2026-12-19T01:40:20.918834+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -101854,7 +101831,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-18T22:30:25-03:00",
+ "ultima_execucao": "2026-12-18T22:40:22-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -102996,7 +102973,6 @@
    "cupons_desconto/85426"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55409",
    "gurudaspromos/55410",
    "gurudaspromos/55411",
    "gurudaspromos/55412",
@@ -103295,7 +103271,8 @@
    "gurudaspromos/55705",
    "gurudaspromos/55706",
    "gurudaspromos/55707",
-   "gurudaspromos/55708"
+   "gurudaspromos/55708",
+   "gurudaspromos/55709"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
