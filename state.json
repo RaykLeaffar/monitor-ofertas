@@ -108325,6 +108325,9 @@
   "11 13mp 256gb camera galaxy grafite polegadas s9|4000": {
    "cupons_desconto": "2026-12-20T00:40:28.873789+00:00"
   },
+  "110v 2 6 air chef compacta digital eaf60v|180": {
+   "pechinchou": "2026-12-20T19:10:32.629625+00:00"
+  },
   "11kg 127v black digital inverter lavadora porta roupas|2480": {
    "pechinchou": "2026-12-19T21:10:28.250348+00:00"
   },
@@ -108577,9 +108580,6 @@
   "ergonomico lift logitech mouse vertical|240": {
    "achadosdotb": "2026-12-19T20:10:26.535251+00:00"
   },
-  "escritorio manual mesa regulavel|300": {
-   "achadosdotb": "2026-12-19T19:10:30.043079+00:00"
-  },
   "ficou lavou|260": {
    "gurudaspromos": "2026-12-20T12:20:53.329801+00:00"
   },
@@ -108593,31 +108593,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T19:00:27.162363+00:00"
+   "ultimo_ok": "2026-12-20T19:10:28.460778+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T19:00:25.015966+00:00"
+   "ultimo_ok": "2026-12-20T19:10:24.718678+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T19:00:28.548402+00:00"
+   "ultimo_ok": "2026-12-20T19:10:30.653045+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T19:00:29.601095+00:00"
+   "ultimo_ok": "2026-12-20T19:10:30.908967+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T19:00:31.037679+00:00"
+   "ultimo_ok": "2026-12-20T19:10:32.611975+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T19:00:27.510266+00:00"
+   "ultimo_ok": "2026-12-20T19:10:30.094563+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T19:00:25.420188+00:00"
+   "ultimo_ok": "2026-12-20T19:10:28.114436+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -108628,7 +108628,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-20T16:00:48-03:00",
+ "ultima_execucao": "2026-12-20T16:10:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -109166,7 +109166,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15520",
    "achadosdotb/15521",
    "achadosdotb/15522",
    "achadosdotb/15523",
@@ -109465,7 +109464,8 @@
    "achadosdotb/15816",
    "achadosdotb/15817",
    "achadosdotb/15818",
-   "achadosdotb/15819"
+   "achadosdotb/15819",
+   "achadosdotb/15820"
   ],
   "cupons_desconto": [
    "cupons_desconto/85161",
@@ -109770,8 +109770,6 @@
    "cupons_desconto/85460"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55609",
-   "gurudaspromos/55610",
    "gurudaspromos/55611",
    "gurudaspromos/55612",
    "gurudaspromos/55613",
@@ -110069,7 +110067,9 @@
    "gurudaspromos/55905",
    "gurudaspromos/55906",
    "gurudaspromos/55907",
-   "gurudaspromos/55908"
+   "gurudaspromos/55908",
+   "gurudaspromos/55909",
+   "gurudaspromos/55910"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -110625,10 +110625,6 @@
    "passageirodeprimeira/30234"
   ],
   "pechinchou": [
-   "pechinchou/246988",
-   "pechinchou/246989",
-   "pechinchou/246990",
-   "pechinchou/246991",
    "pechinchou/246992",
    "pechinchou/246993",
    "pechinchou/246994",
@@ -110924,10 +110920,13 @@
    "pechinchou/247286",
    "pechinchou/247287",
    "pechinchou/247288",
-   "pechinchou/247289"
+   "pechinchou/247289",
+   "pechinchou/247290",
+   "pechinchou/247291",
+   "pechinchou/247292",
+   "pechinchou/247293"
   ],
   "pelandobr": [
-   "pelandobr/106002",
    "pelandobr/106003",
    "pelandobr/106004",
    "pelandobr/106005",
@@ -111226,7 +111225,8 @@
    "pelandobr/106298",
    "pelandobr/106299",
    "pelandobr/106300",
-   "pelandobr/106301"
+   "pelandobr/106301",
+   "pelandobr/106302"
   ]
  }
 }
