@@ -660,30 +660,6 @@
    "tipo": "radar",
    "ultimo": "2026-12-12T18:30:29.156024+00:00"
   },
-  "d111defa5f": {
-   "ativo_ate": "2026-12-12T03:36:06+00:00",
-   "chave": "pelandobr/105234|lava-loucas-14|2324",
-   "chave_produto": "lava-loucas-14|magalu|2324",
-   "destino": "lista",
-   "enviado": "2026-12-12T00:40:25.071891+00:00",
-   "fonte": "@pelandobr",
-   "ids": [
-    124,
-    126,
-    128,
-    130
-   ],
-   "item_id": "lava-loucas-14",
-   "link": "https://pelando.promo/XzX2R",
-   "loja": "magalu",
-   "msg": "🔥 <b>Lava-louças 14 serviços — R$ 2.324,25 final</b> (alvo R$ 2.400)\nMagalu: R$ 2.324,25\nFrete: não informado (confira no carrinho)\n📉 Menor do último ano: R$ 1.799, 14/11/2026, Buscapé, Midea 14 serviços. Esta oferta está R$ 525,25 acima\n<i>Lava Louças 14 Serviços Touch Plus Preta Midea</i>\nFonte: @pelandobr · 21:36 · <a href=\"https://t.me/pelandobr/105234\">post</a> · <a href=\"https://pelando.promo/XzX2R\">oferta</a>",
-   "nome": "Lava-louças 14 serviços",
-   "preco": 2324.25,
-   "rep": 3,
-   "status": "pendente",
-   "tipo": "lista",
-   "ultimo": "2026-12-12T01:40:43.813026+00:00"
-  },
   "d630290056": {
    "ativo_ate": null,
    "chave": "radar|375l b372pfmb duplex free frost geladeira gn inox|2200|shopee",
@@ -916,7 +892,6 @@
    "CHEGUEIML30": "2026-12-18T13:00:33.000980+00:00",
    "COMPRAS": "2026-12-19T22:30:25.779345+00:00",
    "CONFEREAPROMO": "2026-12-13T22:00:27.782522+00:00",
-   "CORREAGORA": "2026-12-13T00:40:24.800976+00:00",
    "CORREAQUI": "2026-12-14T23:10:18.477864+00:00",
    "CORREAQUIML25": "2026-12-19T16:10:24.362187+00:00",
    "CORREQUETEM": "2026-12-15T22:40:23.509280+00:00",
@@ -76077,6 +76052,65 @@
     }
    ]
   },
+  "adidas break low start tenis": {
+   "quando": "2026-12-20T00:40:29.608775+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-04-04",
+     "id": "cupons_desconto/61182",
+     "nome": "Tênis Adidas Break Start Low - Feminino",
+     "preco": 278.99,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/61182"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-12-20",
+     "id": "cupons_desconto/85448",
+     "nome": "Tenis Break Start Low Adidas",
+     "preco": 236.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/85448"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-18",
+     "id": "pelandobr/106163",
+     "nome": "Tênis Feminino Break Start Low adidas",
+     "preco": 236.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/106163"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-01-20",
+     "id": "pechinchou/172926",
+     "nome": "Tênis Feminino Break Start Low Adidas",
+     "preco": 192.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/172926"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-01-14",
+     "id": "gurudaspromos/15726",
+     "nome": "Tênis Adidas Break Start Low",
+     "preco": 217.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/15726"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-01-16",
+     "id": "gurudaspromos/15948",
+     "nome": "Tênis Feminino Break Start Low Adidas",
+     "preco": 230.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/15948"
+    }
+   ]
+  },
   "adidas cadarcos cloudfoam flex masculino tenis": {
    "quando": "2026-12-11T00:11:23.138682+00:00",
    "regs": []
@@ -102239,18 +102273,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-13T15:20:26.617946+00:00",
-   "final": 992.0,
-   "link": "https://meli.la/2B2wSPw",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (3 promoções em 0 meses)",
-   "nome": "Robô Aspirador de Pó V50 10000Pa, Varre Aspira e Passa, Velds",
-   "normal": 1025.0,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54825"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-13T15:50:36.716523+00:00",
    "final": 2057.03,
@@ -105886,6 +105908,19 @@
    "normal": 177.99,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15781"
+  },
+  {
+   "canal": "cupons_desconto",
+   "data": "2026-12-20T00:40:29.608815+00:00",
+   "final": 236.0,
+   "link": "https://promoby.me/bx4b05a5g4",
+   "loja": "mercadolivre",
+   "minimo": 192.0,
+   "motivo": "+23% do menor preço do histórico",
+   "nome": "Tenis Break Start Low Adidas",
+   "normal": 230.0,
+   "nota": 55,
+   "post": "https://t.me/cupons_desconto/85448"
   }
  ],
  "radar_vistos": {
@@ -105958,6 +105993,9 @@
   "11 128gb 4gb caneta capa positivo ram tab|1000": {
    "gurudaspromos": "2026-12-19T23:20:48.754157+00:00"
   },
+  "11 13mp 256gb camera galaxy grafite polegadas s9|4000": {
+   "cupons_desconto": "2026-12-20T00:40:28.873789+00:00"
+  },
   "110 220v 4k 50 audio dolby fi hdr10|1900": {
    "pechinchou": "2026-12-19T15:20:44.146139+00:00"
   },
@@ -106027,9 +106065,6 @@
   },
   "128gb galaxy lite s10 tab|2500": {
    "achadosdotb": "2026-12-19T02:00:30.851248+00:00"
-  },
-  "12gb 256gb 5g camera celular galaxy quadrupla ram|4340": {
-   "pelandobr": "2026-12-19T00:30:46.366673+00:00"
   },
   "12gb 256gb 5g galaxy ram s26 samsung|4200": {
    "achadosdotb": "2026-12-19T02:50:43.592233+00:00"
@@ -106256,6 +106291,9 @@
   "adidas adizero drive rc tenis|600": {
    "pechinchou": "2026-12-19T14:30:36.309311+00:00"
   },
+  "adidas break low start tenis|240": {
+   "cupons_desconto": "2026-12-20T00:40:28.874313+00:00"
+  },
   "air dako essa fryer olha|200": {
    "gurudaspromos": "2026-12-19T12:20:51.618651+00:00"
   },
@@ -106350,31 +106388,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T00:30:30.658967+00:00"
+   "ultimo_ok": "2026-12-20T00:40:27.749409+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T00:30:30.154365+00:00"
+   "ultimo_ok": "2026-12-20T00:40:27.250382+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T00:30:32.224390+00:00"
+   "ultimo_ok": "2026-12-20T00:40:28.400318+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T00:30:32.446581+00:00"
+   "ultimo_ok": "2026-12-20T00:40:28.629012+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T00:30:32.704188+00:00"
+   "ultimo_ok": "2026-12-20T00:40:28.852695+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T00:30:31.918615+00:00"
+   "ultimo_ok": "2026-12-20T00:40:28.176330+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T00:30:30.395225+00:00"
+   "ultimo_ok": "2026-12-20T00:40:27.499719+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -106385,7 +106423,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-19T21:30:33-03:00",
+ "ultima_execucao": "2026-12-19T21:40:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -107225,9 +107263,6 @@
    "achadosdotb/15782"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85147",
-   "cupons_desconto/85148",
-   "cupons_desconto/85149",
    "cupons_desconto/85150",
    "cupons_desconto/85151",
    "cupons_desconto/85152",
@@ -107524,10 +107559,12 @@
    "cupons_desconto/85443",
    "cupons_desconto/85444",
    "cupons_desconto/85445",
-   "cupons_desconto/85446"
+   "cupons_desconto/85446",
+   "cupons_desconto/85447",
+   "cupons_desconto/85448",
+   "cupons_desconto/85449"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55530",
    "gurudaspromos/55531",
    "gurudaspromos/55532",
    "gurudaspromos/55533",
@@ -107826,7 +107863,8 @@
    "gurudaspromos/55826",
    "gurudaspromos/55827",
    "gurudaspromos/55828",
-   "gurudaspromos/55829"
+   "gurudaspromos/55829",
+   "gurudaspromos/55830"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
