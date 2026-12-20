@@ -679,26 +679,6 @@
    "tipo": "radar",
    "ultimo": "2026-12-19T16:00:43.025465+00:00"
   },
-  "f8eb0b4de3": {
-   "ativo_ate": null,
-   "chave": "radar|12gb 16 256gb 5g dual ram realme sim|1840|mercadolivre",
-   "chave_produto": "radar|12gb 16 256gb 5g dual ram realme sim|1840|mercadolivre",
-   "destino": "radar",
-   "enviado": "2026-12-12T12:00:30.314149+00:00",
-   "ids": [
-    134
-   ],
-   "link": "https://tecno.click/nxt",
-   "loja": "mercadolivre",
-   "msg": "⚡ <b>RADAR · 3% acima do menor do histórico</b>\n<b>Realme 16 5G 12GB RAM 256GB Dual SIM</b>\n<b>R$ 1.844,10</b> final\n📉 Menor em promoção: R$ 1.799 em 25/11/2026 (<a href=\"https://t.me/pechinchou/240576\">@pechinchou</a>) · típico em promoção: R$ 2.055,50\nHistórico: 10 promoções em 6 meses nos canais\nPreço por kg: R$ 368.820\nMercado Livre: R$ 1.844,10 · cupom SEMPREOFF (já no preço do post)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @achadosdotb · <a href=\"https://t.me/achadosdotb/14804\">post</a> · <a href=\"https://tecno.click/nxt\">oferta</a>",
-   "nome": "Realme 16 5G 12GB RAM 256GB Dual SIM",
-   "preco": 1844.1,
-   "rep": 0,
-   "status": "enviado",
-   "termo": "Realme 16 5G 12GB RAM 256GB Dual SIM",
-   "tipo": "radar",
-   "ultimo": "2026-12-12T12:00:30.314165+00:00"
-  },
   "ff4deb1269": {
    "ativo_ate": null,
    "chave": "radar|40 britania full hd roku smart tv|900|magalu",
@@ -2987,10 +2967,6 @@
   "radar|1100w 25l funcao micro odor ondas philco pm27|320|shopee": {
    "final": 322.0,
    "quando": "2026-12-12T16:20:30.778840+00:00"
-  },
-  "radar|12gb 16 256gb 5g dual ram realme sim|1840|mercadolivre": {
-   "final": 1844.1,
-   "quando": "2026-12-12T12:00:30.314173+00:00"
   },
   "radar|144hz 1ms 24 459 fhd ips lg monitor|460|mercadolivre": {
    "final": 459.0,
@@ -33161,7 +33137,7 @@
    ]
   },
   "1kg baunilha concentrado max po pro proteina sabor titanium whey": {
-   "quando": "2026-12-10T20:30:37.333317+00:00",
+   "quando": "2026-12-20T12:00:43.299149+00:00",
    "regs": [
     {
      "canal": "pechinchou",
@@ -33210,6 +33186,30 @@
       "kg"
      ],
      "url": "https://t.me/pechinchou/245236"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245801",
+     "nome": "Proteína Max Titanium Whey Pro Concentrado Em Pó Sabor Baunilha X 1kg",
+     "preco": 78.0,
+     "qtd": [
+      1.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/245801"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-20",
+     "id": "pechinchou/247206",
+     "nome": "Proteína Max Titanium Whey Pro Concentrado Em Pó Sabor Baunilha X 1kg",
+     "preco": 77.33,
+     "qtd": [
+      1.0,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/247206"
     }
    ]
   },
@@ -102249,19 +102249,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pelandobr",
-   "data": "2026-12-13T16:50:26.589001+00:00",
-   "final": 1598.0,
-   "link": "https://pelando.promo/d08mv",
-   "loja": "amazon",
-   "minimo": 1369.0,
-   "motivo": "+17% do menor preço do histórico",
-   "nome": "Hisense Ar Condicionado Split Inverter 12000 BTUs, Frio, R32, Wi-Fi, Branco, 220V",
-   "normal": 1598.0,
-   "nota": 55,
-   "post": "https://t.me/pelandobr/105423"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-13T16:50:27.275783+00:00",
    "final": 481.0,
@@ -105897,6 +105884,18 @@
    "normal": 376.19,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15794"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-20T12:00:43.299203+00:00",
+   "final": 77.33,
+   "link": "https://pechin.co/100940",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (5 promoções em 1 meses)",
+   "nome": "Proteína Max Titanium Whey Pro Concentrado Em Pó Sabor Baunilha X 1kg",
+   "normal": 78.0,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/247206"
   }
  ],
  "radar_vistos": {
@@ -106096,6 +106095,9 @@
   "189 45 fit3 galaxy grafite|180": {
    "achadosdotb": "2026-12-19T18:10:35.680630+00:00"
   },
+  "1kg baunilha concentrado max po pro proteina sabor|80": {
+   "pechinchou": "2026-12-20T12:00:40.507896+00:00"
+  },
   "1ms 200hz 27 full gamer hd ips lg|840": {
    "pelandobr": "2026-12-19T13:50:42.385500+00:00"
   },
@@ -106116,9 +106118,6 @@
   },
   "20 75hz alto falantes gamer monitor novantes|240": {
    "achadosdotb": "2026-12-20T00:50:51.533808+00:00"
-  },
-  "20 eco kg lavadora lavamax roupas suggar|540": {
-   "pechinchou": "2026-12-19T12:00:33.505031+00:00"
   },
   "200ml 70 absorcao alta cuid fps hidrata hidratacao|40": {
    "pechinchou": "2026-12-19T19:40:33.980563+00:00"
@@ -106176,9 +106175,6 @@
   },
   "394l duplex free frost geladeira inox inverter midea|2220": {
    "pechinchou": "2026-12-19T22:50:57.471416+00:00"
-  },
-  "398 53 cadeira gamer overlord weishi|400": {
-   "achadosdotb": "2026-12-19T12:00:32.288910+00:00"
   },
   "3s bluetooth fio grafite logitech master mouse mx|420": {
    "achadosdotb": "2026-12-19T20:40:30.474349+00:00"
@@ -106338,31 +106334,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T11:50:26.748819+00:00"
+   "ultimo_ok": "2026-12-20T12:00:38.902175+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T11:50:25.617477+00:00"
+   "ultimo_ok": "2026-12-20T12:00:38.045738+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T11:50:27.683196+00:00"
+   "ultimo_ok": "2026-12-20T12:00:39.736841+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T11:50:28.022120+00:00"
+   "ultimo_ok": "2026-12-20T12:00:40.139800+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T11:50:28.420557+00:00"
+   "ultimo_ok": "2026-12-20T12:00:40.495032+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T11:50:27.264674+00:00"
+   "ultimo_ok": "2026-12-20T12:00:39.297995+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T11:50:26.249174+00:00"
+   "ultimo_ok": "2026-12-20T12:00:38.375599+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -106373,7 +106369,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-20T08:50:54-03:00",
+ "ultima_execucao": "2026-12-20T09:00:43-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -107515,7 +107511,6 @@
    "cupons_desconto/85449"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55542",
    "gurudaspromos/55543",
    "gurudaspromos/55544",
    "gurudaspromos/55545",
@@ -107814,7 +107809,8 @@
    "gurudaspromos/55838",
    "gurudaspromos/55839",
    "gurudaspromos/55840",
-   "gurudaspromos/55841"
+   "gurudaspromos/55841",
+   "gurudaspromos/55842"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -108370,7 +108366,6 @@
    "passageirodeprimeira/30228"
   ],
   "pechinchou": [
-   "pechinchou/246905",
    "pechinchou/246906",
    "pechinchou/246907",
    "pechinchou/246908",
@@ -108669,7 +108664,8 @@
    "pechinchou/247202",
    "pechinchou/247203",
    "pechinchou/247204",
-   "pechinchou/247205"
+   "pechinchou/247205",
+   "pechinchou/247206"
   ],
   "pelandobr": [
    "pelandobr/105963",
