@@ -724,26 +724,6 @@
    "tipo": "radar",
    "ultimo": "2026-12-12T11:11:56.048491+00:00"
   },
-  "ebdba9353f": {
-   "ativo_ate": null,
-   "chave": "radar|25 26 adidas camisa home madrid masculina real|160|netshoes",
-   "chave_produto": "radar|25 26 adidas camisa home madrid masculina real|160|netshoes",
-   "destino": "radar",
-   "enviado": "2026-12-12T00:30:26.687220+00:00",
-   "ids": [
-    123
-   ],
-   "link": "https://pechin.co/146112",
-   "loja": "netshoes",
-   "msg": "⚡ <b>RADAR · no menor preço do histórico</b>\n<b>Camisa Real Madrid Home 25/26 s/n Torcedor Adidas Masculina - Branco</b>\n<b>R$ 161</b> final\n📉 Menor em promoção: R$ 161 em 11/12/2026 (<a href=\"https://t.me/pelandobr/105227\">@pelandobr</a>) · típico em promoção: R$ 169\nHistórico: 4 promoções em 7 meses nos canais\nNetshoes: R$ 161 · cupom DATADUPLA (já no preço do post) · pix (já no preço do post)\n⚠️ conferir tamanho (camiseta G, calça 42/44, tênis 41)\nFonte: @pechinchou · <a href=\"https://t.me/pechinchou/245533\">post</a> · <a href=\"https://pechin.co/146112\">oferta</a>",
-   "nome": "Camisa Real Madrid Home 25/26 s/n Torcedor Adidas Masculina - Branco",
-   "preco": 161.0,
-   "rep": 0,
-   "status": "enviado",
-   "termo": "Camisa Real Madrid Home 25/26 s/n Torcedor Adidas Masculina - Branco",
-   "tipo": "radar",
-   "ultimo": "2026-12-12T00:30:26.687234+00:00"
-  },
   "f163645f26": {
    "ativo_ate": null,
    "chave": "radar|144hz 27 gamer ips lg monitor ultragear|620|mercadolivre",
@@ -3106,10 +3086,6 @@
   "radar|200ml 70 fps nivea protetor solar|20|amazon": {
    "final": 25.1,
    "quando": "2026-12-18T00:50:52.434381+00:00"
-  },
-  "radar|25 26 adidas camisa home madrid masculina real|160|netshoes": {
-   "final": 161.0,
-   "quando": "2026-12-12T00:30:26.687241+00:00"
   },
   "radar|281 91 amazon controle dualsense ps5|280|amazon": {
    "final": 281.91,
@@ -106374,31 +106350,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T00:20:24.281506+00:00"
+   "ultimo_ok": "2026-12-20T00:30:30.658967+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T00:20:23.663652+00:00"
+   "ultimo_ok": "2026-12-20T00:30:30.154365+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T00:20:24.889537+00:00"
+   "ultimo_ok": "2026-12-20T00:30:32.224390+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T00:20:25.177846+00:00"
+   "ultimo_ok": "2026-12-20T00:30:32.446581+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T00:20:25.430946+00:00"
+   "ultimo_ok": "2026-12-20T00:30:32.704188+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T00:20:24.573778+00:00"
+   "ultimo_ok": "2026-12-20T00:30:31.918615+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T00:20:23.947529+00:00"
+   "ultimo_ok": "2026-12-20T00:30:30.395225+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -106409,7 +106385,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-19T21:20:47-03:00",
+ "ultima_execucao": "2026-12-19T21:30:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -107551,7 +107527,6 @@
    "cupons_desconto/85446"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55529",
    "gurudaspromos/55530",
    "gurudaspromos/55531",
    "gurudaspromos/55532",
@@ -107850,7 +107825,8 @@
    "gurudaspromos/55825",
    "gurudaspromos/55826",
    "gurudaspromos/55827",
-   "gurudaspromos/55828"
+   "gurudaspromos/55828",
+   "gurudaspromos/55829"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -108708,8 +108684,6 @@
    "pechinchou/247200"
   ],
   "pelandobr": [
-   "pelandobr/105949",
-   "pelandobr/105950",
    "pelandobr/105951",
    "pelandobr/105952",
    "pelandobr/105953",
@@ -109007,7 +108981,9 @@
    "pelandobr/106245",
    "pelandobr/106246",
    "pelandobr/106247",
-   "pelandobr/106248"
+   "pelandobr/106248",
+   "pelandobr/106249",
+   "pelandobr/106250"
   ]
  }
 }
