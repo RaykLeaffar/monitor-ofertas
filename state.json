@@ -156,30 +156,6 @@
    "tipo": "viagem",
    "ultimo": "2026-12-17T20:20:26.240731+00:00"
   },
-  "43e7d18713": {
-   "ativo_ate": "2026-12-12T20:18:06+00:00",
-   "chave": "pelandobr/105302|lava-loucas-14|2324",
-   "chave_produto": "lava-loucas-14|magalu|2324",
-   "destino": "lista",
-   "enviado": "2026-12-12T17:20:24.013533+00:00",
-   "fonte": "@pelandobr",
-   "ids": [
-    142,
-    144,
-    146,
-    150
-   ],
-   "item_id": "lava-loucas-14",
-   "link": "https://pelando.promo/xLsc1",
-   "loja": "magalu",
-   "msg": "🔥 <b>Lava-louças 14 serviços — R$ 2.324,25 final</b> (alvo R$ 2.400)\nMagalu: R$ 2.324,25\nFrete: não informado (confira no carrinho)\n📉 Menor do último ano: R$ 1.799, 14/11/2026, Buscapé, Midea 14 serviços. Esta oferta está R$ 525,25 acima\n<i>Lava Louças 14 Serviços Touch Plus Preta Midea</i>\nFonte: @pelandobr · 14:18 · <a href=\"https://t.me/pelandobr/105302\">post</a> · <a href=\"https://pelando.promo/xLsc1\">oferta</a>",
-   "nome": "Lava-louças 14 serviços",
-   "preco": 2324.25,
-   "rep": 3,
-   "status": "pendente",
-   "tipo": "lista",
-   "ultimo": "2026-12-12T18:20:29.546821+00:00"
-  },
   "46ad346bc1": {
    "ativo_ate": null,
    "chave": "radar|2 bolso camisetas cb pau pica reserva xadrez|80|mercadolivre",
@@ -46290,6 +46266,20 @@
      "preco": 1298.0,
      "qtd": null,
      "url": "https://t.me/pechinchou/246117"
+    }
+   ]
+  },
+  "256gb 8gb guardar liso pra ram rodar tudo": {
+   "quando": "2026-12-20T17:20:34.820582+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-20",
+     "id": "gurudaspromos/55897",
+     "nome": "256GB PRA GUARDAR TUDO E 8GB DE RAM PRA RODAR LISO",
+     "preco": 1839.08,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55897"
     }
    ]
   },
@@ -104180,18 +104170,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-13T20:20:27.257599+00:00",
-   "final": 901.51,
-   "link": "https://s.shopee.com.br/6fjbatFdFT",
-   "loja": "shopee",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "LOUÇA LAVADA SEM PRECISAR INSTALAR UMA MÁQUINA GRANDE NA COZINHA",
-   "normal": 901.51,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54862"
-  },
-  {
    "canal": "cupons_desconto",
    "data": "2026-12-13T20:50:23.101617+00:00",
    "final": 184.71,
@@ -107825,6 +107803,18 @@
    "normal": 183.3,
    "nota": 55,
    "post": "https://t.me/cupons_desconto/85455"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-20T17:20:34.820609+00:00",
+   "final": 1839.08,
+   "link": "https://s.shopee.com.br/gSZPjouCa",
+   "loja": "shopee",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "256GB PRA GUARDAR TUDO E 8GB DE RAM PRA RODAR LISO",
+   "normal": 1839.08,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/55897"
   }
  ],
  "radar_vistos": {
@@ -108011,6 +108001,9 @@
   "256gb 7 8gb fhd lenovo notebook ryzen slim3|3340": {
    "achadosdotb": "2026-12-19T18:00:45.957673+00:00"
   },
+  "256gb 8gb guardar liso pra ram rodar tudo|1840": {
+   "gurudaspromos": "2026-12-20T17:20:27.734829+00:00"
+  },
   "27 4k hdr10 ips lg monitor uhd ultrafine|1160": {
    "achadosdotb": "2026-12-19T20:10:25.247338+00:00"
   },
@@ -108179,31 +108172,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T17:10:42.310984+00:00"
+   "ultimo_ok": "2026-12-20T17:20:24.129987+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T17:10:41.335040+00:00"
+   "ultimo_ok": "2026-12-20T17:20:21.515313+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T17:10:43.251562+00:00"
+   "ultimo_ok": "2026-12-20T17:20:27.223884+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T17:10:43.622712+00:00"
+   "ultimo_ok": "2026-12-20T17:20:27.489557+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T17:10:44.988508+00:00"
+   "ultimo_ok": "2026-12-20T17:20:27.712281+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T17:10:42.813271+00:00"
+   "ultimo_ok": "2026-12-20T17:20:24.607087+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T17:10:41.809300+00:00"
+   "ultimo_ok": "2026-12-20T17:20:21.818989+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -108214,7 +108207,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-20T14:10:45-03:00",
+ "ultima_execucao": "2026-12-20T14:20:34-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -109356,8 +109349,6 @@
    "cupons_desconto/85457"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55597",
-   "gurudaspromos/55598",
    "gurudaspromos/55599",
    "gurudaspromos/55600",
    "gurudaspromos/55601",
@@ -109655,7 +109646,9 @@
    "gurudaspromos/55893",
    "gurudaspromos/55894",
    "gurudaspromos/55895",
-   "gurudaspromos/55896"
+   "gurudaspromos/55896",
+   "gurudaspromos/55897",
+   "gurudaspromos/55898"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -110211,7 +110204,6 @@
    "passageirodeprimeira/30232"
   ],
   "pechinchou": [
-   "pechinchou/246966",
    "pechinchou/246967",
    "pechinchou/246968",
    "pechinchou/246969",
@@ -110510,7 +110502,8 @@
    "pechinchou/247262",
    "pechinchou/247263",
    "pechinchou/247264",
-   "pechinchou/247265"
+   "pechinchou/247265",
+   "pechinchou/247266"
   ],
   "pelandobr": [
    "pelandobr/105994",
