@@ -106515,9 +106515,6 @@
   "1ms 200hz 27 full gamer hd ips lg|840": {
    "pelandobr": "2026-12-19T13:50:42.385500+00:00"
   },
-  "1ms 200hz 27 gamer ips lg monitor ultragear|840": {
-   "achadosdotb": "2026-12-19T13:30:35.105949+00:00"
-  },
   "2 2280 256gb 710 adata legend nvme ssd|520": {
    "achadosdotb": "2026-12-20T12:20:53.326653+00:00"
   },
@@ -106550,9 +106547,6 @@
   },
   "220v 9000 ar btus condicionado electrolux frio maxcomfort|1600": {
    "pechinchou": "2026-12-19T17:40:35.931206+00:00"
-  },
-  "240gb a400 beneficio custo kingston otimo sata ssd|320": {
-   "achadosdotb": "2026-12-19T13:30:35.102918+00:00"
   },
   "256gb 5g galaxy inteligencia performance s26|5000": {
    "achadosdotb": "2026-12-19T20:00:30.108878+00:00"
@@ -106733,31 +106727,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T13:30:23.404663+00:00"
+   "ultimo_ok": "2026-12-20T13:40:27.160695+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T13:30:22.669759+00:00"
+   "ultimo_ok": "2026-12-20T13:40:24.926446+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T13:30:24.172785+00:00"
+   "ultimo_ok": "2026-12-20T13:40:28.038647+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T13:30:24.983779+00:00"
+   "ultimo_ok": "2026-12-20T13:40:31.124181+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T13:30:25.341776+00:00"
+   "ultimo_ok": "2026-12-20T13:40:31.844497+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T13:30:23.864727+00:00"
+   "ultimo_ok": "2026-12-20T13:40:27.645996+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T13:30:22.974360+00:00"
+   "ultimo_ok": "2026-12-20T13:40:25.267045+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -106768,7 +106762,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-20T10:30:30-03:00",
+ "ultima_execucao": "2026-12-20T10:40:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -107910,7 +107904,6 @@
    "cupons_desconto/85452"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55566",
    "gurudaspromos/55567",
    "gurudaspromos/55568",
    "gurudaspromos/55569",
@@ -108209,7 +108202,8 @@
    "gurudaspromos/55862",
    "gurudaspromos/55863",
    "gurudaspromos/55864",
-   "gurudaspromos/55865"
+   "gurudaspromos/55865",
+   "gurudaspromos/55866"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -109067,8 +109061,6 @@
    "pechinchou/247219"
   ],
   "pelandobr": [
-   "pelandobr/105970",
-   "pelandobr/105971",
    "pelandobr/105972",
    "pelandobr/105973",
    "pelandobr/105974",
@@ -109366,7 +109358,9 @@
    "pelandobr/106266",
    "pelandobr/106267",
    "pelandobr/106268",
-   "pelandobr/106269"
+   "pelandobr/106269",
+   "pelandobr/106270",
+   "pelandobr/106271"
   ]
  }
 }
