@@ -108044,9 +108044,6 @@
   "400l electrolux free frost geladeira if44s inox inverter|2880": {
    "pechinchou": "2026-12-19T17:50:50.094309+00:00"
   },
-  "43 audio dolby led philco ptv43va4regb roku smart|1500": {
-   "pechinchou": "2026-12-19T17:10:31.856053+00:00"
-  },
   "46h 500w bateria bluetooth caixa ipx6 som|2280": {
    "achadosdotb": "2026-12-20T11:40:25.864504+00:00"
   },
@@ -108080,6 +108077,9 @@
   },
   "6l eletrica panela philco ppp01p pressao|320": {
    "pechinchou": "2026-12-20T16:50:41.429535+00:00"
+  },
+  "7 aluminio antiaderente grafite jogo magalu magnific panelas|220": {
+   "pechinchou": "2026-12-20T17:10:45.007233+00:00"
   },
   "academia caven leve macio masculino parcelado puma tenis|80": {
    "cupons_desconto": "2026-12-19T20:40:29.672791+00:00"
@@ -108179,31 +108179,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T17:00:32.213312+00:00"
+   "ultimo_ok": "2026-12-20T17:10:42.310984+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T17:00:29.805806+00:00"
+   "ultimo_ok": "2026-12-20T17:10:41.335040+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T17:00:34.725084+00:00"
+   "ultimo_ok": "2026-12-20T17:10:43.251562+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T17:00:36.366655+00:00"
+   "ultimo_ok": "2026-12-20T17:10:43.622712+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T17:00:36.674009+00:00"
+   "ultimo_ok": "2026-12-20T17:10:44.988508+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T17:00:34.266654+00:00"
+   "ultimo_ok": "2026-12-20T17:10:42.813271+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T17:00:30.156431+00:00"
+   "ultimo_ok": "2026-12-20T17:10:41.809300+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -108214,7 +108214,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-20T14:00:59-03:00",
+ "ultima_execucao": "2026-12-20T14:10:45-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -109356,7 +109356,6 @@
    "cupons_desconto/85457"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55596",
    "gurudaspromos/55597",
    "gurudaspromos/55598",
    "gurudaspromos/55599",
@@ -109655,7 +109654,8 @@
    "gurudaspromos/55892",
    "gurudaspromos/55893",
    "gurudaspromos/55894",
-   "gurudaspromos/55895"
+   "gurudaspromos/55895",
+   "gurudaspromos/55896"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -110211,8 +110211,6 @@
    "passageirodeprimeira/30232"
   ],
   "pechinchou": [
-   "pechinchou/246964",
-   "pechinchou/246965",
    "pechinchou/246966",
    "pechinchou/246967",
    "pechinchou/246968",
@@ -110510,7 +110508,9 @@
    "pechinchou/247260",
    "pechinchou/247261",
    "pechinchou/247262",
-   "pechinchou/247263"
+   "pechinchou/247263",
+   "pechinchou/247264",
+   "pechinchou/247265"
   ],
   "pelandobr": [
    "pelandobr/105994",
