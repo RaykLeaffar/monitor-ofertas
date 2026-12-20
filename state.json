@@ -107491,6 +107491,9 @@
   "batedeira mondial planetaria|360": {
    "gurudaspromos": "2026-12-20T00:00:37.105984+00:00"
   },
+  "bem dessas merece que voce|380": {
+   "gurudaspromos": "2026-12-20T14:10:29.793472+00:00"
+  },
   "bluetooth buds cancelamento core fone microfone ruido samsung|160": {
    "pelandobr": "2026-12-19T23:20:48.750436+00:00"
   },
@@ -107546,31 +107549,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T14:00:35.320454+00:00"
+   "ultimo_ok": "2026-12-20T14:10:28.086429+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T14:00:31.384927+00:00"
+   "ultimo_ok": "2026-12-20T14:10:24.710784+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T14:00:36.206493+00:00"
+   "ultimo_ok": "2026-12-20T14:10:29.170817+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T14:00:37.093054+00:00"
+   "ultimo_ok": "2026-12-20T14:10:29.465299+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T14:00:39.899576+00:00"
+   "ultimo_ok": "2026-12-20T14:10:29.770769+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T14:00:35.712330+00:00"
+   "ultimo_ok": "2026-12-20T14:10:28.472453+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T14:00:33.955217+00:00"
+   "ultimo_ok": "2026-12-20T14:10:27.216238+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -107581,7 +107584,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-20T11:00:48-03:00",
+ "ultima_execucao": "2026-12-20T11:10:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -108723,8 +108726,6 @@
    "cupons_desconto/85452"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55570",
-   "gurudaspromos/55571",
    "gurudaspromos/55572",
    "gurudaspromos/55573",
    "gurudaspromos/55574",
@@ -109022,7 +109023,9 @@
    "gurudaspromos/55866",
    "gurudaspromos/55867",
    "gurudaspromos/55868",
-   "gurudaspromos/55869"
+   "gurudaspromos/55869",
+   "gurudaspromos/55870",
+   "gurudaspromos/55871"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -109578,10 +109581,6 @@
    "passageirodeprimeira/30231"
   ],
   "pechinchou": [
-   "pechinchou/246921",
-   "pechinchou/246922",
-   "pechinchou/246923",
-   "pechinchou/246924",
    "pechinchou/246925",
    "pechinchou/246926",
    "pechinchou/246927",
@@ -109877,10 +109876,13 @@
    "pechinchou/247218",
    "pechinchou/247219",
    "pechinchou/247220",
-   "pechinchou/247221"
+   "pechinchou/247221",
+   "pechinchou/247222",
+   "pechinchou/247223",
+   "pechinchou/247224",
+   "pechinchou/247225"
   ],
   "pelandobr": [
-   "pelandobr/105976",
    "pelandobr/105977",
    "pelandobr/105978",
    "pelandobr/105979",
@@ -110179,7 +110181,8 @@
    "pelandobr/106272",
    "pelandobr/106273",
    "pelandobr/106274",
-   "pelandobr/106275"
+   "pelandobr/106275",
+   "pelandobr/106276"
   ]
  }
 }
