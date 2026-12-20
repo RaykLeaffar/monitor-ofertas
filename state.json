@@ -613,7 +613,6 @@
    "MAGALU300": "2026-12-14T21:20:23.180860+00:00",
    "MGSHLEQUE20": "2026-12-19T19:50:28.226128+00:00",
    "MOTOROLA300": "2026-12-16T14:20:21.710964+00:00",
-   "PECHINCHOU200": "2026-12-13T19:20:22.035344+00:00",
    "PEGA10": "2026-12-17T00:40:18.718491+00:00",
    "PRESENTE10": "2026-12-16T13:40:21.087976+00:00",
    "RELOGIO300": "2026-12-19T02:20:27.524732+00:00",
@@ -108355,6 +108354,9 @@
   "128 16 apple gb iphone|4040": {
    "pechinchou": "2026-12-20T14:30:31.212597+00:00"
   },
+  "128 16e apple gb iphone|3040": {
+   "pechinchou": "2026-12-20T19:20:28.060542+00:00"
+  },
   "128gb 5g cobalto fe galaxy s26|3000": {
    "achadosdotb": "2026-12-19T22:10:39.450154+00:00"
   },
@@ -108476,6 +108478,9 @@
   "41 ate ficar fios horas musica preso sem|160": {
    "gurudaspromos": "2026-12-20T17:50:32.154274+00:00"
   },
+  "413 litros mounted philco prf501ti refrigerador top|2760": {
+   "pechinchou": "2026-12-20T19:20:28.060128+00:00"
+  },
   "46h 500w bateria bluetooth caixa ipx6 som|2280": {
    "achadosdotb": "2026-12-20T11:40:25.864504+00:00"
   },
@@ -108593,31 +108598,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T19:10:28.460778+00:00"
+   "ultimo_ok": "2026-12-20T19:20:26.758473+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T19:10:24.718678+00:00"
+   "ultimo_ok": "2026-12-20T19:20:23.640606+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T19:10:30.653045+00:00"
+   "ultimo_ok": "2026-12-20T19:20:27.438028+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T19:10:30.908967+00:00"
+   "ultimo_ok": "2026-12-20T19:20:27.718757+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T19:10:32.611975+00:00"
+   "ultimo_ok": "2026-12-20T19:20:28.037850+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T19:10:30.094563+00:00"
+   "ultimo_ok": "2026-12-20T19:20:27.135105+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T19:10:28.114436+00:00"
+   "ultimo_ok": "2026-12-20T19:20:24.228548+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -108628,7 +108633,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-20T16:10:32-03:00",
+ "ultima_execucao": "2026-12-20T16:20:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -109770,7 +109775,6 @@
    "cupons_desconto/85460"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55611",
    "gurudaspromos/55612",
    "gurudaspromos/55613",
    "gurudaspromos/55614",
@@ -110069,7 +110073,8 @@
    "gurudaspromos/55907",
    "gurudaspromos/55908",
    "gurudaspromos/55909",
-   "gurudaspromos/55910"
+   "gurudaspromos/55910",
+   "gurudaspromos/55911"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -110625,8 +110630,6 @@
    "passageirodeprimeira/30234"
   ],
   "pechinchou": [
-   "pechinchou/246992",
-   "pechinchou/246993",
    "pechinchou/246994",
    "pechinchou/246995",
    "pechinchou/246996",
@@ -110924,10 +110927,11 @@
    "pechinchou/247290",
    "pechinchou/247291",
    "pechinchou/247292",
-   "pechinchou/247293"
+   "pechinchou/247293",
+   "pechinchou/247294",
+   "pechinchou/247295"
   ],
   "pelandobr": [
-   "pelandobr/106003",
    "pelandobr/106004",
    "pelandobr/106005",
    "pelandobr/106006",
@@ -111226,7 +111230,8 @@
    "pelandobr/106299",
    "pelandobr/106300",
    "pelandobr/106301",
-   "pelandobr/106302"
+   "pelandobr/106302",
+   "pelandobr/106303"
   ]
  }
 }
