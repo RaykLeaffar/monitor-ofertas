@@ -522,8 +522,7 @@
    "IFPM8KZA": "2026-12-18T14:50:23.278781+00:00",
    "PALMEIRAS": "2026-12-18T20:31:10.435578+00:00",
    "SNBR03": "2026-12-18T18:10:44.820694+00:00",
-   "SNBR07": "2026-12-17T15:40:19.464816+00:00",
-   "TDP8": "2026-12-13T22:50:21.640653+00:00"
+   "SNBR07": "2026-12-17T15:40:19.464816+00:00"
   },
   "amazon": {
    "15MARVEL": "2026-12-20T16:20:27.990599+00:00",
@@ -75883,6 +75882,20 @@
    "quando": "2026-12-15T14:30:30.885797+00:00",
    "regs": []
   },
+  "9000 ar btus condicionado eco frio hisense ii inverter plus": {
+   "quando": "2026-12-20T22:50:28.214490+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-12-17",
+     "id": "cupons_desconto/85393",
+     "nome": "Ar Condicionado Split Hi-wall Hisense Eco Plus Ii 9000 Btus Frio As-09tw2rurck00",
+     "preco": 1398.01,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/85393"
+    }
+   ]
+  },
   "9060 balance black esportivo new premium tenis unissex": {
    "quando": "2026-12-17T17:10:39.619416+00:00",
    "regs": [
@@ -105124,19 +105137,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-14T01:20:28.278212+00:00",
-   "final": 1673.91,
-   "link": "https://tecno.click/bnx",
-   "loja": "magalu",
-   "minimo": 1377.4,
-   "motivo": "+22% do menor preço do histórico",
-   "nome": "Smart TV 50 Philco QLED 4K Roku P50CRA",
-   "normal": 1510.1,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15054"
-  },
-  {
    "canal": "pechinchou",
    "data": "2026-12-14T01:20:29.863468+00:00",
    "final": 159.0,
@@ -108768,6 +108768,18 @@
    "normal": 1194.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15854"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-20T22:50:28.214516+00:00",
+   "final": 1398.01,
+   "link": "https://tecno.click/h8e",
+   "loja": "shopee",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Ar Condicionado Hisense Eco Plus II 9000 BTUs Frio Inverter",
+   "normal": 1398.01,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15855"
   }
  ],
  "radar_vistos": {
@@ -108870,6 +108882,9 @@
   "144hz 23 8 gamer gigabyte ips monitor|480": {
    "achadosdotb": "2026-12-20T22:40:31.859870+00:00"
   },
+  "144hz 24 fhd freesync gamer ips lg monitor|460": {
+   "pelandobr": "2026-12-20T22:50:27.103710+00:00"
+  },
   "144hz 24 full gamer hd ips lg monitor|460": {
    "achadosdotb": "2026-12-20T22:34:54.359487+00:00"
   },
@@ -108904,6 +108919,7 @@
    "cupons_desconto": "2026-12-20T14:48:02.308843+00:00"
   },
   "2 asics gel masculino tenis thunderlight|140": {
+   "cupons_desconto": "2026-12-20T22:50:27.098197+00:00",
    "pelandobr": "2026-12-20T18:10:37.845687+00:00"
   },
   "2 bundle kart mario nintendo switch world|3860": {
@@ -109037,6 +109053,9 @@
   "9000 ai ar btu condicionado eco frio inverter|1660": {
    "pechinchou": "2026-12-20T22:34:54.360013+00:00"
   },
+  "9000 ar btus condicionado eco frio hisense ii|1400": {
+   "achadosdotb": "2026-12-20T22:50:27.104159+00:00"
+  },
   "adidas adizero drive masculino rc tenis|600": {
    "pechinchou": "2026-12-20T14:40:42.770997+00:00",
    "pelandobr": "2026-12-19T14:51:11.637755+00:00"
@@ -109123,31 +109142,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T22:40:30.486918+00:00"
+   "ultimo_ok": "2026-12-20T22:50:26.048687+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T22:40:29.846973+00:00"
+   "ultimo_ok": "2026-12-20T22:50:25.488919+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T22:40:31.157260+00:00"
+   "ultimo_ok": "2026-12-20T22:50:26.542560+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T22:40:31.465502+00:00"
+   "ultimo_ok": "2026-12-20T22:50:26.833054+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T22:40:31.840336+00:00"
+   "ultimo_ok": "2026-12-20T22:50:27.072811+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T22:40:30.837892+00:00"
+   "ultimo_ok": "2026-12-20T22:50:26.298715+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T22:40:30.151687+00:00"
+   "ultimo_ok": "2026-12-20T22:50:25.750442+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -109158,7 +109177,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-20T19:40:34-03:00",
+ "ultima_execucao": "2026-12-20T19:50:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -109696,7 +109715,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15555",
    "achadosdotb/15556",
    "achadosdotb/15557",
    "achadosdotb/15558",
@@ -109995,12 +110013,10 @@
    "achadosdotb/15851",
    "achadosdotb/15852",
    "achadosdotb/15853",
-   "achadosdotb/15854"
+   "achadosdotb/15854",
+   "achadosdotb/15855"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85164",
-   "cupons_desconto/85165",
-   "cupons_desconto/85166",
    "cupons_desconto/85167",
    "cupons_desconto/85168",
    "cupons_desconto/85169",
@@ -110297,10 +110313,12 @@
    "cupons_desconto/85460",
    "cupons_desconto/85461",
    "cupons_desconto/85462",
-   "cupons_desconto/85463"
+   "cupons_desconto/85463",
+   "cupons_desconto/85464",
+   "cupons_desconto/85465",
+   "cupons_desconto/85466"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55635",
    "gurudaspromos/55636",
    "gurudaspromos/55637",
    "gurudaspromos/55638",
@@ -110599,7 +110617,8 @@
    "gurudaspromos/55931",
    "gurudaspromos/55932",
    "gurudaspromos/55933",
-   "gurudaspromos/55934"
+   "gurudaspromos/55934",
+   "gurudaspromos/55935"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -111458,7 +111477,6 @@
    "pechinchou/247335"
   ],
   "pelandobr": [
-   "pelandobr/106014",
    "pelandobr/106015",
    "pelandobr/106016",
    "pelandobr/106017",
@@ -111757,7 +111775,8 @@
    "pelandobr/106310",
    "pelandobr/106311",
    "pelandobr/106312",
-   "pelandobr/106313"
+   "pelandobr/106313",
+   "pelandobr/106314"
   ]
  }
 }
