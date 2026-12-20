@@ -455,6 +455,26 @@
    "tipo": "lista",
    "ultimo": "2026-12-13T06:20:24.691906+00:00"
   },
+  "cb7969f0cc": {
+   "ativo_ate": null,
+   "chave": "radar|3d a1 bambu combo impressora lab mini|560|shopee",
+   "chave_produto": "radar|3d a1 bambu combo impressora lab mini|560|shopee",
+   "destino": "radar",
+   "enviado": "2026-12-20T18:50:33.158782+00:00",
+   "ids": [
+    209
+   ],
+   "link": "https://promoby.me/ix4mt5jrc8",
+   "loja": "shopee",
+   "msg": "⚡ <b>RADAR · no menor preço do histórico</b>\n<b>Impressora 3D Bambu Lab A1 Mini Combo</b>\n<b>R$ 551,08</b> final\n📉 Menor em promoção: R$ 551,08 em 20/12/2026 (<a href=\"https://t.me/pelandobr/106292\">@pelandobr</a>) · típico em promoção: R$ 1.653,99\nHistórico: 3 promoções em 9 meses nos canais\nShopee: R$ 551,08\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @cupons_desconto · <a href=\"https://t.me/cupons_desconto/85460\">post</a> · <a href=\"https://promoby.me/ix4mt5jrc8\">oferta</a>",
+   "nome": "Impressora 3D Bambu Lab A1 Mini Combo",
+   "preco": 551.08,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Impressora 3D Bambu Lab A1 Mini Combo",
+   "tipo": "radar",
+   "ultimo": "2026-12-20T18:50:33.158799+00:00"
+  },
   "f163645f26": {
    "ativo_ate": null,
    "chave": "radar|144hz 27 gamer ips lg monitor ultragear|620|mercadolivre",
@@ -646,7 +666,7 @@
    "EDJKF88": "2026-12-19T16:50:24.038557+00:00",
    "EQUILIBRIOML": "2026-12-16T11:50:18.656283+00:00",
    "ESPECIAL": "2026-12-18T11:30:43.236006+00:00",
-   "EXCLUSIVONOMELI": "2026-12-19T14:20:35.453614+00:00",
+   "EXCLUSIVONOMELI": "2026-12-20T18:50:19.830766+00:00",
    "FORTUNATAL": "2026-12-14T13:50:23.729271+00:00",
    "FORTUNAVERAO20": "2026-12-18T12:40:25.679446+00:00",
    "GARANTIDO": "2026-12-19T18:10:30.500350+00:00",
@@ -2789,6 +2809,10 @@
   "radar|3 acessivel amd expansivel fe16 ryzen vaio|2440|mercadolivre": {
    "final": 2450.0,
    "quando": "2026-12-17T12:40:36.539722+00:00"
+  },
+  "radar|3d a1 bambu combo impressora lab mini|560|shopee": {
+   "final": 551.08,
+   "quando": "2026-12-20T18:50:33.158806+00:00"
   },
   "radar|40 britania full hd roku smart tv|900|magalu": {
    "final": 899.91,
@@ -56996,6 +57020,47 @@
     }
    ]
   },
+  "3d a1 bambu combo impressora lab mini": {
+   "quando": "2026-12-20T18:50:32.715240+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-03-26",
+     "id": "cupons_desconto/78231",
+     "nome": "Impressora 3d Bambu Lab A1 Mini",
+     "preco": 1653.99,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/78231"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-12-20",
+     "id": "cupons_desconto/85460",
+     "nome": "Impressora 3D Bambu Lab A1 Mini Combo",
+     "preco": 551.08,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/85460"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-10-30",
+     "id": "pelandobr/99251",
+     "nome": "Impressora 3D Bambu Lab A1 Combo",
+     "preco": 3688.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/99251"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-20",
+     "id": "pelandobr/106292",
+     "nome": "Impressora 3D Bambu Lab A1 Mini Combo",
+     "preco": 551.08,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/106292"
+    }
+   ]
+  },
   "3d compacta facil impressora k9": {
    "quando": "2026-12-06T15:40:41.307310+00:00",
    "regs": []
@@ -108290,9 +108355,6 @@
   "128 16 apple gb iphone|4040": {
    "pechinchou": "2026-12-20T14:30:31.212597+00:00"
   },
-  "128gb 4gb a17 aproveita celular galaxy ram samsung|760": {
-   "cupons_desconto": "2026-12-19T18:40:38.364340+00:00"
-  },
   "128gb 5g cobalto fe galaxy s26|3000": {
    "achadosdotb": "2026-12-19T22:10:39.450154+00:00"
   },
@@ -108399,6 +108461,7 @@
    "pechinchou": "2026-12-19T22:50:57.471416+00:00"
   },
   "3d a1 bambu combo impressora lab mini|560": {
+   "cupons_desconto": "2026-12-20T18:50:29.113807+00:00",
    "pelandobr": "2026-12-20T16:50:41.428665+00:00"
   },
   "3s bluetooth fio grafite logitech master mouse mx|420": {
@@ -108533,31 +108596,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T18:40:26.427929+00:00"
+   "ultimo_ok": "2026-12-20T18:50:24.297304+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T18:40:24.558371+00:00"
+   "ultimo_ok": "2026-12-20T18:50:21.219471+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T18:40:30.654849+00:00"
+   "ultimo_ok": "2026-12-20T18:50:27.648222+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T18:40:30.940091+00:00"
+   "ultimo_ok": "2026-12-20T18:50:27.991448+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T18:40:31.224473+00:00"
+   "ultimo_ok": "2026-12-20T18:50:29.098229+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T18:40:28.460425+00:00"
+   "ultimo_ok": "2026-12-20T18:50:27.297562+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T18:40:25.049232+00:00"
+   "ultimo_ok": "2026-12-20T18:50:23.971996+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -108568,7 +108631,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-20T15:40:31-03:00",
+ "ultima_execucao": "2026-12-20T15:50:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -109408,9 +109471,6 @@
    "achadosdotb/15819"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85158",
-   "cupons_desconto/85159",
-   "cupons_desconto/85160",
    "cupons_desconto/85161",
    "cupons_desconto/85162",
    "cupons_desconto/85163",
@@ -109707,10 +109767,12 @@
    "cupons_desconto/85454",
    "cupons_desconto/85455",
    "cupons_desconto/85456",
-   "cupons_desconto/85457"
+   "cupons_desconto/85457",
+   "cupons_desconto/85458",
+   "cupons_desconto/85459",
+   "cupons_desconto/85460"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55607",
    "gurudaspromos/55608",
    "gurudaspromos/55609",
    "gurudaspromos/55610",
@@ -110009,7 +110071,8 @@
    "gurudaspromos/55903",
    "gurudaspromos/55904",
    "gurudaspromos/55905",
-   "gurudaspromos/55906"
+   "gurudaspromos/55906",
+   "gurudaspromos/55907"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -110565,9 +110628,6 @@
    "passageirodeprimeira/30234"
   ],
   "pechinchou": [
-   "pechinchou/246983",
-   "pechinchou/246984",
-   "pechinchou/246985",
    "pechinchou/246986",
    "pechinchou/246987",
    "pechinchou/246988",
@@ -110864,10 +110924,12 @@
    "pechinchou/247280",
    "pechinchou/247281",
    "pechinchou/247282",
-   "pechinchou/247283"
+   "pechinchou/247283",
+   "pechinchou/247285",
+   "pechinchou/247286",
+   "pechinchou/247287"
   ],
   "pelandobr": [
-   "pelandobr/106001",
    "pelandobr/106002",
    "pelandobr/106003",
    "pelandobr/106004",
@@ -111166,7 +111228,8 @@
    "pelandobr/106297",
    "pelandobr/106298",
    "pelandobr/106299",
-   "pelandobr/106300"
+   "pelandobr/106300",
+   "pelandobr/106301"
   ]
  }
 }
