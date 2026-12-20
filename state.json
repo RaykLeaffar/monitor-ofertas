@@ -615,6 +615,7 @@
    "A9MELI": "2026-12-14T17:30:29.158340+00:00",
    "ACHEINOMELI": "2026-12-18T12:10:17.652480+00:00",
    "ACHEIOFF": "2026-12-18T22:30:33.986662+00:00",
+   "AJMELI": "2026-12-20T18:40:22.236002+00:00",
    "ATENTU12": "2026-12-19T12:40:21.161660+00:00",
    "B8MELI": "2026-12-18T15:40:23.878945+00:00",
    "BARBALIUS10": "2026-12-15T23:30:20.942691+00:00",
@@ -108379,6 +108380,9 @@
   "256gb 8gb guardar liso pra ram rodar tudo|1840": {
    "gurudaspromos": "2026-12-20T17:20:27.734829+00:00"
   },
+  "27 480hz lg monitor oled qhd ultragear|5000": {
+   "achadosdotb": "2026-12-20T18:40:31.251632+00:00"
+  },
   "27 4k hdr10 ips lg monitor uhd ultrafine|1160": {
    "achadosdotb": "2026-12-19T20:10:25.247338+00:00"
   },
@@ -108495,6 +108499,9 @@
   "camera externa full hd im5 intelbras sc seguranca|240": {
    "achadosdotb": "2026-12-20T11:30:29.166478+00:00"
   },
+  "compativel controller efeito enhanced flux for gamesir hall|220": {
+   "pechinchou": "2026-12-20T18:40:31.255765+00:00"
+  },
   "completo mandar nos pra reparos ver|300": {
    "gurudaspromos": "2026-12-20T12:20:54.002698+00:00"
   },
@@ -108526,31 +108533,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T18:30:27.438065+00:00"
+   "ultimo_ok": "2026-12-20T18:40:26.427929+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T18:30:25.947694+00:00"
+   "ultimo_ok": "2026-12-20T18:40:24.558371+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T18:30:30.685155+00:00"
+   "ultimo_ok": "2026-12-20T18:40:30.654849+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T18:30:32.313156+00:00"
+   "ultimo_ok": "2026-12-20T18:40:30.940091+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T18:30:33.422807+00:00"
+   "ultimo_ok": "2026-12-20T18:40:31.224473+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T18:30:28.742745+00:00"
+   "ultimo_ok": "2026-12-20T18:40:28.460425+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-20T18:30:27.044704+00:00"
+   "ultimo_ok": "2026-12-20T18:40:25.049232+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -108561,7 +108568,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-20T15:31:00-03:00",
+ "ultima_execucao": "2026-12-20T15:40:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-13",
  "viagens": {
@@ -109099,7 +109106,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15519",
    "achadosdotb/15520",
    "achadosdotb/15521",
    "achadosdotb/15522",
@@ -109398,7 +109404,8 @@
    "achadosdotb/15815",
    "achadosdotb/15816",
    "achadosdotb/15817",
-   "achadosdotb/15818"
+   "achadosdotb/15818",
+   "achadosdotb/15819"
   ],
   "cupons_desconto": [
    "cupons_desconto/85158",
@@ -109703,7 +109710,6 @@
    "cupons_desconto/85457"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55606",
    "gurudaspromos/55607",
    "gurudaspromos/55608",
    "gurudaspromos/55609",
@@ -110002,7 +110008,8 @@
    "gurudaspromos/55902",
    "gurudaspromos/55903",
    "gurudaspromos/55904",
-   "gurudaspromos/55905"
+   "gurudaspromos/55905",
+   "gurudaspromos/55906"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -110558,7 +110565,6 @@
    "passageirodeprimeira/30234"
   ],
   "pechinchou": [
-   "pechinchou/246982",
    "pechinchou/246983",
    "pechinchou/246984",
    "pechinchou/246985",
@@ -110857,7 +110863,8 @@
    "pechinchou/247279",
    "pechinchou/247280",
    "pechinchou/247281",
-   "pechinchou/247282"
+   "pechinchou/247282",
+   "pechinchou/247283"
   ],
   "pelandobr": [
    "pelandobr/106001",
