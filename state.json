@@ -569,7 +569,7 @@
    "LU350": "2026-12-16T17:00:28.197725+00:00",
    "LU50": "2026-12-18T01:20:26.638807+00:00",
    "MAGALU300": "2026-12-14T21:20:23.180860+00:00",
-   "MGSHLEQUE20": "2026-12-19T19:50:28.226128+00:00",
+   "MGSHLEQUE20": "2026-12-21T14:30:28.153039+00:00",
    "MOTOROLA300": "2026-12-16T14:20:21.710964+00:00",
    "PEGA10": "2026-12-17T00:40:18.718491+00:00",
    "PRESENTE10": "2026-12-16T13:40:21.087976+00:00",
@@ -24954,6 +24954,10 @@
     }
    ]
   },
+  "1440x900 19 brazil hdmi led monitor pc vga": {
+   "quando": "2026-12-21T14:30:34.497174+00:00",
+   "regs": []
+  },
   "144hz 1ms 24 459 fhd ips lg monitor": {
    "quando": "2026-12-13T23:00:33.974795+00:00",
    "regs": [
@@ -39155,6 +39159,29 @@
   "20 75hz alto falantes gamer monitor novantes": {
    "quando": "2026-12-20T00:50:52.049058+00:00",
    "regs": []
+  },
+  "20 75hz brx hdmi led monitor vga": {
+   "quando": "2026-12-21T14:30:33.316738+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2025-05-06",
+     "id": "pechinchou/133816",
+     "nome": "Monitor Brx Office Mbrx201br 20 Led 75hz Widescreen Hdmi/vga",
+     "preco": 291.12,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/133816"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-06-17",
+     "id": "pechinchou/138339",
+     "nome": "Monitor Brx Office Mbrx201br 20 Led 75hz Widescreen Hdmi/vga",
+     "preco": 275.29,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/138339"
+    }
+   ]
   },
   "20 aparelho floralis jantar pecas tramontina": {
    "quando": "2026-12-18T00:00:29.157031+00:00",
@@ -107483,31 +107510,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pechinchou",
-   "data": "2026-12-14T14:11:08.049805+00:00",
-   "final": 39.99,
-   "link": "https://pechin.co/102678",
-   "loja": "amazon",
-   "minimo": 33.25,
-   "motivo": "+20% do menor preço do histórico",
-   "nome": "Gillette Mach3 Carbono Carga para Aparelho de Barbear com Carvão 8 Unidades",
-   "normal": 45.96,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/246051"
-  },
-  {
-   "canal": "pechinchou",
-   "data": "2026-12-14T14:20:37.578183+00:00",
-   "final": 1398.0,
-   "link": "https://pechin.co/158431",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (5 promoções em 1 meses)",
-   "nome": "Ar Condicionado Split Hi Wall Vix 9000 Btu/h Frio As-09cr2sl",
-   "normal": 1348.0,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/246052"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-14T14:40:41.902774+00:00",
    "final": 1599.0,
@@ -111124,6 +111126,30 @@
    "normal": 141.0,
    "nota": 55,
    "post": "https://t.me/pechinchou/247417"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-21T14:30:33.316778+00:00",
+   "final": 214.7,
+   "link": "https://tecno.click/nbu",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (2 promoções em 1 meses)",
+   "nome": "Monitor LED 20 Brx 75Hz HDMI VGA Preto",
+   "normal": 283.21,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15914"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-21T14:30:34.497209+00:00",
+   "final": 197.0,
+   "link": "https://tecno.click/0vi",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Monitor LED 19 Brazil PC 1440x900 HDMI VGA",
+   "normal": 197.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15915"
   }
  ],
  "radar_vistos": {
@@ -111233,9 +111259,6 @@
   "127v 407l bb41 bb41gv2b black free frost geladeira|3700": {
    "pechinchou": "2026-12-20T20:00:49.012433+00:00"
   },
-  "128 16 apple gb iphone|4040": {
-   "pechinchou": "2026-12-20T14:30:31.212597+00:00"
-  },
   "128 16e amazon atual beneficio custo gb iphone|3040": {
    "achadosdotb": "2026-12-21T14:21:09.852637+00:00"
   },
@@ -111263,6 +111286,9 @@
   "140m2 1500 6 cobertura fi intelbras roteador w6|200": {
    "achadosdotb": "2026-12-21T13:40:21.335049+00:00"
   },
+  "1440x900 19 brazil hdmi led monitor pc vga|200": {
+   "achadosdotb": "2026-12-21T14:30:33.318226+00:00"
+  },
   "144hz 1ms 27 acer fhd gamer kg270 monitor|640": {
    "achadosdotb": "2026-12-21T14:00:44.542066+00:00"
   },
@@ -111277,6 +111303,12 @@
   },
   "144hz 24 full gamer hd ips lg monitor|460": {
    "achadosdotb": "2026-12-20T22:34:54.359487+00:00"
+  },
+  "144hz 4k 65 65u7qg alexa atmos dolby hdr10|3980": {
+   "pechinchou": "2026-12-21T14:30:34.498313+00:00"
+  },
+  "144hz 4k 65 atmos dolby hisense led smart|3980": {
+   "pelandobr": "2026-12-21T14:30:32.179059+00:00"
   },
   "15 256gb 8gb acer aspire core go i3|2900": {
    "achadosdotb": "2026-12-20T18:30:53.830101+00:00"
@@ -111332,6 +111364,9 @@
   },
   "2 cadeiras conjunto regional tapaua|320": {
    "pechinchou": "2026-12-20T15:40:31.160474+00:00"
+  },
+  "20 75hz brx hdmi led monitor vga|220": {
+   "achadosdotb": "2026-12-21T14:30:32.181550+00:00"
   },
   "20 aparelho decorada floralis jantar pecas porcelana tramontina|220": {
    "pechinchou": "2026-12-21T12:40:24.765087+00:00"
@@ -111534,9 +111569,6 @@
   "asics gel parcelado shogun st tenis|240": {
    "cupons_desconto": "2026-12-20T14:48:06.995824+00:00"
   },
-  "asics gel shogun st tenis|240": {
-   "pelandobr": "2026-12-20T14:30:30.011565+00:00"
-  },
   "astro aventura bot fisica galactica midia ps5|200": {
    "achadosdotb": "2026-12-20T21:20:27.748122+00:00"
   },
@@ -111622,31 +111654,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:20:46.776430+00:00"
+   "ultimo_ok": "2026-12-21T14:30:30.068754+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:20:45.948453+00:00"
+   "ultimo_ok": "2026-12-21T14:30:29.163279+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:20:47.681978+00:00"
+   "ultimo_ok": "2026-12-21T14:30:31.380368+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:20:48.118572+00:00"
+   "ultimo_ok": "2026-12-21T14:30:31.800476+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:20:48.534696+00:00"
+   "ultimo_ok": "2026-12-21T14:30:32.156885+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:20:47.248614+00:00"
+   "ultimo_ok": "2026-12-21T14:30:30.981379+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:20:46.342788+00:00"
+   "ultimo_ok": "2026-12-21T14:30:29.579350+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -111657,7 +111689,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T11:21:15-03:00",
+ "ultima_execucao": "2026-12-21T11:30:34-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -112195,8 +112227,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15614",
-   "achadosdotb/15615",
    "achadosdotb/15616",
    "achadosdotb/15617",
    "achadosdotb/15618",
@@ -112494,7 +112524,9 @@
    "achadosdotb/15910",
    "achadosdotb/15911",
    "achadosdotb/15912",
-   "achadosdotb/15913"
+   "achadosdotb/15913",
+   "achadosdotb/15914",
+   "achadosdotb/15915"
   ],
   "cupons_desconto": [
    "cupons_desconto/85173",
@@ -112799,7 +112831,6 @@
    "cupons_desconto/85472"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55717",
    "gurudaspromos/55718",
    "gurudaspromos/55719",
    "gurudaspromos/55720",
@@ -113098,7 +113129,8 @@
    "gurudaspromos/56013",
    "gurudaspromos/56014",
    "gurudaspromos/56015",
-   "gurudaspromos/56016"
+   "gurudaspromos/56016",
+   "gurudaspromos/56017"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -113354,10 +113386,10 @@
    "melhoresdestinos/20775",
    "melhoresdestinos/20776",
    "melhoresdestinos/20777",
-   "melhoresdestinos/20778"
+   "melhoresdestinos/20778",
+   "melhoresdestinos/20779"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/29944",
    "passageirodeprimeira/29945",
    "passageirodeprimeira/29946",
    "passageirodeprimeira/29947",
@@ -113656,11 +113688,10 @@
    "passageirodeprimeira/30240",
    "passageirodeprimeira/30241",
    "passageirodeprimeira/30242",
-   "passageirodeprimeira/30243"
+   "passageirodeprimeira/30243",
+   "passageirodeprimeira/30244"
   ],
   "pechinchou": [
-   "pechinchou/247117",
-   "pechinchou/247118",
    "pechinchou/247119",
    "pechinchou/247120",
    "pechinchou/247121",
@@ -113958,10 +113989,11 @@
    "pechinchou/247416",
    "pechinchou/247417",
    "pechinchou/247418",
-   "pechinchou/247419"
+   "pechinchou/247419",
+   "pechinchou/247420",
+   "pechinchou/247421"
   ],
   "pelandobr": [
-   "pelandobr/106057",
    "pelandobr/106058",
    "pelandobr/106059",
    "pelandobr/106060",
@@ -114260,7 +114292,8 @@
    "pelandobr/106353",
    "pelandobr/106354",
    "pelandobr/106355",
-   "pelandobr/106356"
+   "pelandobr/106356",
+   "pelandobr/106357"
   ]
  }
 }
