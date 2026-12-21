@@ -481,6 +481,7 @@
    "SNBR07": "2026-12-17T15:40:19.464816+00:00"
   },
   "amazon": {
+   "150OFF": "2026-12-21T18:10:25.863794+00:00",
    "15MARVEL": "2026-12-20T16:20:27.990599+00:00",
    "15OFF": "2026-12-21T11:30:26.527686+00:00",
    "20OFFAPP": "2026-12-19T20:10:22.726533+00:00",
@@ -596,7 +597,7 @@
    "ECONOMIZAMELI": "2026-12-16T17:50:29.232038+00:00",
    "EDJKF88": "2026-12-19T16:50:24.038557+00:00",
    "EQUILIBRIOML": "2026-12-16T11:50:18.656283+00:00",
-   "ESPECIAL": "2026-12-21T17:30:28.716879+00:00",
+   "ESPECIAL": "2026-12-21T18:10:25.863794+00:00",
    "EXCLUSIVONOMELI": "2026-12-21T11:30:26.527686+00:00",
    "FORTUNAVERAO20": "2026-12-21T17:20:25.211617+00:00",
    "GARANTIDO": "2026-12-19T18:10:30.500350+00:00",
@@ -34093,6 +34094,20 @@
   "17 1tb cosmico iphone laranja max pro": {
    "quando": "2026-12-12T16:41:55.566698+00:00",
    "regs": []
+  },
+  "17 256gb 48mp camera incrivel iphone salvia tela": {
+   "quando": "2026-12-21T18:10:35.912168+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-01-30",
+     "id": "pechinchou/174608",
+     "nome": "Apple iPhone 17 256GB 6,3 48MP Sálvia",
+     "preco": 6284.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/174608"
+    }
+   ]
   },
   "17 512 amazon atinge gb iphone ja menor preco pro que vimos": {
    "quando": "2026-12-15T12:40:25.099506+00:00",
@@ -108136,19 +108151,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-14T16:10:41.939851+00:00",
-   "final": 3289.06,
-   "link": "https://tecno.click/ma3",
-   "loja": "magalu",
-   "minimo": 2665.0,
-   "motivo": "+23% do menor preço do histórico",
-   "nome": "Smart TV TCL 65 QLED 4K UHD Google TV 2026",
-   "normal": 2852.05,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15117"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-14T16:20:26.555441+00:00",
    "final": 367.51,
    "link": "https://tecno.click/ecf",
@@ -111775,6 +111777,18 @@
    "normal": 23.21,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/56053"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-21T18:10:35.912207+00:00",
+   "final": 5549.0,
+   "link": "https://tecno.click/cwq",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "iPhone 17 256GB Sálvia Tela incrível e câmera de 48MP",
+   "normal": 6284.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15961"
   }
  ],
  "radar_vistos": {
@@ -112009,6 +112023,9 @@
   },
   "16gb 512gb find oppo pro ram titanio x9|7100": {
    "achadosdotb": "2026-12-21T12:40:24.005951+00:00"
+  },
+  "17 256gb 48mp camera incrivel iphone salvia tela|5540": {
+   "achadosdotb": "2026-12-21T18:10:31.698476+00:00"
   },
   "172 buds core galaxy samsung|180": {
    "achadosdotb": "2026-12-21T04:10:27.431243+00:00"
@@ -112343,6 +112360,9 @@
   "estudar pra tablet teclado trabalhar|920": {
    "gurudaspromos": "2026-12-21T12:40:25.504089+00:00"
   },
+  "fio g305 gamer logitech mouse sem|180": {
+   "achadosdotb": "2026-12-21T18:10:31.697266+00:00"
+  },
   "fio jogar liberdade pra sem|360": {
    "gurudaspromos": "2026-12-21T12:10:25.585750+00:00"
   },
@@ -112368,31 +112388,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T18:00:31.761017+00:00"
+   "ultimo_ok": "2026-12-21T18:10:28.955961+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T18:00:31.047338+00:00"
+   "ultimo_ok": "2026-12-21T18:10:26.633065+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T18:00:32.556101+00:00"
+   "ultimo_ok": "2026-12-21T18:10:31.030776+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T18:00:32.911450+00:00"
+   "ultimo_ok": "2026-12-21T18:10:31.306636+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T18:00:33.167562+00:00"
+   "ultimo_ok": "2026-12-21T18:10:31.670171+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T18:00:32.213189+00:00"
+   "ultimo_ok": "2026-12-21T18:10:30.690388+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T18:00:31.398092+00:00"
+   "ultimo_ok": "2026-12-21T18:10:28.001382+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -112403,7 +112423,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T15:00:33-03:00",
+ "ultima_execucao": "2026-12-21T15:10:35-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -112536,6 +112556,10 @@
     [
      "2026-12-18",
      3250.0
+    ],
+    [
+     "2026-12-21",
+     3487.0
     ]
    ],
    "melhor": {
@@ -112545,10 +112569,10 @@
     "valor": 1056.0
    },
    "ultimo": {
-    "link": "https://t.me/melhoresdestinos/20766",
+    "link": "https://t.me/melhoresdestinos/20784",
     "nome": "Recife/Nordeste → Europa",
-    "quando": "2026-12-18T19:40+00:00",
-    "valor": 10992.0
+    "quando": "2026-12-21T18:10+00:00",
+    "valor": 3487.0
    }
   },
   "montevideu": {
@@ -112951,9 +112975,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15660",
-   "achadosdotb/15661",
-   "achadosdotb/15662",
    "achadosdotb/15663",
    "achadosdotb/15664",
    "achadosdotb/15665",
@@ -113250,7 +113271,10 @@
    "achadosdotb/15956",
    "achadosdotb/15957",
    "achadosdotb/15958",
-   "achadosdotb/15959"
+   "achadosdotb/15959",
+   "achadosdotb/15960",
+   "achadosdotb/15961",
+   "achadosdotb/15962"
   ],
   "cupons_desconto": [
    "cupons_desconto/85180",
@@ -113555,9 +113579,6 @@
    "cupons_desconto/85479"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55761",
-   "gurudaspromos/55762",
-   "gurudaspromos/55763",
    "gurudaspromos/55764",
    "gurudaspromos/55765",
    "gurudaspromos/55766",
@@ -113854,7 +113875,10 @@
    "gurudaspromos/56057",
    "gurudaspromos/56058",
    "gurudaspromos/56059",
-   "gurudaspromos/56060"
+   "gurudaspromos/56060",
+   "gurudaspromos/56061",
+   "gurudaspromos/56062",
+   "gurudaspromos/56063"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -114115,10 +114139,10 @@
    "melhoresdestinos/20780",
    "melhoresdestinos/20781",
    "melhoresdestinos/20782",
-   "melhoresdestinos/20783"
+   "melhoresdestinos/20783",
+   "melhoresdestinos/20784"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/29951",
    "passageirodeprimeira/29952",
    "passageirodeprimeira/29953",
    "passageirodeprimeira/29954",
@@ -114417,14 +114441,10 @@
    "passageirodeprimeira/30247",
    "passageirodeprimeira/30248",
    "passageirodeprimeira/30249",
-   "passageirodeprimeira/30250"
+   "passageirodeprimeira/30250",
+   "passageirodeprimeira/30251"
   ],
   "pechinchou": [
-   "pechinchou/247169",
-   "pechinchou/247170",
-   "pechinchou/247171",
-   "pechinchou/247172",
-   "pechinchou/247173",
    "pechinchou/247174",
    "pechinchou/247175",
    "pechinchou/247176",
@@ -114719,10 +114739,14 @@
    "pechinchou/247468",
    "pechinchou/247469",
    "pechinchou/247470",
-   "pechinchou/247471"
+   "pechinchou/247471",
+   "pechinchou/247472",
+   "pechinchou/247473",
+   "pechinchou/247474",
+   "pechinchou/247475",
+   "pechinchou/247476"
   ],
   "pelandobr": [
-   "pelandobr/106092",
    "pelandobr/106093",
    "pelandobr/106094",
    "pelandobr/106095",
@@ -115021,7 +115045,8 @@
    "pelandobr/106388",
    "pelandobr/106389",
    "pelandobr/106390",
-   "pelandobr/106391"
+   "pelandobr/106391",
+   "pelandobr/106392"
   ]
  }
 }
