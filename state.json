@@ -111249,9 +111249,6 @@
   "12 5l 900w batedeira pbp90a philco planetaria turbo|280": {
    "pechinchou": "2026-12-21T10:40:28.681260+00:00"
   },
-  "12000 220v ar btus condicionado fi frio hisense|1680": {
-   "pechinchou": "2026-12-20T15:00:31.461186+00:00"
-  },
   "12000 ar btus condicionado eco hisense plus split|1480": {
    "pelandobr": "2026-12-21T11:21:01.612529+00:00"
   },
@@ -111299,6 +111296,9 @@
   },
   "12x 256 60 ate cai edge gb juros|2700": {
    "achadosdotb": "2026-12-21T14:40:40.920748+00:00"
+  },
+  "130 160w caixa club jbl partybox rms som|1840": {
+   "achadosdotb": "2026-12-21T15:00:41.401521+00:00"
   },
   "13a 15 3 419 acer aspire core geracao|3420": {
    "achadosdotb": "2026-12-20T20:31:13.282846+00:00"
@@ -111670,31 +111670,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:50:22.276074+00:00"
+   "ultimo_ok": "2026-12-21T15:00:39.107213+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:50:21.590871+00:00"
+   "ultimo_ok": "2026-12-21T15:00:38.403233+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:50:23.068768+00:00"
+   "ultimo_ok": "2026-12-21T15:00:40.261102+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:50:23.345581+00:00"
+   "ultimo_ok": "2026-12-21T15:00:40.855917+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:50:23.932021+00:00"
+   "ultimo_ok": "2026-12-21T15:00:41.368108+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:50:22.792174+00:00"
+   "ultimo_ok": "2026-12-21T15:00:39.885769+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:50:21.884165+00:00"
+   "ultimo_ok": "2026-12-21T15:00:38.766956+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -111705,7 +111705,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T11:50:40-03:00",
+ "ultima_execucao": "2026-12-21T12:00:41-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -112248,8 +112248,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15621",
-   "achadosdotb/15622",
    "achadosdotb/15623",
    "achadosdotb/15624",
    "achadosdotb/15625",
@@ -112547,7 +112545,9 @@
    "achadosdotb/15917",
    "achadosdotb/15918",
    "achadosdotb/15919",
-   "achadosdotb/15920"
+   "achadosdotb/15920",
+   "achadosdotb/15921",
+   "achadosdotb/15922"
   ],
   "cupons_desconto": [
    "cupons_desconto/85177",
@@ -112852,8 +112852,6 @@
    "cupons_desconto/85476"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55720",
-   "gurudaspromos/55721",
    "gurudaspromos/55722",
    "gurudaspromos/55723",
    "gurudaspromos/55724",
@@ -113151,7 +113149,9 @@
    "gurudaspromos/56016",
    "gurudaspromos/56017",
    "gurudaspromos/56018",
-   "gurudaspromos/56019"
+   "gurudaspromos/56019",
+   "gurudaspromos/56020",
+   "gurudaspromos/56021"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -113412,7 +113412,6 @@
    "melhoresdestinos/20780"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/29945",
    "passageirodeprimeira/29946",
    "passageirodeprimeira/29947",
    "passageirodeprimeira/29948",
@@ -113711,13 +113710,10 @@
    "passageirodeprimeira/30241",
    "passageirodeprimeira/30242",
    "passageirodeprimeira/30243",
-   "passageirodeprimeira/30244"
+   "passageirodeprimeira/30244",
+   "passageirodeprimeira/30245"
   ],
   "pechinchou": [
-   "pechinchou/247123",
-   "pechinchou/247124",
-   "pechinchou/247125",
-   "pechinchou/247126",
    "pechinchou/247127",
    "pechinchou/247128",
    "pechinchou/247129",
@@ -114013,7 +114009,11 @@
    "pechinchou/247422",
    "pechinchou/247423",
    "pechinchou/247424",
-   "pechinchou/247425"
+   "pechinchou/247425",
+   "pechinchou/247426",
+   "pechinchou/247427",
+   "pechinchou/247428",
+   "pechinchou/247429"
   ],
   "pelandobr": [
    "pelandobr/106061",
