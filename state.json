@@ -8131,6 +8131,20 @@
     }
    ]
   },
+  "1 camisa essentials logo masculina polo puma": {
+   "quando": "2026-12-21T10:30:33.301508+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-21",
+     "id": "pechinchou/247354",
+     "nome": "Camisa Puma Polo Essentials No. 1 Logo Masculina",
+     "preco": 104.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/247354"
+    }
+   ]
+  },
   "1 creatina kg nutrition po soldiers": {
    "quando": "2026-12-18T16:40:32.689048+00:00",
    "regs": [
@@ -106204,18 +106218,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-14T11:40:57.859724+00:00",
-   "final": 781.0,
-   "link": "https://tecno.click/mfp",
-   "loja": "shopee",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Monitor Gamer TCL 27 Full HD Branco - R$781",
-   "normal": 781.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15068"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-14T12:00:39.141487+00:00",
    "final": 3699.0,
    "link": "https://tecno.click/pjd",
@@ -109845,6 +109847,18 @@
    "normal": 1697.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15869"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-21T10:30:33.301541+00:00",
+   "final": 104.0,
+   "link": "https://pechin.co/165334",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Camisa Puma Polo Essentials No. 1 Logo Masculina",
+   "normal": 104.0,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/247354"
   }
  ],
  "radar_vistos": {
@@ -109865,6 +109879,9 @@
   },
   "1 4k 50 959 google haier qled smart|1960": {
    "achadosdotb": "2026-12-21T02:30:25.276263+00:00"
+  },
+  "1 camisa essentials logo masculina polo puma|100": {
+   "pechinchou": "2026-12-21T10:30:32.498291+00:00"
   },
   "100 144hz 4k hisense qled smart tv|9600": {
    "achadosdotb": "2026-12-20T21:00:59.731931+00:00"
@@ -110213,31 +110230,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:20:23.923030+00:00"
+   "ultimo_ok": "2026-12-21T10:30:31.150649+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:20:23.295014+00:00"
+   "ultimo_ok": "2026-12-21T10:30:30.432639+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:20:24.749360+00:00"
+   "ultimo_ok": "2026-12-21T10:30:31.748716+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:20:25.026526+00:00"
+   "ultimo_ok": "2026-12-21T10:30:32.117589+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:20:25.318754+00:00"
+   "ultimo_ok": "2026-12-21T10:30:32.480349+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:20:24.324369+00:00"
+   "ultimo_ok": "2026-12-21T10:30:31.439574+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:20:23.598918+00:00"
+   "ultimo_ok": "2026-12-21T10:30:30.736841+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -110248,7 +110265,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T07:20:40-03:00",
+ "ultima_execucao": "2026-12-21T07:30:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -112246,10 +112263,6 @@
    "passageirodeprimeira/30238"
   ],
   "pechinchou": [
-   "pechinchou/247049",
-   "pechinchou/247050",
-   "pechinchou/247051",
-   "pechinchou/247052",
    "pechinchou/247053",
    "pechinchou/247054",
    "pechinchou/247055",
@@ -112545,7 +112558,11 @@
    "pechinchou/247347",
    "pechinchou/247348",
    "pechinchou/247349",
-   "pechinchou/247350"
+   "pechinchou/247350",
+   "pechinchou/247351",
+   "pechinchou/247353",
+   "pechinchou/247354",
+   "pechinchou/247355"
   ],
   "pelandobr": [
    "pelandobr/106022",
