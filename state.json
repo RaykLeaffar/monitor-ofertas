@@ -478,7 +478,7 @@
    "MODAPRIME20": "2026-12-17T11:10:22.722960+00:00",
    "MODAPRIMEFEM": "2026-12-15T15:50:17.747273+00:00",
    "PRIME20FIRE": "2026-12-18T01:50:18.446790+00:00",
-   "PRIMEELETRO": "2026-12-21T19:20:26.684464+00:00",
+   "PRIMEELETRO": "2026-12-21T19:40:24.306442+00:00",
    "PRIMENATAL": "2026-12-19T14:50:41.191893+00:00",
    "TAVALENDO20": "2026-12-18T18:20:25.093268+00:00",
    "TERMICOS15": "2026-12-18T22:30:33.986662+00:00",
@@ -112755,6 +112755,9 @@
   "black controle dualsense midnight resposta tatil|380": {
    "achadosdotb": "2026-12-21T16:30:40.659269+00:00"
   },
+  "bluetooth buds cancelamento core fone ruido samsung|160": {
+   "pelandobr": "2026-12-21T19:40:28.697134+00:00"
+  },
   "bone casual club nike|80": {
    "pelandobr": "2026-12-21T19:22:52.508317+00:00"
   },
@@ -112841,31 +112844,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T19:30:31.446012+00:00"
+   "ultimo_ok": "2026-12-21T19:40:25.663902+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T19:30:30.698049+00:00"
+   "ultimo_ok": "2026-12-21T19:40:24.931970+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T19:30:37.118900+00:00"
+   "ultimo_ok": "2026-12-21T19:40:28.020492+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T19:30:38.003043+00:00"
+   "ultimo_ok": "2026-12-21T19:40:28.341859+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T19:30:38.487808+00:00"
+   "ultimo_ok": "2026-12-21T19:40:28.678869+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T19:30:35.447894+00:00"
+   "ultimo_ok": "2026-12-21T19:40:26.064106+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T19:30:31.000325+00:00"
+   "ultimo_ok": "2026-12-21T19:40:25.289905+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -112876,7 +112879,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T16:30:38-03:00",
+ "ultima_execucao": "2026-12-21T16:40:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -113428,8 +113431,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15678",
-   "achadosdotb/15679",
    "achadosdotb/15680",
    "achadosdotb/15681",
    "achadosdotb/15682",
@@ -113727,7 +113728,9 @@
    "achadosdotb/15974",
    "achadosdotb/15975",
    "achadosdotb/15976",
-   "achadosdotb/15977"
+   "achadosdotb/15977",
+   "achadosdotb/15978",
+   "achadosdotb/15979"
   ],
   "cupons_desconto": [
    "cupons_desconto/85183",
@@ -114032,7 +114035,6 @@
    "cupons_desconto/85482"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55778",
    "gurudaspromos/55779",
    "gurudaspromos/55780",
    "gurudaspromos/55781",
@@ -114331,7 +114333,8 @@
    "gurudaspromos/56074",
    "gurudaspromos/56075",
    "gurudaspromos/56076",
-   "gurudaspromos/56077"
+   "gurudaspromos/56077",
+   "gurudaspromos/56078"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -114899,9 +114902,6 @@
    "passageirodeprimeira/30253"
   ],
   "pechinchou": [
-   "pechinchou/247209",
-   "pechinchou/247210",
-   "pechinchou/247211",
    "pechinchou/247212",
    "pechinchou/247213",
    "pechinchou/247214",
@@ -115198,11 +115198,12 @@
    "pechinchou/247508",
    "pechinchou/247509",
    "pechinchou/247510",
-   "pechinchou/247511"
+   "pechinchou/247511",
+   "pechinchou/247512",
+   "pechinchou/247513",
+   "pechinchou/247514"
   ],
   "pelandobr": [
-   "pelandobr/106106",
-   "pelandobr/106107",
    "pelandobr/106108",
    "pelandobr/106109",
    "pelandobr/106110",
@@ -115500,7 +115501,9 @@
    "pelandobr/106402",
    "pelandobr/106403",
    "pelandobr/106404",
-   "pelandobr/106405"
+   "pelandobr/106405",
+   "pelandobr/106406",
+   "pelandobr/106407"
   ]
  }
 }
