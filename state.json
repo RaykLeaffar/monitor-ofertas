@@ -510,7 +510,6 @@
    "20OFFAPP": "2026-12-19T20:10:22.726533+00:00",
    "30NOVODOT": "2026-12-19T18:20:26.504844+00:00",
    "5DURACELL": "2026-12-18T19:40:25.587790+00:00",
-   "ACESSORIOS10": "2026-12-14T01:20:24.434388+00:00",
    "BR5OFF": "2026-12-15T01:10:24.563679+00:00",
    "CC15": "2026-12-17T16:30:26.928318+00:00",
    "ELETROPORT10": "2026-12-19T18:20:26.504844+00:00",
@@ -719,7 +718,6 @@
   },
   "netshoes": {
    "25JBL": "2026-12-14T13:00:35.088941+00:00",
-   "FUT20": "2026-12-14T01:20:24.434388+00:00",
    "GANHE30": "2026-12-18T10:40:15.692206+00:00",
    "MEIA": "2026-12-19T15:10:26.111966+00:00",
    "PECHINCHOU": "2026-12-16T12:30:25.025144+00:00",
@@ -53347,6 +53345,20 @@
     }
    ]
   },
+  "300 ate cadeira confortavel ergonomica gamer kg": {
+   "quando": "2026-12-21T01:20:30.170063+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2024-07-12",
+     "id": "pechinchou/100648",
+     "nome": "Cadeira Gamer ERGONÔMICA e CONFORTÁVEL",
+     "preco": 427.56,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/100648"
+    }
+   ]
+  },
   "3050 512gb gamer i5 irx9 lenovo linux loq notebook rtx ubook": {
    "quando": "2026-12-12T19:41:01.720073+00:00",
    "regs": [
@@ -105402,18 +105414,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-14T03:30:29.976125+00:00",
-   "final": 1504.0,
-   "link": "https://tecno.click/von",
-   "loja": "shopee",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Smart TV Semp 50 Full HD Roku - Oferta Shopee",
-   "normal": 1504.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15060"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-14T03:41:00.977867+00:00",
    "final": 900.68,
    "link": "https://tecno.click/sjv",
@@ -109044,6 +109044,18 @@
    "normal": 435.78,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15856"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-21T01:20:30.170100+00:00",
+   "final": 1046.09,
+   "link": "https://tecno.click/p16",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Cadeira Gamer Ergonômica Confortável até 300 Kg",
+   "normal": 427.56,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15859"
   }
  ],
  "radar_vistos": {
@@ -109218,6 +109230,9 @@
   },
   "27 gamer lg monitor ultragear|640": {
    "pelandobr": "2026-12-20T22:34:53.383668+00:00"
+  },
+  "300 ate cadeira confortavel ergonomica gamer kg|1040": {
+   "achadosdotb": "2026-12-21T01:20:29.091204+00:00"
   },
   "32 bordas fina hd hqs32nkhm sem smart tv|880": {
    "achadosdotb": "2026-12-20T21:10:24.852664+00:00"
@@ -109394,31 +109409,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T01:11:10.396323+00:00"
+   "ultimo_ok": "2026-12-21T01:20:27.692354+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T01:11:09.830219+00:00"
+   "ultimo_ok": "2026-12-21T01:20:26.400348+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T01:11:10.978798+00:00"
+   "ultimo_ok": "2026-12-21T01:20:28.387147+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T01:11:11.215588+00:00"
+   "ultimo_ok": "2026-12-21T01:20:28.726591+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T01:11:11.537704+00:00"
+   "ultimo_ok": "2026-12-21T01:20:29.070662+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T01:11:10.674321+00:00"
+   "ultimo_ok": "2026-12-21T01:20:28.059687+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T01:11:10.130698+00:00"
+   "ultimo_ok": "2026-12-21T01:20:26.800950+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -109429,7 +109444,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-20T22:11:25-03:00",
+ "ultima_execucao": "2026-12-20T22:20:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -109967,8 +109982,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15559",
-   "achadosdotb/15560",
    "achadosdotb/15561",
    "achadosdotb/15562",
    "achadosdotb/15563",
@@ -110266,7 +110279,9 @@
    "achadosdotb/15855",
    "achadosdotb/15856",
    "achadosdotb/15857",
-   "achadosdotb/15858"
+   "achadosdotb/15858",
+   "achadosdotb/15859",
+   "achadosdotb/15860"
   ],
   "cupons_desconto": [
    "cupons_desconto/85170",
@@ -110571,7 +110586,6 @@
    "cupons_desconto/85469"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55656",
    "gurudaspromos/55657",
    "gurudaspromos/55658",
    "gurudaspromos/55659",
@@ -110870,7 +110884,8 @@
    "gurudaspromos/55952",
    "gurudaspromos/55953",
    "gurudaspromos/55954",
-   "gurudaspromos/55955"
+   "gurudaspromos/55955",
+   "gurudaspromos/55956"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
