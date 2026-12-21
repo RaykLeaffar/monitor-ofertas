@@ -109222,9 +109222,6 @@
   "27 gamer lg monitor ultragear|640": {
    "pelandobr": "2026-12-20T22:34:53.383668+00:00"
   },
-  "30w bluetooth caixa monster portatil som subwoofer|180": {
-   "achadosdotb": "2026-12-20T00:20:46.097160+00:00"
-  },
   "32 bordas fina hd hqs32nkhm sem smart tv|880": {
    "achadosdotb": "2026-12-20T21:10:24.852664+00:00"
   },
@@ -109394,31 +109391,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T00:20:26.168006+00:00"
+   "ultimo_ok": "2026-12-21T00:30:33.038577+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T00:20:25.621188+00:00"
+   "ultimo_ok": "2026-12-21T00:30:32.291766+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T00:20:26.719268+00:00"
+   "ultimo_ok": "2026-12-21T00:30:33.728649+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T00:20:26.983772+00:00"
+   "ultimo_ok": "2026-12-21T00:30:34.033710+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T00:20:27.309774+00:00"
+   "ultimo_ok": "2026-12-21T00:30:34.379568+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T00:20:26.417985+00:00"
+   "ultimo_ok": "2026-12-21T00:30:33.364915+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T00:20:25.878878+00:00"
+   "ultimo_ok": "2026-12-21T00:30:32.622381+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -109429,7 +109426,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-20T21:20:27-03:00",
+ "ultima_execucao": "2026-12-20T21:30:34-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -110571,7 +110568,6 @@
    "cupons_desconto/85466"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55644",
    "gurudaspromos/55645",
    "gurudaspromos/55646",
    "gurudaspromos/55647",
@@ -110870,7 +110866,8 @@
    "gurudaspromos/55940",
    "gurudaspromos/55941",
    "gurudaspromos/55942",
-   "gurudaspromos/55943"
+   "gurudaspromos/55943",
+   "gurudaspromos/55944"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -111729,8 +111726,6 @@
    "pechinchou/247345"
   ],
   "pelandobr": [
-   "pelandobr/106019",
-   "pelandobr/106020",
    "pelandobr/106021",
    "pelandobr/106022",
    "pelandobr/106023",
@@ -112028,7 +112023,9 @@
    "pelandobr/106315",
    "pelandobr/106316",
    "pelandobr/106317",
-   "pelandobr/106318"
+   "pelandobr/106318",
+   "pelandobr/106319",
+   "pelandobr/106320"
   ]
  }
 }
