@@ -549,7 +549,6 @@
    "CUPOMDIAMAIONESE": "2026-12-17T14:10:20.694040+00:00",
    "CUPOMDIANUTELLA": "2026-12-15T13:20:23.431818+00:00",
    "CUPOMESCOVA10": "2026-12-21T19:50:23.340154+00:00",
-   "CUPOMINFLUYT": "2026-12-14T23:10:18.477864+00:00",
    "CUPOMLENCOL": "2026-12-21T17:40:23.292104+00:00",
    "CUPOMPACOCA": "2026-12-18T15:40:23.878945+00:00",
    "CUPOMPROTETOR50": "2026-12-18T14:00:32.293581+00:00",
@@ -602,7 +601,6 @@
    "BSJMEL1": "2026-12-16T15:30:28.710159+00:00",
    "CHEGUEIML30": "2026-12-18T13:00:33.000980+00:00",
    "COMPRAS": "2026-12-19T22:30:25.779345+00:00",
-   "CORREAQUI": "2026-12-14T23:10:18.477864+00:00",
    "CORREAQUIML25": "2026-12-19T16:10:24.362187+00:00",
    "CORREQUETEM": "2026-12-15T22:40:23.509280+00:00",
    "CUPOMAQUI": "2026-12-17T17:30:22.097909+00:00",
@@ -28750,7 +28748,7 @@
    ]
   },
   "15 16gb 5 512gb asus core ram ssd vivobook": {
-   "quando": "2026-12-07T18:40:45.753626+00:00",
+   "quando": "2026-12-21T23:10:30.844011+00:00",
    "regs": [
     {
      "canal": "pelandobr",
@@ -28760,6 +28758,15 @@
      "preco": 3484.0,
      "qtd": null,
      "url": "https://t.me/pelandobr/104423"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-12",
+     "id": "pelandobr/105290",
+     "nome": "Notebook ASUS Vivobook 15, Core 5-320, 16GB RAM, 512GB SSD, Tela 15,6 FHD IPS, L",
+     "preco": 3644.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/105290"
     }
    ]
   },
@@ -110449,18 +110456,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-14T18:30:33.340685+00:00",
-   "final": 228.77,
-   "link": "https://meli.la/16QZr8v",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (3 promoções em 1 meses)",
-   "nome": "Smartwatch Aurafit G12 GPS 3atm",
-   "normal": 219.0,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54997"
-  },
-  {
    "canal": "pechinchou",
    "data": "2026-12-14T18:50:28.224212+00:00",
    "final": 1298.0,
@@ -114089,6 +114084,18 @@
    "normal": 974.28,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16020"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-21T23:10:30.844075+00:00",
+   "final": 3994.15,
+   "link": "https://tecno.click/tio",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (2 promoções em 0 meses)",
+   "nome": "ASUS Vivobook 15 Core 5, 16GB RAM, SSD 512GB",
+   "normal": 3564.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16021"
   }
  ],
  "radar_vistos": {
@@ -114136,6 +114143,9 @@
   },
   "1 4k 50 959 google haier qled smart|1960": {
    "achadosdotb": "2026-12-21T02:30:25.276263+00:00"
+  },
+  "1 6 97 amazfit bip smartwatch tela|480": {
+   "pelandobr": "2026-12-21T23:10:28.943426+00:00"
   },
   "1 6 display fit3 galaxy grafite samsung smartwatch|180": {
    "pechinchou": "2026-12-21T13:21:06.455870+00:00"
@@ -114269,6 +114279,9 @@
   },
   "15 16 20 asus baixa gb magalu notebook|4000": {
    "achadosdotb": "2026-12-21T22:40:32.855075+00:00"
+  },
+  "15 16gb 5 512gb asus core ram ssd|4000": {
+   "achadosdotb": "2026-12-21T23:10:28.945520+00:00"
   },
   "15 256gb 8gb acer aspire i3 notebook ram|2660": {
    "pelandobr": "2026-12-21T12:20:56.468454+00:00"
@@ -114718,31 +114731,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T23:00:31.247273+00:00"
+   "ultimo_ok": "2026-12-21T23:10:27.540310+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T23:00:30.779627+00:00"
+   "ultimo_ok": "2026-12-21T23:10:26.921540+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T23:00:31.724079+00:00"
+   "ultimo_ok": "2026-12-21T23:10:28.222170+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T23:00:31.922526+00:00"
+   "ultimo_ok": "2026-12-21T23:10:28.499856+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T23:00:32.153711+00:00"
+   "ultimo_ok": "2026-12-21T23:10:28.920038+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T23:00:31.481889+00:00"
+   "ultimo_ok": "2026-12-21T23:10:27.830549+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T23:00:30.999766+00:00"
+   "ultimo_ok": "2026-12-21T23:10:27.224188+00:00"
   },
   "Buscapé": {
    "falhas": 1,
@@ -114753,7 +114766,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T20:00:50-03:00",
+ "ultima_execucao": "2026-12-21T20:10:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -115305,8 +115318,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15721",
-   "achadosdotb/15722",
    "achadosdotb/15723",
    "achadosdotb/15724",
    "achadosdotb/15725",
@@ -115604,7 +115615,9 @@
    "achadosdotb/16017",
    "achadosdotb/16018",
    "achadosdotb/16019",
-   "achadosdotb/16020"
+   "achadosdotb/16020",
+   "achadosdotb/16021",
+   "achadosdotb/16022"
   ],
   "cupons_desconto": [
    "cupons_desconto/85189",
@@ -115909,7 +115922,6 @@
    "cupons_desconto/85488"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55804",
    "gurudaspromos/55805",
    "gurudaspromos/55806",
    "gurudaspromos/55807",
@@ -116208,7 +116220,8 @@
    "gurudaspromos/56100",
    "gurudaspromos/56101",
    "gurudaspromos/56102",
-   "gurudaspromos/56103"
+   "gurudaspromos/56103",
+   "gurudaspromos/56104"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -116777,10 +116790,6 @@
    "passageirodeprimeira/30259"
   ],
   "pechinchou": [
-   "pechinchou/247268",
-   "pechinchou/247269",
-   "pechinchou/247270",
-   "pechinchou/247271",
    "pechinchou/247272",
    "pechinchou/247273",
    "pechinchou/247274",
@@ -117076,10 +117085,13 @@
    "pechinchou/247568",
    "pechinchou/247569",
    "pechinchou/247570",
-   "pechinchou/247571"
+   "pechinchou/247571",
+   "pechinchou/247572",
+   "pechinchou/247573",
+   "pechinchou/247574",
+   "pechinchou/247575"
   ],
   "pelandobr": [
-   "pelandobr/106138",
    "pelandobr/106139",
    "pelandobr/106140",
    "pelandobr/106141",
@@ -117378,7 +117390,8 @@
    "pelandobr/106434",
    "pelandobr/106435",
    "pelandobr/106436",
-   "pelandobr/106437"
+   "pelandobr/106437",
+   "pelandobr/106438"
   ]
  }
 }
