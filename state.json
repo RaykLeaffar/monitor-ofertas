@@ -507,7 +507,6 @@
    "MAIS15": "2026-12-16T16:40:23.231856+00:00",
    "TENISOFERTAS": "2026-12-15T18:20:19.474507+00:00",
    "TOMA10": "2026-12-16T18:30:25.248031+00:00",
-   "TUDOPOR59": "2026-12-14T17:00:33.773063+00:00",
    "VEMCARRINHO": "2026-12-15T20:30:22.636288+00:00"
   },
   "epoca": {},
@@ -111745,6 +111744,9 @@
   "09 20u401a 331 75hz hd lg monitor|340": {
    "achadosdotb": "2026-12-20T20:00:49.010869+00:00"
   },
+  "1 1000w 9 chef mondial multiprocessador turbo|280": {
+   "achadosdotb": "2026-12-21T17:00:36.754078+00:00"
+  },
   "1 13l 1800w 8 digital forno fryer oster|420": {
    "pechinchou": "2026-12-21T12:30:32.939281+00:00"
   },
@@ -112287,31 +112289,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T16:58:22.235232+00:00"
+   "ultimo_ok": "2026-12-21T17:00:31.488397+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T16:58:20.682637+00:00"
+   "ultimo_ok": "2026-12-21T17:00:30.729142+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T16:58:23.169032+00:00"
+   "ultimo_ok": "2026-12-21T17:00:36.102779+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T16:58:23.532309+00:00"
+   "ultimo_ok": "2026-12-21T17:00:36.384034+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T16:58:24.016418+00:00"
+   "ultimo_ok": "2026-12-21T17:00:36.731099+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T16:58:22.768547+00:00"
+   "ultimo_ok": "2026-12-21T17:00:35.687214+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T16:58:21.152085+00:00"
+   "ultimo_ok": "2026-12-21T17:00:31.084521+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -112322,7 +112324,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T13:58:24-03:00",
+ "ultima_execucao": "2026-12-21T14:00:36-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -112870,7 +112872,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15646",
    "achadosdotb/15647",
    "achadosdotb/15648",
    "achadosdotb/15649",
@@ -113169,7 +113170,8 @@
    "achadosdotb/15942",
    "achadosdotb/15943",
    "achadosdotb/15944",
-   "achadosdotb/15945"
+   "achadosdotb/15945",
+   "achadosdotb/15946"
   ],
   "cupons_desconto": [
    "cupons_desconto/85180",
