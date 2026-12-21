@@ -1364,12 +1364,6 @@
    "ultimos": [
     {
      "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582070281",
-     "preco": 3149.0,
-     "quando": "2026-12-21T06:20-03:00"
-    },
-    {
-     "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1583709740",
      "preco": 2249.19,
      "quando": "2026-12-21T06:20-03:00"
@@ -1541,6 +1535,12 @@
      "link": "https://www.buscape.com.br/lead?oid=1578884273",
      "preco": 2879.1,
      "quando": "2026-12-21T07:20-03:00"
+    },
+    {
+     "fonte": "@pechinchou",
+     "link": "https://t.me/pechinchou/247357",
+     "preco": 2130.0,
+     "quando": "2026-12-21T07:40-03:00"
     }
    ]
   },
@@ -109913,6 +109913,9 @@
   "12 1800w air bfr2100p britania fritadeira fry litros|360": {
    "pechinchou": "2026-12-20T13:00:31.045412+00:00"
   },
+  "12 5l 900w batedeira pbp90a philco planetaria turbo|280": {
+   "pechinchou": "2026-12-21T10:40:28.681260+00:00"
+  },
   "12000 220v ar btus condicionado fi frio hisense|1680": {
    "pechinchou": "2026-12-20T15:00:31.461186+00:00"
   },
@@ -110230,31 +110233,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:30:31.150649+00:00"
+   "ultimo_ok": "2026-12-21T10:40:27.591177+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:30:30.432639+00:00"
+   "ultimo_ok": "2026-12-21T10:40:26.811907+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:30:31.748716+00:00"
+   "ultimo_ok": "2026-12-21T10:40:28.163967+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:30:32.117589+00:00"
+   "ultimo_ok": "2026-12-21T10:40:28.412030+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:30:32.480349+00:00"
+   "ultimo_ok": "2026-12-21T10:40:28.663548+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:30:31.439574+00:00"
+   "ultimo_ok": "2026-12-21T10:40:27.864795+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:30:30.736841+00:00"
+   "ultimo_ok": "2026-12-21T10:40:27.188950+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -110265,7 +110268,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T07:30:33-03:00",
+ "ultima_execucao": "2026-12-21T07:40:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -112263,9 +112266,6 @@
    "passageirodeprimeira/30238"
   ],
   "pechinchou": [
-   "pechinchou/247053",
-   "pechinchou/247054",
-   "pechinchou/247055",
    "pechinchou/247056",
    "pechinchou/247057",
    "pechinchou/247058",
@@ -112562,11 +112562,12 @@
    "pechinchou/247351",
    "pechinchou/247353",
    "pechinchou/247354",
-   "pechinchou/247355"
+   "pechinchou/247355",
+   "pechinchou/247356",
+   "pechinchou/247357",
+   "pechinchou/247358"
   ],
   "pelandobr": [
-   "pelandobr/106022",
-   "pelandobr/106023",
    "pelandobr/106024",
    "pelandobr/106025",
    "pelandobr/106026",
@@ -112864,7 +112865,9 @@
    "pelandobr/106318",
    "pelandobr/106319",
    "pelandobr/106320",
-   "pelandobr/106321"
+   "pelandobr/106321",
+   "pelandobr/106322",
+   "pelandobr/106323"
   ]
  }
 }
