@@ -554,6 +554,7 @@
    "CUPOMINFLUYT": "2026-12-14T23:10:18.477864+00:00",
    "CUPOMPACOCA": "2026-12-18T15:40:23.878945+00:00",
    "CUPOMPROTETOR50": "2026-12-18T14:00:32.293581+00:00",
+   "CUPOMRETRO26": "2026-12-21T03:10:34.980152+00:00",
    "CUPOMTACA": "2026-12-18T19:40:25.587790+00:00",
    "CUPOMTENIS": "2026-12-15T01:50:21.386531+00:00",
    "EPCOM5": "2026-12-14T15:40:24.251082+00:00",
@@ -109409,31 +109410,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T03:01:24.365401+00:00"
+   "ultimo_ok": "2026-12-21T03:10:35.995083+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T03:01:23.662073+00:00"
+   "ultimo_ok": "2026-12-21T03:10:35.389526+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T03:01:25.158760+00:00"
+   "ultimo_ok": "2026-12-21T03:10:36.501932+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T03:01:25.458413+00:00"
+   "ultimo_ok": "2026-12-21T03:10:36.697546+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T03:01:25.795909+00:00"
+   "ultimo_ok": "2026-12-21T03:10:36.983583+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T03:01:24.854926+00:00"
+   "ultimo_ok": "2026-12-21T03:10:36.228657+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T03:01:24.010419+00:00"
+   "ultimo_ok": "2026-12-21T03:10:35.741019+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -109444,7 +109445,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T00:01:25-03:00",
+ "ultima_execucao": "2026-12-21T00:10:37-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -109982,8 +109983,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15562",
-   "achadosdotb/15563",
    "achadosdotb/15564",
    "achadosdotb/15565",
    "achadosdotb/15566",
@@ -110281,7 +110280,9 @@
    "achadosdotb/15858",
    "achadosdotb/15859",
    "achadosdotb/15860",
-   "achadosdotb/15861"
+   "achadosdotb/15861",
+   "achadosdotb/15862",
+   "achadosdotb/15863"
   ],
   "cupons_desconto": [
    "cupons_desconto/85170",
