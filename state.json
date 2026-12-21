@@ -108240,18 +108240,6 @@
  "radar_quase": [
   {
    "canal": "gurudaspromos",
-   "data": "2026-12-14T17:00:38.211313+00:00",
-   "final": 349.59,
-   "link": "https://meli.la/2vaDJRR",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "VOCÊ NO SOFÁ ENQUANTO O ROBÔ CUIDA DA POEIRA",
-   "normal": 349.59,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54983"
-  },
-  {
-   "canal": "gurudaspromos",
    "data": "2026-12-14T17:00:39.253071+00:00",
    "final": 1559.0,
    "link": "https://meli.la/2whA4iX",
@@ -111878,6 +111866,18 @@
    "normal": 79.82,
    "nota": 55,
    "post": "https://t.me/pechinchou/247490"
+  },
+  {
+   "canal": "pelandobr",
+   "data": "2026-12-21T19:10:29.795879+00:00",
+   "final": 299.0,
+   "link": "https://pelando.promo/1DQ6y",
+   "loja": "netshoes",
+   "motivo": "sem histórico suficiente (2 promoções em 5 meses)",
+   "nome": "Jaqueta Levis Jeans Masculina Trucker Preta Preto",
+   "normal": 256.0,
+   "nota": 55,
+   "post": "https://t.me/pelandobr/106402"
   }
  ],
  "radar_vistos": {
@@ -112080,6 +112080,9 @@
   "144hz 24 full gamer hd ips lg monitor|460": {
    "achadosdotb": "2026-12-20T22:34:54.359487+00:00"
   },
+  "144hz 27 699 ips lg monitor ultragear|700": {
+   "achadosdotb": "2026-12-21T19:10:29.797060+00:00"
+  },
   "144hz 4k 65 65u7qg alexa atmos dolby hdr10|3980": {
    "pechinchou": "2026-12-21T14:30:34.498313+00:00"
   },
@@ -112278,6 +112281,9 @@
   },
   "4k 6 full hd portatil projetor wifi|340": {
    "achadosdotb": "2026-12-21T16:58:24.034745+00:00"
+  },
+  "4k 60 audio dolby fi led p60crb philco|2620": {
+   "pechinchou": "2026-12-21T19:10:29.799774+00:00"
   },
   "4k 60 audio dolby philco roku smart tv|2620": {
    "achadosdotb": "2026-12-20T20:20:21.903306+00:00"
@@ -112482,7 +112488,8 @@
    "gurudaspromos": "2026-12-21T13:10:49.434781+00:00"
   },
   "jaqueta jeans levis masculina trucker|300": {
-   "cupons_desconto": "2026-12-21T18:50:43.887870+00:00"
+   "cupons_desconto": "2026-12-21T18:50:43.887870+00:00",
+   "pelandobr": "2026-12-21T19:10:29.795856+00:00"
   },
   "mizuno skyway tenis wave|380": {
    "pechinchou": "2026-12-21T15:10:32.158342+00:00"
@@ -112494,31 +112501,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T19:00:36.775315+00:00"
+   "ultimo_ok": "2026-12-21T19:10:26.323196+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T19:00:35.673689+00:00"
+   "ultimo_ok": "2026-12-21T19:10:22.646003+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T19:00:39.183758+00:00"
+   "ultimo_ok": "2026-12-21T19:10:28.711792+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T19:00:41.151638+00:00"
+   "ultimo_ok": "2026-12-21T19:10:29.025515+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T19:00:42.332346+00:00"
+   "ultimo_ok": "2026-12-21T19:10:29.765166+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T19:00:38.810319+00:00"
+   "ultimo_ok": "2026-12-21T19:10:26.719888+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T19:00:36.379392+00:00"
+   "ultimo_ok": "2026-12-21T19:10:24.704613+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -112529,7 +112536,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T16:00:42-03:00",
+ "ultima_execucao": "2026-12-21T16:10:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -113081,8 +113088,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15671",
-   "achadosdotb/15672",
    "achadosdotb/15673",
    "achadosdotb/15674",
    "achadosdotb/15675",
@@ -113380,7 +113385,9 @@
    "achadosdotb/15967",
    "achadosdotb/15968",
    "achadosdotb/15969",
-   "achadosdotb/15970"
+   "achadosdotb/15970",
+   "achadosdotb/15971",
+   "achadosdotb/15972"
   ],
   "cupons_desconto": [
    "cupons_desconto/85183",
@@ -113685,8 +113692,6 @@
    "cupons_desconto/85482"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55774",
-   "gurudaspromos/55775",
    "gurudaspromos/55776",
    "gurudaspromos/55777",
    "gurudaspromos/55778",
@@ -113984,7 +113989,9 @@
    "gurudaspromos/56070",
    "gurudaspromos/56071",
    "gurudaspromos/56072",
-   "gurudaspromos/56073"
+   "gurudaspromos/56073",
+   "gurudaspromos/56074",
+   "gurudaspromos/56075"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -114250,7 +114257,6 @@
    "melhoresdestinos/20785"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/29953",
    "passageirodeprimeira/29954",
    "passageirodeprimeira/29955",
    "passageirodeprimeira/29956",
@@ -114549,17 +114555,10 @@
    "passageirodeprimeira/30249",
    "passageirodeprimeira/30250",
    "passageirodeprimeira/30251",
-   "passageirodeprimeira/30252"
+   "passageirodeprimeira/30252",
+   "passageirodeprimeira/30253"
   ],
   "pechinchou": [
-   "pechinchou/247194",
-   "pechinchou/247195",
-   "pechinchou/247196",
-   "pechinchou/247197",
-   "pechinchou/247198",
-   "pechinchou/247199",
-   "pechinchou/247200",
-   "pechinchou/247201",
    "pechinchou/247202",
    "pechinchou/247203",
    "pechinchou/247204",
@@ -114851,11 +114850,17 @@
    "pechinchou/247493",
    "pechinchou/247494",
    "pechinchou/247495",
-   "pechinchou/247496"
+   "pechinchou/247496",
+   "pechinchou/247497",
+   "pechinchou/247498",
+   "pechinchou/247499",
+   "pechinchou/247500",
+   "pechinchou/247501",
+   "pechinchou/247502",
+   "pechinchou/247503",
+   "pechinchou/247504"
   ],
   "pelandobr": [
-   "pelandobr/106101",
-   "pelandobr/106102",
    "pelandobr/106103",
    "pelandobr/106104",
    "pelandobr/106105",
@@ -115153,7 +115158,9 @@
    "pelandobr/106397",
    "pelandobr/106398",
    "pelandobr/106399",
-   "pelandobr/106400"
+   "pelandobr/106400",
+   "pelandobr/106401",
+   "pelandobr/106402"
   ]
  }
 }
