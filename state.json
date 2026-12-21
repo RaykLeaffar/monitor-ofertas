@@ -69029,6 +69029,20 @@
     }
    ]
   },
+  "5 asics masculino raiden tenis": {
+   "quando": "2026-12-21T11:40:27.773374+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-21",
+     "id": "pechinchou/247375",
+     "nome": "Tenis Asics Raiden 5 Masculino",
+     "preco": 219.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/247375"
+    }
+   ]
+  },
   "5 banho brisa buddemeyer jogo pecas toalhas": {
    "quando": "2026-12-14T14:20:39.679593+00:00",
    "regs": [
@@ -106239,19 +106253,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-14T12:30:35.786316+00:00",
-   "final": 1191.0,
-   "link": "https://tecno.click/5s4",
-   "loja": "mercadolivre",
-   "minimo": 1055.0,
-   "motivo": "+13% do menor preço do histórico; o post diz \"corre*\"",
-   "nome": "Samsung Galaxy A27 5G 128GB Super AMOLED e 5000mAh",
-   "normal": 1169.0,
-   "nota": 60,
-   "post": "https://t.me/achadosdotb/15076"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-14T12:41:05.574822+00:00",
    "final": 493.49,
@@ -109880,6 +109881,18 @@
    "normal": 1793.7,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15873"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-21T11:40:27.773405+00:00",
+   "final": 219.0,
+   "link": "https://pechin.co/165427",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Tenis Asics Raiden 5 Masculino",
+   "normal": 219.0,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/247375"
   }
  ],
  "radar_vistos": {
@@ -110116,9 +110129,6 @@
   "43 aoc full hd roku smart tv|1300": {
    "achadosdotb": "2026-12-21T03:30:29.781457+00:00"
   },
-  "46h 500w bateria bluetooth caixa ipx6 som|2280": {
-   "achadosdotb": "2026-12-20T11:40:25.864504+00:00"
-  },
   "4k 50 50u706678g aoc roku smart tv uhd|1740": {
    "achadosdotb": "2026-12-20T13:30:25.354641+00:00"
   },
@@ -110148,6 +110158,9 @@
   },
   "5 antiaderente bege colinox inducao jogo legacy panelas|200": {
    "pechinchou": "2026-12-20T11:50:54.781807+00:00"
+  },
+  "5 asics masculino raiden tenis|220": {
+   "pechinchou": "2026-12-21T11:40:25.768575+00:00"
   },
   "5000 acer lumens office projetor x1328wh|3000": {
    "achadosdotb": "2026-12-20T22:34:53.863407+00:00"
@@ -110263,31 +110276,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T11:30:27.926455+00:00"
+   "ultimo_ok": "2026-12-21T11:40:24.267925+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T11:30:27.163628+00:00"
+   "ultimo_ok": "2026-12-21T11:40:23.434669+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T11:30:28.790101+00:00"
+   "ultimo_ok": "2026-12-21T11:40:25.082827+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T11:30:29.097722+00:00"
+   "ultimo_ok": "2026-12-21T11:40:25.411674+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T11:30:30.412191+00:00"
+   "ultimo_ok": "2026-12-21T11:40:25.742353+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T11:30:28.396083+00:00"
+   "ultimo_ok": "2026-12-21T11:40:24.661525+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T11:30:27.517936+00:00"
+   "ultimo_ok": "2026-12-21T11:40:23.905671+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -110298,7 +110311,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T08:30:30-03:00",
+ "ultima_execucao": "2026-12-21T08:40:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -110836,7 +110849,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15576",
    "achadosdotb/15577",
    "achadosdotb/15578",
    "achadosdotb/15579",
@@ -111135,7 +111147,8 @@
    "achadosdotb/15872",
    "achadosdotb/15873",
    "achadosdotb/15874",
-   "achadosdotb/15875"
+   "achadosdotb/15875",
+   "achadosdotb/15876"
   ],
   "cupons_desconto": [
    "cupons_desconto/85170",
@@ -111440,7 +111453,6 @@
    "cupons_desconto/85469"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55666",
    "gurudaspromos/55667",
    "gurudaspromos/55668",
    "gurudaspromos/55669",
@@ -111739,7 +111751,8 @@
    "gurudaspromos/55962",
    "gurudaspromos/55963",
    "gurudaspromos/55964",
-   "gurudaspromos/55965"
+   "gurudaspromos/55965",
+   "gurudaspromos/55966"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -112297,13 +112310,6 @@
    "passageirodeprimeira/30239"
   ],
   "pechinchou": [
-   "pechinchou/247069",
-   "pechinchou/247070",
-   "pechinchou/247071",
-   "pechinchou/247072",
-   "pechinchou/247073",
-   "pechinchou/247074",
-   "pechinchou/247075",
    "pechinchou/247076",
    "pechinchou/247077",
    "pechinchou/247078",
@@ -112596,11 +112602,16 @@
    "pechinchou/247368",
    "pechinchou/247369",
    "pechinchou/247370",
-   "pechinchou/247371"
+   "pechinchou/247371",
+   "pechinchou/247372",
+   "pechinchou/247373",
+   "pechinchou/247374",
+   "pechinchou/247375",
+   "pechinchou/247376",
+   "pechinchou/247377",
+   "pechinchou/247378"
   ],
   "pelandobr": [
-   "pelandobr/106032",
-   "pelandobr/106033",
    "pelandobr/106034",
    "pelandobr/106035",
    "pelandobr/106036",
@@ -112898,7 +112909,9 @@
    "pelandobr/106328",
    "pelandobr/106329",
    "pelandobr/106330",
-   "pelandobr/106331"
+   "pelandobr/106331",
+   "pelandobr/106332",
+   "pelandobr/106333"
   ]
  }
 }
