@@ -536,7 +536,7 @@
    "RELOGIO300": "2026-12-19T02:20:27.524732+00:00",
    "TEL200": "2026-12-18T23:09:47.190062+00:00",
    "TEL50": "2026-12-16T12:30:25.025144+00:00",
-   "TEL500": "2026-12-21T12:20:27.573442+00:00",
+   "TEL500": "2026-12-21T20:40:22.292930+00:00",
    "TOMA100": "2026-12-15T14:00:25.421376+00:00",
    "TOMA150": "2026-12-21T15:30:31.329167+00:00",
    "TOMA200": "2026-12-19T16:00:26.318635+00:00",
@@ -112694,9 +112694,6 @@
   "100hz 34 51 barato fica livre mais mercado|1200": {
    "achadosdotb": "2026-12-20T22:40:32.810049+00:00"
   },
-  "100u 16 200 256gb 3 8gb core g2i|2840": {
-   "achadosdotb": "2026-12-20T20:40:23.906268+00:00"
-  },
   "11kg 16 220v eco invertplus lava lavagem philco|2360": {
    "cupons_desconto": "2026-12-20T20:50:23.065923+00:00"
   },
@@ -112757,9 +112754,6 @@
   "128gb 12mp 5000 50mp 5g 6 6gb 7|1120": {
    "pechinchou": "2026-12-20T22:34:54.361488+00:00"
   },
-  "128gb 15 8gb asus go notebook vivobook|1820": {
-   "cupons_desconto": "2026-12-20T20:40:23.905530+00:00"
-  },
   "128gb 16 48mp camera iphone|5000": {
    "achadosdotb": "2026-12-21T20:30:39.426678+00:00"
   },
@@ -112777,9 +112771,6 @@
   },
   "130 160w caixa club jbl partybox rms som|1840": {
    "achadosdotb": "2026-12-21T15:00:41.401521+00:00"
-  },
-  "13a 15 3 419 acer aspire core geracao|3420": {
-   "achadosdotb": "2026-12-20T20:31:13.282846+00:00"
   },
   "1400w 1600psi 220v 300l alta amarelo compacta lavadora|280": {
    "pechinchou": "2026-12-21T13:30:33.215511+00:00"
@@ -112864,6 +112855,9 @@
   },
   "2 47l eletrico embutir forno multifuncoes pfe47a philco|900": {
    "pechinchou": "2026-12-20T21:20:27.751151+00:00"
+  },
+  "2 4k 55 69 900 ai led lg|2900": {
+   "achadosdotb": "2026-12-21T20:40:24.196529+00:00"
   },
   "2 aoc bluetooth caixa karaoke microfones som|260": {
    "achadosdotb": "2026-12-21T17:40:31.661712+00:00"
@@ -113009,6 +113003,9 @@
   },
   "4gb 50mp 5200 5g 6 64gb 7 8gb|880": {
    "pechinchou": "2026-12-21T17:40:31.663354+00:00"
+  },
+  "4k 50 50u7066 78g aoc dled roku smart|1740": {
+   "pechinchou": "2026-12-21T20:40:24.203471+00:00"
   },
   "4k 55 55pug8100 78 allm ambilight atmos bluetooth|2500": {
    "pechinchou": "2026-12-20T23:00:46.930049+00:00"
@@ -113253,31 +113250,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T20:30:33.654200+00:00"
+   "ultimo_ok": "2026-12-21T20:40:23.252719+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T20:30:33.100519+00:00"
+   "ultimo_ok": "2026-12-21T20:40:22.802104+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T20:30:34.221440+00:00"
+   "ultimo_ok": "2026-12-21T20:40:23.717152+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T20:30:34.487919+00:00"
+   "ultimo_ok": "2026-12-21T20:40:23.924447+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T20:30:34.766909+00:00"
+   "ultimo_ok": "2026-12-21T20:40:24.174346+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T20:30:33.928964+00:00"
+   "ultimo_ok": "2026-12-21T20:40:23.499374+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T20:30:33.371338+00:00"
+   "ultimo_ok": "2026-12-21T20:40:23.008432+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -113288,7 +113285,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T17:30:40-03:00",
+ "ultima_execucao": "2026-12-21T17:40:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -113840,8 +113837,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15688",
-   "achadosdotb/15689",
    "achadosdotb/15690",
    "achadosdotb/15691",
    "achadosdotb/15692",
@@ -114139,7 +114134,9 @@
    "achadosdotb/15984",
    "achadosdotb/15985",
    "achadosdotb/15986",
-   "achadosdotb/15987"
+   "achadosdotb/15987",
+   "achadosdotb/15988",
+   "achadosdotb/15989"
   ],
   "cupons_desconto": [
    "cupons_desconto/85183",
@@ -114444,8 +114441,6 @@
    "cupons_desconto/85482"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55786",
-   "gurudaspromos/55787",
    "gurudaspromos/55788",
    "gurudaspromos/55789",
    "gurudaspromos/55790",
@@ -114743,7 +114738,9 @@
    "gurudaspromos/56082",
    "gurudaspromos/56083",
    "gurudaspromos/56084",
-   "gurudaspromos/56085"
+   "gurudaspromos/56085",
+   "gurudaspromos/56086",
+   "gurudaspromos/56087"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -115009,7 +115006,6 @@
    "melhoresdestinos/20785"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/29955",
    "passageirodeprimeira/29956",
    "passageirodeprimeira/29957",
    "passageirodeprimeira/29958",
@@ -115308,11 +115304,10 @@
    "passageirodeprimeira/30251",
    "passageirodeprimeira/30252",
    "passageirodeprimeira/30253",
-   "passageirodeprimeira/30254"
+   "passageirodeprimeira/30254",
+   "passageirodeprimeira/30255"
   ],
   "pechinchou": [
-   "pechinchou/247234",
-   "pechinchou/247235",
    "pechinchou/247236",
    "pechinchou/247237",
    "pechinchou/247238",
@@ -115610,10 +115605,11 @@
    "pechinchou/247534",
    "pechinchou/247535",
    "pechinchou/247536",
-   "pechinchou/247537"
+   "pechinchou/247537",
+   "pechinchou/247538",
+   "pechinchou/247539"
   ],
   "pelandobr": [
-   "pelandobr/106117",
    "pelandobr/106118",
    "pelandobr/106119",
    "pelandobr/106120",
@@ -115912,7 +115908,8 @@
    "pelandobr/106413",
    "pelandobr/106414",
    "pelandobr/106415",
-   "pelandobr/106416"
+   "pelandobr/106416",
+   "pelandobr/106417"
   ]
  }
 }
