@@ -651,6 +651,7 @@
    "MELIASC12": "2026-12-14T18:30:27.721236+00:00",
    "MELICOMPRAAI": "2026-12-15T13:10:22.440269+00:00",
    "MELIELSEVE": "2026-12-18T14:20:39.635108+00:00",
+   "MELIF8": "2026-12-21T04:10:25.192202+00:00",
    "MELIGARANTE35": "2026-12-18T18:00:33.914172+00:00",
    "MELIGARANTEHOJE": "2026-12-20T00:00:35.095585+00:00",
    "MELIJAB": "2026-12-18T12:40:25.679446+00:00",
@@ -34090,6 +34091,83 @@
      "preco": 794.0,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/54816"
+    }
+   ]
+  },
+  "172 buds core galaxy samsung": {
+   "quando": "2026-12-21T04:10:29.630301+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-02-20",
+     "id": "cupons_desconto/77264",
+     "nome": "Samsung Galaxy Buds Core",
+     "preco": 185.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/77264"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-27",
+     "id": "pelandobr/103326",
+     "nome": "Samsung Galaxy Buds Core Preto",
+     "preco": 147.74,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/103326"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-30",
+     "id": "pechinchou/231504",
+     "nome": "Samsung Galaxy Buds Core Branco",
+     "preco": 179.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/231504"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245558",
+     "nome": "Samsung Galaxy Buds Core Branco",
+     "preco": 164.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245558"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-24",
+     "id": "gurudaspromos/51693",
+     "nome": "Samsung Galaxy Buds Core",
+     "preco": 192.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/51693"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-25",
+     "id": "gurudaspromos/52044",
+     "nome": "Samsung Galaxy Buds Core",
+     "preco": 181.9,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/52044"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-07",
+     "id": "gurudaspromos/53837",
+     "nome": "Samsung Galaxy Buds Core Branco",
+     "preco": 197.32,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/53837"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-10",
+     "id": "gurudaspromos/54377",
+     "nome": "Samsung Galaxy Buds Core",
+     "preco": 172.9,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54377"
     }
    ]
   },
@@ -106145,19 +106223,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-14T03:50:23.238560+00:00",
-   "final": 760.9,
-   "link": "https://tecno.click/skz",
-   "loja": "shopee",
-   "minimo": 656.54,
-   "motivo": "+16% do menor preço do histórico",
-   "nome": "Smart TV AOC 32 HD Roku TV Wi-Fi",
-   "normal": 811.02,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15062"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-14T04:10:58.323135+00:00",
    "final": 470.0,
    "link": "https://tecno.click/p7n",
@@ -109786,6 +109851,19 @@
    "normal": 2789.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15867"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-21T04:10:29.630356+00:00",
+   "final": 172.0,
+   "link": "https://tecno.click/57z",
+   "loja": "mercadolivre",
+   "minimo": 147.74,
+   "motivo": "+16% do menor preço do histórico",
+   "nome": "Samsung Galaxy Buds Core Branco por R$172",
+   "normal": 180.45,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15868"
   }
  ],
  "radar_vistos": {
@@ -109905,6 +109983,9 @@
   },
   "17 512 apple cosmico gb iphone laranja pro|9000": {
    "pechinchou": "2026-12-20T11:50:54.782154+00:00"
+  },
+  "172 buds core galaxy samsung|180": {
+   "achadosdotb": "2026-12-21T04:10:27.431243+00:00"
   },
   "1kg baunilha concentrado max po pro proteina sabor|80": {
    "pechinchou": "2026-12-20T12:00:40.507896+00:00"
@@ -110148,31 +110229,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T04:00:31.762056+00:00"
+   "ultimo_ok": "2026-12-21T04:10:26.373355+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T04:00:30.929960+00:00"
+   "ultimo_ok": "2026-12-21T04:10:25.669789+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T04:00:32.464287+00:00"
+   "ultimo_ok": "2026-12-21T04:10:26.870346+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T04:00:32.782327+00:00"
+   "ultimo_ok": "2026-12-21T04:10:27.107590+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T04:00:33.181052+00:00"
+   "ultimo_ok": "2026-12-21T04:10:27.403875+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T04:00:32.132740+00:00"
+   "ultimo_ok": "2026-12-21T04:10:26.642096+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T04:00:31.323899+00:00"
+   "ultimo_ok": "2026-12-21T04:10:26.000685+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -110183,7 +110264,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T01:00:33-03:00",
+ "ultima_execucao": "2026-12-21T01:10:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -110721,7 +110802,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15568",
    "achadosdotb/15569",
    "achadosdotb/15570",
    "achadosdotb/15571",
@@ -111020,7 +111100,8 @@
    "achadosdotb/15864",
    "achadosdotb/15865",
    "achadosdotb/15866",
-   "achadosdotb/15867"
+   "achadosdotb/15867",
+   "achadosdotb/15868"
   ],
   "cupons_desconto": [
    "cupons_desconto/85170",
