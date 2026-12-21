@@ -493,7 +493,7 @@
    "ELO20PRIME": "2026-12-15T02:10:22.727863+00:00",
    "FIRETVHD25": "2026-12-14T20:30:35.350790+00:00",
    "LIMPA15": "2026-12-20T16:02:25.378664+00:00",
-   "LIMPEZA20": "2026-12-16T12:00:25.437955+00:00",
+   "LIMPEZA20": "2026-12-21T11:00:29.981929+00:00",
    "MODAPRIME20": "2026-12-17T11:10:22.722960+00:00",
    "MODAPRIMEFEM": "2026-12-15T15:50:17.747273+00:00",
    "PRIME20FIRE": "2026-12-18T01:50:18.446790+00:00",
@@ -663,7 +663,7 @@
    "POUPAAGORA15": "2026-12-19T18:30:27.297562+00:00",
    "POUPAAGORA35": "2026-12-17T17:40:33.065290+00:00",
    "PROMOCERTAML": "2026-12-20T13:30:22.124837+00:00",
-   "PROMOFLASH15": "2026-12-21T10:50:25.502906+00:00",
+   "PROMOFLASH15": "2026-12-21T11:00:29.981929+00:00",
    "PROTETORSOLAR": "2026-12-18T13:20:38.919206+00:00",
    "QUEROOFF": "2026-12-17T15:00:30.389540+00:00",
    "SALVAMEUBOLSO": "2026-12-16T16:20:29.744381+00:00",
@@ -675,7 +675,7 @@
    "SOECONOMIA": "2026-12-19T13:30:28.212856+00:00",
    "SUPERCUPOM": "2026-12-17T14:50:17.720682+00:00",
    "SUPERMERCADO": "2026-12-16T16:10:28.991857+00:00",
-   "SUPERPROMO15": "2026-12-19T18:30:27.297562+00:00",
+   "SUPERPROMO15": "2026-12-21T11:00:29.981929+00:00",
    "SUPERPROMO35": "2026-12-20T13:20:41.390466+00:00",
    "TECHMELIMAIS": "2026-12-17T17:50:30.183074+00:00",
    "TEMOFERTA": "2026-12-18T13:10:29.406854+00:00",
@@ -106235,19 +106235,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pechinchou",
-   "data": "2026-12-14T12:20:33.120760+00:00",
-   "final": 1367.0,
-   "link": "https://pechin.co/158128",
-   "loja": "mercadolivre",
-   "minimo": 1173.0,
-   "motivo": "+17% do menor preço do histórico; o post diz \"corre*\"",
-   "nome": "Máquina De Lavar Automática Consul Hasta 12kg Branco",
-   "normal": 1315.0,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/246020"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-14T12:30:34.285042+00:00",
    "final": 1886.0,
@@ -109877,6 +109864,18 @@
    "normal": 27.89,
    "nota": 55,
    "post": "https://t.me/pechinchou/247359"
+  },
+  {
+   "canal": "pelandobr",
+   "data": "2026-12-21T11:00:32.930503+00:00",
+   "final": 26.5,
+   "link": "https://pelando.promo/hSFTI",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Dove Shampoo Bond Intense Repair + Peptídeo 600ml Pump",
+   "normal": 27.89,
+   "nota": 55,
+   "post": "https://t.me/pelandobr/106326"
   }
  ],
  "radar_vistos": {
@@ -110082,6 +110081,9 @@
   "340 6 gta ps5 shopee|340": {
    "achadosdotb": "2026-12-20T16:30:49.640763+00:00"
   },
+  "360 camera colorido e27 im6 intelbras noturno visao|200": {
+   "achadosdotb": "2026-12-21T11:00:32.936675+00:00"
+  },
   "3d a1 bambu combo impressora lab mini|560": {
    "cupons_desconto": "2026-12-20T18:50:29.113807+00:00",
    "pelandobr": "2026-12-20T16:50:41.428665+00:00"
@@ -110147,7 +110149,8 @@
    "pechinchou": "2026-12-20T22:40:34.356566+00:00"
   },
   "600ml bond dove intense peptideo pump repair shampoo|20": {
-   "pechinchou": "2026-12-21T10:50:55.563265+00:00"
+   "pechinchou": "2026-12-21T10:50:55.563265+00:00",
+   "pelandobr": "2026-12-21T11:00:32.930368+00:00"
   },
   "6l eletrica panela philco ppp01p pressao|320": {
    "pechinchou": "2026-12-20T16:50:41.429535+00:00"
@@ -110247,31 +110250,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:50:26.982399+00:00"
+   "ultimo_ok": "2026-12-21T11:00:31.312006+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:50:26.183940+00:00"
+   "ultimo_ok": "2026-12-21T11:00:30.679396+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:50:28.362779+00:00"
+   "ultimo_ok": "2026-12-21T11:00:31.918912+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:50:28.968643+00:00"
+   "ultimo_ok": "2026-12-21T11:00:32.399612+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:50:29.302308+00:00"
+   "ultimo_ok": "2026-12-21T11:00:32.918725+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:50:27.491952+00:00"
+   "ultimo_ok": "2026-12-21T11:00:31.601366+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T10:50:26.625729+00:00"
+   "ultimo_ok": "2026-12-21T11:00:30.957501+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -110282,7 +110285,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T07:50:56-03:00",
+ "ultima_execucao": "2026-12-21T08:00:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -110820,8 +110823,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15571",
-   "achadosdotb/15572",
    "achadosdotb/15573",
    "achadosdotb/15574",
    "achadosdotb/15575",
@@ -111119,7 +111120,9 @@
    "achadosdotb/15867",
    "achadosdotb/15868",
    "achadosdotb/15869",
-   "achadosdotb/15870"
+   "achadosdotb/15870",
+   "achadosdotb/15871",
+   "achadosdotb/15872"
   ],
   "cupons_desconto": [
    "cupons_desconto/85170",
@@ -111424,8 +111427,6 @@
    "cupons_desconto/85469"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55660",
-   "gurudaspromos/55661",
    "gurudaspromos/55662",
    "gurudaspromos/55663",
    "gurudaspromos/55664",
@@ -111723,7 +111724,9 @@
    "gurudaspromos/55956",
    "gurudaspromos/55957",
    "gurudaspromos/55958",
-   "gurudaspromos/55959"
+   "gurudaspromos/55959",
+   "gurudaspromos/55960",
+   "gurudaspromos/55961"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -112280,7 +112283,6 @@
    "passageirodeprimeira/30238"
   ],
   "pechinchou": [
-   "pechinchou/247060",
    "pechinchou/247061",
    "pechinchou/247062",
    "pechinchou/247063",
@@ -112579,10 +112581,10 @@
    "pechinchou/247359",
    "pechinchou/247360",
    "pechinchou/247361",
-   "pechinchou/247362"
+   "pechinchou/247362",
+   "pechinchou/247363"
   ],
   "pelandobr": [
-   "pelandobr/106026",
    "pelandobr/106027",
    "pelandobr/106028",
    "pelandobr/106029",
@@ -112881,7 +112883,8 @@
    "pelandobr/106322",
    "pelandobr/106323",
    "pelandobr/106324",
-   "pelandobr/106325"
+   "pelandobr/106325",
+   "pelandobr/106326"
   ]
  }
 }
