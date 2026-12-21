@@ -494,7 +494,6 @@
    "AEDEZ03": "2026-12-17T18:00:25.204805+00:00",
    "BDBR1": "2026-12-21T14:00:40.491190+00:00",
    "BRYAM80": "2026-12-17T21:40:27.939512+00:00",
-   "FF0332": "2026-12-14T14:30:42.818719+00:00",
    "IFPBDQ1L": "2026-12-17T13:10:30.008988+00:00",
    "IFPIPJWN": "2026-12-14T16:20:22.544424+00:00",
    "IFPM8KZA": "2026-12-18T14:50:23.278781+00:00",
@@ -23945,6 +23944,10 @@
   },
   "12x 2 60 900 amazon ate cai menos motorola razr": {
    "quando": "2026-12-18T15:10:34.613846+00:00",
+   "regs": []
+  },
+  "12x 256 60 ate cai edge gb juros motorola preco pro sem": {
+   "quando": "2026-12-21T14:40:43.605464+00:00",
    "regs": []
   },
   "12x 60 amazon ate cair juros motorola preco razr sai sem volta": {
@@ -107511,18 +107514,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-14T14:40:41.902774+00:00",
-   "final": 1599.0,
-   "link": "https://tecno.click/e0v",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Natal gamer Nintendo Switch recebe melhor oferta desde julho em até 12x",
-   "normal": 1599.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15093"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-14T15:00:36.074566+00:00",
    "final": 269.4,
    "link": "https://tecno.click/1kf",
@@ -111150,6 +111141,18 @@
    "normal": 197.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15915"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-21T14:40:43.605498+00:00",
+   "final": 2698.0,
+   "link": "https://tecno.click/qra",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Motorola Edge 60 Pro 256 GB cai de preço em oferta por até 12x sem juros",
+   "normal": 2698.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15917"
   }
  ],
  "radar_vistos": {
@@ -111276,6 +111279,9 @@
   },
   "12kg cv5012wc4 lava lg seca smart vc4|4040": {
    "gurudaspromos": "2026-12-21T01:43:15.264578+00:00"
+  },
+  "12x 256 60 ate cai edge gb juros|2700": {
+   "achadosdotb": "2026-12-21T14:40:40.920748+00:00"
   },
   "13a 15 3 419 acer aspire core geracao|3420": {
    "achadosdotb": "2026-12-20T20:31:13.282846+00:00"
@@ -111556,10 +111562,6 @@
   "acompanhar fio musica pra sem te|280": {
    "gurudaspromos": "2026-12-21T12:20:56.478066+00:00"
   },
-  "adidas adizero drive masculino rc tenis|600": {
-   "pechinchou": "2026-12-20T14:40:42.770997+00:00",
-   "pelandobr": "2026-12-19T14:51:11.637755+00:00"
-  },
   "amazon metaphor ps5 refantazio|160": {
    "achadosdotb": "2026-12-20T21:01:01.922230+00:00"
   },
@@ -111583,9 +111585,6 @@
   },
   "calor chega passar|1580": {
    "gurudaspromos": "2026-12-21T12:40:25.506150+00:00"
-  },
-  "cama espaco mais quarto|1020": {
-   "gurudaspromos": "2026-12-20T14:40:42.778689+00:00"
   },
   "cama mesa portatil sofa|160": {
    "gurudaspromos": "2026-12-20T20:50:24.099874+00:00"
@@ -111654,31 +111653,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:30:30.068754+00:00"
+   "ultimo_ok": "2026-12-21T14:40:38.229586+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:30:29.163279+00:00"
+   "ultimo_ok": "2026-12-21T14:40:37.301973+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:30:31.380368+00:00"
+   "ultimo_ok": "2026-12-21T14:40:38.972170+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:30:31.800476+00:00"
+   "ultimo_ok": "2026-12-21T14:40:40.504558+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:30:32.156885+00:00"
+   "ultimo_ok": "2026-12-21T14:40:40.896186+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:30:30.981379+00:00"
+   "ultimo_ok": "2026-12-21T14:40:38.604280+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T14:30:29.579350+00:00"
+   "ultimo_ok": "2026-12-21T14:40:37.674331+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -111689,7 +111688,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T11:30:34-03:00",
+ "ultima_execucao": "2026-12-21T11:40:43-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -112227,9 +112226,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15616",
-   "achadosdotb/15617",
-   "achadosdotb/15618",
    "achadosdotb/15619",
    "achadosdotb/15620",
    "achadosdotb/15621",
@@ -112526,13 +112522,12 @@
    "achadosdotb/15912",
    "achadosdotb/15913",
    "achadosdotb/15914",
-   "achadosdotb/15915"
+   "achadosdotb/15915",
+   "achadosdotb/15916",
+   "achadosdotb/15917",
+   "achadosdotb/15918"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85173",
-   "cupons_desconto/85174",
-   "cupons_desconto/85175",
-   "cupons_desconto/85176",
    "cupons_desconto/85177",
    "cupons_desconto/85178",
    "cupons_desconto/85179",
@@ -112828,7 +112823,11 @@
    "cupons_desconto/85469",
    "cupons_desconto/85470",
    "cupons_desconto/85471",
-   "cupons_desconto/85472"
+   "cupons_desconto/85472",
+   "cupons_desconto/85473",
+   "cupons_desconto/85474",
+   "cupons_desconto/85475",
+   "cupons_desconto/85476"
   ],
   "gurudaspromos": [
    "gurudaspromos/55718",
@@ -113692,7 +113691,6 @@
    "passageirodeprimeira/30244"
   ],
   "pechinchou": [
-   "pechinchou/247119",
    "pechinchou/247120",
    "pechinchou/247121",
    "pechinchou/247122",
@@ -113991,10 +113989,10 @@
    "pechinchou/247418",
    "pechinchou/247419",
    "pechinchou/247420",
-   "pechinchou/247421"
+   "pechinchou/247421",
+   "pechinchou/247422"
   ],
   "pelandobr": [
-   "pelandobr/106058",
    "pelandobr/106059",
    "pelandobr/106060",
    "pelandobr/106061",
@@ -114293,7 +114291,8 @@
    "pelandobr/106354",
    "pelandobr/106355",
    "pelandobr/106356",
-   "pelandobr/106357"
+   "pelandobr/106357",
+   "pelandobr/106358"
   ]
  }
 }
