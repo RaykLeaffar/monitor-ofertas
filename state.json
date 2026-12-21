@@ -38256,6 +38256,20 @@
     }
    ]
   },
+  "2 bella cadeiras conjunto gold jantar": {
+   "quando": "2026-12-21T16:30:42.455002+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-21",
+     "id": "gurudaspromos/56041",
+     "nome": "Conjunto com 2 Cadeiras de Jantar Bella Gold",
+     "preco": 1350.75,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56041"
+    }
+   ]
+  },
   "2 bluetooth caixa jyx karaoke microfones som tx06": {
    "quando": "2026-12-10T01:41:00.840111+00:00",
    "regs": []
@@ -108068,18 +108082,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-14T15:50:29.799284+00:00",
-   "final": 1329.0,
-   "link": "https://tecno.click/t55",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "AMD Ryzen 7 8700F Desempenho e Eficiência",
-   "normal": 1329.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15111"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-14T16:00:36.966624+00:00",
    "final": 479.0,
    "link": "https://tecno.click/iwl",
@@ -111707,6 +111709,18 @@
    "normal": 1699.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15934"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-21T16:30:42.455029+00:00",
+   "final": 1350.75,
+   "link": "https://www.magazineluiza.com.br/a/p/jdgegggjec?promoterid=5078059&utmsource=divulgador&utmmedium=magalu&utmcampaign=5078059",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Conjunto com 2 Cadeiras de Jantar Bella Gold",
+   "normal": 1350.75,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/56041"
   }
  ],
  "radar_vistos": {
@@ -111937,6 +111951,9 @@
    "cupons_desconto": "2026-12-20T22:50:27.098197+00:00",
    "pelandobr": "2026-12-20T18:10:37.845687+00:00"
   },
+  "2 bella cadeiras conjunto gold jantar|1360": {
+   "gurudaspromos": "2026-12-21T16:30:40.661869+00:00"
+  },
   "2 boca cooktop inducao painel screen seguranca touch|340": {
    "pechinchou": "2026-12-21T01:43:15.263987+00:00"
   },
@@ -111966,6 +111983,9 @@
   },
   "220v 24000 ar btus condicionado frio pac24fi philco|2760": {
    "pechinchou": "2026-12-21T11:30:30.437009+00:00"
+  },
+  "220v 333 consul crm40mb duplex free frost geladeira|1940": {
+   "pechinchou": "2026-12-21T16:30:40.659728+00:00"
   },
   "220v 9000 ar btus condicionado electrolux frio maxcomfort|1540": {
    "pechinchou": "2026-12-20T22:34:54.361862+00:00"
@@ -112173,6 +112193,9 @@
   "bdp flyer mesh puma runner tenis|180": {
    "pechinchou": "2026-12-20T22:40:34.354923+00:00"
   },
+  "black controle dualsense midnight resposta tatil|380": {
+   "achadosdotb": "2026-12-21T16:30:40.659269+00:00"
+  },
   "cafeteira espresso multibebida passione|500": {
    "gurudaspromos": "2026-12-20T16:30:53.291674+00:00"
   },
@@ -112249,31 +112272,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T16:20:28.719494+00:00"
+   "ultimo_ok": "2026-12-21T16:30:33.255370+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T16:20:25.772261+00:00"
+   "ultimo_ok": "2026-12-21T16:30:28.718718+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T16:20:31.530256+00:00"
+   "ultimo_ok": "2026-12-21T16:30:38.573052+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T16:20:31.853459+00:00"
+   "ultimo_ok": "2026-12-21T16:30:39.963226+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T16:20:32.281840+00:00"
+   "ultimo_ok": "2026-12-21T16:30:40.626198+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T16:20:29.036987+00:00"
+   "ultimo_ok": "2026-12-21T16:30:35.782091+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T16:20:28.038879+00:00"
+   "ultimo_ok": "2026-12-21T16:30:30.412360+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -112284,7 +112307,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T13:21:01-03:00",
+ "ultima_execucao": "2026-12-21T13:30:42-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -112832,8 +112855,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15637",
-   "achadosdotb/15638",
    "achadosdotb/15639",
    "achadosdotb/15640",
    "achadosdotb/15641",
@@ -113131,7 +113152,9 @@
    "achadosdotb/15933",
    "achadosdotb/15934",
    "achadosdotb/15935",
-   "achadosdotb/15936"
+   "achadosdotb/15936",
+   "achadosdotb/15937",
+   "achadosdotb/15938"
   ],
   "cupons_desconto": [
    "cupons_desconto/85177",
@@ -113436,7 +113459,6 @@
    "cupons_desconto/85476"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55741",
    "gurudaspromos/55742",
    "gurudaspromos/55743",
    "gurudaspromos/55744",
@@ -113735,7 +113757,8 @@
    "gurudaspromos/56037",
    "gurudaspromos/56038",
    "gurudaspromos/56039",
-   "gurudaspromos/56040"
+   "gurudaspromos/56040",
+   "gurudaspromos/56041"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -113995,7 +114018,8 @@
    "melhoresdestinos/20779",
    "melhoresdestinos/20780",
    "melhoresdestinos/20781",
-   "melhoresdestinos/20782"
+   "melhoresdestinos/20782",
+   "melhoresdestinos/20783"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29948",
@@ -114300,7 +114324,6 @@
    "passageirodeprimeira/30247"
   ],
   "pechinchou": [
-   "pechinchou/247147",
    "pechinchou/247148",
    "pechinchou/247149",
    "pechinchou/247150",
@@ -114599,10 +114622,10 @@
    "pechinchou/247446",
    "pechinchou/247447",
    "pechinchou/247448",
-   "pechinchou/247449"
+   "pechinchou/247449",
+   "pechinchou/247450"
   ],
   "pelandobr": [
-   "pelandobr/106075",
    "pelandobr/106076",
    "pelandobr/106077",
    "pelandobr/106078",
@@ -114901,7 +114924,8 @@
    "pelandobr/106371",
    "pelandobr/106372",
    "pelandobr/106373",
-   "pelandobr/106374"
+   "pelandobr/106374",
+   "pelandobr/106375"
   ]
  }
 }
