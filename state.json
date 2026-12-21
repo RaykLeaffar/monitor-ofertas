@@ -192,26 +192,6 @@
    "tipo": "radar",
    "ultimo": "2026-12-18T22:00:48.699341+00:00"
   },
-  "7923f05f9f": {
-   "ativo_ate": null,
-   "chave": "radar|16 256gb 3 fe16 full hd notebook ryzen|2420|mercadolivre",
-   "chave_produto": "radar|16 256gb 3 fe16 full hd notebook ryzen|2420|mercadolivre",
-   "destino": "radar",
-   "enviado": "2026-12-13T18:30:33.665340+00:00",
-   "ids": [
-    163
-   ],
-   "link": "https://tecno.click/0fp",
-   "loja": "mercadolivre",
-   "msg": "⚡ <b>RADAR · 3% acima do menor do histórico</b>\n<b>Notebook VAIO FE16 Ryzen 3, 16 Full HD e SSD 256GB</b>\n<b>R$ 2.416</b> final\n📉 Menor em promoção: R$ 2.339 em 16/12/2025 (<a href=\"https://t.me/pechinchou/167511\">@pechinchou</a>) · típico em promoção: R$ 2.836\nHistórico: 39 promoções em 20 meses nos canais\nMercado Livre: R$ 2.416 · cupom TECHPRACASA (já no preço do post)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @achadosdotb · <a href=\"https://t.me/achadosdotb/15027\">post</a> · <a href=\"https://tecno.click/0fp\">oferta</a>",
-   "nome": "Notebook VAIO FE16 Ryzen 3, 16 Full HD e SSD 256GB",
-   "preco": 2416.0,
-   "rep": 0,
-   "status": "enviado",
-   "termo": "Notebook VAIO FE16 Ryzen 3, 16 Full HD e SSD 256GB",
-   "tipo": "radar",
-   "ultimo": "2026-12-13T18:30:33.665354+00:00"
-  },
   "8599345902": {
    "ativo_ate": null,
    "chave": "radar|11 asics excite gel tenis|200|centauro",
@@ -605,7 +585,7 @@
    "GSBMELI": "2026-12-17T19:20:23.504362+00:00",
    "GVMEL1": "2026-12-18T15:40:23.878945+00:00",
    "HSMELI": "2026-12-21T15:40:26.151526+00:00",
-   "ICMELI": "2026-12-21T18:20:25.265335+00:00",
+   "ICMELI": "2026-12-21T18:30:26.435255+00:00",
    "JCMELI": "2026-12-21T12:20:27.573442+00:00",
    "JMELIL18": "2026-12-16T16:00:31.806491+00:00",
    "JMLH18": "2026-12-16T19:20:23.366349+00:00",
@@ -625,7 +605,6 @@
    "MELI63N": "2026-12-19T18:20:26.504844+00:00",
    "MELI8R": "2026-12-17T16:10:22.146725+00:00",
    "MELIAF": "2026-12-17T16:40:21.266961+00:00",
-   "MELIASC12": "2026-12-14T18:30:27.721236+00:00",
    "MELICOMPRAAI": "2026-12-15T13:10:22.440269+00:00",
    "MELIELSEVE": "2026-12-21T14:00:40.491190+00:00",
    "MELIF8": "2026-12-21T04:10:25.192202+00:00",
@@ -641,7 +620,7 @@
    "MELIPROMOJA": "2026-12-19T18:30:27.297562+00:00",
    "MELIRH": "2026-12-15T18:40:29.087438+00:00",
    "MELISUPERCLUB": "2026-12-19T13:20:42.275499+00:00",
-   "MELITD": "2026-12-21T18:20:25.265335+00:00",
+   "MELITD": "2026-12-21T18:30:26.435255+00:00",
    "MELIVO": "2026-12-16T19:10:18.529718+00:00",
    "MELIZN": "2026-12-20T22:40:29.091120+00:00",
    "MELIZV": "2026-12-20T22:40:29.091120+00:00",
@@ -2723,10 +2702,6 @@
   "radar|16 256 apple gb iphone plus|5700|amazon": {
    "final": 5699.0,
    "quando": "2026-12-18T22:00:48.699349+00:00"
-  },
-  "radar|16 256gb 3 fe16 full hd notebook ryzen|2420|mercadolivre": {
-   "final": 2416.0,
-   "quando": "2026-12-13T18:30:33.665361+00:00"
   },
   "radar|2 asics gel masculino tenis thunderlight|140|magalu": {
    "final": 149.9,
@@ -61847,6 +61822,38 @@
     }
    ]
   },
+  "41 adidas br break liso masculino start tenis": {
+   "quando": "2026-12-21T18:30:36.869306+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-05",
+     "id": "pechinchou/233420",
+     "nome": "Tênis Casual Masculino Break Start adidas Liso",
+     "preco": 227.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/233420"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-25",
+     "id": "pechinchou/240548",
+     "nome": "Tênis Casual Masculino Break Start Adidas Liso",
+     "preco": 196.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/240548"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-21",
+     "id": "pechinchou/247482",
+     "nome": "Tênis Masculino Break Start Adidas Branco Liso 41 Br",
+     "preco": 187.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/247482"
+    }
+   ]
+  },
   "41 adidas break masculino start tenis": {
    "quando": "2026-12-15T23:40:25.819202+00:00",
    "regs": [
@@ -108167,18 +108174,6 @@
  "radar_quase": [
   {
    "canal": "gurudaspromos",
-   "data": "2026-12-14T16:40:43.097280+00:00",
-   "final": 155.96,
-   "link": "https://meli.la/2iWKV5y",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Garrafa Térmica Aerolight Fast Flow 710ml Rose Quartz Glow Stanley",
-   "normal": 155.96,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54976"
-  },
-  {
-   "canal": "gurudaspromos",
    "data": "2026-12-14T16:50:27.177917+00:00",
    "final": 925.57,
    "link": "https://meli.la/327oNJ8",
@@ -111805,6 +111800,18 @@
    "normal": 2399.0,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/56064"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-21T18:30:36.869351+00:00",
+   "final": 187.0,
+   "link": "https://pechin.co/163332",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (2 promoções em 1 meses)",
+   "nome": "Tênis Masculino Break Start Adidas Branco Liso 41 Br",
+   "normal": 211.5,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/247482"
   }
  ],
  "radar_vistos": {
@@ -112137,6 +112144,9 @@
   "27 gamer lg monitor ultragear|640": {
    "pelandobr": "2026-12-20T22:34:53.383668+00:00"
   },
+  "28 719 amazon cai desconto dot echo max|720": {
+   "achadosdotb": "2026-12-21T18:30:31.304215+00:00"
+  },
   "2x 300g creatina max titanium|60": {
    "pechinchou": "2026-12-21T13:10:47.877367+00:00"
   },
@@ -112173,6 +112183,9 @@
   },
   "40ml 70 acne controle face facial fluido fps|40": {
    "gurudaspromos": "2026-12-21T17:30:38.089190+00:00"
+  },
+  "41 adidas br break liso masculino start tenis|180": {
+   "pechinchou": "2026-12-21T18:30:31.305993+00:00"
   },
   "410l cycle defrost duplex geladeira inverter midea|2000": {
    "pechinchou": "2026-12-20T20:00:49.012005+00:00"
@@ -112349,6 +112362,9 @@
   "collection hearts iii kingdom ps5|300": {
    "achadosdotb": "2026-12-20T19:50:33.070476+00:00"
   },
+  "compacta core i7 intel mini office pc performance|1620": {
+   "achadosdotb": "2026-12-21T18:30:31.303873+00:00"
+  },
   "compativel controller efeito enhanced flux for gamesir hall|220": {
    "pechinchou": "2026-12-20T18:40:31.255765+00:00"
   },
@@ -112401,31 +112417,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T18:20:28.045625+00:00"
+   "ultimo_ok": "2026-12-21T18:30:29.882139+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T18:20:25.997627+00:00"
+   "ultimo_ok": "2026-12-21T18:30:27.278486+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T18:20:32.042140+00:00"
+   "ultimo_ok": "2026-12-21T18:30:30.719167+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T18:20:32.335708+00:00"
+   "ultimo_ok": "2026-12-21T18:30:30.996915+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T18:20:32.751758+00:00"
+   "ultimo_ok": "2026-12-21T18:30:31.284182+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T18:20:28.443576+00:00"
+   "ultimo_ok": "2026-12-21T18:30:30.237892+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T18:20:26.646397+00:00"
+   "ultimo_ok": "2026-12-21T18:30:29.332395+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -112436,7 +112452,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T15:20:49-03:00",
+ "ultima_execucao": "2026-12-21T15:30:36-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -112988,9 +113004,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15663",
-   "achadosdotb/15664",
-   "achadosdotb/15665",
    "achadosdotb/15666",
    "achadosdotb/15667",
    "achadosdotb/15668",
@@ -113287,7 +113300,10 @@
    "achadosdotb/15959",
    "achadosdotb/15960",
    "achadosdotb/15961",
-   "achadosdotb/15962"
+   "achadosdotb/15962",
+   "achadosdotb/15963",
+   "achadosdotb/15964",
+   "achadosdotb/15965"
   ],
   "cupons_desconto": [
    "cupons_desconto/85180",
@@ -113592,9 +113608,6 @@
    "cupons_desconto/85479"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55768",
-   "gurudaspromos/55769",
-   "gurudaspromos/55770",
    "gurudaspromos/55771",
    "gurudaspromos/55772",
    "gurudaspromos/55773",
@@ -113891,7 +113904,10 @@
    "gurudaspromos/56064",
    "gurudaspromos/56065",
    "gurudaspromos/56066",
-   "gurudaspromos/56067"
+   "gurudaspromos/56067",
+   "gurudaspromos/56068",
+   "gurudaspromos/56069",
+   "gurudaspromos/56070"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -114458,12 +114474,6 @@
    "passageirodeprimeira/30251"
   ],
   "pechinchou": [
-   "pechinchou/247177",
-   "pechinchou/247178",
-   "pechinchou/247179",
-   "pechinchou/247180",
-   "pechinchou/247181",
-   "pechinchou/247182",
    "pechinchou/247183",
    "pechinchou/247184",
    "pechinchou/247185",
@@ -114757,10 +114767,15 @@
    "pechinchou/247476",
    "pechinchou/247477",
    "pechinchou/247478",
-   "pechinchou/247479"
+   "pechinchou/247479",
+   "pechinchou/247480",
+   "pechinchou/247481",
+   "pechinchou/247482",
+   "pechinchou/247483",
+   "pechinchou/247484",
+   "pechinchou/247485"
   ],
   "pelandobr": [
-   "pelandobr/106095",
    "pelandobr/106096",
    "pelandobr/106097",
    "pelandobr/106098",
@@ -115059,7 +115074,8 @@
    "pelandobr/106391",
    "pelandobr/106392",
    "pelandobr/106393",
-   "pelandobr/106394"
+   "pelandobr/106394",
+   "pelandobr/106395"
   ]
  }
 }
