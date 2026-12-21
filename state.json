@@ -621,6 +621,7 @@
    "MEGADESCONTO": "2026-12-20T00:00:35.095585+00:00",
    "MEL1POK": "2026-12-19T20:50:20.395128+00:00",
    "MELI12": "2026-12-17T14:00:31.129698+00:00",
+   "MELI3E": "2026-12-21T12:10:21.016852+00:00",
    "MELI427": "2026-12-20T22:40:29.091120+00:00",
    "MELI63N": "2026-12-19T18:20:26.504844+00:00",
    "MELI8R": "2026-12-17T16:10:22.146725+00:00",
@@ -673,6 +674,7 @@
    "SHJDMEL17": "2026-12-16T13:30:22.672210+00:00",
    "SJBFJGK": "2026-12-19T12:40:21.161660+00:00",
    "SOECONOMIA": "2026-12-19T13:30:28.212856+00:00",
+   "SONOMELI": "2026-12-21T12:10:21.016852+00:00",
    "SUPERCUPOM": "2026-12-17T14:50:17.720682+00:00",
    "SUPERMERCADO": "2026-12-16T16:10:28.991857+00:00",
    "SUPERPROMO15": "2026-12-21T11:00:29.981929+00:00",
@@ -69672,6 +69674,10 @@
    "quando": "2026-12-14T03:30:29.976086+00:00",
    "regs": []
   },
+  "500 bar imersao jbl mk2 potencia soundbar": {
+   "quando": "2026-12-21T12:10:25.583679+00:00",
+   "regs": []
+  },
   "500 bivolt brastemp bre66ak free frost geladeira inox inteligente inverse litros smart": {
    "quando": "2026-12-12T03:40:48.139073+00:00",
    "regs": [
@@ -106268,18 +106274,6 @@
  "radar_quase": [
   {
    "canal": "gurudaspromos",
-   "data": "2026-12-14T13:00:39.911028+00:00",
-   "final": 370.6,
-   "link": "https://meli.la/1jfrkSS",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (3 promoções em 1 meses)",
-   "nome": "Fritadeira Air Fryer Oven 15 Litros Philco Revestimento Redstone",
-   "normal": 369.0,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/54926"
-  },
-  {
-   "canal": "gurudaspromos",
    "data": "2026-12-14T13:00:40.639177+00:00",
    "final": 3199.0,
    "link": "https://meli.la/17YhiYy",
@@ -109908,6 +109902,18 @@
    "normal": 1008.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/15880"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-21T12:10:25.583710+00:00",
+   "final": 2799.0,
+   "link": "https://tecno.click/355",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Soundbar JBL Bar 500 MK2 - Potência e Imersão",
+   "normal": 2799.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/15882"
   }
  ],
  "radar_vistos": {
@@ -110040,9 +110046,6 @@
   },
   "180hz 27 asus gamer monitor qhd rog strix|1140": {
    "pelandobr": "2026-12-21T11:10:39.359527+00:00"
-  },
-  "1kg baunilha concentrado max po pro proteina sabor|80": {
-   "pechinchou": "2026-12-20T12:00:40.507896+00:00"
   },
   "2 2026 4k 58 839 google philips smart|2840": {
    "achadosdotb": "2026-12-20T22:34:54.358473+00:00"
@@ -110178,6 +110181,12 @@
   "5 barro capixaba conjunto moqueca panelas|160": {
    "pelandobr": "2026-12-21T12:00:34.393591+00:00"
   },
+  "5 ultimas|420": {
+   "gurudaspromos": "2026-12-21T12:10:25.585395+00:00"
+  },
+  "500 bar imersao jbl mk2 potencia soundbar|2800": {
+   "achadosdotb": "2026-12-21T12:10:24.234176+00:00"
+  },
   "5000 acer lumens office projetor x1328wh|3000": {
    "achadosdotb": "2026-12-20T22:34:53.863407+00:00"
   },
@@ -110291,6 +110300,9 @@
   "ficou lavou|260": {
    "gurudaspromos": "2026-12-20T12:20:53.329801+00:00"
   },
+  "fio jogar liberdade pra sem|360": {
+   "gurudaspromos": "2026-12-21T12:10:25.585750+00:00"
+  },
   "jada puma tenis|180": {
    "cupons_desconto": "2026-12-20T16:50:34.652342+00:00"
   }
@@ -110298,31 +110310,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T12:00:33.117846+00:00"
+   "ultimo_ok": "2026-12-21T12:10:22.787695+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T12:00:32.244573+00:00"
+   "ultimo_ok": "2026-12-21T12:10:21.765849+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T12:00:33.730957+00:00"
+   "ultimo_ok": "2026-12-21T12:10:23.521989+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T12:00:34.024852+00:00"
+   "ultimo_ok": "2026-12-21T12:10:23.845945+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T12:00:34.367930+00:00"
+   "ultimo_ok": "2026-12-21T12:10:24.215237+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T12:00:33.455126+00:00"
+   "ultimo_ok": "2026-12-21T12:10:23.282872+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T12:00:32.686568+00:00"
+   "ultimo_ok": "2026-12-21T12:10:22.348336+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -110333,7 +110345,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T09:00:36-03:00",
+ "ultima_execucao": "2026-12-21T09:10:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -110871,8 +110883,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15581",
-   "achadosdotb/15582",
    "achadosdotb/15583",
    "achadosdotb/15584",
    "achadosdotb/15585",
@@ -111170,7 +111180,9 @@
    "achadosdotb/15877",
    "achadosdotb/15878",
    "achadosdotb/15879",
-   "achadosdotb/15880"
+   "achadosdotb/15880",
+   "achadosdotb/15881",
+   "achadosdotb/15882"
   ],
   "cupons_desconto": [
    "cupons_desconto/85170",
@@ -111475,9 +111487,6 @@
    "cupons_desconto/85469"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55670",
-   "gurudaspromos/55671",
-   "gurudaspromos/55672",
    "gurudaspromos/55673",
    "gurudaspromos/55674",
    "gurudaspromos/55675",
@@ -111774,7 +111783,10 @@
    "gurudaspromos/55966",
    "gurudaspromos/55967",
    "gurudaspromos/55968",
-   "gurudaspromos/55969"
+   "gurudaspromos/55969",
+   "gurudaspromos/55970",
+   "gurudaspromos/55971",
+   "gurudaspromos/55972"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -112027,7 +112039,8 @@
    "melhoresdestinos/20772",
    "melhoresdestinos/20773",
    "melhoresdestinos/20774",
-   "melhoresdestinos/20775"
+   "melhoresdestinos/20775",
+   "melhoresdestinos/20776"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29941",
@@ -112332,10 +112345,6 @@
    "passageirodeprimeira/30240"
   ],
   "pechinchou": [
-   "pechinchou/247076",
-   "pechinchou/247077",
-   "pechinchou/247078",
-   "pechinchou/247079",
    "pechinchou/247080",
    "pechinchou/247081",
    "pechinchou/247082",
@@ -112631,7 +112640,11 @@
    "pechinchou/247375",
    "pechinchou/247376",
    "pechinchou/247377",
-   "pechinchou/247378"
+   "pechinchou/247378",
+   "pechinchou/247379",
+   "pechinchou/247380",
+   "pechinchou/247381",
+   "pechinchou/247382"
   ],
   "pelandobr": [
    "pelandobr/106038",
