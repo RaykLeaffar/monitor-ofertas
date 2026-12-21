@@ -111519,6 +111519,9 @@
   "2 boca cooktop inducao painel screen seguranca touch|340": {
    "pechinchou": "2026-12-21T01:43:15.263987+00:00"
   },
+  "2 boombox caixa jyx microfones partybox som|800": {
+   "achadosdotb": "2026-12-21T16:00:36.351740+00:00"
+  },
   "2 bundle kart mario nintendo switch world|3860": {
    "achadosdotb": "2026-12-20T18:20:33.882168+00:00"
   },
@@ -111822,31 +111825,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T15:50:21.179771+00:00"
+   "ultimo_ok": "2026-12-21T16:00:33.369794+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T15:50:20.533103+00:00"
+   "ultimo_ok": "2026-12-21T16:00:31.391514+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T15:50:21.854429+00:00"
+   "ultimo_ok": "2026-12-21T16:00:35.312953+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T15:50:22.102421+00:00"
+   "ultimo_ok": "2026-12-21T16:00:35.625178+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T15:50:22.348081+00:00"
+   "ultimo_ok": "2026-12-21T16:00:36.331675+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T15:50:21.499874+00:00"
+   "ultimo_ok": "2026-12-21T16:00:33.792333+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-21T15:50:20.892819+00:00"
+   "ultimo_ok": "2026-12-21T16:00:32.894861+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -111857,7 +111860,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T12:50:38-03:00",
+ "ultima_execucao": "2026-12-21T13:00:36-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -112405,9 +112408,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15630",
-   "achadosdotb/15631",
-   "achadosdotb/15632",
    "achadosdotb/15633",
    "achadosdotb/15634",
    "achadosdotb/15635",
@@ -112704,7 +112704,10 @@
    "achadosdotb/15926",
    "achadosdotb/15927",
    "achadosdotb/15928",
-   "achadosdotb/15929"
+   "achadosdotb/15929",
+   "achadosdotb/15930",
+   "achadosdotb/15931",
+   "achadosdotb/15932"
   ],
   "cupons_desconto": [
    "cupons_desconto/85177",
@@ -113009,8 +113012,6 @@
    "cupons_desconto/85476"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55734",
-   "gurudaspromos/55735",
    "gurudaspromos/55736",
    "gurudaspromos/55737",
    "gurudaspromos/55738",
@@ -113308,7 +113309,9 @@
    "gurudaspromos/56030",
    "gurudaspromos/56031",
    "gurudaspromos/56032",
-   "gurudaspromos/56033"
+   "gurudaspromos/56033",
+   "gurudaspromos/56034",
+   "gurudaspromos/56035"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -113873,8 +113876,6 @@
    "passageirodeprimeira/30247"
   ],
   "pechinchou": [
-   "pechinchou/247140",
-   "pechinchou/247141",
    "pechinchou/247142",
    "pechinchou/247143",
    "pechinchou/247144",
@@ -114172,11 +114173,11 @@
    "pechinchou/247439",
    "pechinchou/247440",
    "pechinchou/247441",
-   "pechinchou/247442"
+   "pechinchou/247442",
+   "pechinchou/247443",
+   "pechinchou/247444"
   ],
   "pelandobr": [
-   "pelandobr/106070",
-   "pelandobr/106071",
    "pelandobr/106072",
    "pelandobr/106073",
    "pelandobr/106074",
@@ -114474,7 +114475,9 @@
    "pelandobr/106366",
    "pelandobr/106367",
    "pelandobr/106368",
-   "pelandobr/106369"
+   "pelandobr/106369",
+   "pelandobr/106370",
+   "pelandobr/106371"
   ]
  }
 }
