@@ -99877,6 +99877,38 @@
     }
    ]
   },
+  "conforto encarar horas mais trabalho": {
+   "quando": "2026-12-22T11:40:26.429618+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-10-29",
+     "id": "gurudaspromos/48046",
+     "nome": "MAIS CONFORTO PARA ENCARAR AS HORAS DE TRABALHO OU ESTUDO",
+     "preco": 399.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/48046"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-19",
+     "id": "gurudaspromos/51093",
+     "nome": "CONFORTO PRA ENCARAR ATÉ AS HORAS MAIS LONGAS DE TRABALHO",
+     "preco": 259.33,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/51093"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-22",
+     "id": "gurudaspromos/56132",
+     "nome": "MAIS CONFORTO PARA ENCARAR AS HORAS DE TRABALHO",
+     "preco": 345.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56132"
+    }
+   ]
+  },
   "conforto espaco esse merece seu trabalho": {
    "quando": "2026-12-07T16:10:52.032057+00:00",
    "regs": [
@@ -112159,19 +112191,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pechinchou",
-   "data": "2026-12-14T20:30:39.145808+00:00",
-   "final": 1809.0,
-   "link": "https://pechin.co/76206",
-   "loja": "mercadolivre",
-   "minimo": 1493.0,
-   "motivo": "+21% do menor preço do histórico; o post diz \"corre*\"",
-   "nome": "Smart Tv Aoc 50u6125 50 4k Led Bivolt",
-   "normal": 1605.26,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/246129"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-14T20:30:40.697634+00:00",
    "final": 2181.52,
@@ -115801,6 +115820,18 @@
    "normal": 9809.0,
    "nota": 65,
    "post": "https://t.me/achadosdotb/16063"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-22T11:40:26.429646+00:00",
+   "final": 345.0,
+   "link": "https://meli.la/2ji5DRw",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (2 promoções em 1 meses)",
+   "nome": "MAIS CONFORTO PARA ENCARAR AS HORAS DE TRABALHO",
+   "normal": 329.16,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/56132"
   }
  ],
  "radar_vistos": {
@@ -115948,6 +115979,9 @@
   },
   "127v 50min 8 electrolux lava loucas servicos|1800": {
    "achadosdotb": "2026-12-22T00:10:37.819691+00:00"
+  },
+  "127v 6l air fritadeira fryer led midea tela|340": {
+   "pelandobr": "2026-12-22T11:40:24.908630+00:00"
   },
   "128 16e amazon atual beneficio custo gb iphone|3040": {
    "achadosdotb": "2026-12-21T14:21:09.852637+00:00"
@@ -116275,9 +116309,6 @@
   "5 alimentacao bivolt bocas braslar cooktop embutir fogao|360": {
    "pechinchou": "2026-12-21T12:30:32.938727+00:00"
   },
-  "5 asics masculino raiden tenis|220": {
-   "pechinchou": "2026-12-21T11:40:25.768575+00:00"
-  },
   "5 barro capixaba conjunto moqueca panelas|160": {
    "pelandobr": "2026-12-21T12:00:34.393591+00:00"
   },
@@ -116362,6 +116393,9 @@
   "alexa dot echo geracao mais recente|540": {
    "achadosdotb": "2026-12-21T16:40:23.037019+00:00"
   },
+  "amarelo coluna compressor egc35 esmaltec gelagua refrigeracao|480": {
+   "pelandobr": "2026-12-22T11:40:24.913877+00:00"
+  },
   "app auricular bluetooth buds cancelamento core esportivo fone|160": {
    "pechinchou": "2026-12-21T12:40:24.765740+00:00"
   },
@@ -116431,6 +116465,9 @@
   "conexao conforto gamer h3 havit headset tripla|180": {
    "achadosdotb": "2026-12-21T19:50:48.487117+00:00"
   },
+  "conforto encarar horas mais trabalho|340": {
+   "gurudaspromos": "2026-12-22T11:40:24.916969+00:00"
+  },
   "conforto horas mais passar pc|420": {
    "gurudaspromos": "2026-12-22T11:20:46.416520+00:00"
   },
@@ -116496,31 +116533,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T11:30:33.961081+00:00"
+   "ultimo_ok": "2026-12-22T11:40:23.674442+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T11:30:33.286522+00:00"
+   "ultimo_ok": "2026-12-22T11:40:22.896840+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T11:30:34.644207+00:00"
+   "ultimo_ok": "2026-12-22T11:40:24.406525+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T11:30:35.032853+00:00"
+   "ultimo_ok": "2026-12-22T11:40:24.655325+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T11:30:35.398497+00:00"
+   "ultimo_ok": "2026-12-22T11:40:24.891983+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T11:30:34.326130+00:00"
+   "ultimo_ok": "2026-12-22T11:40:23.958604+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T11:30:33.618023+00:00"
+   "ultimo_ok": "2026-12-22T11:40:23.218167+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -116531,7 +116568,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-22T08:30:39-03:00",
+ "ultima_execucao": "2026-12-22T08:40:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -117687,10 +117724,6 @@
    "cupons_desconto/85491"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55831",
-   "gurudaspromos/55832",
-   "gurudaspromos/55833",
-   "gurudaspromos/55834",
    "gurudaspromos/55835",
    "gurudaspromos/55836",
    "gurudaspromos/55837",
@@ -117986,7 +118019,11 @@
    "gurudaspromos/56127",
    "gurudaspromos/56128",
    "gurudaspromos/56129",
-   "gurudaspromos/56130"
+   "gurudaspromos/56130",
+   "gurudaspromos/56131",
+   "gurudaspromos/56132",
+   "gurudaspromos/56133",
+   "gurudaspromos/56134"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -118556,7 +118593,6 @@
    "passageirodeprimeira/30260"
   ],
   "pechinchou": [
-   "pechinchou/247335",
    "pechinchou/247336",
    "pechinchou/247337",
    "pechinchou/247338",
@@ -118855,11 +118891,10 @@
    "pechinchou/247633",
    "pechinchou/247634",
    "pechinchou/247635",
-   "pechinchou/247636"
+   "pechinchou/247636",
+   "pechinchou/247637"
   ],
   "pelandobr": [
-   "pelandobr/106160",
-   "pelandobr/106161",
    "pelandobr/106162",
    "pelandobr/106163",
    "pelandobr/106164",
@@ -119157,7 +119192,9 @@
    "pelandobr/106456",
    "pelandobr/106457",
    "pelandobr/106458",
-   "pelandobr/106459"
+   "pelandobr/106459",
+   "pelandobr/106460",
+   "pelandobr/106461"
   ]
  }
 }
