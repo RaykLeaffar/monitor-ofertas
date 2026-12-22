@@ -116085,6 +116085,9 @@
   "401 401bmfffs airflow flex free frost geladeira hq|2760": {
    "pechinchou": "2026-12-21T18:50:49.617285+00:00"
   },
+  "40cm gabinete mdf pia riverzza suspenso veneto|160": {
+   "pechinchou": "2026-12-22T11:10:30.957118+00:00"
+  },
   "40ml 70 acne controle face facial fluido fps|40": {
    "gurudaspromos": "2026-12-21T17:30:38.089190+00:00"
   },
@@ -116366,31 +116369,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T11:00:36.038284+00:00"
+   "ultimo_ok": "2026-12-22T11:10:28.532104+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T11:00:35.221094+00:00"
+   "ultimo_ok": "2026-12-22T11:10:27.578509+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T11:00:37.947789+00:00"
+   "ultimo_ok": "2026-12-22T11:10:30.227256+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T11:00:38.206077+00:00"
+   "ultimo_ok": "2026-12-22T11:10:30.562813+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T11:00:38.477584+00:00"
+   "ultimo_ok": "2026-12-22T11:10:30.918350+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T11:00:37.615487+00:00"
+   "ultimo_ok": "2026-12-22T11:10:29.646705+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T11:00:35.593328+00:00"
+   "ultimo_ok": "2026-12-22T11:10:27.959474+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -116401,7 +116404,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-22T08:00:45-03:00",
+ "ultima_execucao": "2026-12-22T08:10:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -116953,7 +116956,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15762",
    "achadosdotb/15763",
    "achadosdotb/15764",
    "achadosdotb/15765",
@@ -117252,7 +117254,8 @@
    "achadosdotb/16058",
    "achadosdotb/16059",
    "achadosdotb/16060",
-   "achadosdotb/16061"
+   "achadosdotb/16061",
+   "achadosdotb/16062"
   ],
   "cupons_desconto": [
    "cupons_desconto/85192",
@@ -117557,7 +117560,6 @@
    "cupons_desconto/85491"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55824",
    "gurudaspromos/55825",
    "gurudaspromos/55826",
    "gurudaspromos/55827",
@@ -117856,7 +117858,8 @@
    "gurudaspromos/56120",
    "gurudaspromos/56121",
    "gurudaspromos/56122",
-   "gurudaspromos/56123"
+   "gurudaspromos/56123",
+   "gurudaspromos/56124"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -118120,10 +118123,10 @@
    "melhoresdestinos/20783",
    "melhoresdestinos/20784",
    "melhoresdestinos/20785",
-   "melhoresdestinos/20786"
+   "melhoresdestinos/20786",
+   "melhoresdestinos/20787"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/29960",
    "passageirodeprimeira/29961",
    "passageirodeprimeira/29962",
    "passageirodeprimeira/29963",
@@ -118422,12 +118425,10 @@
    "passageirodeprimeira/30256",
    "passageirodeprimeira/30257",
    "passageirodeprimeira/30258",
-   "passageirodeprimeira/30259"
+   "passageirodeprimeira/30259",
+   "passageirodeprimeira/30260"
   ],
   "pechinchou": [
-   "pechinchou/247330",
-   "pechinchou/247331",
-   "pechinchou/247332",
    "pechinchou/247333",
    "pechinchou/247334",
    "pechinchou/247335",
@@ -118724,11 +118725,12 @@
    "pechinchou/247628",
    "pechinchou/247629",
    "pechinchou/247630",
-   "pechinchou/247631"
+   "pechinchou/247631",
+   "pechinchou/247632",
+   "pechinchou/247633",
+   "pechinchou/247634"
   ],
   "pelandobr": [
-   "pelandobr/106155",
-   "pelandobr/106156",
    "pelandobr/106157",
    "pelandobr/106158",
    "pelandobr/106159",
@@ -119026,7 +119028,9 @@
    "pelandobr/106451",
    "pelandobr/106452",
    "pelandobr/106453",
-   "pelandobr/106454"
+   "pelandobr/106454",
+   "pelandobr/106455",
+   "pelandobr/106456"
   ]
  }
 }
