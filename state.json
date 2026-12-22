@@ -638,6 +638,7 @@
   "mercadolivre": {
    "10OFFPERFUMES": "2026-12-15T22:20:18.541453+00:00",
    "20BELEZA": "2026-12-18T23:20:27.888974+00:00",
+   "41MELI": "2026-12-22T16:10:39.957482+00:00",
    "6LMELI": "2026-12-20T12:20:25.280404+00:00",
    "ACHEINOMELI": "2026-12-18T12:10:17.652480+00:00",
    "ACHEIOFF": "2026-12-21T22:50:24.146530+00:00",
@@ -117928,6 +117929,9 @@
   "120hz 4k 55 oled s85h samsung smart tv|5400": {
    "achadosdotb": "2026-12-22T02:20:42.535878+00:00"
   },
+  "120kg apartamento calorias dobravel eletrica esteira exercicio fitness|480": {
+   "pechinchou": "2026-12-22T16:10:44.950006+00:00"
+  },
   "120w ambiente animar potente pra qualquer som|880": {
    "gurudaspromos": "2026-12-22T15:20:50.899900+00:00"
   },
@@ -118500,31 +118504,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T16:00:36.219750+00:00"
+   "ultimo_ok": "2026-12-22T16:10:42.897094+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T16:00:32.104203+00:00"
+   "ultimo_ok": "2026-12-22T16:10:40.734718+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T16:00:37.048164+00:00"
+   "ultimo_ok": "2026-12-22T16:10:43.672924+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T16:00:38.473892+00:00"
+   "ultimo_ok": "2026-12-22T16:10:43.997561+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T16:00:38.908690+00:00"
+   "ultimo_ok": "2026-12-22T16:10:44.924439+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T16:00:36.665589+00:00"
+   "ultimo_ok": "2026-12-22T16:10:43.310656+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T16:00:35.859891+00:00"
+   "ultimo_ok": "2026-12-22T16:10:42.493768+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -118535,7 +118539,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-22T13:00:41-03:00",
+ "ultima_execucao": "2026-12-22T13:10:44-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -119096,7 +119100,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15815",
    "achadosdotb/15816",
    "achadosdotb/15817",
    "achadosdotb/15818",
@@ -119395,7 +119398,8 @@
    "achadosdotb/16112",
    "achadosdotb/16113",
    "achadosdotb/16114",
-   "achadosdotb/16115"
+   "achadosdotb/16115",
+   "achadosdotb/16116"
   ],
   "cupons_desconto": [
    "cupons_desconto/85198",
@@ -119700,7 +119704,6 @@
    "cupons_desconto/85497"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55893",
    "gurudaspromos/55894",
    "gurudaspromos/55895",
    "gurudaspromos/55896",
@@ -119999,7 +120002,8 @@
    "gurudaspromos/56189",
    "gurudaspromos/56190",
    "gurudaspromos/56191",
-   "gurudaspromos/56192"
+   "gurudaspromos/56192",
+   "gurudaspromos/56193"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -120273,7 +120277,6 @@
    "melhoresdestinos/20793"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/29968",
    "passageirodeprimeira/29969",
    "passageirodeprimeira/29970",
    "passageirodeprimeira/29971",
@@ -120572,10 +120575,10 @@
    "passageirodeprimeira/30264",
    "passageirodeprimeira/30265",
    "passageirodeprimeira/30266",
-   "passageirodeprimeira/30267"
+   "passageirodeprimeira/30267",
+   "passageirodeprimeira/30268"
   ],
   "pechinchou": [
-   "pechinchou/247391",
    "pechinchou/247392",
    "pechinchou/247393",
    "pechinchou/247394",
@@ -120874,11 +120877,10 @@
    "pechinchou/247688",
    "pechinchou/247689",
    "pechinchou/247690",
-   "pechinchou/247691"
+   "pechinchou/247691",
+   "pechinchou/247692"
   ],
   "pelandobr": [
-   "pelandobr/106203",
-   "pelandobr/106204",
    "pelandobr/106205",
    "pelandobr/106206",
    "pelandobr/106207",
@@ -121176,7 +121178,9 @@
    "pelandobr/106499",
    "pelandobr/106500",
    "pelandobr/106501",
-   "pelandobr/106502"
+   "pelandobr/106502",
+   "pelandobr/106503",
+   "pelandobr/106504"
   ]
  }
 }
