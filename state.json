@@ -756,7 +756,7 @@
    "PAGUEMENOS": "2026-12-17T20:30:30.223112+00:00",
    "PARABABYS": "2026-12-15T18:20:19.474507+00:00",
    "PECHINCHA": "2026-12-19T18:50:21.346786+00:00",
-   "PEGUEIJA": "2026-12-22T11:50:23.078250+00:00",
+   "PEGUEIJA": "2026-12-22T18:06:11.254309+00:00",
    "PERFUMES10OFF": "2026-12-17T02:00:28.153602+00:00",
    "PLANETA12": "2026-12-22T01:20:23.855965+00:00",
    "POUPAAGORA": "2026-12-21T13:40:18.694711+00:00",
@@ -118182,6 +118182,9 @@
   "200ml 70 fps nivea protetor solar sun|40": {
    "pelandobr": "2026-12-21T20:51:07.732471+00:00"
   },
+  "2025 4k 85p8l google qled smart tcl tv|7320": {
+   "achadosdotb": "2026-12-22T18:06:28.323061+00:00"
+  },
   "2026 4k 75 75p7l google qled smart tcl|2280": {
    "cupons_desconto": "2026-12-21T22:40:32.853482+00:00"
   },
@@ -118308,6 +118311,9 @@
   "43 43un85c 4k alexa integrada lg smart tv|1740": {
    "achadosdotb": "2026-12-21T21:50:36.228419+00:00"
   },
+  "435l bivolt black free frost geladeira inox inverse|3500": {
+   "pechinchou": "2026-12-22T18:06:28.327064+00:00"
+  },
   "455 consul crm56mb duplex free frost geladeira litros|2880": {
    "pechinchou": "2026-12-22T18:00:49.492821+00:00"
   },
@@ -118407,6 +118413,9 @@
   },
   "6 alexa amazfit amoled bip gps smartwatch|460": {
    "pelandobr": "2026-12-22T12:20:47.465801+00:00"
+  },
+  "6 antiaderente brinox carbono ceramic easy jogo life|240": {
+   "pechinchou": "2026-12-22T18:06:28.326770+00:00"
   },
   "6 ax fi force intelbras roteador twibi wi|380": {
    "achadosdotb": "2026-12-22T15:40:38.153585+00:00"
@@ -118590,31 +118599,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T18:00:37.230219+00:00"
+   "ultimo_ok": "2026-12-22T18:06:20.773497+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T18:00:36.260306+00:00"
+   "ultimo_ok": "2026-12-22T18:06:14.322965+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T18:00:44.315043+00:00"
+   "ultimo_ok": "2026-12-22T18:06:27.415180+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T18:00:45.116537+00:00"
+   "ultimo_ok": "2026-12-22T18:06:27.662108+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T18:00:45.541456+00:00"
+   "ultimo_ok": "2026-12-22T18:06:28.308533+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T18:00:41.797468+00:00"
+   "ultimo_ok": "2026-12-22T18:06:22.468293+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T18:00:36.706567+00:00"
+   "ultimo_ok": "2026-12-22T18:06:16.018100+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -118625,7 +118634,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-22T15:00:49-03:00",
+ "ultima_execucao": "2026-12-22T15:06:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -119195,8 +119204,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15829",
-   "achadosdotb/15830",
    "achadosdotb/15831",
    "achadosdotb/15832",
    "achadosdotb/15833",
@@ -119494,7 +119501,9 @@
    "achadosdotb/16127",
    "achadosdotb/16128",
    "achadosdotb/16129",
-   "achadosdotb/16130"
+   "achadosdotb/16130",
+   "achadosdotb/16131",
+   "achadosdotb/16132"
   ],
   "cupons_desconto": [
    "cupons_desconto/85201",
@@ -120372,7 +120381,8 @@
    "melhoresdestinos/20793",
    "melhoresdestinos/20794",
    "melhoresdestinos/20795",
-   "melhoresdestinos/20796"
+   "melhoresdestinos/20796",
+   "melhoresdestinos/20797"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29972",
@@ -120677,9 +120687,6 @@
    "passageirodeprimeira/30271"
   ],
   "pechinchou": [
-   "pechinchou/247423",
-   "pechinchou/247424",
-   "pechinchou/247425",
    "pechinchou/247426",
    "pechinchou/247427",
    "pechinchou/247428",
@@ -120976,7 +120983,10 @@
    "pechinchou/247720",
    "pechinchou/247721",
    "pechinchou/247722",
-   "pechinchou/247723"
+   "pechinchou/247723",
+   "pechinchou/247724",
+   "pechinchou/247725",
+   "pechinchou/247726"
   ],
   "pelandobr": [
    "pelandobr/106222",
