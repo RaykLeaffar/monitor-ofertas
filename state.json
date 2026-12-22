@@ -120895,6 +120895,9 @@
   "driving feedback force g920 logitech volante|1380": {
    "achadosdotb": "2026-12-22T03:20:40.479611+00:00"
   },
+  "e30 full hd leisure portatil projetor vankyo wifi|280": {
+   "pelandobr": "2026-12-22T22:58:07.066013+00:00"
+  },
   "ebernon low masculino nike tenis|140": {
    "pechinchou": "2026-12-22T12:30:37.572391+00:00"
   },
@@ -120920,31 +120923,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T22:50:21.239427+00:00"
+   "ultimo_ok": "2026-12-22T22:58:06.149963+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T22:50:20.755598+00:00"
+   "ultimo_ok": "2026-12-22T22:58:05.718855+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T22:50:21.838530+00:00"
+   "ultimo_ok": "2026-12-22T22:58:06.620752+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T22:50:22.045413+00:00"
+   "ultimo_ok": "2026-12-22T22:58:06.824549+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T22:50:22.273418+00:00"
+   "ultimo_ok": "2026-12-22T22:58:07.047321+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T22:50:21.598341+00:00"
+   "ultimo_ok": "2026-12-22T22:58:06.404263+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T22:50:20.993836+00:00"
+   "ultimo_ok": "2026-12-22T22:58:05.919109+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -120955,7 +120958,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-22T19:50:35-03:00",
+ "ultima_execucao": "2026-12-22T19:58:07-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -122129,7 +122132,6 @@
    "cupons_desconto/85510"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55955",
    "gurudaspromos/55956",
    "gurudaspromos/55957",
    "gurudaspromos/55958",
@@ -122428,7 +122430,8 @@
    "gurudaspromos/56251",
    "gurudaspromos/56252",
    "gurudaspromos/56253",
-   "gurudaspromos/56254"
+   "gurudaspromos/56254",
+   "gurudaspromos/56255"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -123011,7 +123014,6 @@
    "passageirodeprimeira/30278"
   ],
   "pechinchou": [
-   "pechinchou/247507",
    "pechinchou/247508",
    "pechinchou/247509",
    "pechinchou/247510",
@@ -123310,10 +123312,10 @@
    "pechinchou/247804",
    "pechinchou/247805",
    "pechinchou/247806",
-   "pechinchou/247807"
+   "pechinchou/247807",
+   "pechinchou/247808"
   ],
   "pelandobr": [
-   "pelandobr/106260",
    "pelandobr/106261",
    "pelandobr/106262",
    "pelandobr/106263",
@@ -123612,7 +123614,8 @@
    "pelandobr/106556",
    "pelandobr/106557",
    "pelandobr/106558",
-   "pelandobr/106559"
+   "pelandobr/106559",
+   "pelandobr/106560"
   ]
  }
 }
