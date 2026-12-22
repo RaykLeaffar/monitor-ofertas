@@ -710,7 +710,7 @@
    "LEVEAGORA25": "2026-12-22T13:30:29.725226+00:00",
    "LEVEAGORA35": "2026-12-22T00:30:31.423158+00:00",
    "LIQUIDA": "2026-12-18T18:10:44.820694+00:00",
-   "LVMELI": "2026-12-22T18:50:24.427490+00:00",
+   "LVMELI": "2026-12-22T19:10:27.603678+00:00",
    "M26ELI": "2026-12-16T13:30:22.672210+00:00",
    "MAISOFERTA": "2026-12-22T17:30:28.173980+00:00",
    "MAISOFERTAS15": "2026-12-20T23:20:22.096696+00:00",
@@ -99841,6 +99841,731 @@
     }
    ]
   },
+  "brinox": {
+   "quando": "2026-12-22T19:10:42.232795+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-07-29",
+     "id": "cupons_desconto/68656",
+     "nome": "Parcelado NacionalMagalu Jogo de Panelas Brinox Revestimento Cerâmico de Alumíni",
+     "preco": 474.9,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/68656"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-08-08",
+     "id": "cupons_desconto/69146",
+     "nome": "Jogo de Panelas Brinox Ceramic Life Smart Plus Vanilla - 8 Peças",
+     "preco": 522.49,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/69146"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-09-05",
+     "id": "cupons_desconto/70230",
+     "nome": "Porta-Tempero de Vidro 10 Peças Brinox Lock & Stock",
+     "preco": 34.29,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/70230"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-09-16",
+     "id": "cupons_desconto/70617",
+     "nome": "Parcelado Brinox - Panela de Pressão Antiaderente Ceramic Life com Fundo de Indu",
+     "preco": 271.83,
+     "qtd": [
+      4200.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/70617"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-10-10",
+     "id": "cupons_desconto/71674",
+     "nome": "Parcelado Chaleira com Apito 2,7L Brinox com Indução Roma",
+     "preco": 69.99,
+     "qtd": [
+      2700.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/71674"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-11-08",
+     "id": "cupons_desconto/73124",
+     "nome": "Jogo de Potes de Vidro Brinox com Tampa Retangular Lock & Stock 640ml 10 Peças",
+     "preco": 98.91,
+     "qtd": [
+      640.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/73124"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-11-30",
+     "id": "cupons_desconto/74732",
+     "nome": "Jogo De Panelas Brinox Smart Plus Ceramic Life - 6 Peças",
+     "preco": 318.42,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/74732"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-11-30",
+     "id": "cupons_desconto/74746",
+     "nome": "Panela de Pressão Brinox 4,2L Ceramic Life Pressure",
+     "preco": 151.91,
+     "qtd": [
+      4200.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/74746"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-12-28",
+     "id": "cupons_desconto/75728",
+     "nome": "Parcelado Brinox - Jogo de Panelas 6 Peças com Fundo de Indução Ceramic Life Bot",
+     "preco": 388.55,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/75728"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-02-11",
+     "id": "cupons_desconto/77020",
+     "nome": "Jogo de Panelas Brinox Revestimento Cerâmico de Alumínio Preto 5 Peças Carbon Ce",
+     "preco": 425.9,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/77020"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-03-13",
+     "id": "cupons_desconto/77819",
+     "nome": "Brinox Jogo de Panelas Antiaderente 5 Peças Indução",
+     "preco": 144.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/77819"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-03-19",
+     "id": "cupons_desconto/78046",
+     "nome": "MagaluNacionalOferta Relâmpago Jogo de Panelas Brinox Revestimento Cerâmico de A",
+     "preco": 402.9,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/78046"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-04-24",
+     "id": "cupons_desconto/78999",
+     "nome": "APP Jogo de Panelas Brinox Ceramic Life",
+     "preco": 424.86,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/78999"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-05-06",
+     "id": "cupons_desconto/79370",
+     "nome": "Jogo de Panelas Brinox Revestimento Cerâmico de Alumínio Preto 5 Peças Carbon Ce",
+     "preco": 489.9,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/79370"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-05-31",
+     "id": "cupons_desconto/80061",
+     "nome": "Conjunto de panelas 8 pecas ceramic life smart plus vanilla &8211 brinox",
+     "preco": 449.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/80061"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-06-21",
+     "id": "cupons_desconto/80663",
+     "nome": "Jogo de Panelas Brinox Revestimento Cerâmico Preto 5 Peças Carbon Ceramic Life",
+     "preco": 431.1,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/80663"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-08-11",
+     "id": "cupons_desconto/82195",
+     "nome": "APP Oferta Relâmpago Jogo de Potes de Vidro Hermético Brinox com Tampa Redondo E",
+     "preco": 59.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/82195"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-08-20",
+     "id": "cupons_desconto/82427",
+     "nome": "Brinox - Faqueiro Siena 42 Peças - Aço Inox",
+     "preco": 99.08,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/82427"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-09-19",
+     "id": "cupons_desconto/83139",
+     "nome": "Chaleira Brinox 2,7 L Com Apito Linha Roma Preto Marble",
+     "preco": 63.0,
+     "qtd": [
+      2700.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/83139"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-09-30",
+     "id": "cupons_desconto/83390",
+     "nome": "Jogo De Panelas Smart Plus Vanilla Indução Cerâmico 5peças Brinox 4774101",
+     "preco": 305.99,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/83390"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-01-28",
+     "id": "pelandobr/67804",
+     "nome": "R$ 441,00 Jogo De Panelas Ceramic Life Brinox Smart Plus 8 Peças Vanilla",
+     "preco": 441.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/67804"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-03-30",
+     "id": "pelandobr/70874",
+     "nome": "R$ 338,00 Jogo de Panelas Brinox Antiaderente Ceramic Life Smart Plus com Induçã",
+     "preco": 338.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/70874"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-11-22",
+     "id": "pelandobr/81768",
+     "nome": "236 - Brinox Faca Santoku 7 Infinity Aço Inox",
+     "preco": 59.89,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/81768"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-02-14",
+     "id": "pelandobr/85291",
+     "nome": "215 - Jogo De Panelas Ceramic Life Organika 5 Peças Com Indução Brinox",
+     "preco": 258.74,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/85291"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-04-08",
+     "id": "pelandobr/87307",
+     "nome": "App Faqueiro Brinox Inox 20 Peças Veneza",
+     "preco": 8.56,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/87307"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-05-05",
+     "id": "pelandobr/88290",
+     "nome": "APP Jogo de Potes de Vidro Hermético Brinox com Tampa Redondo Ekko 7 Peças",
+     "preco": 39.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/88290"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-05-08",
+     "id": "pelandobr/88419",
+     "nome": "App Porta-tempero de Vidro 10 Peças Brinox",
+     "preco": 20.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/88419"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-05",
+     "id": "pelandobr/99991",
+     "nome": "Lixeira Inox com Tampa com Pedal 3L Brinox Spin",
+     "preco": 29.0,
+     "qtd": [
+      3000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/99991"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-05",
+     "id": "pelandobr/100002",
+     "nome": "Faca do Chef Brinox 8 Infinity",
+     "preco": 65.53,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/100002"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-06",
+     "id": "pelandobr/100142",
+     "nome": "Panela Pressão Brinox 4,2l Indução Preta",
+     "preco": 92.55,
+     "qtd": [
+      4200.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/100142"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-08",
+     "id": "pelandobr/100483",
+     "nome": "Panela De Pressão Brinox Vanilla 5,41 Indução Ceramic Life C Creme",
+     "preco": 166.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/100483"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-08",
+     "id": "pelandobr/100502",
+     "nome": "Brinox - Panela de Pressão Antiaderente Ceramic Life Pressure 5,4L com Fundo de ",
+     "preco": 161.0,
+     "qtd": [
+      5400.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/100502"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-08",
+     "id": "pelandobr/100508",
+     "nome": "Jogo Panelas Brinox Carbon Ceramic Life",
+     "preco": 341.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/100508"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-15",
+     "id": "pelandobr/101479",
+     "nome": "Panela Pressão Brinox 4,2l Indução Preta",
+     "preco": 106.0,
+     "qtd": [
+      4200.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/101479"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-21",
+     "id": "pelandobr/102458",
+     "nome": "Conjunto Fondue Brinox 10 Peças Inox",
+     "preco": 29.99,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/102458"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-28",
+     "id": "pelandobr/103532",
+     "nome": "Jogo Panelas Brinox Antiaderente 8 Peças",
+     "preco": 187.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/103532"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-29",
+     "id": "pelandobr/103617",
+     "nome": "Panela de Pressão Brinox 4,2L Bege Vanilla",
+     "preco": 99.0,
+     "qtd": [
+      4200.0,
+      "ml"
+     ],
+     "url": "https://t.me/pelandobr/103617"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-01",
+     "id": "pelandobr/103887",
+     "nome": "Conjunto de Frigideiras Brinox Stone Preto 2 Peças",
+     "preco": 59.9,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/103887"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-13",
+     "id": "pelandobr/105391",
+     "nome": "Frigideira Wok 26Cm Antiaderente Vermelho - Brinox",
+     "preco": 37.91,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/105391"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-01",
+     "id": "pechinchou/243378",
+     "nome": "Panela De Pressão Ceramic Life Pressure 4,2l Com Indução Vanilla Brinox",
+     "preco": 213.0,
+     "qtd": [
+      4200.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/243378"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-01",
+     "id": "pechinchou/243411",
+     "nome": "Brinox - Jogo de Panelas 4 Peças com Fundo de Indução Antiaderente Ceramic Life ",
+     "preco": 460.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/243411"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-01",
+     "id": "pechinchou/243494",
+     "nome": "Jogo de Panelas Ceramic Life Smart Plus 8 Peças Vanilla Brinox",
+     "preco": 446.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/243494"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-02",
+     "id": "pechinchou/243695",
+     "nome": "Jogo de Panelas Brinox Revestimento Cerâmico de Alumínio Vermelho e Cinza 8 Peça",
+     "preco": 397.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/243695"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-06",
+     "id": "pechinchou/244308",
+     "nome": "Jogo De Panelas Brinox Smart Style 10 Peças Revestimento",
+     "preco": 246.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/244308"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-07",
+     "id": "pechinchou/244446",
+     "nome": "APP Jogo de Potes de Vidro Brinox com Tampa Redondo 500ml e 1L Ekko 4 Peças, 500",
+     "preco": 39.0,
+     "qtd": [
+      500.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/244446"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-07",
+     "id": "pechinchou/244600",
+     "nome": "Brinox - Jogo De Panelas Antiaderente Ceramic Life 6 Peças Easy - Carbono Cinza-",
+     "preco": 229.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/244600"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-08",
+     "id": "pechinchou/244808",
+     "nome": "Panela De Pressão Brinox 4,2l Indução Preta 4952/512",
+     "preco": 111.0,
+     "qtd": [
+      4200.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/244808"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-10",
+     "id": "pechinchou/245155",
+     "nome": "Brinox, Jogo de Panelas Brinox Antiaderente Topázio 10 Peças Cinza Range",
+     "preco": 189.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245155"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-10",
+     "id": "pechinchou/245209",
+     "nome": "Brinox - Jogo De Panelas Antiaderente Ceramic Life 6 Peças Easy - Carbono",
+     "preco": 212.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245209"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-11",
+     "id": "pechinchou/245355",
+     "nome": "Jogo De Panelas Brinox Cerâmico 5 Pçs Carbon Ceramic Indução Cor Preto",
+     "preco": 368.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245355"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-11",
+     "id": "pechinchou/245465",
+     "nome": "Jogo De Panelas Brinox Cerâmico 5 Pçs Carbon Ceramic Indução Cor Preto",
+     "preco": 311.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245465"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245557",
+     "nome": "Brinox - Jogo De Panelas Antiaderente Ceramic Life 6 Peças Easy - Carbono",
+     "preco": 186.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245557"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245559",
+     "nome": "Brinox - Jogo De Panelas Antiaderente Ceramic Life 6 Peças Easy - Carbono",
+     "preco": 186.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245559"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-12",
+     "id": "pechinchou/245737",
+     "nome": "Conj De Panelas 8 Peças Ceramic Life Smart Plus Vanilla - Brinox",
+     "preco": 332.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/245737"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-14",
+     "id": "pechinchou/246174",
+     "nome": "Jogo de Panelas Brinox Revestimento Cerâmico Preto 5 Peças Carbon Ceramic Life, ",
+     "preco": 365.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/246174"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-15",
+     "id": "pechinchou/246214",
+     "nome": "Brinox - Jogo de Panelas 4 Peças com Fundo de Indução Antiaderente Ceramic Life ",
+     "preco": 436.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/246214"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-15",
+     "id": "pechinchou/246374",
+     "nome": "Conjunto de Tigelas Brinox 3 Peças Suprema Aço Inox",
+     "preco": 54.05,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/246374"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-16",
+     "id": "pechinchou/246585",
+     "nome": "Conjunto de Tigelas Brinox 3 Peças Suprema Aço Inox",
+     "preco": 51.3,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/246585"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-22",
+     "id": "pechinchou/247725",
+     "nome": "Brinox - Jogo De Panelas Antiaderente Ceramic Life 6 Peças Easy - Carbono",
+     "preco": 249.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/247725"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-11",
+     "id": "gurudaspromos/49910",
+     "nome": "Jogo de Panelas Brinox Antiaderente Ceramic Life 8 Peças",
+     "preco": 499.99,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/49910"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-16",
+     "id": "gurudaspromos/50659",
+     "nome": "Panela De Pressao Brinox 42L",
+     "preco": 106.0,
+     "qtd": [
+      42000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/50659"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-23",
+     "id": "gurudaspromos/51626",
+     "nome": "Jogo De Panelas Indução Brinox Cerâmica 7 Peças Easy Gris",
+     "preco": 266.4,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/51626"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-25",
+     "id": "gurudaspromos/51866",
+     "nome": "BRINOX CAPRICHOU NESSE CONJUNTO",
+     "preco": 407.99,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/51866"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-25",
+     "id": "gurudaspromos/51920",
+     "nome": "BRINOX É DAQUELAS MARCAS QUE DEIXAM A COZINHA MAIS COMPLETA",
+     "preco": 383.66,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/51920"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-26",
+     "id": "gurudaspromos/52109",
+     "nome": "Jogo de Panelas Brinox Fit 10 peças",
+     "preco": 332.49,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/52109"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-27",
+     "id": "gurudaspromos/52465",
+     "nome": "Chaleira de Inox com Apito Brinox 3 L",
+     "preco": 94.99,
+     "qtd": [
+      3000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/52465"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-29",
+     "id": "gurudaspromos/52741",
+     "nome": "BRINOX É UMA ÓTIMA ESCOLHA PRA DEIXAR A COZINHA MAIS BONITA E EQUIPADA",
+     "preco": 286.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/52741"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-05",
+     "id": "gurudaspromos/53646",
+     "nome": "Leiteira Brinox de Alumínio",
+     "preco": 44.98,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/53646"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-09",
+     "id": "gurudaspromos/54116",
+     "nome": "É DA BRINOX",
+     "preco": 111.53,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54116"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-09",
+     "id": "gurudaspromos/54130",
+     "nome": "PANELA DE PRESSÃO BRINOX COMPATÍVEL COM INDUÇÃO",
+     "preco": 111.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54130"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-11",
+     "id": "gurudaspromos/54570",
+     "nome": "Jogo de Potes de Vidro Brinox",
+     "preco": 43.02,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54570"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-13",
+     "id": "gurudaspromos/54819",
+     "nome": "Jogo De Panelas Antiaderente 6pc Sirius Vanilla Brinox",
+     "preco": 602.1,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54819"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-14",
+     "id": "gurudaspromos/54991",
+     "nome": "Jogo de Potes de Vidro Hermético Brinox",
+     "preco": 77.5,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/54991"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-17",
+     "id": "gurudaspromos/55424",
+     "nome": "Brinox Jogo De Panelas Antiaderente Ceramic Life 6 Peças Easy",
+     "preco": 249.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55424"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-22",
+     "id": "gurudaspromos/56222",
+     "nome": "É DA BRINOX",
+     "preco": 589.91,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56222"
+    }
+   ]
+  },
   "brown fio husky mecanico nomadic rgb sem teclado": {
    "quando": "2026-12-07T19:00:51.166577+00:00",
    "regs": []
@@ -118053,6 +118778,9 @@
   "086 2 4k 55 hi hisense qled smart|2080": {
    "achadosdotb": "2026-12-22T01:40:26.844014+00:00"
   },
+  "1 1000w 110v 5 britania multiprocessador|200": {
+   "achadosdotb": "2026-12-22T19:10:35.145080+00:00"
+  },
   "1 127v 2 40cm arno force mesa ou|220": {
    "achadosdotb": "2026-12-22T13:50:42.428359+00:00"
   },
@@ -118166,9 +118894,6 @@
   },
   "144hz 1ms 23 8 full gigabyte hd monitor|500": {
    "pelandobr": "2026-12-22T12:40:51.624822+00:00"
-  },
-  "144hz 27 699 ips lg monitor ultragear|700": {
-   "achadosdotb": "2026-12-21T19:10:29.797060+00:00"
   },
   "145g creme hidratacao hidratante nivea profunda|20": {
    "pelandobr": "2026-12-22T12:50:41.428284+00:00"
@@ -118452,9 +119177,6 @@
   "4k 55 led m75h mini samsung smart tv|2780": {
    "achadosdotb": "2026-12-21T20:51:10.106844+00:00"
   },
-  "4k 60 audio dolby fi led p60crb philco|2620": {
-   "pechinchou": "2026-12-21T19:10:29.799774+00:00"
-  },
   "4k 65 advanced p7l polegadas qled smart tcl|3120": {
    "gurudaspromos": "2026-12-21T22:30:27.237277+00:00"
   },
@@ -118611,6 +119333,9 @@
   "bone casual club nike|80": {
    "pelandobr": "2026-12-21T19:22:52.508317+00:00"
   },
+  "brinox|580": {
+   "gurudaspromos": "2026-12-22T19:10:35.153074+00:00"
+  },
   "c14 dia leve notebook positivo tarefas|1900": {
    "achadosdotb": "2026-12-22T01:10:43.716906+00:00"
   },
@@ -118668,10 +119393,6 @@
   "g403 gamer hero logitech mouse rgb|180": {
    "achadosdotb": "2026-12-22T16:20:42.647793+00:00"
   },
-  "jaqueta jeans levis masculina trucker|300": {
-   "cupons_desconto": "2026-12-21T18:50:43.887870+00:00",
-   "pelandobr": "2026-12-21T19:10:29.795856+00:00"
-  },
   "masculino nike nz shox tenis|640": {
    "cupons_desconto": "2026-12-21T20:51:06.851843+00:00"
   }
@@ -118679,31 +119400,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T19:00:34.543834+00:00"
+   "ultimo_ok": "2026-12-22T19:10:32.356264+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T19:00:31.807033+00:00"
+   "ultimo_ok": "2026-12-22T19:10:28.783707+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T19:00:38.977417+00:00"
+   "ultimo_ok": "2026-12-22T19:10:33.971330+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T19:00:41.236599+00:00"
+   "ultimo_ok": "2026-12-22T19:10:34.316457+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T19:00:44.286750+00:00"
+   "ultimo_ok": "2026-12-22T19:10:35.117896+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T19:00:36.267264+00:00"
+   "ultimo_ok": "2026-12-22T19:10:32.822411+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T19:00:34.072496+00:00"
+   "ultimo_ok": "2026-12-22T19:10:29.163504+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -118714,7 +119435,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-22T16:00:46-03:00",
+ "ultima_execucao": "2026-12-22T16:10:42-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -119284,8 +120005,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15835",
-   "achadosdotb/15836",
    "achadosdotb/15837",
    "achadosdotb/15838",
    "achadosdotb/15839",
@@ -119583,7 +120302,9 @@
    "achadosdotb/16133",
    "achadosdotb/16134",
    "achadosdotb/16135",
-   "achadosdotb/16136"
+   "achadosdotb/16136",
+   "achadosdotb/16137",
+   "achadosdotb/16138"
   ],
   "cupons_desconto": [
    "cupons_desconto/85204",
@@ -119888,9 +120609,6 @@
    "cupons_desconto/85503"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55920",
-   "gurudaspromos/55921",
-   "gurudaspromos/55922",
    "gurudaspromos/55923",
    "gurudaspromos/55924",
    "gurudaspromos/55925",
@@ -120187,7 +120905,10 @@
    "gurudaspromos/56216",
    "gurudaspromos/56217",
    "gurudaspromos/56218",
-   "gurudaspromos/56219"
+   "gurudaspromos/56219",
+   "gurudaspromos/56220",
+   "gurudaspromos/56221",
+   "gurudaspromos/56222"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -121070,8 +121791,6 @@
    "pechinchou/247750"
   ],
   "pelandobr": [
-   "pelandobr/106228",
-   "pelandobr/106229",
    "pelandobr/106230",
    "pelandobr/106231",
    "pelandobr/106232",
@@ -121369,7 +122088,9 @@
    "pelandobr/106524",
    "pelandobr/106525",
    "pelandobr/106526",
-   "pelandobr/106527"
+   "pelandobr/106527",
+   "pelandobr/106528",
+   "pelandobr/106529"
   ]
  }
 }
