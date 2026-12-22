@@ -673,7 +673,6 @@
    "CLIENTETOP": "2026-12-22T12:00:32.604770+00:00",
    "COMPRAS": "2026-12-19T22:30:25.779345+00:00",
    "CORREAQUIML25": "2026-12-19T16:10:24.362187+00:00",
-   "CORREQUETEM": "2026-12-15T22:40:23.509280+00:00",
    "CUPOMAQUI": "2026-12-17T17:30:22.097909+00:00",
    "CUPOMDISPONIVEL30": "2026-12-16T23:00:26.222844+00:00",
    "CUPOMNAHORA30": "2026-12-21T18:40:24.993919+00:00",
@@ -14204,6 +14203,20 @@
       "ml"
      ],
      "url": "https://t.me/gurudaspromos/40045"
+    }
+   ]
+  },
+  "110v 1300w eletrica marmore serra wap": {
+   "quando": "2026-12-22T22:40:28.802057+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-22",
+     "id": "gurudaspromos/56252",
+     "nome": "Serra Marmore Eletrica Wap 1300W 110V",
+     "preco": 162.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56252"
     }
    ]
   },
@@ -116644,18 +116657,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-15T14:00:30.319898+00:00",
-   "final": 1645.1,
-   "link": "https://tecno.click/52y",
-   "loja": "magalu",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Lenovo Idea Tab 128 GB tem o melhor preço atual no Magazine Luiza",
-   "normal": 1645.1,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15254"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-15T14:30:30.885830+00:00",
    "final": 1799.1,
    "link": "https://tecno.click/3ur",
@@ -120281,6 +120282,18 @@
    "normal": 66.24,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/56245"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-22T22:40:28.802093+00:00",
+   "final": 162.0,
+   "link": "https://meli.la/1tmuqG2",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Serra Marmore Eletrica Wap 1300W 110V",
+   "normal": 162.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/56252"
   }
  ],
  "radar_vistos": {
@@ -120349,6 +120362,9 @@
   },
   "10mp 12 12gb 2 256gb 4000mah 50 5g|3300": {
    "pechinchou": "2026-12-22T13:00:38.624847+00:00"
+  },
+  "110v 1300w eletrica marmore serra wap|160": {
+   "gurudaspromos": "2026-12-22T22:40:28.165450+00:00"
   },
   "110v 60 climatizador clin litros nacional pro ventisol|700": {
    "pechinchou": "2026-12-21T23:50:45.777614+00:00"
@@ -120903,31 +120919,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T22:30:30.196741+00:00"
+   "ultimo_ok": "2026-12-22T22:40:26.947433+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T22:30:29.590252+00:00"
+   "ultimo_ok": "2026-12-22T22:40:26.425681+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T22:30:30.785950+00:00"
+   "ultimo_ok": "2026-12-22T22:40:27.577723+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T22:30:31.026452+00:00"
+   "ultimo_ok": "2026-12-22T22:40:27.856174+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T22:30:31.290254+00:00"
+   "ultimo_ok": "2026-12-22T22:40:28.133988+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T22:30:30.484796+00:00"
+   "ultimo_ok": "2026-12-22T22:40:27.261709+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T22:30:29.881449+00:00"
+   "ultimo_ok": "2026-12-22T22:40:26.680729+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -120938,7 +120954,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-22T19:30:36-03:00",
+ "ultima_execucao": "2026-12-22T19:40:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -122112,7 +122128,6 @@
    "cupons_desconto/85507"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55952",
    "gurudaspromos/55953",
    "gurudaspromos/55954",
    "gurudaspromos/55955",
@@ -122411,7 +122426,8 @@
    "gurudaspromos/56248",
    "gurudaspromos/56249",
    "gurudaspromos/56250",
-   "gurudaspromos/56251"
+   "gurudaspromos/56251",
+   "gurudaspromos/56252"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -122994,7 +123010,6 @@
    "passageirodeprimeira/30278"
   ],
   "pechinchou": [
-   "pechinchou/247506",
    "pechinchou/247507",
    "pechinchou/247508",
    "pechinchou/247509",
@@ -123293,11 +123308,10 @@
    "pechinchou/247803",
    "pechinchou/247804",
    "pechinchou/247805",
-   "pechinchou/247806"
+   "pechinchou/247806",
+   "pechinchou/247807"
   ],
   "pelandobr": [
-   "pelandobr/106258",
-   "pelandobr/106259",
    "pelandobr/106260",
    "pelandobr/106261",
    "pelandobr/106262",
@@ -123595,7 +123609,9 @@
    "pelandobr/106554",
    "pelandobr/106555",
    "pelandobr/106556",
-   "pelandobr/106557"
+   "pelandobr/106557",
+   "pelandobr/106558",
+   "pelandobr/106559"
   ]
  }
 }
