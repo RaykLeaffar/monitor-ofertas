@@ -710,7 +710,7 @@
    "LEVEAGORA25": "2026-12-22T13:30:29.725226+00:00",
    "LEVEAGORA35": "2026-12-22T00:30:31.423158+00:00",
    "LIQUIDA": "2026-12-18T18:10:44.820694+00:00",
-   "LVMELI": "2026-12-22T18:20:25.222360+00:00",
+   "LVMELI": "2026-12-22T18:30:44.033897+00:00",
    "M26ELI": "2026-12-16T13:30:22.672210+00:00",
    "MAISOFERTA": "2026-12-22T17:30:28.173980+00:00",
    "MAISOFERTAS15": "2026-12-20T23:20:22.096696+00:00",
@@ -761,6 +761,7 @@
    "POUPAAGORA": "2026-12-21T13:40:18.694711+00:00",
    "POUPAAGORA15": "2026-12-19T18:30:27.297562+00:00",
    "POUPAAGORA35": "2026-12-17T17:40:33.065290+00:00",
+   "PRECOSPECIALML25": "2026-12-22T18:30:44.033897+00:00",
    "PROMOCERTAML": "2026-12-20T13:30:22.124837+00:00",
    "PROMOFLASH15": "2026-12-21T11:00:29.981929+00:00",
    "PROMOFLASH18": "2026-12-22T13:00:30.947351+00:00",
@@ -833,12 +834,12 @@
   }
  },
  "paginas": {
-  "buscape:gree g-side 12000": "2026-12-22T18:00:48.764949+00:00",
+  "buscape:gree g-side 12000": "2026-12-22T18:30:52.025474+00:00",
   "buscape:jbl boombox 3": "2026-12-22T18:20:45.126259+00:00",
   "buscape:jbl boombox 4": "2026-12-22T18:20:44.464322+00:00",
   "buscape:lava louças 10 serviços": "2026-12-22T18:20:30.832495+00:00",
   "buscape:lava louças 14 serviços": "2026-12-22T18:20:35.890714+00:00",
-  "buscape:midea ai ecomaster 12000": "2026-12-22T18:00:45.541581+00:00",
+  "buscape:midea ai ecomaster 12000": "2026-12-22T18:30:48.101022+00:00",
   "buscape:playstation 5 digital": "2026-12-22T18:20:28.771943+00:00",
   "buscape:xiaomi robot vacuum s40": "2026-12-22T18:20:30.339461+00:00",
   "buscape:xiaomi robot vacuum x20 pro": "2026-12-22T18:20:29.923149+00:00"
@@ -866,42 +867,6 @@
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1584655817",
      "preco": 2829.9,
-     "quando": "2026-12-22T13:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1571191342",
-     "preco": 2510.96,
-     "quando": "2026-12-22T13:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582981172",
-     "preco": 2518.2,
-     "quando": "2026-12-22T13:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1584375073",
-     "preco": 2699.0,
-     "quando": "2026-12-22T13:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582568034",
-     "preco": 2510.96,
-     "quando": "2026-12-22T13:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1565233029",
-     "preco": 2350.32,
-     "quando": "2026-12-22T13:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1584655817",
-     "preco": 2829.9,
      "quando": "2026-12-22T13:30-03:00"
     },
     {
@@ -1041,6 +1006,42 @@
      "link": "https://www.buscape.com.br/lead?oid=1565233029",
      "preco": 2350.32,
      "quando": "2026-12-22T15:00-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1584655817",
+     "preco": 2829.9,
+     "quando": "2026-12-22T15:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1571191342",
+     "preco": 2510.96,
+     "quando": "2026-12-22T15:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1582981172",
+     "preco": 2518.2,
+     "quando": "2026-12-22T15:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1584375073",
+     "preco": 2699.0,
+     "quando": "2026-12-22T15:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1582568034",
+     "preco": 2510.96,
+     "quando": "2026-12-22T15:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1565233029",
+     "preco": 2350.32,
+     "quando": "2026-12-22T15:30-03:00"
     }
    ]
   },
@@ -1061,48 +1062,6 @@
     "quando": "2026-12-06T06:10-03:00"
    },
    "ultimos": [
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1562671089",
-     "preco": 2737.94,
-     "quando": "2026-12-22T13:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1543935859",
-     "preco": 3221.11,
-     "quando": "2026-12-22T13:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1584769921",
-     "preco": 3012.3,
-     "quando": "2026-12-22T13:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvcc12m5-38ezvcc12m5",
-     "preco": 2486.46,
-     "quando": "2026-12-22T13:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-quente-frio-inverter-42emvqa12m5-38emvqa12m5",
-     "preco": 2744.1,
-     "quando": "2026-12-22T13:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvca12m5-38ezvca12m5",
-     "preco": 2330.06,
-     "quando": "2026-12-22T13:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-quente-frio-inverter-42ezvca12m5-38ezvca12m5",
-     "preco": 2793.28,
-     "quando": "2026-12-22T13:30-03:00"
-    },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1563092753",
@@ -1240,6 +1199,48 @@
      "link": "https://www.buscape.com.br/lead?oid=1584769921",
      "preco": 3012.3,
      "quando": "2026-12-22T15:00-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvcc12m5-38ezvcc12m5",
+     "preco": 2486.46,
+     "quando": "2026-12-22T15:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-quente-frio-inverter-42emvqa12m5-38emvqa12m5",
+     "preco": 2744.1,
+     "quando": "2026-12-22T15:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-quente-frio-inverter-42ezvca12m5-38ezvca12m5",
+     "preco": 3592.91,
+     "quando": "2026-12-22T15:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1563092753",
+     "preco": 3118.53,
+     "quando": "2026-12-22T15:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1562671089",
+     "preco": 2737.94,
+     "quando": "2026-12-22T15:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1543935859",
+     "preco": 3221.11,
+     "quando": "2026-12-22T15:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1584769921",
+     "preco": 3012.3,
+     "quando": "2026-12-22T15:30-03:00"
     }
    ]
   },
@@ -30657,6 +30658,10 @@
   },
   "1500w bluetooth caixa karaoke philips som": {
    "quando": "2026-12-12T00:11:30.090481+00:00",
+   "regs": []
+  },
+  "154 2 96 ed gold outlaws star switch wars": {
+   "quando": "2026-12-22T18:30:55.710591+00:00",
    "regs": []
   },
   "16 256 amazon encontramos gb iphone ja melhor plus que tem": {
@@ -96139,7 +96144,7 @@
    ]
   },
   "bdp flyer mesh puma runner tenis": {
-   "quando": "2026-12-05T20:00:39.971925+00:00",
+   "quando": "2026-12-22T18:30:59.996835+00:00",
    "regs": [
     {
      "canal": "cupons_desconto",
@@ -96476,24 +96481,6 @@
     },
     {
      "canal": "pechinchou",
-     "data": "2026-04-03",
-     "id": "pechinchou/187550",
-     "nome": "Tênis Flyer Runner Mesh Bdp Puma",
-     "preco": 170.0,
-     "qtd": null,
-     "url": "https://t.me/pechinchou/187550"
-    },
-    {
-     "canal": "pechinchou",
-     "data": "2026-04-04",
-     "id": "pechinchou/187719",
-     "nome": "Tênis Flyer Runner Mesh Bdp Puma",
-     "preco": 153.0,
-     "qtd": null,
-     "url": "https://t.me/pechinchou/187719"
-    },
-    {
-     "canal": "pechinchou",
      "data": "2026-04-13",
      "id": "pechinchou/189261",
      "nome": "Tênis Flyer Runner Mesh Bdp Puma",
@@ -96655,13 +96642,22 @@
      "url": "https://t.me/pechinchou/240702"
     },
     {
-     "canal": "gurudaspromos",
-     "data": "2026-07-22",
-     "id": "gurudaspromos/33745",
-     "nome": "Tênis Flyer Runner Mesh BDP Puma",
-     "preco": 167.0,
+     "canal": "pechinchou",
+     "data": "2026-12-20",
+     "id": "pechinchou/247333",
+     "nome": "Tênis Flyer Runner Mesh Bdp Puma",
+     "preco": 179.0,
      "qtd": null,
-     "url": "https://t.me/gurudaspromos/33745"
+     "url": "https://t.me/pechinchou/247333"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-22",
+     "id": "pechinchou/247731",
+     "nome": "Tênis Flyer Runner Mesh Bdp Puma",
+     "preco": 179.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/247731"
     },
     {
      "canal": "gurudaspromos",
@@ -96815,6 +96811,15 @@
      "preco": 144.0,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/52531"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-14",
+     "id": "gurudaspromos/55001",
+     "nome": "Tenis Puma Flyer Runner Mesh Bdp 4 cores",
+     "preco": 179.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/55001"
     }
    ]
   },
@@ -114301,18 +114306,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pelandobr",
-   "data": "2026-12-15T11:30:40.561724+00:00",
-   "final": 319.9,
-   "link": "https://pelando.promo/iVUce",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "Tênis Mizuno Wave Skyway, Cinza, Tamanho 41",
-   "normal": 293.0,
-   "nota": 55,
-   "post": "https://t.me/pelandobr/105647"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-15T12:10:23.449150+00:00",
    "final": 5414.05,
@@ -117938,6 +117931,18 @@
    "normal": 4435.55,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16127"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-22T18:30:55.710623+00:00",
+   "final": 154.96,
+   "link": "https://tecno.click/tks",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Star Wars Outlaws Gold Ed. Switch 2 - R$154,96",
+   "normal": 154.96,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16134"
   }
  ],
  "radar_vistos": {
@@ -118006,6 +118011,9 @@
   },
   "11kg digital inox inverter lava look samsung seca|3260": {
    "pechinchou": "2026-12-22T14:50:49.893411+00:00"
+  },
+  "11kg digital inverter lava samsung seca wd11m|3040": {
+   "pechinchou": "2026-12-22T18:31:00.003333+00:00"
   },
   "120 12x 33 512 ate esta galaxy gb|8000": {
    "achadosdotb": "2026-12-21T21:40:31.547191+00:00"
@@ -118093,6 +118101,9 @@
   },
   "1500va gamer nobreak onda pura senoidal sms|1860": {
    "achadosdotb": "2026-12-22T00:40:27.090720+00:00"
+  },
+  "154 2 96 ed gold outlaws star switch|160": {
+   "achadosdotb": "2026-12-22T18:30:52.878089+00:00"
   },
   "16 1610 2k 5 arzopa display hdmi ips|620": {
    "achadosdotb": "2026-12-22T15:40:30.587944+00:00"
@@ -118234,9 +118245,6 @@
   "26k dpi fio gamer king mouse pro redragon|160": {
    "achadosdotb": "2026-12-22T16:00:41.869174+00:00"
   },
-  "28 719 amazon cai desconto dot echo max|720": {
-   "achadosdotb": "2026-12-21T18:30:31.304215+00:00"
-  },
   "2usb 4hdmi 4k 65 google oled smart tv|6300": {
    "pelandobr": "2026-12-21T23:20:39.040924+00:00"
   },
@@ -118290,9 +118298,6 @@
   },
   "40cm gabinete mdf pia riverzza suspenso veneto|160": {
    "pechinchou": "2026-12-22T11:10:30.957118+00:00"
-  },
-  "41 adidas br break liso masculino start tenis|180": {
-   "pechinchou": "2026-12-21T18:30:31.305993+00:00"
   },
   "410l cycle defrost duplex geladeira inverter midea|1800": {
    "pechinchou": "2026-12-21T22:40:32.855410+00:00"
@@ -118348,9 +118353,6 @@
   },
   "4k 55 55un85cbpsa ai bwz lg nano smart|2280": {
    "pechinchou": "2026-12-22T02:20:44.258299+00:00"
-  },
-  "4k 55 assistir filmes imagem pra series telao|2400": {
-   "gurudaspromos": "2026-12-21T18:20:47.280633+00:00"
   },
   "4k 55 atmos dolby philips smart tv|2160": {
    "achadosdotb": "2026-12-22T01:30:30.849487+00:00"
@@ -118502,6 +118504,9 @@
   "audio explore fios imersivo ps5 pulse sem|720": {
    "achadosdotb": "2026-12-21T23:28:55.691098+00:00"
   },
+  "bdp flyer mesh puma runner tenis|180": {
+   "pechinchou": "2026-12-22T18:30:55.711312+00:00"
+  },
   "bivolt compacto efficient electrolux purificador|340": {
    "pelandobr": "2026-12-21T22:00:39.426221+00:00"
   },
@@ -118534,9 +118539,6 @@
   },
   "classico evil ps5 requiem resident terror|300": {
    "achadosdotb": "2026-12-21T19:30:38.512569+00:00"
-  },
-  "compacta core i7 intel mini office pc performance|1620": {
-   "achadosdotb": "2026-12-21T18:30:31.303873+00:00"
   },
   "completar controle pra ps5 setup seu|400": {
    "gurudaspromos": "2026-12-22T12:20:51.772745+00:00"
@@ -118594,42 +118596,42 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T18:20:27.257821+00:00"
+   "ultimo_ok": "2026-12-22T18:30:46.132817+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T18:20:26.052024+00:00"
+   "ultimo_ok": "2026-12-22T18:30:44.743397+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T18:20:28.071990+00:00"
+   "ultimo_ok": "2026-12-22T18:30:47.237514+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T18:20:28.419220+00:00"
+   "ultimo_ok": "2026-12-22T18:30:47.757926+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T18:20:28.771846+00:00"
+   "ultimo_ok": "2026-12-22T18:30:48.100938+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T18:20:27.626413+00:00"
+   "ultimo_ok": "2026-12-22T18:30:46.861209+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T18:20:26.431100+00:00"
+   "ultimo_ok": "2026-12-22T18:30:45.624888+00:00"
   },
   "Buscapé": {
    "falhas": 0,
    "ultimo_erro": "'playstation 5 digital': 403 Client Error: Forbidden for url: https://www.buscape.com.br/search?q=playstation+5+digital; 'xiaomi robot vacuum x20 pro': 403 Client Error: Forbidden for url: https://www",
-   "ultimo_ok": "2026-12-22T18:20:45.572238+00:00"
+   "ultimo_ok": "2026-12-22T18:30:52.859219+00:00"
   }
  },
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-22T15:20:45-03:00",
+ "ultima_execucao": "2026-12-22T15:31:00-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -119199,8 +119201,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15831",
-   "achadosdotb/15832",
    "achadosdotb/15833",
    "achadosdotb/15834",
    "achadosdotb/15835",
@@ -119498,7 +119498,9 @@
    "achadosdotb/16129",
    "achadosdotb/16130",
    "achadosdotb/16131",
-   "achadosdotb/16132"
+   "achadosdotb/16132",
+   "achadosdotb/16133",
+   "achadosdotb/16134"
   ],
   "cupons_desconto": [
    "cupons_desconto/85201",
@@ -119803,7 +119805,6 @@
    "cupons_desconto/85500"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55914",
    "gurudaspromos/55915",
    "gurudaspromos/55916",
    "gurudaspromos/55917",
@@ -120102,7 +120103,8 @@
    "gurudaspromos/56210",
    "gurudaspromos/56211",
    "gurudaspromos/56212",
-   "gurudaspromos/56213"
+   "gurudaspromos/56213",
+   "gurudaspromos/56214"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -120682,12 +120684,6 @@
    "passageirodeprimeira/30271"
   ],
   "pechinchou": [
-   "pechinchou/247430",
-   "pechinchou/247431",
-   "pechinchou/247432",
-   "pechinchou/247433",
-   "pechinchou/247434",
-   "pechinchou/247435",
    "pechinchou/247436",
    "pechinchou/247437",
    "pechinchou/247438",
@@ -120981,7 +120977,13 @@
    "pechinchou/247727",
    "pechinchou/247728",
    "pechinchou/247729",
-   "pechinchou/247730"
+   "pechinchou/247730",
+   "pechinchou/247731",
+   "pechinchou/247732",
+   "pechinchou/247733",
+   "pechinchou/247734",
+   "pechinchou/247735",
+   "pechinchou/247736"
   ],
   "pelandobr": [
    "pelandobr/106225",
