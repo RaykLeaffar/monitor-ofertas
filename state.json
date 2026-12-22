@@ -652,6 +652,7 @@
    "TOMA150": "2026-12-21T15:30:31.329167+00:00",
    "TOMA200": "2026-12-19T16:00:26.318635+00:00",
    "TOMA300": "2026-12-22T00:50:27.540534+00:00",
+   "UD5FULL": "2026-12-22T17:10:23.287738+00:00",
    "WATCH8": "2026-12-19T01:50:31.943186+00:00",
    "WHP150": "2026-12-21T16:20:25.118750+00:00"
   },
@@ -118189,6 +118190,9 @@
   "220 24000 24co71 ar btu condicionado frio inverter|2880": {
    "pechinchou": "2026-12-21T17:51:10.731837+00:00"
   },
+  "220v air climatizador flash mondial|280": {
+   "pelandobr": "2026-12-22T17:10:31.538502+00:00"
+  },
   "22cm bestway bomba casal colchao inflavel manual|160": {
    "gurudaspromos": "2026-12-22T15:50:41.372889+00:00"
   },
@@ -118439,6 +118443,9 @@
   "air fire masculino max new nike tenis|360": {
    "cupons_desconto": "2026-12-22T16:50:50.640483+00:00"
   },
+  "ajlstor estante home multiuso organizador rack sala tv|240": {
+   "pechinchou": "2026-12-22T17:10:31.544346+00:00"
+  },
   "alertas color full im7 intelbras ip66|280": {
    "achadosdotb": "2026-12-22T16:50:57.046121+00:00"
   },
@@ -118576,31 +118583,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T17:00:35.694168+00:00"
+   "ultimo_ok": "2026-12-22T17:10:26.863156+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T17:00:34.842668+00:00"
+   "ultimo_ok": "2026-12-22T17:10:23.896991+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T17:00:36.993563+00:00"
+   "ultimo_ok": "2026-12-22T17:10:29.352708+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T17:00:37.302399+00:00"
+   "ultimo_ok": "2026-12-22T17:10:30.038407+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T17:00:38.541440+00:00"
+   "ultimo_ok": "2026-12-22T17:10:31.525510+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T17:00:36.578059+00:00"
+   "ultimo_ok": "2026-12-22T17:10:27.323617+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T17:00:35.235658+00:00"
+   "ultimo_ok": "2026-12-22T17:10:24.310953+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -118611,7 +118618,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-22T14:00:42-03:00",
+ "ultima_execucao": "2026-12-22T14:10:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -118660,6 +118667,10 @@
     [
      "2026-12-15",
      2473.0
+    ],
+    [
+     "2026-12-22",
+     1984.0
     ]
    ],
    "melhor": {
@@ -118669,10 +118680,10 @@
     "valor": 718.0
    },
    "ultimo": {
-    "link": "https://t.me/melhoresdestinos/20714",
+    "link": "https://t.me/melhoresdestinos/20796",
     "nome": "Recife → Buenos Aires",
-    "quando": "2026-12-15T18:50+00:00",
-    "valor": 2473.0
+    "quando": "2026-12-22T17:10+00:00",
+    "valor": 1984.0
    }
   },
   "colombia": {
@@ -119177,7 +119188,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15820",
    "achadosdotb/15821",
    "achadosdotb/15822",
    "achadosdotb/15823",
@@ -119476,7 +119486,8 @@
    "achadosdotb/16117",
    "achadosdotb/16118",
    "achadosdotb/16119",
-   "achadosdotb/16121"
+   "achadosdotb/16121",
+   "achadosdotb/16122"
   ],
   "cupons_desconto": [
    "cupons_desconto/85201",
@@ -119781,8 +119792,6 @@
    "cupons_desconto/85500"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55900",
-   "gurudaspromos/55901",
    "gurudaspromos/55902",
    "gurudaspromos/55903",
    "gurudaspromos/55904",
@@ -120080,7 +120089,9 @@
    "gurudaspromos/56196",
    "gurudaspromos/56197",
    "gurudaspromos/56198",
-   "gurudaspromos/56199"
+   "gurudaspromos/56199",
+   "gurudaspromos/56200",
+   "gurudaspromos/56201"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -120353,10 +120364,10 @@
    "melhoresdestinos/20792",
    "melhoresdestinos/20793",
    "melhoresdestinos/20794",
-   "melhoresdestinos/20795"
+   "melhoresdestinos/20795",
+   "melhoresdestinos/20796"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/29970",
    "passageirodeprimeira/29971",
    "passageirodeprimeira/29972",
    "passageirodeprimeira/29973",
@@ -120655,13 +120666,10 @@
    "passageirodeprimeira/30266",
    "passageirodeprimeira/30267",
    "passageirodeprimeira/30268",
-   "passageirodeprimeira/30269"
+   "passageirodeprimeira/30269",
+   "passageirodeprimeira/30270"
   ],
   "pechinchou": [
-   "pechinchou/247397",
-   "pechinchou/247398",
-   "pechinchou/247399",
-   "pechinchou/247400",
    "pechinchou/247401",
    "pechinchou/247402",
    "pechinchou/247403",
@@ -120957,10 +120965,13 @@
    "pechinchou/247694",
    "pechinchou/247695",
    "pechinchou/247696",
-   "pechinchou/247697"
+   "pechinchou/247697",
+   "pechinchou/247698",
+   "pechinchou/247699",
+   "pechinchou/247700",
+   "pechinchou/247701"
   ],
   "pelandobr": [
-   "pelandobr/106212",
    "pelandobr/106213",
    "pelandobr/106214",
    "pelandobr/106215",
@@ -121259,7 +121270,8 @@
    "pelandobr/106508",
    "pelandobr/106509",
    "pelandobr/106510",
-   "pelandobr/106511"
+   "pelandobr/106511",
+   "pelandobr/106512"
   ]
  }
 }
