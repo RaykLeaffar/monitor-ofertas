@@ -118402,6 +118402,9 @@
   "atinge gamesir lite menor preco|160": {
    "achadosdotb": "2026-12-21T22:00:41.658044+00:00"
   },
+  "audio elite headset imersivo playstation ps5 pulse|740": {
+   "achadosdotb": "2026-12-22T14:40:25.174077+00:00"
+  },
   "audio explore fios imersivo ps5 pulse sem|720": {
    "achadosdotb": "2026-12-21T23:28:55.691098+00:00"
   },
@@ -118500,31 +118503,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T14:30:34.316042+00:00"
+   "ultimo_ok": "2026-12-22T14:40:23.758635+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T14:30:33.199686+00:00"
+   "ultimo_ok": "2026-12-22T14:40:23.067934+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T14:30:35.261589+00:00"
+   "ultimo_ok": "2026-12-22T14:40:24.463180+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T14:30:35.753536+00:00"
+   "ultimo_ok": "2026-12-22T14:40:24.810743+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T14:30:36.158574+00:00"
+   "ultimo_ok": "2026-12-22T14:40:25.155657+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T14:30:34.877675+00:00"
+   "ultimo_ok": "2026-12-22T14:40:24.161299+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T14:30:33.691761+00:00"
+   "ultimo_ok": "2026-12-22T14:40:23.369973+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -118535,7 +118538,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-22T11:30:42-03:00",
+ "ultima_execucao": "2026-12-22T11:40:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -119092,7 +119095,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15799",
    "achadosdotb/15800",
    "achadosdotb/15801",
    "achadosdotb/15802",
@@ -119391,7 +119393,8 @@
    "achadosdotb/16096",
    "achadosdotb/16097",
    "achadosdotb/16098",
-   "achadosdotb/16099"
+   "achadosdotb/16099",
+   "achadosdotb/16100"
   ],
   "cupons_desconto": [
    "cupons_desconto/85195",
@@ -119696,11 +119699,6 @@
    "cupons_desconto/85494"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55874",
-   "gurudaspromos/55875",
-   "gurudaspromos/55876",
-   "gurudaspromos/55877",
-   "gurudaspromos/55878",
    "gurudaspromos/55879",
    "gurudaspromos/55880",
    "gurudaspromos/55881",
@@ -119995,7 +119993,12 @@
    "gurudaspromos/56170",
    "gurudaspromos/56171",
    "gurudaspromos/56172",
-   "gurudaspromos/56173"
+   "gurudaspromos/56173",
+   "gurudaspromos/56174",
+   "gurudaspromos/56175",
+   "gurudaspromos/56176",
+   "gurudaspromos/56177",
+   "gurudaspromos/56178"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -120871,7 +120874,6 @@
    "pechinchou/247684"
   ],
   "pelandobr": [
-   "pelandobr/106190",
    "pelandobr/106191",
    "pelandobr/106192",
    "pelandobr/106193",
@@ -121170,7 +121172,8 @@
    "pelandobr/106486",
    "pelandobr/106487",
    "pelandobr/106488",
-   "pelandobr/106489"
+   "pelandobr/106489",
+   "pelandobr/106490"
   ]
  }
 }
