@@ -543,6 +543,7 @@
    "TAVALENDO20": "2026-12-18T18:20:25.093268+00:00",
    "TERMICOS15": "2026-12-18T22:30:33.986662+00:00",
    "VENTILAR10": "2026-12-16T11:50:18.656283+00:00",
+   "WOLFF20OFF": "2026-12-22T00:10:35.071233+00:00",
    "YOPROQUINZE": "2026-12-20T12:20:25.280404+00:00"
   },
   "centauro": {
@@ -114466,6 +114467,9 @@
   "127v 1600w 42l eletrico family forno ii mondial|340": {
    "pelandobr": "2026-12-21T15:20:51.671467+00:00"
   },
+  "127v 50min 8 electrolux lava loucas servicos|1800": {
+   "achadosdotb": "2026-12-22T00:10:37.819691+00:00"
+  },
   "128 16e amazon atual beneficio custo gb iphone|3040": {
    "achadosdotb": "2026-12-21T14:21:09.852637+00:00"
   },
@@ -114995,31 +114999,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T00:00:30.643710+00:00"
+   "ultimo_ok": "2026-12-22T00:10:36.412349+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T00:00:30.049502+00:00"
+   "ultimo_ok": "2026-12-22T00:10:35.753511+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T00:00:31.245032+00:00"
+   "ultimo_ok": "2026-12-22T00:10:37.216498+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T00:00:31.502703+00:00"
+   "ultimo_ok": "2026-12-22T00:10:37.500512+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T00:00:31.749074+00:00"
+   "ultimo_ok": "2026-12-22T00:10:37.805028+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T00:00:30.932077+00:00"
+   "ultimo_ok": "2026-12-22T00:10:36.882740+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T00:00:30.397500+00:00"
+   "ultimo_ok": "2026-12-22T00:10:36.062355+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -115030,7 +115034,7 @@
  "telegram": {
   "offset": 617969579
  },
- "ultima_execucao": "2026-12-21T21:00:35-03:00",
+ "ultima_execucao": "2026-12-21T21:10:38-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -115582,8 +115586,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15734",
-   "achadosdotb/15735",
    "achadosdotb/15736",
    "achadosdotb/15737",
    "achadosdotb/15738",
@@ -115881,7 +115883,9 @@
    "achadosdotb/16030",
    "achadosdotb/16031",
    "achadosdotb/16032",
-   "achadosdotb/16033"
+   "achadosdotb/16033",
+   "achadosdotb/16034",
+   "achadosdotb/16035"
   ],
   "cupons_desconto": [
    "cupons_desconto/85189",
@@ -116186,7 +116190,6 @@
    "cupons_desconto/85488"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55809",
    "gurudaspromos/55810",
    "gurudaspromos/55811",
    "gurudaspromos/55812",
@@ -116485,7 +116488,8 @@
    "gurudaspromos/56105",
    "gurudaspromos/56106",
    "gurudaspromos/56107",
-   "gurudaspromos/56108"
+   "gurudaspromos/56108",
+   "gurudaspromos/56109"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -117054,7 +117058,6 @@
    "passageirodeprimeira/30259"
   ],
   "pechinchou": [
-   "pechinchou/247285",
    "pechinchou/247286",
    "pechinchou/247287",
    "pechinchou/247288",
@@ -117353,7 +117356,8 @@
    "pechinchou/247583",
    "pechinchou/247584",
    "pechinchou/247585",
-   "pechinchou/247586"
+   "pechinchou/247586",
+   "pechinchou/247587"
   ],
   "pelandobr": [
    "pelandobr/106147",
