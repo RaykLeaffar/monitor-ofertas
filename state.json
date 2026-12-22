@@ -642,7 +642,7 @@
    "PEGA10": "2026-12-17T00:40:18.718491+00:00",
    "PRESENTE10": "2026-12-16T13:40:21.087976+00:00",
    "RELOGIO300": "2026-12-19T02:20:27.524732+00:00",
-   "TEL200": "2026-12-22T18:40:25.751182+00:00",
+   "TEL200": "2026-12-22T20:40:25.681515+00:00",
    "TEL50": "2026-12-16T12:30:25.025144+00:00",
    "TEL500": "2026-12-22T13:10:24.980011+00:00",
    "TOMA150": "2026-12-21T15:30:31.329167+00:00",
@@ -49246,7 +49246,7 @@
    ]
   },
   "256gb 5g ai camera galaxy s26 samsung tripla": {
-   "quando": "2026-12-16T21:00:34.263554+00:00",
+   "quando": "2026-12-22T20:40:30.282196+00:00",
    "regs": [
     {
      "canal": "cupons_desconto",
@@ -49490,18 +49490,6 @@
     },
     {
      "canal": "pelandobr",
-     "data": "2026-10-15",
-     "id": "pelandobr/97691",
-     "nome": "Samsung Galaxy S26 Ultra 5g Dual Sim Preto 256gb",
-     "preco": 4799.0,
-     "qtd": [
-      0.005,
-      "kg"
-     ],
-     "url": "https://t.me/pelandobr/97691"
-    },
-    {
-     "canal": "pelandobr",
      "data": "2026-11-10",
      "id": "pelandobr/100654",
      "nome": "Celular Samsung Galaxy S26+ 5G, 256GB, 12GB RAM",
@@ -49729,16 +49717,16 @@
      "url": "https://t.me/pelandobr/105270"
     },
     {
-     "canal": "pechinchou",
-     "data": "2026-11-26",
-     "id": "pechinchou/240854",
-     "nome": "Smartphone Samsung Galaxy S26+ 5g, 256gb, 12gb Ram, Câmera Tripla De 50+12+10, T",
-     "preco": 4126.0,
+     "canal": "pelandobr",
+     "data": "2026-12-19",
+     "id": "pelandobr/106181",
+     "nome": "Celular Samsung Galaxy S26 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla",
+     "preco": 4349.99,
      "qtd": [
       0.005,
       "kg"
      ],
-     "url": "https://t.me/pechinchou/240854"
+     "url": "https://t.me/pelandobr/106181"
     },
     {
      "canal": "pechinchou",
@@ -49967,6 +49955,18 @@
       "kg"
      ],
      "url": "https://t.me/pechinchou/246162"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-19",
+     "id": "pechinchou/247097",
+     "nome": "Smartphone Samsung Galaxy S26 FE 128GB 5G 8GB RAM Azul Cobalto 6,7 Câm. Tripla +",
+     "preco": 2998.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/247097"
     },
     {
      "canal": "gurudaspromos",
@@ -119790,9 +119790,6 @@
   "128gb 12mp 5g 6 7 8gb cam cobalto|3000": {
    "achadosdotb": "2026-12-22T13:10:34.089966+00:00"
   },
-  "128gb 16 48mp camera iphone|5000": {
-   "achadosdotb": "2026-12-21T20:30:39.426678+00:00"
-  },
   "128gb 4g 4gb 6 7 a08 camera core|860": {
    "pechinchou": "2026-12-22T13:20:43.922708+00:00"
   },
@@ -119887,17 +119884,14 @@
   "1820 320l duplex electrolux free frost geladeira|1820": {
    "achadosdotb": "2026-12-22T01:21:03.631036+00:00"
   },
-  "2 200ml banho liquido nivea oleo sabonete|60": {
-   "pechinchou": "2026-12-21T20:30:40.576077+00:00"
-  },
   "2 3 4 audio baba bebe camera digital|360": {
    "achadosdotb": "2026-12-22T15:10:30.740977+00:00"
   },
   "2 3 50g alivio cada creme dental duradoura|20": {
    "pechinchou": "2026-12-22T19:40:28.591320+00:00"
   },
-  "2 4k 55 69 900 ai led lg|2900": {
-   "achadosdotb": "2026-12-21T20:40:24.196529+00:00"
+  "2 40 anos edicao nintendo switch zelda|5420": {
+   "achadosdotb": "2026-12-22T20:40:30.283924+00:00"
   },
   "2 6 cr35111 gavetas guarda multimoveis portas roupas|500": {
    "pechinchou": "2026-12-21T23:20:39.045623+00:00"
@@ -119978,6 +119972,9 @@
   "256gb 50mp 5g 8gb a37 camera celular galaxy|1980": {
    "achadosdotb": "2026-12-22T13:50:42.428799+00:00"
   },
+  "256gb 5g ai camera galaxy s26 samsung tripla|4000": {
+   "achadosdotb": "2026-12-22T20:40:28.464765+00:00"
+  },
   "256gb 5g desempenho galaxy ia s25 top|3300": {
    "achadosdotb": "2026-12-22T04:10:28.626483+00:00"
   },
@@ -119986,9 +119983,6 @@
   },
   "256gb celular fe galaxy jetblack s25 samsung|3300": {
    "cupons_desconto": "2026-12-22T18:50:44.168428+00:00"
-  },
-  "256gb fe flagship galaxy jetblack s25|3300": {
-   "achadosdotb": "2026-12-21T20:30:38.095937+00:00"
   },
   "26000 dpi gamer king mouse pro redragon|160": {
    "pelandobr": "2026-12-22T19:51:07.759447+00:00"
@@ -120089,9 +120083,6 @@
   "4k 50 50m450rs ai aprimorado game modo polegadas|2120": {
    "achadosdotb": "2026-12-22T14:10:28.352097+00:00",
    "pechinchou": "2026-12-22T14:10:28.354598+00:00"
-  },
-  "4k 50 50u7066 78g aoc dled roku smart|1740": {
-   "pechinchou": "2026-12-21T20:40:24.203471+00:00"
   },
   "4k 50 audio dolby philco ptv50va4regb roku smart|1940": {
    "pechinchou": "2026-12-22T14:30:41.139572+00:00"
@@ -120334,31 +120325,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T20:30:29.511591+00:00"
+   "ultimo_ok": "2026-12-22T20:40:27.051872+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T20:30:29.022620+00:00"
+   "ultimo_ok": "2026-12-22T20:40:26.386695+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T20:30:30.025402+00:00"
+   "ultimo_ok": "2026-12-22T20:40:27.799167+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T20:30:30.250660+00:00"
+   "ultimo_ok": "2026-12-22T20:40:28.094233+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T20:30:30.508527+00:00"
+   "ultimo_ok": "2026-12-22T20:40:28.430699+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T20:30:29.779194+00:00"
+   "ultimo_ok": "2026-12-22T20:40:27.413006+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-22T20:30:29.249246+00:00"
+   "ultimo_ok": "2026-12-22T20:40:26.698745+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -120369,7 +120360,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-22T17:30:33-03:00",
+ "ultima_execucao": "2026-12-22T17:40:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -120939,8 +120930,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15851",
-   "achadosdotb/15852",
    "achadosdotb/15853",
    "achadosdotb/15854",
    "achadosdotb/15855",
@@ -121238,7 +121227,9 @@
    "achadosdotb/16149",
    "achadosdotb/16150",
    "achadosdotb/16151",
-   "achadosdotb/16152"
+   "achadosdotb/16152",
+   "achadosdotb/16153",
+   "achadosdotb/16154"
   ],
   "cupons_desconto": [
    "cupons_desconto/85204",
@@ -121543,7 +121534,6 @@
    "cupons_desconto/85503"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55933",
    "gurudaspromos/55934",
    "gurudaspromos/55935",
    "gurudaspromos/55936",
@@ -121842,7 +121832,8 @@
    "gurudaspromos/56229",
    "gurudaspromos/56230",
    "gurudaspromos/56231",
-   "gurudaspromos/56232"
+   "gurudaspromos/56232",
+   "gurudaspromos/56233"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -122121,7 +122112,6 @@
    "melhoresdestinos/20798"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/29975",
    "passageirodeprimeira/29976",
    "passageirodeprimeira/29977",
    "passageirodeprimeira/29978",
@@ -122420,7 +122410,8 @@
    "passageirodeprimeira/30271",
    "passageirodeprimeira/30272",
    "passageirodeprimeira/30273",
-   "passageirodeprimeira/30274"
+   "passageirodeprimeira/30274",
+   "passageirodeprimeira/30275"
   ],
   "pechinchou": [
    "pechinchou/247480",
@@ -122725,7 +122716,6 @@
    "pechinchou/247780"
   ],
   "pelandobr": [
-   "pelandobr/106242",
    "pelandobr/106243",
    "pelandobr/106244",
    "pelandobr/106245",
@@ -123024,7 +123014,8 @@
    "pelandobr/106538",
    "pelandobr/106539",
    "pelandobr/106540",
-   "pelandobr/106541"
+   "pelandobr/106541",
+   "pelandobr/106542"
   ]
  }
 }
