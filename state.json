@@ -609,6 +609,7 @@
   "epoca": {},
   "kabum": {
    "HYPERX10": "2026-12-18T18:40:27.962217+00:00",
+   "PEGAAGORA": "2026-12-23T01:10:41.251178+00:00",
    "PRESENTE": "2026-12-20T21:00:39.064934+00:00",
    "SEMUVAPASSA": "2026-12-17T14:00:31.129698+00:00",
    "TIOLOGAN": "2026-12-17T14:20:21.261431+00:00"
@@ -121749,9 +121750,6 @@
   "200 bluetooth boom caixa som waaw|480": {
    "achadosdotb": "2026-12-22T15:50:41.370486+00:00"
   },
-  "2000va 8 fi gamer interativo nobreak sms tomadas|900": {
-   "pelandobr": "2026-12-22T01:00:37.474083+00:00"
-  },
   "200ml 70 corporal fps fresh locao neutrogena protetor|60": {
    "pechinchou": "2026-12-22T21:20:40.262366+00:00"
   },
@@ -121921,9 +121919,6 @@
   "5 bocas cozinha esse fogao mais moderna|900": {
    "gurudaspromos": "2026-12-22T11:50:41.502995+00:00"
   },
-  "5 bocas dako fogao glass supreme|1620": {
-   "gurudaspromos": "2026-12-22T01:10:43.722819+00:00"
-  },
   "5 caixa go jbl portatil shopee som|300": {
    "achadosdotb": "2026-12-22T19:30:35.811577+00:00"
   },
@@ -122047,9 +122042,6 @@
   "buds cancelamento core fio fone galaxy inteligente interprete|180": {
    "pechinchou": "2026-12-22T21:50:39.708445+00:00"
   },
-  "c14 dia leve notebook positivo tarefas|1900": {
-   "achadosdotb": "2026-12-22T01:10:43.716906+00:00"
-  },
   "cada curva g920 logitech sinta volante|1480": {
    "gurudaspromos": "2026-12-22T22:20:43.132276+00:00"
   },
@@ -122108,31 +122100,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T01:00:29.979828+00:00"
+   "ultimo_ok": "2026-12-23T01:10:42.566987+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T01:00:29.522598+00:00"
+   "ultimo_ok": "2026-12-23T01:10:41.916814+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T01:00:30.455007+00:00"
+   "ultimo_ok": "2026-12-23T01:10:43.217289+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T01:00:30.717523+00:00"
+   "ultimo_ok": "2026-12-23T01:10:43.551106+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T01:00:30.951348+00:00"
+   "ultimo_ok": "2026-12-23T01:10:43.873147+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T01:00:30.216365+00:00"
+   "ultimo_ok": "2026-12-23T01:10:42.886843+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T01:00:29.733425+00:00"
+   "ultimo_ok": "2026-12-23T01:10:42.249312+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -122143,7 +122135,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-22T22:00:33-03:00",
+ "ultima_execucao": "2026-12-22T22:10:44-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -123317,7 +123309,6 @@
    "cupons_desconto/85513"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55968",
    "gurudaspromos/55969",
    "gurudaspromos/55970",
    "gurudaspromos/55971",
@@ -123616,7 +123607,8 @@
    "gurudaspromos/56264",
    "gurudaspromos/56265",
    "gurudaspromos/56266",
-   "gurudaspromos/56267"
+   "gurudaspromos/56267",
+   "gurudaspromos/56268"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -124200,8 +124192,6 @@
    "passageirodeprimeira/30278"
   ],
   "pechinchou": [
-   "pechinchou/247527",
-   "pechinchou/247528",
    "pechinchou/247529",
    "pechinchou/247531",
    "pechinchou/247532",
@@ -124499,7 +124489,9 @@
    "pechinchou/247825",
    "pechinchou/247826",
    "pechinchou/247827",
-   "pechinchou/247828"
+   "pechinchou/247828",
+   "pechinchou/247829",
+   "pechinchou/247830"
   ],
   "pelandobr": [
    "pelandobr/106264",
