@@ -8,7 +8,6 @@
  },
  "alertados": {
   "milhas|melhoresdestinos/20788": "2026-12-22T12:00:41.534864+00:00",
-  "viagem|melhoresdestinos/20727|peru-america-sul": "2026-12-16T15:10:25.930401+00:00",
   "viagem|melhoresdestinos/20740|peru-america-sul": "2026-12-17T13:30:54.439707+00:00",
   "viagem|passageirodeprimeira/30187|santiago": "2026-12-17T19:20:56.393511+00:00"
  },
@@ -739,6 +738,7 @@
    "MELIVO": "2026-12-16T19:10:18.529718+00:00",
    "MELIZN": "2026-12-20T22:40:29.091120+00:00",
    "MELIZV": "2026-12-20T22:40:29.091120+00:00",
+   "MERCADO": "2026-12-23T15:10:24.221245+00:00",
    "MEUVALE": "2026-12-22T18:20:25.222360+00:00",
    "MIMOTOP": "2026-12-23T12:10:20.739797+00:00",
    "MNIFLI": "2026-12-17T12:40:24.701135+00:00",
@@ -748,6 +748,7 @@
    "OFERTANATAL": "2026-12-19T01:50:31.943186+00:00",
    "OFFAQUI": "2026-12-16T16:10:28.991857+00:00",
    "OPPOX9PRO": "2026-12-21T12:40:20.744941+00:00",
+   "OXMELI": "2026-12-23T15:10:24.221245+00:00",
    "PAGUEMENOS": "2026-12-17T20:30:30.223112+00:00",
    "PECHINCHA": "2026-12-19T18:50:21.346786+00:00",
    "PEGUEIJA": "2026-12-22T18:06:11.254309+00:00",
@@ -798,10 +799,9 @@
   },
   "shopee": {
    "5D3Z25UP": "2026-12-23T14:10:21.146850+00:00",
-   "BR1ND3F3L1Z": "2026-12-16T15:10:20.739204+00:00",
    "F1N4LD04N0SH0": "2026-12-23T04:00:49.476716+00:00",
    "SH0F3L1ZN4TAL": "2026-12-21T14:00:40.491190+00:00",
-   "SHOPEE": "2026-12-23T14:10:21.146850+00:00"
+   "SHOPEE": "2026-12-23T15:10:24.221245+00:00"
   }
  },
  "ignorados": {},
@@ -14603,6 +14603,10 @@
   },
   "120 32 55 hz livre mercado off oled sai samsung tv": {
    "quando": "2026-12-14T13:50:27.881421+00:00",
+   "regs": []
+  },
+  "120 32 55 hz luiza magazine off oled registra samsung smart tv": {
+   "quando": "2026-12-23T15:10:36.021033+00:00",
    "regs": []
   },
   "120 45 512 antes despenca g86 gb hz moto natal poled": {
@@ -54382,7 +54386,7 @@
    ]
   },
   "256gb 8gb a17 a175f buds core desbloqueado dual galaxy ram samsung sim sm": {
-   "quando": "2026-12-14T18:50:28.224170+00:00",
+   "quando": "2026-12-23T15:10:37.267037+00:00",
    "regs": [
     {
      "canal": "pechinchou",
@@ -54428,6 +54432,15 @@
      "preco": 1298.0,
      "qtd": null,
      "url": "https://t.me/pechinchou/246117"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-23",
+     "id": "pechinchou/247922",
+     "nome": "Kit Samsung Galaxy A17 Sm-a175f 256gb 8gb Ram Dual Sim Desbloqueado Galaxy Buds ",
+     "preco": 1168.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/247922"
     }
    ]
   },
@@ -120182,18 +120195,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-15T22:30:25.602347+00:00",
-   "final": 158.36,
-   "link": "https://www.magazineluiza.com.br/a/p/fk2954c2ff?promoterid=5078059&utmsource=divulgador&utmmedium=magalu&utmcampaign=5078059",
-   "loja": "magalu",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Kit Mesa Infantil Unicórnio Lilás",
-   "normal": 158.36,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/55178"
-  },
-  {
    "canal": "cupons_desconto",
    "data": "2026-12-15T22:50:35.217406+00:00",
    "final": 179.0,
@@ -123820,6 +123821,18 @@
    "normal": 4749.05,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16236"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-23T15:10:36.021064+00:00",
+   "final": 5396.4,
+   "link": "https://tecno.click/gf4",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Smart TV Samsung OLED 55 de 120 Hz registra 32% OFF no Magazine Luiza",
+   "normal": 5396.4,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16247"
   }
  ],
  "radar_vistos": {
@@ -123900,6 +123913,9 @@
   },
   "12 juros parceladinho sem swith vezes|1840": {
    "gurudaspromos": "2026-12-23T14:20:53.615795+00:00"
+  },
+  "120 32 55 hz luiza magazine off oled|5400": {
+   "achadosdotb": "2026-12-23T15:10:31.349942+00:00"
   },
   "120 4k 65 65p7l aipq bluetooth google hdr10|3140": {
    "achadosdotb": "2026-12-22T15:50:41.370829+00:00"
@@ -124013,9 +124029,6 @@
   "1kg baunilha concentrado max po pro proteina sabor|80": {
    "pechinchou": "2026-12-23T14:10:30.085818+00:00"
   },
-  "2 3 4 audio baba bebe camera digital|360": {
-   "achadosdotb": "2026-12-22T15:10:30.740977+00:00"
-  },
   "2 3 50g alivio cada creme dental duradoura|20": {
    "pechinchou": "2026-12-22T19:40:28.591320+00:00"
   },
@@ -124061,6 +124074,9 @@
   "22cm bestway bomba casal colchao inflavel manual|160": {
    "gurudaspromos": "2026-12-22T15:50:41.372889+00:00"
   },
+  "24000 ar btus condicionado eco elgin fi frio|3080": {
+   "achadosdotb": "2026-12-23T15:10:31.349265+00:00"
+  },
   "24000 ar btus condicionado eco elgin frio inverter|3080": {
    "pelandobr": "2026-12-23T11:40:28.492355+00:00"
   },
@@ -124078,6 +124094,9 @@
   },
   "256gb 7 8gb fhd lenovo notebook ryzen slim3|3340": {
    "achadosdotb": "2026-12-23T04:10:27.849125+00:00"
+  },
+  "256gb 8gb a17 a175f buds core desbloqueado dual|1160": {
+   "pechinchou": "2026-12-23T15:10:36.021877+00:00"
   },
   "256gb celular fe galaxy jetblack s25 samsung|3300": {
    "cupons_desconto": "2026-12-22T18:50:44.168428+00:00"
@@ -124271,9 +124290,6 @@
   "6x90g ativa colgate creme dental fluor mint prevencao|40": {
    "pechinchou": "2026-12-23T11:20:41.406552+00:00"
   },
-  "7 825gb astro bot digital gran pacote playstation5|4300": {
-   "pechinchou": "2026-12-22T15:10:30.742861+00:00"
-  },
   "7 astro bot disk gran pacote playstation5 slim|4800": {
    "pechinchou": "2026-12-23T00:20:39.684028+00:00"
   },
@@ -124456,31 +124472,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T15:00:49.363044+00:00"
+   "ultimo_ok": "2026-12-23T15:10:25.682526+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T15:00:48.283135+00:00"
+   "ultimo_ok": "2026-12-23T15:10:24.962583+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T15:00:50.380934+00:00"
+   "ultimo_ok": "2026-12-23T15:10:26.509041+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T15:00:51.619734+00:00"
+   "ultimo_ok": "2026-12-23T15:10:26.855397+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T15:00:52.031852+00:00"
+   "ultimo_ok": "2026-12-23T15:10:31.326298+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T15:00:49.804456+00:00"
+   "ultimo_ok": "2026-12-23T15:10:26.071413+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T15:00:48.688187+00:00"
+   "ultimo_ok": "2026-12-23T15:10:25.262638+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -124491,7 +124507,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-23T12:00:58-03:00",
+ "ultima_execucao": "2026-12-23T12:10:37-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -125069,10 +125085,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15942",
-   "achadosdotb/15943",
-   "achadosdotb/15944",
-   "achadosdotb/15945",
    "achadosdotb/15946",
    "achadosdotb/15947",
    "achadosdotb/15948",
@@ -125368,7 +125380,11 @@
    "achadosdotb/16241",
    "achadosdotb/16242",
    "achadosdotb/16243",
-   "achadosdotb/16244"
+   "achadosdotb/16244",
+   "achadosdotb/16245",
+   "achadosdotb/16246",
+   "achadosdotb/16247",
+   "achadosdotb/16248"
   ],
   "cupons_desconto": [
    "cupons_desconto/85221",
@@ -125673,9 +125689,6 @@
    "cupons_desconto/85520"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56032",
-   "gurudaspromos/56033",
-   "gurudaspromos/56034",
    "gurudaspromos/56035",
    "gurudaspromos/56036",
    "gurudaspromos/56037",
@@ -125972,7 +125985,10 @@
    "gurudaspromos/56328",
    "gurudaspromos/56329",
    "gurudaspromos/56330",
-   "gurudaspromos/56331"
+   "gurudaspromos/56331",
+   "gurudaspromos/56332",
+   "gurudaspromos/56333",
+   "gurudaspromos/56334"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -126258,7 +126274,8 @@
    "melhoresdestinos/20805",
    "melhoresdestinos/20806",
    "melhoresdestinos/20807",
-   "melhoresdestinos/20808"
+   "melhoresdestinos/20808",
+   "melhoresdestinos/20809"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/29989",
@@ -126563,7 +126580,6 @@
    "passageirodeprimeira/30288"
   ],
   "pechinchou": [
-   "pechinchou/247621",
    "pechinchou/247622",
    "pechinchou/247623",
    "pechinchou/247624",
@@ -126862,7 +126878,8 @@
    "pechinchou/247918",
    "pechinchou/247919",
    "pechinchou/247920",
-   "pechinchou/247921"
+   "pechinchou/247921",
+   "pechinchou/247922"
   ],
   "pelandobr": [
    "pelandobr/106305",
