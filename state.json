@@ -577,7 +577,7 @@
    "SNBR07": "2026-12-17T15:40:19.464816+00:00"
   },
   "amazon": {
-   "150OFF": "2026-12-21T18:10:25.863794+00:00",
+   "150OFF": "2026-12-23T02:10:25.246305+00:00",
    "15MARVEL": "2026-12-23T01:50:23.243875+00:00",
    "15OFF": "2026-12-21T11:30:26.527686+00:00",
    "20OFFAPP": "2026-12-19T20:10:22.726533+00:00",
@@ -643,7 +643,7 @@
    "MOTOROLA300": "2026-12-16T14:20:21.710964+00:00",
    "PEGA10": "2026-12-17T00:40:18.718491+00:00",
    "PRESENTE10": "2026-12-16T13:40:21.087976+00:00",
-   "RELOGIO300": "2026-12-19T02:20:27.524732+00:00",
+   "RELOGIO300": "2026-12-23T02:10:25.246305+00:00",
    "SAUDADE30": "2026-12-22T22:30:28.988250+00:00",
    "TEL200": "2026-12-22T20:40:25.681515+00:00",
    "TEL50": "2026-12-16T12:30:25.025144+00:00",
@@ -121710,9 +121710,6 @@
   "12x 256 amazon ate cai g86 gb juros|1800": {
    "achadosdotb": "2026-12-22T22:00:35.887979+00:00"
   },
-  "130 200w bivolt bluetooth caixa jbl luzes partybox|1620": {
-   "pechinchou": "2026-12-22T02:00:37.874951+00:00"
-  },
   "14 capacidade kg|420": {
    "gurudaspromos": "2026-12-22T17:20:40.932885+00:00"
   },
@@ -121757,6 +121754,9 @@
   },
   "179 33 99 amazon effect gamesir hall lite|180": {
    "achadosdotb": "2026-12-22T13:00:38.622597+00:00"
+  },
+  "17e 256 apple gb iphone|4240": {
+   "pechinchou": "2026-12-23T02:10:27.399876+00:00"
   },
   "17x193x203cm bf colchao colchoes d45 espuma extra firme|880": {
    "pechinchou": "2026-12-22T17:20:40.932021+00:00"
@@ -121875,6 +121875,9 @@
   },
   "32 32s42r full hd roku semp smart tv|820": {
    "pechinchou": "2026-12-22T11:50:41.501917+00:00"
+  },
+  "32gb 44mm bluetooth galaxy samsung smartwatch watch8|860": {
+   "pechinchou": "2026-12-23T02:10:27.399410+00:00"
   },
   "380l autosense duplex electrolux free frost geladeira if41|2260": {
    "pechinchou": "2026-12-23T00:20:39.683231+00:00"
@@ -122015,6 +122018,9 @@
   "9000 ar btus condicionado hisense inverter split|1480": {
    "pelandobr": "2026-12-22T17:30:47.322572+00:00"
   },
+  "adaptaveis dualsense fio gatilhos resposta sem sony tatil|380": {
+   "achadosdotb": "2026-12-23T02:10:27.395474+00:00"
+  },
   "adidas adizero corrida drive rc tenis|560": {
    "pelandobr": "2026-12-22T12:30:35.487345+00:00"
   },
@@ -122154,31 +122160,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T02:00:31.763046+00:00"
+   "ultimo_ok": "2026-12-23T02:10:26.360430+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T02:00:31.186637+00:00"
+   "ultimo_ok": "2026-12-23T02:10:25.725730+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T02:00:32.393268+00:00"
+   "ultimo_ok": "2026-12-23T02:10:26.861067+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T02:00:32.705831+00:00"
+   "ultimo_ok": "2026-12-23T02:10:27.089433+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T02:00:33.047304+00:00"
+   "ultimo_ok": "2026-12-23T02:10:27.375375+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T02:00:32.080713+00:00"
+   "ultimo_ok": "2026-12-23T02:10:26.643615+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T02:00:31.465862+00:00"
+   "ultimo_ok": "2026-12-23T02:10:25.938655+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -122189,7 +122195,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-22T23:00:37-03:00",
+ "ultima_execucao": "2026-12-22T23:10:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -122759,7 +122765,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15885",
    "achadosdotb/15886",
    "achadosdotb/15887",
    "achadosdotb/15888",
@@ -123058,7 +123063,8 @@
    "achadosdotb/16183",
    "achadosdotb/16184",
    "achadosdotb/16185",
-   "achadosdotb/16186"
+   "achadosdotb/16186",
+   "achadosdotb/16187"
   ],
   "cupons_desconto": [
    "cupons_desconto/85215",
@@ -124246,10 +124252,6 @@
    "passageirodeprimeira/30278"
   ],
   "pechinchou": [
-   "pechinchou/247542",
-   "pechinchou/247543",
-   "pechinchou/247544",
-   "pechinchou/247545",
    "pechinchou/247546",
    "pechinchou/247547",
    "pechinchou/247548",
@@ -124545,7 +124547,11 @@
    "pechinchou/247839",
    "pechinchou/247840",
    "pechinchou/247841",
-   "pechinchou/247842"
+   "pechinchou/247842",
+   "pechinchou/247843",
+   "pechinchou/247844",
+   "pechinchou/247845",
+   "pechinchou/247846"
   ],
   "pelandobr": [
    "pelandobr/106264",
