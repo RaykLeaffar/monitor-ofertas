@@ -100301,6 +100301,20 @@
     }
    ]
   },
+  "barbeador compacto eletrico philips shaver": {
+   "quando": "2026-12-23T19:40:34.646008+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-23",
+     "id": "gurudaspromos/56379",
+     "nome": "Philips Barbeador Elétrico Shaver Compacto",
+     "preco": 495.13,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56379"
+    }
+   ]
+  },
   "barbeador eletrico oneblade philips": {
    "quando": "2026-12-07T11:50:32.497610+00:00",
    "regs": [
@@ -121308,18 +121322,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pelandobr",
-   "data": "2026-12-16T11:40:27.650906+00:00",
-   "final": 418.0,
-   "link": "https://pelando.promo/ShuUp",
-   "loja": "centauro",
-   "motivo": "sem histórico suficiente (3 promoções em 3 meses)",
-   "nome": "Tênis Nike Air Jordan Skyline Low",
-   "normal": 499.99,
-   "nota": 55,
-   "post": "https://t.me/pelandobr/105789"
-  },
-  {
    "canal": "pechinchou",
    "data": "2026-12-16T12:10:34.812801+00:00",
    "final": 39.99,
@@ -124945,6 +124947,18 @@
    "normal": 231.66,
    "nota": 55,
    "post": "https://t.me/cupons_desconto/85526"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-23T19:40:34.646033+00:00",
+   "final": 495.13,
+   "link": "https://www.amazon.com.br/Philips-Barbeador-el%C3%A9trico-S595-05/dp/B0FB41MGJH?tag=gurudaspro0b8-20",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Philips Barbeador Elétrico Shaver Compacto",
+   "normal": 495.13,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/56379"
   }
  ],
  "radar_vistos": {
@@ -124990,9 +125004,6 @@
   },
   "04 260w aiwa aws box caixa party pb|1240": {
    "achadosdotb": "2026-12-22T22:00:35.889521+00:00"
-  },
-  "079 1 300hz led mini monitor qd tcl|1080": {
-   "achadosdotb": "2026-12-22T19:40:28.586787+00:00"
   },
   "1 207 43 full hd philco polegadas roku|1200": {
    "achadosdotb": "2026-12-23T13:20:47.014061+00:00"
@@ -125159,9 +125170,6 @@
   },
   "2 299 4k 50 ai lg nano smart|2300": {
    "achadosdotb": "2026-12-23T15:30:58.618951+00:00"
-  },
-  "2 3 50g alivio cada creme dental duradoura|20": {
-   "pechinchou": "2026-12-22T19:40:28.591320+00:00"
   },
   "2 40 anos edicao nintendo switch zelda|5420": {
    "achadosdotb": "2026-12-22T20:40:30.283924+00:00"
@@ -125487,6 +125495,9 @@
   "atencao celular chama esse olha que|2440": {
    "gurudaspromos": "2026-12-23T12:40:28.546213+00:00"
   },
+  "barbeador compacto eletrico philips shaver|500": {
+   "gurudaspromos": "2026-12-23T19:40:33.639118+00:00"
+  },
   "bluetooth cancelamento explore fone gamer pulse ruido sony|680": {
    "achadosdotb": "2026-12-23T18:30:35.570583+00:00"
   },
@@ -125576,31 +125587,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T19:30:42.641290+00:00"
+   "ultimo_ok": "2026-12-23T19:40:30.768592+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T19:30:38.330455+00:00"
+   "ultimo_ok": "2026-12-23T19:40:27.331720+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T19:30:44.285669+00:00"
+   "ultimo_ok": "2026-12-23T19:40:31.592127+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T19:30:45.830895+00:00"
+   "ultimo_ok": "2026-12-23T19:40:32.300855+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T19:30:46.213795+00:00"
+   "ultimo_ok": "2026-12-23T19:40:33.615603+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T19:30:43.871379+00:00"
+   "ultimo_ok": "2026-12-23T19:40:31.188385+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T19:30:42.169571+00:00"
+   "ultimo_ok": "2026-12-23T19:40:27.668535+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -125611,7 +125622,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-23T16:30:49-03:00",
+ "ultima_execucao": "2026-12-23T16:40:34-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -126198,7 +126209,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15990",
    "achadosdotb/15991",
    "achadosdotb/15992",
    "achadosdotb/15993",
@@ -126497,7 +126507,8 @@
    "achadosdotb/16289",
    "achadosdotb/16290",
    "achadosdotb/16291",
-   "achadosdotb/16292"
+   "achadosdotb/16292",
+   "achadosdotb/16293"
   ],
   "cupons_desconto": [
    "cupons_desconto/85229",
@@ -126802,8 +126813,6 @@
    "cupons_desconto/85528"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56079",
-   "gurudaspromos/56080",
    "gurudaspromos/56081",
    "gurudaspromos/56082",
    "gurudaspromos/56083",
@@ -127101,7 +127110,9 @@
    "gurudaspromos/56375",
    "gurudaspromos/56376",
    "gurudaspromos/56377",
-   "gurudaspromos/56378"
+   "gurudaspromos/56378",
+   "gurudaspromos/56379",
+   "gurudaspromos/56380"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
