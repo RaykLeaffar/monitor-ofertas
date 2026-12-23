@@ -726,7 +726,7 @@
    "MELIGARANTE35": "2026-12-18T18:00:33.914172+00:00",
    "MELIGARANTEHOJE": "2026-12-20T00:00:35.095585+00:00",
    "MELIJAB": "2026-12-18T12:40:25.679446+00:00",
-   "MELILI": "2026-12-23T12:30:29.998498+00:00",
+   "MELILI": "2026-12-23T12:40:25.980895+00:00",
    "MELIMAIS": "2026-12-18T17:20:20.813849+00:00",
    "MELIMAISTECH": "2026-12-18T18:00:33.914172+00:00",
    "MELIMAISTEMTEC": "2026-12-18T23:50:27.445803+00:00",
@@ -97292,6 +97292,20 @@
     }
    ]
   },
+  "atencao celular chama esse olha que": {
+   "quando": "2026-12-23T12:40:30.735665+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-23",
+     "id": "gurudaspromos/56295",
+     "nome": "OLHA ESSE AZUL UM CELULAR QUE CHAMA ATENÇÃO",
+     "preco": 2434.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56295"
+    }
+   ]
+  },
   "azzaro eau homme masculino perfume pour toilette": {
    "quando": "2026-12-14T23:00:42.245826+00:00",
    "regs": [
@@ -119502,18 +119516,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pechinchou",
-   "data": "2026-12-15T18:10:34.989014+00:00",
-   "final": 179.0,
-   "link": "https://pechin.co/139703",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Polo Masculina Lacoste - Original",
-   "normal": 179.0,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/246326"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-15T18:10:35.692710+00:00",
    "final": 524.4,
@@ -123142,6 +123144,18 @@
    "normal": 916.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16211"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-23T12:40:30.735704+00:00",
+   "final": 2434.0,
+   "link": "https://meli.la/2suK31M",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "OLHA ESSE AZUL UM CELULAR QUE CHAMA ATENÇÃO",
+   "normal": 2434.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/56295"
   }
  ],
  "radar_vistos": {
@@ -123150,6 +123164,9 @@
   },
   "000 10 10cwbrvgu02 127v ar aw btus condicionado|1480": {
    "pechinchou": "2026-12-23T10:30:36.593591+00:00"
+  },
+  "000 12 220v ar btu condicionado frio hi|1640": {
+   "pechinchou": "2026-12-23T12:40:28.545515+00:00"
   },
   "000 18 220v ar btus condicionado fi frio|2400": {
    "pelandobr": "2026-12-22T15:30:44.910146+00:00"
@@ -123699,6 +123716,9 @@
   "ate dificil embora mais sujeira vai|260": {
    "gurudaspromos": "2026-12-23T12:20:37.795242+00:00"
   },
+  "atencao celular chama esse olha que|2440": {
+   "gurudaspromos": "2026-12-23T12:40:28.546213+00:00"
+  },
   "audio elite headset imersivo playstation ps5 pulse|740": {
    "achadosdotb": "2026-12-22T14:40:25.174077+00:00"
   },
@@ -123782,31 +123802,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T12:30:31.465689+00:00"
+   "ultimo_ok": "2026-12-23T12:40:27.273736+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T12:30:30.727691+00:00"
+   "ultimo_ok": "2026-12-23T12:40:26.566518+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T12:30:32.228174+00:00"
+   "ultimo_ok": "2026-12-23T12:40:28.012208+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T12:30:32.638758+00:00"
+   "ultimo_ok": "2026-12-23T12:40:28.218396+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T12:30:32.989150+00:00"
+   "ultimo_ok": "2026-12-23T12:40:28.509428+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T12:30:31.776941+00:00"
+   "ultimo_ok": "2026-12-23T12:40:27.601843+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T12:30:31.058298+00:00"
+   "ultimo_ok": "2026-12-23T12:40:26.879171+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -123817,7 +123837,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-23T09:30:39-03:00",
+ "ultima_execucao": "2026-12-23T09:40:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -124391,8 +124411,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15910",
-   "achadosdotb/15911",
    "achadosdotb/15912",
    "achadosdotb/15913",
    "achadosdotb/15914",
@@ -124690,7 +124708,9 @@
    "achadosdotb/16208",
    "achadosdotb/16209",
    "achadosdotb/16210",
-   "achadosdotb/16211"
+   "achadosdotb/16211",
+   "achadosdotb/16212",
+   "achadosdotb/16213"
   ],
   "cupons_desconto": [
    "cupons_desconto/85215",
@@ -124995,8 +125015,6 @@
    "cupons_desconto/85514"
   ],
   "gurudaspromos": [
-   "gurudaspromos/55995",
-   "gurudaspromos/55996",
    "gurudaspromos/55997",
    "gurudaspromos/55998",
    "gurudaspromos/55999",
@@ -125294,7 +125312,9 @@
    "gurudaspromos/56291",
    "gurudaspromos/56292",
    "gurudaspromos/56293",
-   "gurudaspromos/56294"
+   "gurudaspromos/56294",
+   "gurudaspromos/56295",
+   "gurudaspromos/56296"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -125881,8 +125901,6 @@
    "passageirodeprimeira/30281"
   ],
   "pechinchou": [
-   "pechinchou/247586",
-   "pechinchou/247587",
    "pechinchou/247588",
    "pechinchou/247589",
    "pechinchou/247590",
@@ -126180,11 +126198,11 @@
    "pechinchou/247883",
    "pechinchou/247884",
    "pechinchou/247885",
-   "pechinchou/247886"
+   "pechinchou/247886",
+   "pechinchou/247887",
+   "pechinchou/247888"
   ],
   "pelandobr": [
-   "pelandobr/106282",
-   "pelandobr/106283",
    "pelandobr/106284",
    "pelandobr/106285",
    "pelandobr/106286",
@@ -126482,7 +126500,9 @@
    "pelandobr/106578",
    "pelandobr/106579",
    "pelandobr/106580",
-   "pelandobr/106581"
+   "pelandobr/106581",
+   "pelandobr/106582",
+   "pelandobr/106583"
   ]
  }
 }
