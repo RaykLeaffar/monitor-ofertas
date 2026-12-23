@@ -111569,6 +111569,20 @@
     }
    ]
   },
+  "esta fique que sabendo seguro tranquilo tudo": {
+   "quando": "2026-12-23T15:40:29.328978+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-23",
+     "id": "gurudaspromos/56340",
+     "nome": "FIQUE TRANQUILO SABENDO QUE TUDO ESTÁ SEGURO",
+     "preco": 257.46,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56340"
+    }
+   ]
+  },
   "estudar full hd ips notebook pra tela": {
    "quando": "2026-12-14T20:30:40.697604+00:00",
    "regs": [
@@ -120196,18 +120210,6 @@
  "radar_quase": [
   {
    "canal": "cupons_desconto",
-   "data": "2026-12-15T22:50:35.217406+00:00",
-   "final": 179.0,
-   "link": "https://promoby.me/ux0ykpmnc6",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Parcelado Tênis Oakley Voyage lii",
-   "normal": 179.0,
-   "nota": 55,
-   "post": "https://t.me/cupons_desconto/85341"
-  },
-  {
-   "canal": "cupons_desconto",
    "data": "2026-12-15T22:50:36.415287+00:00",
    "final": 138.71,
    "link": "https://promoby.me/sx0ymhlrd8",
@@ -123833,6 +123835,18 @@
    "normal": 5396.4,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16247"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-23T15:40:29.329020+00:00",
+   "final": 257.46,
+   "link": "https://meli.la/1BaufpT",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "FIQUE TRANQUILO SABENDO QUE TUDO ESTÁ SEGURO",
+   "normal": 257.46,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/56340"
   }
  ],
  "radar_vistos": {
@@ -123844,6 +123858,9 @@
   },
   "000 12 220v ar btu condicionado frio hi|1640": {
    "pechinchou": "2026-12-23T12:40:28.545515+00:00"
+  },
+  "000 18 220v 32 ar btus condicionado eco|2580": {
+   "pechinchou": "2026-12-23T15:40:28.312687+00:00"
   },
   "000 220v 23 ar btus condicionado electrolux full|3420": {
    "cupons_desconto": "2026-12-22T22:50:35.923194+00:00"
@@ -124341,6 +124358,9 @@
   "ama bom cafe pra quem|420": {
    "gurudaspromos": "2026-12-23T11:10:30.251353+00:00"
   },
+  "anc baseus bass bh1 headphone imbativeis lite nc|180": {
+   "achadosdotb": "2026-12-23T15:40:28.308857+00:00"
+  },
   "anc baseus bass headphone hi ldac res|160": {
    "pelandobr": "2026-12-22T21:00:34.489176+00:00"
   },
@@ -124410,6 +124430,9 @@
   "cfi explore fio fone ouvido pc ps5 pulse|620": {
    "pelandobr": "2026-12-23T15:30:58.617444+00:00"
   },
+  "chroma controle dualsense fio pearl ps5 sem sony|380": {
+   "achadosdotb": "2026-12-23T15:40:28.310382+00:00"
+  },
   "controle fio imbativel preco sem shopee xbox|280": {
    "achadosdotb": "2026-12-23T03:30:31.556185+00:00"
   },
@@ -124434,6 +124457,9 @@
   },
   "espaco organizar pra sobra tudo|2220": {
    "gurudaspromos": "2026-12-23T12:20:38.663372+00:00"
+  },
+  "esta fique que sabendo seguro tranquilo tudo|260": {
+   "gurudaspromos": "2026-12-23T15:40:28.313335+00:00"
   },
   "facilitar lanches pra pronta seus|160": {
    "gurudaspromos": "2026-12-23T13:00:39.597947+00:00"
@@ -124469,31 +124495,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T15:30:53.314941+00:00"
+   "ultimo_ok": "2026-12-23T15:40:26.873184+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T15:30:52.296344+00:00"
+   "ultimo_ok": "2026-12-23T15:40:24.385628+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T15:30:54.606558+00:00"
+   "ultimo_ok": "2026-12-23T15:40:27.585491+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T15:30:54.933706+00:00"
+   "ultimo_ok": "2026-12-23T15:40:27.964050+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T15:30:55.291298+00:00"
+   "ultimo_ok": "2026-12-23T15:40:28.272697+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T15:30:54.220607+00:00"
+   "ultimo_ok": "2026-12-23T15:40:27.185516+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-23T15:30:52.776747+00:00"
+   "ultimo_ok": "2026-12-23T15:40:24.830251+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -124504,7 +124530,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-23T12:30:58-03:00",
+ "ultima_execucao": "2026-12-23T12:40:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -125082,8 +125108,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/15951",
-   "achadosdotb/15952",
    "achadosdotb/15953",
    "achadosdotb/15954",
    "achadosdotb/15955",
@@ -125381,7 +125405,9 @@
    "achadosdotb/16250",
    "achadosdotb/16251",
    "achadosdotb/16252",
-   "achadosdotb/16253"
+   "achadosdotb/16253",
+   "achadosdotb/16254",
+   "achadosdotb/16255"
   ],
   "cupons_desconto": [
    "cupons_desconto/85221",
@@ -125686,8 +125712,6 @@
    "cupons_desconto/85520"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56040",
-   "gurudaspromos/56041",
    "gurudaspromos/56042",
    "gurudaspromos/56043",
    "gurudaspromos/56044",
@@ -125985,7 +126009,9 @@
    "gurudaspromos/56336",
    "gurudaspromos/56337",
    "gurudaspromos/56338",
-   "gurudaspromos/56339"
+   "gurudaspromos/56339",
+   "gurudaspromos/56340",
+   "gurudaspromos/56341"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -126272,10 +126298,10 @@
    "melhoresdestinos/20806",
    "melhoresdestinos/20807",
    "melhoresdestinos/20808",
-   "melhoresdestinos/20809"
+   "melhoresdestinos/20809",
+   "melhoresdestinos/20810"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/29989",
    "passageirodeprimeira/29990",
    "passageirodeprimeira/29991",
    "passageirodeprimeira/29992",
@@ -126574,11 +126600,10 @@
    "passageirodeprimeira/30285",
    "passageirodeprimeira/30286",
    "passageirodeprimeira/30287",
-   "passageirodeprimeira/30288"
+   "passageirodeprimeira/30288",
+   "passageirodeprimeira/30289"
   ],
   "pechinchou": [
-   "pechinchou/247623",
-   "pechinchou/247624",
    "pechinchou/247625",
    "pechinchou/247626",
    "pechinchou/247627",
@@ -126876,11 +126901,11 @@
    "pechinchou/247920",
    "pechinchou/247921",
    "pechinchou/247922",
-   "pechinchou/247923"
+   "pechinchou/247923",
+   "pechinchou/247924",
+   "pechinchou/247925"
   ],
   "pelandobr": [
-   "pelandobr/106308",
-   "pelandobr/106309",
    "pelandobr/106310",
    "pelandobr/106311",
    "pelandobr/106312",
@@ -127178,7 +127203,9 @@
    "pelandobr/106604",
    "pelandobr/106605",
    "pelandobr/106606",
-   "pelandobr/106607"
+   "pelandobr/106607",
+   "pelandobr/106608",
+   "pelandobr/106609"
   ]
  }
 }
