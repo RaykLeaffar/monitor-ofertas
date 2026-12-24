@@ -108978,6 +108978,20 @@
     }
    ]
   },
+  "completa cozinha panelas pra receita tipo todo": {
+   "quando": "2026-12-24T13:10:23.238436+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-24",
+     "id": "gurudaspromos/56438",
+     "nome": "COZINHA COMPLETA E PANELAS PRA TODO TIPO DE RECEITA",
+     "preco": 489.99,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56438"
+    }
+   ]
+  },
   "completo drone fazer imagens incriveis pra": {
    "quando": "2026-12-19T18:30:38.596051+00:00",
    "regs": [
@@ -123370,18 +123384,6 @@
  "radar_quase": [
   {
    "canal": "pechinchou",
-   "data": "2026-12-17T00:30:29.186213+00:00",
-   "final": 479.0,
-   "link": "https://pechin.co/160432",
-   "loja": "netshoes",
-   "motivo": "sem histórico suficiente (3 promoções em 3 meses)",
-   "nome": "Tênis Mizuno Wave Rider 29 Masculino - Azul+Branco",
-   "normal": 409.49,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/246639"
-  },
-  {
-   "canal": "pechinchou",
    "data": "2026-12-17T01:10:25.556171+00:00",
    "final": 259.0,
    "link": "https://pechin.co/163460",
@@ -127004,6 +127006,18 @@
    "normal": 565.17,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/56436"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-24T13:10:23.238457+00:00",
+   "final": 489.99,
+   "link": "https://meli.la/1nud6jp",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "COZINHA COMPLETA E PANELAS PRA TODO TIPO DE RECEITA",
+   "normal": 489.99,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/56438"
   }
  ],
  "radar_vistos": {
@@ -127067,6 +127081,9 @@
   },
   "11 128gb bateria huawei matepad monstra se tablet|920": {
    "achadosdotb": "2026-12-23T14:51:08.648626+00:00"
+  },
+  "11 13420h 15 165hz 16gb 4050 512gb 6|5980": {
+   "pelandobr": "2026-12-24T13:10:22.316530+00:00"
   },
   "11 1800w 220v 8 air fritadeira fryer funcoes|300": {
    "pechinchou": "2026-12-23T18:51:12.569218+00:00"
@@ -127133,6 +127150,9 @@
   },
   "1400w 1500psi 220v alta atacama black lavadora potencia|280": {
    "pechinchou": "2026-12-23T17:40:32.698165+00:00"
+  },
+  "144hz 1ms 23 8 full gigabyte hd monitor|500": {
+   "pelandobr": "2026-12-24T13:10:22.316167+00:00"
   },
   "144hz 24 5 gamer gigabyte gs25f14 ips monitor|500": {
    "achadosdotb": "2026-12-23T15:20:39.757972+00:00"
@@ -127503,6 +127523,9 @@
   "chroma controle dualsense fio pearl ps5 sem sony|380": {
    "achadosdotb": "2026-12-23T15:40:28.310382+00:00"
   },
+  "completa cozinha panelas pra receita tipo todo|480": {
+   "gurudaspromos": "2026-12-24T13:10:22.321440+00:00"
+  },
   "controle estilo praticidade saude sempre sua|180": {
    "gurudaspromos": "2026-12-23T16:50:41.341579+00:00"
   },
@@ -127543,31 +127566,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T13:00:32.823505+00:00"
+   "ultimo_ok": "2026-12-24T13:10:21.050788+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T13:00:32.040405+00:00"
+   "ultimo_ok": "2026-12-24T13:10:20.304148+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T13:00:33.663864+00:00"
+   "ultimo_ok": "2026-12-24T13:10:21.740853+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T13:00:34.045534+00:00"
+   "ultimo_ok": "2026-12-24T13:10:22.049180+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T13:00:34.445128+00:00"
+   "ultimo_ok": "2026-12-24T13:10:22.303055+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T13:00:33.317304+00:00"
+   "ultimo_ok": "2026-12-24T13:10:21.500014+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T13:00:32.441659+00:00"
+   "ultimo_ok": "2026-12-24T13:10:20.732869+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -127578,7 +127601,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-24T10:00:40-03:00",
+ "ultima_execucao": "2026-12-24T10:10:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -128769,8 +128792,6 @@
    "cupons_desconto/85540"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56138",
-   "gurudaspromos/56139",
    "gurudaspromos/56140",
    "gurudaspromos/56141",
    "gurudaspromos/56142",
@@ -129068,7 +129089,9 @@
    "gurudaspromos/56434",
    "gurudaspromos/56435",
    "gurudaspromos/56436",
-   "gurudaspromos/56437"
+   "gurudaspromos/56437",
+   "gurudaspromos/56438",
+   "gurudaspromos/56439"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -129670,9 +129693,6 @@
    "passageirodeprimeira/30303"
   ],
   "pechinchou": [
-   "pechinchou/247759",
-   "pechinchou/247760",
-   "pechinchou/247761",
    "pechinchou/247762",
    "pechinchou/247763",
    "pechinchou/247764",
@@ -129969,11 +129989,12 @@
    "pechinchou/248056",
    "pechinchou/248057",
    "pechinchou/248058",
-   "pechinchou/248059"
+   "pechinchou/248059",
+   "pechinchou/248060",
+   "pechinchou/248061",
+   "pechinchou/248062"
   ],
   "pelandobr": [
-   "pelandobr/106407",
-   "pelandobr/106408",
    "pelandobr/106409",
    "pelandobr/106410",
    "pelandobr/106411",
@@ -130271,7 +130292,9 @@
    "pelandobr/106703",
    "pelandobr/106704",
    "pelandobr/106705",
-   "pelandobr/106706"
+   "pelandobr/106706",
+   "pelandobr/106707",
+   "pelandobr/106708"
   ]
  }
 }
