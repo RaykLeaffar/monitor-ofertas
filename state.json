@@ -127132,9 +127132,6 @@
   "1200w 20 21 220v bar cafeteira cnp crema|500": {
    "pechinchou": "2026-12-24T01:10:23.696873+00:00"
   },
-  "1200w 20 220v bar cafeteira espresso mondial|500": {
-   "pelandobr": "2026-12-23T15:00:55.319782+00:00"
-  },
   "120hz 50mp 5200 5g bateria g37 mah moto|820": {
    "achadosdotb": "2026-12-23T16:00:44.675900+00:00"
   },
@@ -127345,9 +127342,6 @@
   "40 assistant full google hd philco roku smart|1440": {
    "achadosdotb": "2026-12-24T14:00:53.354926+00:00"
   },
-  "40g 70 care derm facial fps fresh neutrogena|40": {
-   "pechinchou": "2026-12-23T15:00:55.328634+00:00"
-  },
   "40mm ai galaxy smartwatch watch9|1260": {
    "achadosdotb": "2026-12-23T23:30:31.179065+00:00"
   },
@@ -127534,9 +127528,6 @@
   "dualsense edicao limitada marathon|420": {
    "achadosdotb": "2026-12-24T11:10:23.611223+00:00"
   },
-  "duo duplo easysing fio jbl microfone mini sem|1060": {
-   "achadosdotb": "2026-12-23T15:00:55.326653+00:00"
-  },
   "ergonomico lift logitech mouse vertical|240": {
    "achadosdotb": "2026-12-23T20:20:48.888402+00:00"
   },
@@ -127556,31 +127547,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T15:00:33.572409+00:00"
+   "ultimo_ok": "2026-12-24T15:10:23.164630+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T15:00:32.869954+00:00"
+   "ultimo_ok": "2026-12-24T15:10:22.214337+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T15:00:34.287120+00:00"
+   "ultimo_ok": "2026-12-24T15:10:23.783285+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T15:00:34.578939+00:00"
+   "ultimo_ok": "2026-12-24T15:10:24.056648+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T15:00:34.867879+00:00"
+   "ultimo_ok": "2026-12-24T15:10:24.301283+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T15:00:33.981750+00:00"
+   "ultimo_ok": "2026-12-24T15:10:23.464227+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T15:00:33.250577+00:00"
+   "ultimo_ok": "2026-12-24T15:10:22.648384+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -127591,7 +127582,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-24T12:00:39-03:00",
+ "ultima_execucao": "2026-12-24T12:10:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -128786,7 +128777,6 @@
    "cupons_desconto/85543"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56156",
    "gurudaspromos/56157",
    "gurudaspromos/56158",
    "gurudaspromos/56159",
@@ -129085,7 +129075,8 @@
    "gurudaspromos/56452",
    "gurudaspromos/56453",
    "gurudaspromos/56454",
-   "gurudaspromos/56455"
+   "gurudaspromos/56455",
+   "gurudaspromos/56456"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -129991,8 +129982,6 @@
    "pechinchou/248087"
   ],
   "pelandobr": [
-   "pelandobr/106419",
-   "pelandobr/106420",
    "pelandobr/106421",
    "pelandobr/106422",
    "pelandobr/106423",
@@ -130290,7 +130279,9 @@
    "pelandobr/106715",
    "pelandobr/106716",
    "pelandobr/106717",
-   "pelandobr/106718"
+   "pelandobr/106718",
+   "pelandobr/106719",
+   "pelandobr/106720"
   ]
  }
 }
