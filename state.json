@@ -126801,6 +126801,9 @@
   "000 18 220v 32 ar btus condicionado eco|2580": {
    "pechinchou": "2026-12-23T15:40:28.312687+00:00"
   },
+  "000 18 220v agratto ar btu condicionado frio|2700": {
+   "pechinchou": "2026-12-24T10:40:29.631132+00:00"
+  },
   "000 220v 9 ar btus condicionado electrolux frio|1660": {
    "pechinchou": "2026-12-23T21:30:33.677561+00:00"
   },
@@ -127305,10 +127308,6 @@
   "controle estilo praticidade saude sempre sua|180": {
    "gurudaspromos": "2026-12-23T16:50:41.341579+00:00"
   },
-  "controle fio microsoft sem xbox|280": {
-   "pechinchou": "2026-12-23T04:00:55.972973+00:00",
-   "pelandobr": "2026-12-23T10:40:26.803118+00:00"
-  },
   "cookietop precinho|180": {
    "gurudaspromos": "2026-12-23T23:00:51.000035+00:00"
   },
@@ -127361,31 +127360,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T10:30:27.458654+00:00"
+   "ultimo_ok": "2026-12-24T10:40:28.162471+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T10:30:26.837837+00:00"
+   "ultimo_ok": "2026-12-24T10:40:27.472098+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T10:30:28.013181+00:00"
+   "ultimo_ok": "2026-12-24T10:40:28.757612+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T10:30:28.289703+00:00"
+   "ultimo_ok": "2026-12-24T10:40:29.243919+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T10:30:28.554516+00:00"
+   "ultimo_ok": "2026-12-24T10:40:29.595074+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T10:30:27.754641+00:00"
+   "ultimo_ok": "2026-12-24T10:40:28.458735+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T10:30:27.101691+00:00"
+   "ultimo_ok": "2026-12-24T10:40:27.820463+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -127396,7 +127395,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-24T07:30:31-03:00",
+ "ultima_execucao": "2026-12-24T07:40:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -127983,7 +127982,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16046",
    "achadosdotb/16047",
    "achadosdotb/16048",
    "achadosdotb/16049",
@@ -128282,7 +128280,8 @@
    "achadosdotb/16345",
    "achadosdotb/16346",
    "achadosdotb/16347",
-   "achadosdotb/16348"
+   "achadosdotb/16348",
+   "achadosdotb/16349"
   ],
   "cupons_desconto": [
    "cupons_desconto/85238",
@@ -129488,8 +129487,6 @@
    "passageirodeprimeira/30299"
   ],
   "pechinchou": [
-   "pechinchou/247735",
-   "pechinchou/247736",
    "pechinchou/247737",
    "pechinchou/247738",
    "pechinchou/247739",
@@ -129787,11 +129784,11 @@
    "pechinchou/248032",
    "pechinchou/248033",
    "pechinchou/248034",
-   "pechinchou/248035"
+   "pechinchou/248035",
+   "pechinchou/248036",
+   "pechinchou/248037"
   ],
   "pelandobr": [
-   "pelandobr/106385",
-   "pelandobr/106386",
    "pelandobr/106387",
    "pelandobr/106388",
    "pelandobr/106389",
@@ -130089,7 +130086,9 @@
    "pelandobr/106681",
    "pelandobr/106682",
    "pelandobr/106683",
-   "pelandobr/106684"
+   "pelandobr/106684",
+   "pelandobr/106685",
+   "pelandobr/106686"
   ]
  }
 }
