@@ -127854,6 +127854,9 @@
   "18000 220 45hjqi18c2wc ar btu condicionado eco elgin|2700": {
    "pechinchou": "2026-12-24T11:10:23.611818+00:00"
   },
+  "18000 220v ar btus condicionado eco elgin fi|2720": {
+   "pelandobr": "2026-12-24T23:10:26.280197+00:00"
+  },
   "19 5 escritorio led lenovo monitor|320": {
    "achadosdotb": "2026-12-24T03:30:34.415084+00:00"
   },
@@ -127907,9 +127910,6 @@
   },
   "279 3200mhz 8gb 91 ddr4 memoria ram sodimm|280": {
    "achadosdotb": "2026-12-24T01:30:42.379134+00:00"
-  },
-  "28 alexa amazon desconto dot echo max tem|640": {
-   "achadosdotb": "2026-12-23T23:10:23.237853+00:00"
   },
   "2l 4 cadence delicook fritadeira fryer|180": {
    "pelandobr": "2026-12-24T13:30:33.064128+00:00"
@@ -128131,9 +128131,6 @@
   "controle dualsense edicao ghost limitada of yotei|480": {
    "achadosdotb": "2026-12-24T16:10:28.890773+00:00"
   },
-  "cookietop precinho|180": {
-   "gurudaspromos": "2026-12-23T23:00:51.000035+00:00"
-  },
   "desempenho estudar pra trabalhar|3600": {
    "gurudaspromos": "2026-12-24T14:50:46.903816+00:00"
   },
@@ -128159,31 +128156,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T23:00:28.406475+00:00"
+   "ultimo_ok": "2026-12-24T23:10:25.302608+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T23:00:27.979699+00:00"
+   "ultimo_ok": "2026-12-24T23:10:24.755334+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T23:00:28.862070+00:00"
+   "ultimo_ok": "2026-12-24T23:10:25.743603+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T23:00:29.070337+00:00"
+   "ultimo_ok": "2026-12-24T23:10:25.974614+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T23:00:29.269213+00:00"
+   "ultimo_ok": "2026-12-24T23:10:26.255397+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T23:00:28.651288+00:00"
+   "ultimo_ok": "2026-12-24T23:10:25.522163+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T23:00:28.178651+00:00"
+   "ultimo_ok": "2026-12-24T23:10:25.014407+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -128194,7 +128191,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-24T20:00:34-03:00",
+ "ultima_execucao": "2026-12-24T20:10:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -129389,7 +129386,6 @@
    "cupons_desconto/85555"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56223",
    "gurudaspromos/56224",
    "gurudaspromos/56225",
    "gurudaspromos/56226",
@@ -129688,7 +129684,8 @@
    "gurudaspromos/56519",
    "gurudaspromos/56520",
    "gurudaspromos/56521",
-   "gurudaspromos/56522"
+   "gurudaspromos/56522",
+   "gurudaspromos/56523"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -130595,7 +130592,6 @@
    "pechinchou/248170"
   ],
   "pelandobr": [
-   "pelandobr/106462",
    "pelandobr/106463",
    "pelandobr/106464",
    "pelandobr/106465",
@@ -130894,7 +130890,8 @@
    "pelandobr/106758",
    "pelandobr/106759",
    "pelandobr/106760",
-   "pelandobr/106761"
+   "pelandobr/106761",
+   "pelandobr/106762"
   ]
  }
 }
