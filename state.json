@@ -528,7 +528,6 @@
  },
  "cupons_vistos": {
   "aliexpress": {
-   "AEDEZ01": "2026-12-17T01:40:24.799555+00:00",
    "AEDEZ03": "2026-12-17T18:00:25.204805+00:00",
    "BDBR1": "2026-12-21T14:00:40.491190+00:00",
    "BRYAM80": "2026-12-17T21:40:27.939512+00:00",
@@ -72630,6 +72629,10 @@
     }
    ]
   },
+  "44mm conectado galaxy leve watch9": {
+   "quando": "2026-12-24T01:40:25.931904+00:00",
+   "regs": []
+  },
   "45l air fryer prosdocimo visor wap": {
    "quando": "2026-12-23T22:10:29.359347+00:00",
    "regs": [
@@ -123012,18 +123015,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "cupons_desconto",
-   "data": "2026-12-16T18:51:54.985027+00:00",
-   "final": 1682.99,
-   "link": "https://promoby.me/kx1mldtba6",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "OFERTA RELÂMPAGO Smartphone Samsung Galaxy A57",
-   "normal": 1682.99,
-   "nota": 55,
-   "post": "https://t.me/cupons_desconto/85362"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-16T19:30:35.003923+00:00",
    "final": 251.0,
@@ -126645,6 +126636,18 @@
    "normal": 1559.99,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16336"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-24T01:40:25.931937+00:00",
+   "final": 1311.0,
+   "link": "https://tecno.click/k5s",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Galaxy Watch9 44mm Leve e Conectado",
+   "normal": 1311.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16341"
   }
  ],
  "radar_vistos": {
@@ -126982,9 +126985,6 @@
   "40g 70 care derm facial fps fresh neutrogena|40": {
    "pechinchou": "2026-12-23T15:00:55.328634+00:00"
   },
-  "40g calming cream creamy hidratante skincare|60": {
-   "gurudaspromos": "2026-12-23T01:40:22.246765+00:00"
-  },
   "40mm ai galaxy smartwatch watch9|1260": {
    "achadosdotb": "2026-12-23T23:30:31.179065+00:00"
   },
@@ -127011,6 +127011,9 @@
   },
   "44 49 9 galaxy ja lte magalu melhor|1760": {
    "achadosdotb": "2026-12-23T13:50:42.710862+00:00"
+  },
+  "44mm conectado galaxy leve watch9|1320": {
+   "achadosdotb": "2026-12-24T01:40:25.407148+00:00"
   },
   "44mm galaxy samsung smartwatch watch8|860": {
    "pelandobr": "2026-12-23T10:50:38.413898+00:00"
@@ -127272,31 +127275,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T01:30:36.613030+00:00"
+   "ultimo_ok": "2026-12-24T01:40:24.453623+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T01:30:35.990234+00:00"
+   "ultimo_ok": "2026-12-24T01:40:23.996076+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T01:30:37.296116+00:00"
+   "ultimo_ok": "2026-12-24T01:40:24.918536+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T01:30:37.592955+00:00"
+   "ultimo_ok": "2026-12-24T01:40:25.147692+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T01:30:37.894765+00:00"
+   "ultimo_ok": "2026-12-24T01:40:25.384674+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T01:30:36.978664+00:00"
+   "ultimo_ok": "2026-12-24T01:40:24.693413+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T01:30:36.275920+00:00"
+   "ultimo_ok": "2026-12-24T01:40:24.210335+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -127307,7 +127310,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-23T22:30:44-03:00",
+ "ultima_execucao": "2026-12-23T22:40:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -127894,7 +127897,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16038",
    "achadosdotb/16039",
    "achadosdotb/16040",
    "achadosdotb/16041",
@@ -128193,7 +128195,8 @@
    "achadosdotb/16337",
    "achadosdotb/16338",
    "achadosdotb/16339",
-   "achadosdotb/16340"
+   "achadosdotb/16340",
+   "achadosdotb/16341"
   ],
   "cupons_desconto": [
    "cupons_desconto/85238",
@@ -128498,7 +128501,6 @@
    "cupons_desconto/85537"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56118",
    "gurudaspromos/56119",
    "gurudaspromos/56120",
    "gurudaspromos/56121",
@@ -128797,7 +128799,8 @@
    "gurudaspromos/56414",
    "gurudaspromos/56415",
    "gurudaspromos/56416",
-   "gurudaspromos/56417"
+   "gurudaspromos/56417",
+   "gurudaspromos/56418"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -129399,8 +129402,6 @@
    "passageirodeprimeira/30299"
   ],
   "pechinchou": [
-   "pechinchou/247716",
-   "pechinchou/247717",
    "pechinchou/247718",
    "pechinchou/247719",
    "pechinchou/247720",
@@ -129698,7 +129699,9 @@
    "pechinchou/248013",
    "pechinchou/248014",
    "pechinchou/248015",
-   "pechinchou/248016"
+   "pechinchou/248016",
+   "pechinchou/248017",
+   "pechinchou/248018"
   ],
   "pelandobr": [
    "pelandobr/106385",
