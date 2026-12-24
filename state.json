@@ -580,7 +580,6 @@
    "COPO5": "2026-12-18T20:10:24.362129+00:00",
    "CUPOMDIAAMAC": "2026-12-23T13:20:24.318830+00:00",
    "CUPOMDIADOCE": "2026-12-22T13:20:25.117137+00:00",
-   "CUPOMDIAMAIONESE": "2026-12-17T14:10:20.694040+00:00",
    "CUPOMESCOVA10": "2026-12-21T19:50:23.340154+00:00",
    "CUPOMLENCOL": "2026-12-21T17:40:23.292104+00:00",
    "CUPOMPACOCA": "2026-12-18T15:40:23.878945+00:00",
@@ -127101,6 +127100,9 @@
   "120 4k 85 85p7l aipq bluetooth google hdr10|6320": {
    "pechinchou": "2026-12-23T17:20:41.673249+00:00"
   },
+  "12000 220v ai ar artcool btus condicionado dual|2980": {
+   "pechinchou": "2026-12-24T14:10:28.250579+00:00"
+  },
   "12000 220v ai ar btus condicionado frio hw|1960": {
    "pelandobr": "2026-12-23T16:20:42.218490+00:00"
   },
@@ -127140,9 +127142,6 @@
   "128gb 6000mah bateria c73 monstro realme|960": {
    "achadosdotb": "2026-12-23T21:51:01.497414+00:00"
   },
-  "13 14 220v 5kg cesto inox lavadora midea|1420": {
-   "pelandobr": "2026-12-23T14:10:25.564318+00:00"
-  },
   "130 200w ai bivolt bluetooth boost caixa club|1680": {
    "pechinchou": "2026-12-23T14:30:34.074902+00:00"
   },
@@ -127172,9 +127171,6 @@
   },
   "165hz 27 gamer monitor qhd samsung va|920": {
    "achadosdotb": "2026-12-24T12:50:44.043067+00:00"
-  },
-  "165hz 5060 acer gamer nitro rtx v16|7260": {
-   "achadosdotb": "2026-12-23T14:10:25.570227+00:00"
   },
   "18 antiaderentes ceramica compativel conjunto conjuntos destacavel frigideira|280": {
    "pechinchou": "2026-12-24T13:30:33.072398+00:00"
@@ -127464,6 +127460,9 @@
   "airtech bau casal colchao marrom nuvia ortobom superpocket|1220": {
    "pechinchou": "2026-12-23T16:50:41.341225+00:00"
   },
+  "ajazz ak820 hot mecanico red swappable switch teclado|160": {
+   "achadosdotb": "2026-12-24T14:10:28.250173+00:00"
+  },
   "amgf01 biometrica digital fechadura pandaplus wifi|340": {
    "gurudaspromos": "2026-12-23T23:21:04.199522+00:00"
   },
@@ -127552,31 +127551,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T14:00:46.333286+00:00"
+   "ultimo_ok": "2026-12-24T14:10:26.667268+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T14:00:45.602235+00:00"
+   "ultimo_ok": "2026-12-24T14:10:25.938972+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T14:00:47.211500+00:00"
+   "ultimo_ok": "2026-12-24T14:10:27.439692+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T14:00:47.512405+00:00"
+   "ultimo_ok": "2026-12-24T14:10:27.894675+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T14:00:47.845211+00:00"
+   "ultimo_ok": "2026-12-24T14:10:28.230904+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T14:00:46.819213+00:00"
+   "ultimo_ok": "2026-12-24T14:10:27.017711+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T14:00:45.935591+00:00"
+   "ultimo_ok": "2026-12-24T14:10:26.296898+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -127587,7 +127586,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-24T11:00:53-03:00",
+ "ultima_execucao": "2026-12-24T11:10:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -128174,7 +128173,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16064",
    "achadosdotb/16065",
    "achadosdotb/16066",
    "achadosdotb/16067",
@@ -128473,7 +128471,8 @@
    "achadosdotb/16363",
    "achadosdotb/16364",
    "achadosdotb/16365",
-   "achadosdotb/16366"
+   "achadosdotb/16366",
+   "achadosdotb/16367"
   ],
   "cupons_desconto": [
    "cupons_desconto/85241",
@@ -129680,7 +129679,6 @@
    "passageirodeprimeira/30305"
   ],
   "pechinchou": [
-   "pechinchou/247771",
    "pechinchou/247772",
    "pechinchou/247773",
    "pechinchou/247774",
@@ -129979,7 +129977,8 @@
    "pechinchou/248068",
    "pechinchou/248069",
    "pechinchou/248070",
-   "pechinchou/248071"
+   "pechinchou/248071",
+   "pechinchou/248072"
   ],
   "pelandobr": [
    "pelandobr/106414",
