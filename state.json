@@ -578,7 +578,7 @@
    "BDNUJEN": "2026-12-19T17:40:24.599890+00:00",
    "BEAUTY20": "2026-12-23T01:50:23.243875+00:00",
    "BOASFESTAS": "2026-12-24T14:30:27.214177+00:00",
-   "BOASOFERTAS": "2026-12-23T15:50:24.136516+00:00",
+   "BOASOFERTAS": "2026-12-24T19:10:47.046259+00:00",
    "CHEGUEIML30": "2026-12-18T13:00:33.000980+00:00",
    "CLIENTETOP": "2026-12-22T12:00:32.604770+00:00",
    "COMPRAS": "2026-12-19T22:30:25.779345+00:00",
@@ -676,6 +676,7 @@
    "TOPACHADO": "2026-12-24T17:50:21.570915+00:00",
    "TOYPLUS10": "2026-12-20T15:40:25.884677+00:00",
    "TOYSPLUS10": "2026-12-20T18:30:24.936225+00:00",
+   "TUDOEMPROMO": "2026-12-24T19:10:47.046259+00:00",
    "VALEMUITO": "2026-12-22T23:00:28.540946+00:00",
    "VOLTAAQUI": "2026-12-22T17:40:24.799588+00:00",
    "VSUIKEN": "2026-12-18T20:20:23.035653+00:00",
@@ -72922,7 +72923,7 @@
    ]
   },
   "46h 500w bateria bluetooth caixa ipx6 som": {
-   "quando": "2026-12-20T11:40:26.724578+00:00",
+   "quando": "2026-12-24T19:10:51.715506+00:00",
    "regs": [
     {
      "canal": "pechinchou",
@@ -123942,18 +123943,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pelandobr",
-   "data": "2026-12-17T12:51:44.515448+00:00",
-   "final": 99.99,
-   "link": "https://pelando.promo/dtyKf",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "Escova Elétrica Infantil Disney Princess Oral-B",
-   "normal": 99.99,
-   "nota": 55,
-   "post": "https://t.me/pelandobr/105936"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-17T12:51:46.539929+00:00",
    "final": 1393.0,
@@ -127578,6 +127567,18 @@
    "normal": 207.42,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16392"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-24T19:10:51.715560+00:00",
+   "final": 2287.0,
+   "link": "https://tecno.click/bvt",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Caixa de Som Bluetooth 500W 46h Bateria IPX6",
+   "normal": 2187.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16393"
   }
  ],
  "radar_vistos": {
@@ -127601,9 +127602,6 @@
   },
   "000 9 ar btus condicionado entra midea verao|2000": {
    "achadosdotb": "2026-12-24T15:57:43.280672+00:00"
-  },
-  "01 20w aiwa bluetooth caixa dagua prova som|180": {
-   "achadosdotb": "2026-12-23T19:10:28.142784+00:00"
   },
   "09rc1map 220v 9000 active ar btu condicionado cool|1240": {
    "pechinchou": "2026-12-24T00:30:32.304206+00:00"
@@ -127803,9 +127801,6 @@
   "32 full hd semp shopee smart tv|780": {
    "achadosdotb": "2026-12-24T15:30:35.876130+00:00"
   },
-  "32 hd lb650 lg smart tv|1100": {
-   "gurudaspromos": "2026-12-23T19:00:43.774262+00:00"
-  },
   "347 347bmfffs airflow black flex free frost geladeira|2560": {
    "pechinchou": "2026-12-24T17:20:42.638109+00:00"
   },
@@ -127835,9 +127830,6 @@
   },
   "4 bocas braslar fogao inox mesa new sirius|440": {
    "pechinchou": "2026-12-24T01:30:43.646681+00:00"
-  },
-  "40 arishiv4 balance br escuro foam fresh lisa|220": {
-   "pechinchou": "2026-12-23T19:10:28.143767+00:00"
   },
   "40 assistant full google hd philco roku smart|1440": {
    "achadosdotb": "2026-12-24T14:00:53.354926+00:00"
@@ -127871,6 +127863,9 @@
   },
   "46 assar dourar eletrico embutir forno grelhar litros|1000": {
    "pechinchou": "2026-12-23T22:50:51.481136+00:00"
+  },
+  "46h 500w bateria bluetooth caixa ipx6 som|2280": {
+   "achadosdotb": "2026-12-24T19:10:50.706028+00:00"
   },
   "46mm classic galaxy lte watch8|1580": {
    "achadosdotb": "2026-12-24T16:40:26.953799+00:00"
@@ -127996,6 +127991,9 @@
   "black controle dualsense fio midnight ps5 sem sony|340": {
    "pelandobr": "2026-12-23T20:50:41.319523+00:00"
   },
+  "calor nao problema ser vai|2980": {
+   "gurudaspromos": "2026-12-24T19:10:51.717583+00:00"
+  },
   "calvin camiseta klein piquet|120": {
    "gurudaspromos": "2026-12-23T23:50:38.969691+00:00"
   },
@@ -128048,31 +128046,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T19:00:30.667099+00:00"
+   "ultimo_ok": "2026-12-24T19:10:48.918809+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T19:00:30.095414+00:00"
+   "ultimo_ok": "2026-12-24T19:10:48.022396+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T19:00:31.349278+00:00"
+   "ultimo_ok": "2026-12-24T19:10:49.951121+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T19:00:31.667529+00:00"
+   "ultimo_ok": "2026-12-24T19:10:50.316250+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T19:00:31.922345+00:00"
+   "ultimo_ok": "2026-12-24T19:10:50.684818+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T19:00:31.074135+00:00"
+   "ultimo_ok": "2026-12-24T19:10:49.356968+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T19:00:30.372764+00:00"
+   "ultimo_ok": "2026-12-24T19:10:48.496480+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -128083,7 +128081,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-24T16:00:35-03:00",
+ "ultima_execucao": "2026-12-24T16:10:51-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -128674,7 +128672,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16091",
    "achadosdotb/16092",
    "achadosdotb/16093",
    "achadosdotb/16094",
@@ -128973,7 +128970,8 @@
    "achadosdotb/16389",
    "achadosdotb/16390",
    "achadosdotb/16391",
-   "achadosdotb/16392"
+   "achadosdotb/16392",
+   "achadosdotb/16393"
   ],
   "cupons_desconto": [
    "cupons_desconto/85250",
@@ -129278,11 +129276,6 @@
    "cupons_desconto/85549"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56195",
-   "gurudaspromos/56196",
-   "gurudaspromos/56197",
-   "gurudaspromos/56198",
-   "gurudaspromos/56199",
    "gurudaspromos/56200",
    "gurudaspromos/56201",
    "gurudaspromos/56202",
@@ -129577,7 +129570,12 @@
    "gurudaspromos/56491",
    "gurudaspromos/56492",
    "gurudaspromos/56493",
-   "gurudaspromos/56494"
+   "gurudaspromos/56494",
+   "gurudaspromos/56495",
+   "gurudaspromos/56496",
+   "gurudaspromos/56497",
+   "gurudaspromos/56498",
+   "gurudaspromos/56499"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -130182,7 +130180,6 @@
    "passageirodeprimeira/30311"
   ],
   "pechinchou": [
-   "pechinchou/247833",
    "pechinchou/247834",
    "pechinchou/247835",
    "pechinchou/247836",
@@ -130481,11 +130478,10 @@
    "pechinchou/248129",
    "pechinchou/248130",
    "pechinchou/248131",
-   "pechinchou/248132"
+   "pechinchou/248132",
+   "pechinchou/248133"
   ],
   "pelandobr": [
-   "pelandobr/106450",
-   "pelandobr/106451",
    "pelandobr/106452",
    "pelandobr/106453",
    "pelandobr/106454",
@@ -130783,7 +130779,9 @@
    "pelandobr/106746",
    "pelandobr/106747",
    "pelandobr/106748",
-   "pelandobr/106749"
+   "pelandobr/106749",
+   "pelandobr/106750",
+   "pelandobr/106751"
   ]
  }
 }
