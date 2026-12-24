@@ -2,18 +2,6 @@
 # A rotina reescreve este arquivo; o monitor manda no Telegram cada achado novo uma única vez.
 # Campos: id (único), tipo (item | viagem | radar | aviso), titulo, preco, loja, link,
 #         item_id (de produtos.yaml, quando for item da lista), rota (de viagens.yaml), detalhe, fonte, data.
-ultima_varredura: "2026-12-23 07:15"   # AAAA-MM-DD HH:MM (a rotina atualiza todo dia)
-resumo: "Varredura: ~50 consultas (9 buscas no Buscapé, 9 no Zoom, 14 páginas de produto com priceTip, 8 WebSearch). Menor preço visto (alvo): PS5 Digital R$ 4.299,90 bundle Astro Bot+GT7 (3.500); X20 Pro R$ 3.856,41 em 220 V (3.300); S40 R$ 1.189,15 bivolt (850); lava-louças 10 R$ 2.488,81 Brastemp BLF10BB 220 V (2.300), Philco PLL10 R$ 1.851 fora das marcas aceitas; lava-louças 14 R$ 2.699 Midea DWA14S (2.400); Boombox 4 R$ 2.061,90 (1.750); Boombox 3 R$ 1.705 (1.500); Midea Ecomaster R$ 2.096,10 no Buscapé, Magalu ~R$ 2.039-2.150 no Pix segundo busca (1.700); Gree G-Side R$ 2.350,32 (1.800). Nada no alvo. Referências: sem mudança. Cupons: nada confirmado em página de loja ou em 2 fontes com validade, sem mudança. Viagens: nada em abril/agosto de 2027 dentro do teto (TAP Recife–Bruxelas 08–18/04/2027 R$ 5.090; sem Buenos Aires/Santiago em agosto/2027; cruzeiros achados só de 2026/27 sem preço por noite no teto). Sites que falharam: Pelando, Magalu, Amazon, Mercado Livre, KaBuM e sites de companhias/armadoras (só WebSearch); histórico priceHistory não veio no HTML do Buscapé hoje, só priceTip."
-achados:
-  - id: 2026-12-15-aviso-varredura
-    tipo: aviso
-    titulo: "Referência PS5 Digital atualizada"
-    detalhe: "Referência PS5 Digital: R$ 2.639 em 17/12/2025 (Guru das Promoções, Slim Digital 825GB com cupom; Pelando R$ 2.649 em 16/12/2025 no Magalu), antes R$ 3.376. Cupons: sem mudança."
-    fonte: "Canais Guru das Promoções e Pelando (posts antigos)"
-    data: 2026-12-15
-  - id: 2026-12-16-aviso-varredura
-    tipo: aviso
-    titulo: "Referência lava-louças 10 serviços atualizada"
-    detalhe: "Referência lava-louças 10 serviços: R$ 1.998,80 em 26/11/2026 (Buscapé, histórico de 40 dias, Brastemp BLF10BB, caso isolado de 1 dia; voltagem não confirmada), antes R$ 2.199. Cupons: sem mudança."
-    fonte: "Buscapé (histórico de 40 dias)"
-    data: 2026-12-16
+ultima_varredura: "2026-12-24 07:30"   # AAAA-MM-DD HH:MM (a rotina atualiza todo dia)
+resumo: "Varredura: ~32 consultas (9 buscas no Buscapé, 7 páginas de produto, 10 consultas a canais do Telegram, 9 WebSearch). Menor preço visto (alvo): PS5 Digital R$ 4.236 bundle EA FC (3.500; Digital simples R$ 4.599); X20 Pro R$ 3.856,41 em 220 V (3.300); S40 R$ 1.189,15 bivolt (850); lava-louças 10 R$ 2.488,81 Brastemp BLF10BB 220 V (2.300), Philco PLL10 R$ 1.851 fora das marcas aceitas; lava-louças 14 R$ 2.834,58 Midea DWA14S (2.400); Boombox 4 R$ 2.061,90 (1.750); Boombox 3 R$ 1.705 (1.500); Midea Ecomaster R$ 2.389,99 no Buscapé (Magalu ~R$ 2.069-2.149 no Pix segundo busca; alvo 1.700); Gree G-Side R$ 2.350,32 (1.800). Nada no alvo. Referências: sem mudança (X20 Pro segue sem referência: não achei posts antigos confiáveis). Cupons: nenhum confirmado em página de loja ou em 2 fontes com validade; sem mudança. Viagens: nada em abril/agosto de 2027 dentro do teto (TAP Recife–Bruxelas 08–18/04/2027 R$ 5.090; Buenos Aires/Santiago sem tarifa de agosto/2027; cruzeiro MSC Musica Santos→Europa 01/04/2027 21 noites US$ 1.543 ≈ R$ 430/noite, acima do teto de 300). Sites que falharam: Pelando, Magalu, Amazon, Mercado Livre, KaBuM, sites de companhias/armadoras (só WebSearch); priceHistory não veio no HTML do Buscapé; consultas finais ao Telegram falharam por erro de rede."
+achados: []
