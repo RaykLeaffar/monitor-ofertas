@@ -601,7 +601,6 @@
    "LU300": "2026-12-20T22:34:39.038859+00:00",
    "LU50": "2026-12-18T01:20:26.638807+00:00",
    "MGSHLEQUE20": "2026-12-21T15:10:21.699381+00:00",
-   "PEGA10": "2026-12-17T00:40:18.718491+00:00",
    "RELOGIO300": "2026-12-23T13:50:24.805477+00:00",
    "SAUDADE30": "2026-12-22T22:30:28.988250+00:00",
    "TEL200": "2026-12-22T20:40:25.681515+00:00",
@@ -125925,6 +125924,9 @@
   "09rc1map 220v 9000 active ar btu condicionado cool|1240": {
    "pechinchou": "2026-12-24T00:30:32.304206+00:00"
   },
+  "1 127v 3 climatizador digital torre|400": {
+   "pelandobr": "2026-12-24T00:40:23.169009+00:00"
+  },
   "1 207 43 full hd philco polegadas roku|1200": {
    "achadosdotb": "2026-12-23T13:20:47.014061+00:00"
   },
@@ -126479,31 +126481,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T00:30:29.005552+00:00"
+   "ultimo_ok": "2026-12-24T00:40:22.181537+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T00:30:28.488827+00:00"
+   "ultimo_ok": "2026-12-24T00:40:21.693880+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T00:30:29.479013+00:00"
+   "ultimo_ok": "2026-12-24T00:40:22.678905+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T00:30:29.705764+00:00"
+   "ultimo_ok": "2026-12-24T00:40:22.895526+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T00:30:29.934582+00:00"
+   "ultimo_ok": "2026-12-24T00:40:23.155288+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T00:30:29.257950+00:00"
+   "ultimo_ok": "2026-12-24T00:40:22.444944+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T00:30:28.735967+00:00"
+   "ultimo_ok": "2026-12-24T00:40:21.922324+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -126514,7 +126516,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-23T21:30:33-03:00",
+ "ultima_execucao": "2026-12-23T21:40:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -127705,7 +127707,6 @@
    "cupons_desconto/85534"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56113",
    "gurudaspromos/56114",
    "gurudaspromos/56115",
    "gurudaspromos/56116",
@@ -128004,7 +128005,8 @@
    "gurudaspromos/56409",
    "gurudaspromos/56410",
    "gurudaspromos/56411",
-   "gurudaspromos/56412"
+   "gurudaspromos/56412",
+   "gurudaspromos/56413"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -128908,7 +128910,6 @@
    "pechinchou/248010"
   ],
   "pelandobr": [
-   "pelandobr/106381",
    "pelandobr/106382",
    "pelandobr/106383",
    "pelandobr/106384",
@@ -129207,7 +129208,8 @@
    "pelandobr/106677",
    "pelandobr/106678",
    "pelandobr/106679",
-   "pelandobr/106680"
+   "pelandobr/106680",
+   "pelandobr/106681"
   ]
  }
 }
