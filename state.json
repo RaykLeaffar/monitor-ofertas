@@ -127684,9 +127684,6 @@
   "128 15 apple gb iphone|3500": {
    "pechinchou": "2026-12-23T21:10:23.232164+00:00"
   },
-  "128 39 amazon despenca fe galaxy gb off|3240": {
-   "achadosdotb": "2026-12-23T20:00:33.432199+00:00"
-  },
   "128gb 16e 48mp a18 apple intelligence iphone|3000": {
    "achadosdotb": "2026-12-23T22:50:49.377268+00:00"
   },
@@ -128070,31 +128067,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T20:00:28.933346+00:00"
+   "ultimo_ok": "2026-12-24T20:10:22.878636+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T20:00:28.297094+00:00"
+   "ultimo_ok": "2026-12-24T20:10:22.101257+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T20:00:29.660040+00:00"
+   "ultimo_ok": "2026-12-24T20:10:23.673696+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T20:00:29.961472+00:00"
+   "ultimo_ok": "2026-12-24T20:10:23.941019+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T20:00:30.202377+00:00"
+   "ultimo_ok": "2026-12-24T20:10:24.231429+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T20:00:29.319406+00:00"
+   "ultimo_ok": "2026-12-24T20:10:23.180067+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T20:00:28.535547+00:00"
+   "ultimo_ok": "2026-12-24T20:10:22.345044+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -128105,7 +128102,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-24T17:00:32-03:00",
+ "ultima_execucao": "2026-12-24T17:10:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -129300,7 +129297,6 @@
    "cupons_desconto/85549"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56207",
    "gurudaspromos/56208",
    "gurudaspromos/56209",
    "gurudaspromos/56210",
@@ -129599,7 +129595,8 @@
    "gurudaspromos/56503",
    "gurudaspromos/56504",
    "gurudaspromos/56505",
-   "gurudaspromos/56506"
+   "gurudaspromos/56506",
+   "gurudaspromos/56507"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -130204,7 +130201,6 @@
    "passageirodeprimeira/30312"
   ],
   "pechinchou": [
-   "pechinchou/247850",
    "pechinchou/247851",
    "pechinchou/247852",
    "pechinchou/247853",
@@ -130503,10 +130499,10 @@
    "pechinchou/248146",
    "pechinchou/248147",
    "pechinchou/248148",
-   "pechinchou/248149"
+   "pechinchou/248149",
+   "pechinchou/248150"
   ],
   "pelandobr": [
-   "pelandobr/106457",
    "pelandobr/106458",
    "pelandobr/106459",
    "pelandobr/106460",
@@ -130805,7 +130801,8 @@
    "pelandobr/106753",
    "pelandobr/106754",
    "pelandobr/106755",
-   "pelandobr/106756"
+   "pelandobr/106756",
+   "pelandobr/106757"
   ]
  }
 }
