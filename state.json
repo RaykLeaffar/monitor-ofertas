@@ -127041,6 +127041,9 @@
   "000 220v 9 ar btus condicionado elgin frio|1480": {
    "cupons_desconto": "2026-12-23T16:40:49.861657+00:00"
   },
+  "000 9 ar btus condicionado entra midea verao|2000": {
+   "achadosdotb": "2026-12-24T15:57:43.280672+00:00"
+  },
   "000pa 15 aspirador h50 inteligente pro robo xiaomi|3260": {
    "achadosdotb": "2026-12-23T16:00:44.675048+00:00"
   },
@@ -127082,6 +127085,12 @@
   },
   "11 1800w 220v 8 air fritadeira fryer funcoes|300": {
    "pechinchou": "2026-12-23T18:51:12.569218+00:00"
+  },
+  "11kg agua brastemp fria inverter lava quente seca|3540": {
+   "pechinchou": "2026-12-24T15:57:43.283999+00:00"
+  },
+  "11kg compacta hisense inverter lava seca|2500": {
+   "pelandobr": "2026-12-24T15:57:43.270193+00:00"
   },
   "12 1800w air bfr2100p britania fritadeira fry litros|360": {
    "pechinchou": "2026-12-24T12:50:46.287292+00:00"
@@ -127235,6 +127244,9 @@
   },
   "2l 4 cadence delicook fritadeira fryer|180": {
    "pelandobr": "2026-12-24T13:30:33.064128+00:00"
+  },
+  "3 40w 5 agua bateria bluetooth caixa duraca|580": {
+   "pechinchou": "2026-12-24T15:57:43.282543+00:00"
   },
   "3 ano buds fe fim galaxy metade pela|560": {
    "achadosdotb": "2026-12-23T20:10:24.997423+00:00"
@@ -127504,31 +127516,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T15:50:27.163070+00:00"
+   "ultimo_ok": "2026-12-24T15:57:41.448514+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T15:50:26.444571+00:00"
+   "ultimo_ok": "2026-12-24T15:57:40.735975+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T15:50:27.978921+00:00"
+   "ultimo_ok": "2026-12-24T15:57:42.277520+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T15:50:28.446288+00:00"
+   "ultimo_ok": "2026-12-24T15:57:42.944277+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T15:50:28.812757+00:00"
+   "ultimo_ok": "2026-12-24T15:57:43.249323+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T15:50:27.541648+00:00"
+   "ultimo_ok": "2026-12-24T15:57:41.914522+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T15:50:26.836130+00:00"
+   "ultimo_ok": "2026-12-24T15:57:41.051475+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -127539,7 +127551,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-24T12:50:48-03:00",
+ "ultima_execucao": "2026-12-24T12:57:43-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -128130,9 +128142,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16077",
-   "achadosdotb/16078",
-   "achadosdotb/16079",
    "achadosdotb/16081",
    "achadosdotb/16082",
    "achadosdotb/16083",
@@ -128429,7 +128438,10 @@
    "achadosdotb/16376",
    "achadosdotb/16377",
    "achadosdotb/16378",
-   "achadosdotb/16379"
+   "achadosdotb/16379",
+   "achadosdotb/16380",
+   "achadosdotb/16381",
+   "achadosdotb/16382"
   ],
   "cupons_desconto": [
    "cupons_desconto/85244",
@@ -129638,13 +129650,6 @@
    "passageirodeprimeira/30307"
   ],
   "pechinchou": [
-   "pechinchou/247795",
-   "pechinchou/247796",
-   "pechinchou/247797",
-   "pechinchou/247798",
-   "pechinchou/247799",
-   "pechinchou/247800",
-   "pechinchou/247801",
    "pechinchou/247802",
    "pechinchou/247803",
    "pechinchou/247804",
@@ -129937,10 +129942,16 @@
    "pechinchou/248092",
    "pechinchou/248093",
    "pechinchou/248094",
-   "pechinchou/248095"
+   "pechinchou/248095",
+   "pechinchou/248096",
+   "pechinchou/248097",
+   "pechinchou/248098",
+   "pechinchou/248099",
+   "pechinchou/248100",
+   "pechinchou/248101",
+   "pechinchou/248102"
   ],
   "pelandobr": [
-   "pelandobr/106428",
    "pelandobr/106429",
    "pelandobr/106430",
    "pelandobr/106431",
@@ -130239,7 +130250,8 @@
    "pelandobr/106724",
    "pelandobr/106725",
    "pelandobr/106726",
-   "pelandobr/106727"
+   "pelandobr/106727",
+   "pelandobr/106728"
   ]
  }
 }
