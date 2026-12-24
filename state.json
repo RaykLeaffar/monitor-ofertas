@@ -682,6 +682,7 @@
    "MELIF8": "2026-12-21T04:10:25.192202+00:00",
    "MELIGARANTE35": "2026-12-23T15:30:51.559373+00:00",
    "MELIGARANTEHOJE": "2026-12-20T00:00:35.095585+00:00",
+   "MELIGE": "2026-12-24T03:10:23.672583+00:00",
    "MELIJAB": "2026-12-18T12:40:25.679446+00:00",
    "MELILI": "2026-12-23T13:00:31.556408+00:00",
    "MELIMAIS": "2026-12-18T17:20:20.813849+00:00",
@@ -695,7 +696,7 @@
    "MELITD": "2026-12-21T18:30:26.435255+00:00",
    "MELIZN": "2026-12-20T22:40:29.091120+00:00",
    "MELIZV": "2026-12-20T22:40:29.091120+00:00",
-   "MERCADO": "2026-12-23T15:10:24.221245+00:00",
+   "MERCADO": "2026-12-24T03:10:23.672583+00:00",
    "MEUVALE": "2026-12-22T18:20:25.222360+00:00",
    "MIMOTOP": "2026-12-23T12:10:20.739797+00:00",
    "MNIFLI": "2026-12-17T12:40:24.701135+00:00",
@@ -753,7 +754,7 @@
    "5D3Z25UP": "2026-12-23T14:10:21.146850+00:00",
    "F1N4LD04N0SH0": "2026-12-23T04:00:49.476716+00:00",
    "SH0F3L1ZN4TAL": "2026-12-21T14:00:40.491190+00:00",
-   "SHOPEE": "2026-12-23T15:10:24.221245+00:00"
+   "SHOPEE": "2026-12-24T03:10:23.672583+00:00"
   }
  },
  "ignorados": {},
@@ -126717,6 +126718,9 @@
   "10x 13 41 ate chip ipad livre m4|9440": {
    "achadosdotb": "2026-12-23T16:20:42.219350+00:00"
   },
+  "11 1215u 15 256gb 34kt 51p 6 8gb|2680": {
+   "pechinchou": "2026-12-24T03:10:26.278875+00:00"
+  },
   "11 128gb bateria huawei matepad monstra se tablet|920": {
    "achadosdotb": "2026-12-23T14:51:08.648626+00:00"
   },
@@ -126987,9 +126991,6 @@
   "43 acessivel f6000f full hd pol samsung smart|1800": {
    "achadosdotb": "2026-12-23T12:50:42.633978+00:00"
   },
-  "43 aiwa android full hd polegadas smart tv|1260": {
-   "achadosdotb": "2026-12-23T03:08:54.471143+00:00"
-  },
   "44 49 9 galaxy ja lte magalu melhor|1760": {
    "achadosdotb": "2026-12-23T13:50:42.710862+00:00"
   },
@@ -127040,9 +127041,6 @@
   },
   "5 antiaderente ceramico jogo legacy panelas pecas revestimento|280": {
    "pechinchou": "2026-12-23T13:20:47.015052+00:00"
-  },
-  "5 bocas chama cooktop mueller queimador tripla|500": {
-   "pechinchou": "2026-12-23T03:08:54.471675+00:00"
   },
   "50 50v45ss 60hz band bivolt bluetooth dual fi|1700": {
    "pechinchou": "2026-12-23T16:50:38.691112+00:00"
@@ -127247,31 +127245,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T03:00:27.600906+00:00"
+   "ultimo_ok": "2026-12-24T03:10:25.086209+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T03:00:26.979298+00:00"
+   "ultimo_ok": "2026-12-24T03:10:24.280834+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T03:00:28.172217+00:00"
+   "ultimo_ok": "2026-12-24T03:10:25.648091+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T03:00:28.408448+00:00"
+   "ultimo_ok": "2026-12-24T03:10:25.935098+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T03:00:28.688856+00:00"
+   "ultimo_ok": "2026-12-24T03:10:26.255839+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T03:00:27.875885+00:00"
+   "ultimo_ok": "2026-12-24T03:10:25.384821+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T03:00:27.304421+00:00"
+   "ultimo_ok": "2026-12-24T03:10:24.597788+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -127282,7 +127280,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-24T00:00:31-03:00",
+ "ultima_execucao": "2026-12-24T00:10:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -128473,8 +128471,6 @@
    "cupons_desconto/85537"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56121",
-   "gurudaspromos/56122",
    "gurudaspromos/56123",
    "gurudaspromos/56124",
    "gurudaspromos/56125",
@@ -128772,7 +128768,9 @@
    "gurudaspromos/56417",
    "gurudaspromos/56418",
    "gurudaspromos/56419",
-   "gurudaspromos/56420"
+   "gurudaspromos/56420",
+   "gurudaspromos/56421",
+   "gurudaspromos/56422"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -129374,9 +129372,6 @@
    "passageirodeprimeira/30299"
   ],
   "pechinchou": [
-   "pechinchou/247723",
-   "pechinchou/247724",
-   "pechinchou/247725",
    "pechinchou/247726",
    "pechinchou/247727",
    "pechinchou/247728",
@@ -129673,7 +129668,10 @@
    "pechinchou/248020",
    "pechinchou/248021",
    "pechinchou/248022",
-   "pechinchou/248023"
+   "pechinchou/248023",
+   "pechinchou/248024",
+   "pechinchou/248025",
+   "pechinchou/248026"
   ],
   "pelandobr": [
    "pelandobr/106385",
