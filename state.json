@@ -8,7 +8,6 @@
  },
  "alertados": {
   "milhas|melhoresdestinos/20788": "2026-12-22T12:00:41.534864+00:00",
-  "viagem|melhoresdestinos/20740|peru-america-sul": "2026-12-17T13:30:54.439707+00:00",
   "viagem|passageirodeprimeira/30187|santiago": "2026-12-17T19:20:56.393511+00:00"
  },
  "alertas": {
@@ -127024,6 +127023,9 @@
   "0 200hz 25 5ms 624 gamer monitor msi|620": {
    "achadosdotb": "2026-12-23T15:50:38.230594+00:00"
   },
+  "0 256gb 3 450 externo mb redragon ssd|240": {
+   "pelandobr": "2026-12-24T13:40:22.497298+00:00"
+  },
   "0 4 500gb kingston nv3 nvme pcie ssd|640": {
    "achadosdotb": "2026-12-23T15:50:38.231705+00:00"
   },
@@ -127084,9 +127086,6 @@
   },
   "12 1800w air bfr2100p britania fritadeira fry litros|360": {
    "pechinchou": "2026-12-24T12:50:46.287292+00:00"
-  },
-  "12 adega brastemp climatizada garrafas|880": {
-   "gurudaspromos": "2026-12-23T13:30:41.773479+00:00"
   },
   "12 juros parceladinho sem swith vezes|1840": {
    "gurudaspromos": "2026-12-23T14:20:53.615795+00:00"
@@ -127312,9 +127311,6 @@
   },
   "36 3i barato bom busca cai ideapad lenovo|2960": {
    "achadosdotb": "2026-12-23T20:40:25.455940+00:00"
-  },
-  "3d a1 bambu impressora lab mini superior|1660": {
-   "achadosdotb": "2026-12-23T13:30:39.124146+00:00"
   },
   "3s logitech master mouse mx|420": {
    "achadosdotb": "2026-12-23T16:58:49.337604+00:00"
@@ -127566,31 +127562,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T13:30:28.456030+00:00"
+   "ultimo_ok": "2026-12-24T13:40:21.408758+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T13:30:27.813674+00:00"
+   "ultimo_ok": "2026-12-24T13:40:20.852019+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T13:30:29.503594+00:00"
+   "ultimo_ok": "2026-12-24T13:40:21.963177+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T13:30:29.819149+00:00"
+   "ultimo_ok": "2026-12-24T13:40:22.216511+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T13:30:30.173554+00:00"
+   "ultimo_ok": "2026-12-24T13:40:22.483115+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T13:30:28.946715+00:00"
+   "ultimo_ok": "2026-12-24T13:40:21.682425+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-24T13:30:28.087105+00:00"
+   "ultimo_ok": "2026-12-24T13:40:21.135101+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -127601,7 +127597,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-24T10:30:33-03:00",
+ "ultima_execucao": "2026-12-24T10:40:22-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -128792,7 +128788,6 @@
    "cupons_desconto/85540"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56145",
    "gurudaspromos/56146",
    "gurudaspromos/56147",
    "gurudaspromos/56148",
@@ -129091,7 +129086,8 @@
    "gurudaspromos/56441",
    "gurudaspromos/56442",
    "gurudaspromos/56443",
-   "gurudaspromos/56444"
+   "gurudaspromos/56444",
+   "gurudaspromos/56445"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -129694,9 +129690,6 @@
    "passageirodeprimeira/30304"
   ],
   "pechinchou": [
-   "pechinchou/247765",
-   "pechinchou/247766",
-   "pechinchou/247767",
    "pechinchou/247768",
    "pechinchou/247769",
    "pechinchou/247770",
@@ -129993,10 +129986,12 @@
    "pechinchou/248062",
    "pechinchou/248063",
    "pechinchou/248064",
-   "pechinchou/248065"
+   "pechinchou/248065",
+   "pechinchou/248066",
+   "pechinchou/248067",
+   "pechinchou/248068"
   ],
   "pelandobr": [
-   "pelandobr/106413",
    "pelandobr/106414",
    "pelandobr/106415",
    "pelandobr/106416",
@@ -130295,7 +130290,8 @@
    "pelandobr/106709",
    "pelandobr/106710",
    "pelandobr/106711",
-   "pelandobr/106712"
+   "pelandobr/106712",
+   "pelandobr/106713"
   ]
  }
 }
