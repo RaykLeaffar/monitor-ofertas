@@ -129027,9 +129027,6 @@
   "347 347bmfffs airflow black flex free frost geladeira|2560": {
    "pechinchou": "2026-12-24T17:20:42.638109+00:00"
   },
-  "394l duplex free frost geladeira inox inverter midea|2340": {
-   "pechinchou": "2026-12-24T14:40:29.371862+00:00"
-  },
   "394l duplex free frost geladeira inverter midea|2060": {
    "cupons_desconto": "2026-12-24T20:50:53.719333+00:00"
   },
@@ -129103,6 +129100,9 @@
    "cupons_desconto": "2026-12-24T16:51:11.403515+00:00",
    "pelandobr": "2026-12-24T11:10:23.607450+00:00"
   },
+  "a20 astro audio bluetooth boom fio gamer headset|900": {
+   "cupons_desconto": "2026-12-25T14:40:30.496425+00:00"
+  },
   "aco escorredor inox loucas organizador pia prato suspenso|240": {
    "gurudaspromos": "2026-12-24T21:00:35.765189+00:00"
   },
@@ -129123,9 +129123,6 @@
   },
   "aproveitar dia lavando louca mais menos pra tempo|1560": {
    "gurudaspromos": "2026-12-24T19:50:41.205685+00:00"
-  },
-  "arome cafeteira digital dolce eletrica mondial|220": {
-   "gurudaspromos": "2026-12-24T14:40:29.372505+00:00"
   },
   "balance fuelcell masculino new rebel tenis v5|620": {
    "pechinchou": "2026-12-24T17:50:37.482476+00:00"
@@ -129167,31 +129164,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T14:30:30.944621+00:00"
+   "ultimo_ok": "2026-12-25T14:40:29.516824+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T14:30:30.399752+00:00"
+   "ultimo_ok": "2026-12-25T14:40:28.988179+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T14:30:31.515245+00:00"
+   "ultimo_ok": "2026-12-25T14:40:30.060081+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T14:30:31.733008+00:00"
+   "ultimo_ok": "2026-12-25T14:40:30.256726+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T14:30:31.963789+00:00"
+   "ultimo_ok": "2026-12-25T14:40:30.478828+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T14:30:31.217107+00:00"
+   "ultimo_ok": "2026-12-25T14:40:29.774460+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T14:30:30.616356+00:00"
+   "ultimo_ok": "2026-12-25T14:40:29.222953+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -129202,7 +129199,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-25T11:30:34-03:00",
+ "ultima_execucao": "2026-12-25T11:40:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -130095,7 +130092,6 @@
    "achadosdotb/16421"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85263",
    "cupons_desconto/85264",
    "cupons_desconto/85265",
    "cupons_desconto/85266",
@@ -130394,10 +130390,10 @@
    "cupons_desconto/85559",
    "cupons_desconto/85560",
    "cupons_desconto/85561",
-   "cupons_desconto/85562"
+   "cupons_desconto/85562",
+   "cupons_desconto/85563"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56260",
    "gurudaspromos/56261",
    "gurudaspromos/56262",
    "gurudaspromos/56263",
@@ -130696,7 +130692,8 @@
    "gurudaspromos/56557",
    "gurudaspromos/56558",
    "gurudaspromos/56559",
-   "gurudaspromos/56560"
+   "gurudaspromos/56560",
+   "gurudaspromos/56561"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
