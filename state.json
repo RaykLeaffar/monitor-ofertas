@@ -521,7 +521,7 @@
    "OPPOX9PRO": "2026-12-21T12:40:20.744941+00:00",
    "OXMELI": "2026-12-23T15:30:51.559373+00:00",
    "PECHINCHA": "2026-12-19T18:50:21.346786+00:00",
-   "PEGUEIJA": "2026-12-22T18:06:11.254309+00:00",
+   "PEGUEIJA": "2026-12-25T21:10:26.481232+00:00",
    "PLANETA12": "2026-12-23T22:00:29.826295+00:00",
    "POUPAAGORA": "2026-12-21T13:40:18.694711+00:00",
    "POUPAAGORA15": "2026-12-19T18:30:27.297562+00:00",
@@ -130481,9 +130481,6 @@
   "acabamento air fritadeira fryer inox paf12a philco|440": {
    "pechinchou": "2026-12-25T17:40:28.728267+00:00"
   },
-  "aco escorredor inox loucas organizador pia prato suspenso|240": {
-   "gurudaspromos": "2026-12-24T21:00:35.765189+00:00"
-  },
   "adidas break start tenis|220": {
    "gurudaspromos": "2026-12-25T16:20:49.801287+00:00"
   },
@@ -130521,31 +130518,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T21:00:30.685901+00:00"
+   "ultimo_ok": "2026-12-25T21:10:27.698119+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T21:00:30.170370+00:00"
+   "ultimo_ok": "2026-12-25T21:10:27.141877+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T21:00:31.220541+00:00"
+   "ultimo_ok": "2026-12-25T21:10:28.231348+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T21:00:31.460063+00:00"
+   "ultimo_ok": "2026-12-25T21:10:28.484455+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T21:00:31.721476+00:00"
+   "ultimo_ok": "2026-12-25T21:10:28.755612+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T21:00:30.980068+00:00"
+   "ultimo_ok": "2026-12-25T21:10:27.958730+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T21:00:30.417317+00:00"
+   "ultimo_ok": "2026-12-25T21:10:27.408840+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -130556,7 +130553,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-25T18:00:34-03:00",
+ "ultima_execucao": "2026-12-25T18:10:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -131751,7 +131748,6 @@
    "cupons_desconto/85575"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56301",
    "gurudaspromos/56302",
    "gurudaspromos/56303",
    "gurudaspromos/56304",
@@ -132050,7 +132046,8 @@
    "gurudaspromos/56598",
    "gurudaspromos/56599",
    "gurudaspromos/56600",
-   "gurudaspromos/56601"
+   "gurudaspromos/56601",
+   "gurudaspromos/56602"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -132353,7 +132350,6 @@
    "melhoresdestinos/20822"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/30020",
    "passageirodeprimeira/30021",
    "passageirodeprimeira/30022",
    "passageirodeprimeira/30023",
@@ -132652,10 +132648,10 @@
    "passageirodeprimeira/30316",
    "passageirodeprimeira/30317",
    "passageirodeprimeira/30318",
-   "passageirodeprimeira/30319"
+   "passageirodeprimeira/30319",
+   "passageirodeprimeira/30320"
   ],
   "pechinchou": [
-   "pechinchou/247936",
    "pechinchou/247937",
    "pechinchou/247938",
    "pechinchou/247939",
@@ -132954,10 +132950,10 @@
    "pechinchou/248232",
    "pechinchou/248233",
    "pechinchou/248234",
-   "pechinchou/248235"
+   "pechinchou/248235",
+   "pechinchou/248236"
   ],
   "pelandobr": [
-   "pelandobr/106503",
    "pelandobr/106504",
    "pelandobr/106505",
    "pelandobr/106506",
@@ -133256,7 +133252,8 @@
    "pelandobr/106799",
    "pelandobr/106800",
    "pelandobr/106801",
-   "pelandobr/106802"
+   "pelandobr/106802",
+   "pelandobr/106803"
   ]
  }
 }
