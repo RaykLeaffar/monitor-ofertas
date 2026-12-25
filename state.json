@@ -423,7 +423,6 @@
    "BUDS30": "2026-12-24T12:30:32.485796+00:00",
    "CARTEIRA300": "2026-12-20T21:00:39.064934+00:00",
    "CONSTRU50OFF": "2026-12-22T19:40:24.884530+00:00",
-   "COPO5": "2026-12-18T20:10:24.362129+00:00",
    "CUPOMDIAAMAC": "2026-12-23T13:20:24.318830+00:00",
    "CUPOMDIADOCE": "2026-12-22T13:20:25.117137+00:00",
    "CUPOMESCOVA10": "2026-12-21T19:50:23.340154+00:00",
@@ -126800,31 +126799,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-17T20:10:24.094585+00:00",
-   "final": 996.55,
-   "link": "https://tecno.click/yr8",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Oppo A6t 5G 128GB, 5G e Bateria de 6500mAh",
-   "normal": 996.55,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15555"
-  },
-  {
-   "canal": "pechinchou",
-   "data": "2026-12-17T20:10:25.699229+00:00",
-   "final": 3704.0,
-   "link": "https://pechin.co/157646",
-   "loja": "amazon",
-   "minimo": 3518.0,
-   "motivo": "+5% do menor preço do histórico; o post diz \"menor preco da historia\"",
-   "nome": "Smart Tv Hisense 75 4k Qled Sistema Vidaa U9-75q6qvv",
-   "normal": 3675.5,
-   "nota": 65,
-   "post": "https://t.me/pechinchou/246783"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-17T21:20:40.667284+00:00",
    "final": 2228.55,
    "link": "https://tecno.click/jzh",
@@ -130556,31 +130530,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T20:00:35.990402+00:00"
+   "ultimo_ok": "2026-12-25T20:10:25.576530+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T20:00:35.262007+00:00"
+   "ultimo_ok": "2026-12-25T20:10:24.940457+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T20:00:36.817527+00:00"
+   "ultimo_ok": "2026-12-25T20:10:26.249106+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T20:00:40.754507+00:00"
+   "ultimo_ok": "2026-12-25T20:10:26.508585+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T20:00:41.074419+00:00"
+   "ultimo_ok": "2026-12-25T20:10:26.982057+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T20:00:36.509645+00:00"
+   "ultimo_ok": "2026-12-25T20:10:25.887518+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T20:00:35.592850+00:00"
+   "ultimo_ok": "2026-12-25T20:10:25.285738+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -130591,7 +130565,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-25T17:00:48-03:00",
+ "ultima_execucao": "2026-12-25T17:10:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -131786,7 +131760,6 @@
    "cupons_desconto/85572"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56295",
    "gurudaspromos/56296",
    "gurudaspromos/56297",
    "gurudaspromos/56298",
@@ -132085,7 +132058,8 @@
    "gurudaspromos/56592",
    "gurudaspromos/56593",
    "gurudaspromos/56594",
-   "gurudaspromos/56595"
+   "gurudaspromos/56595",
+   "gurudaspromos/56596"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -132690,7 +132664,6 @@
    "passageirodeprimeira/30319"
   ],
   "pechinchou": [
-   "pechinchou/247927",
    "pechinchou/247928",
    "pechinchou/247929",
    "pechinchou/247930",
@@ -132989,7 +132962,8 @@
    "pechinchou/248223",
    "pechinchou/248224",
    "pechinchou/248225",
-   "pechinchou/248226"
+   "pechinchou/248226",
+   "pechinchou/248227"
   ],
   "pelandobr": [
    "pelandobr/106502",
