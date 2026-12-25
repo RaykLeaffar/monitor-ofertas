@@ -437,7 +437,6 @@
   },
   "epoca": {},
   "kabum": {
-   "HYPERX10": "2026-12-18T18:40:27.962217+00:00",
    "PEGAAGORA": "2026-12-23T01:10:41.251178+00:00",
    "PRESENTE": "2026-12-20T21:00:39.064934+00:00"
   },
@@ -490,7 +489,6 @@
    "CORREAQUIML25": "2026-12-19T16:10:24.362187+00:00",
    "CUPOMNAHORA30": "2026-12-21T18:40:24.993919+00:00",
    "DESCONTABF300": "2026-12-19T13:20:42.275499+00:00",
-   "DESCONTACO": "2026-12-18T18:30:50.221405+00:00",
    "DESCONTOAQUI": "2026-12-22T01:50:47.862447+00:00",
    "DESCONTOJUSTO": "2026-12-23T14:20:28.717648+00:00",
    "DESCONTOMAGICO": "2026-12-24T13:50:29.259571+00:00",
@@ -130018,6 +130016,9 @@
   "aproveitar dia lavando louca mais menos pra tempo|1560": {
    "gurudaspromos": "2026-12-24T19:50:41.205685+00:00"
   },
+  "aspirador automatica bivolt limpeza potente pro robo s40|1180": {
+   "cupons_desconto": "2026-12-25T18:40:28.048202+00:00"
+  },
   "balance bb80 new tenis|180": {
    "gurudaspromos": "2026-12-25T17:40:30.402816+00:00"
   },
@@ -130046,31 +130047,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T18:30:40.538361+00:00"
+   "ultimo_ok": "2026-12-25T18:40:27.075300+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T18:30:39.717970+00:00"
+   "ultimo_ok": "2026-12-25T18:40:26.371474+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T18:30:41.211600+00:00"
+   "ultimo_ok": "2026-12-25T18:40:27.585526+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T18:30:41.545151+00:00"
+   "ultimo_ok": "2026-12-25T18:40:27.809302+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T18:30:41.852786+00:00"
+   "ultimo_ok": "2026-12-25T18:40:28.024749+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T18:30:40.860548+00:00"
+   "ultimo_ok": "2026-12-25T18:40:27.323327+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T18:30:40.091862+00:00"
+   "ultimo_ok": "2026-12-25T18:40:26.733415+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -130081,7 +130082,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-25T15:30:46-03:00",
+ "ultima_execucao": "2026-12-25T15:40:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -130974,9 +130975,6 @@
    "achadosdotb/16425"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85270",
-   "cupons_desconto/85271",
-   "cupons_desconto/85272",
    "cupons_desconto/85273",
    "cupons_desconto/85274",
    "cupons_desconto/85275",
@@ -131273,7 +131271,10 @@
    "cupons_desconto/85566",
    "cupons_desconto/85567",
    "cupons_desconto/85568",
-   "cupons_desconto/85569"
+   "cupons_desconto/85569",
+   "cupons_desconto/85570",
+   "cupons_desconto/85571",
+   "cupons_desconto/85572"
   ],
   "gurudaspromos": [
    "gurudaspromos/56287",
@@ -132482,7 +132483,6 @@
    "pechinchou/248216"
   ],
   "pelandobr": [
-   "pelandobr/106493",
    "pelandobr/106494",
    "pelandobr/106495",
    "pelandobr/106496",
@@ -132781,7 +132781,8 @@
    "pelandobr/106789",
    "pelandobr/106790",
    "pelandobr/106791",
-   "pelandobr/106792"
+   "pelandobr/106792",
+   "pelandobr/106793"
   ]
  }
 }
