@@ -394,7 +394,6 @@
    "15OFF": "2026-12-21T11:30:26.527686+00:00",
    "20OFFAPP": "2026-12-19T20:10:22.726533+00:00",
    "30NOVODOT": "2026-12-19T18:20:26.504844+00:00",
-   "5DURACELL": "2026-12-18T19:40:25.587790+00:00",
    "BEBIDAS15OFF": "2026-12-21T19:00:32.532627+00:00",
    "COLLECT20": "2026-12-22T12:30:29.284985+00:00",
    "ELETROPORT10": "2026-12-19T18:20:26.504844+00:00",
@@ -430,7 +429,6 @@
    "CUPOMESCOVA10": "2026-12-21T19:50:23.340154+00:00",
    "CUPOMLENCOL": "2026-12-21T17:40:23.292104+00:00",
    "CUPOMRETRO26": "2026-12-21T03:10:34.980152+00:00",
-   "CUPOMTACA": "2026-12-18T19:40:25.587790+00:00",
    "FULLGIFT": "2026-12-19T20:40:27.245450+00:00",
    "INFLU300": "2026-12-18T20:50:25.087165+00:00",
    "IPHONE200": "2026-12-23T22:50:26.659991+00:00",
@@ -126275,18 +126273,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-17T19:40:26.480955+00:00",
-   "final": 884.0,
-   "link": "https://tecno.click/beb",
-   "loja": "magalu",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Galaxy Watch 8 sai por menos de R$ 900 em oferta de Natal no Magalu",
-   "normal": 884.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15549"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-17T20:00:30.335162+00:00",
    "final": 918.9,
    "link": "https://tecno.click/6yx",
@@ -129877,9 +129863,6 @@
   }
  ],
  "radar_vistos": {
-  "01 blender dg liquidificador mondial personal|160": {
-   "gurudaspromos": "2026-12-24T19:30:32.179014+00:00"
-  },
   "1 110w 2 bluetooth cinema jbl sb soundbar|820": {
    "achadosdotb": "2026-12-25T19:20:39.112191+00:00"
   },
@@ -129915,9 +129898,6 @@
   },
   "17 256gb cosmico iphone laranja pro|8340": {
    "achadosdotb": "2026-12-25T17:50:55.871060+00:00"
-  },
-  "1700w 5l 6 8 air baf65a britania digital|260": {
-   "pechinchou": "2026-12-24T19:40:30.997430+00:00"
   },
   "17e 256 forte gb iphone livre mercado preco|4440": {
    "achadosdotb": "2026-12-24T19:50:41.195395+00:00"
@@ -129987,9 +129967,6 @@
   },
   "40 afn air bi family fryer mondial|240": {
    "gurudaspromos": "2026-12-24T22:10:22.074631+00:00"
-  },
-  "410l cycle defrost duplex geladeira midea refrigerador rt554|1940": {
-   "pechinchou": "2026-12-24T19:40:30.998032+00:00"
   },
   "458l duplex geladeira inverse inverter philco titanium|2880": {
    "cupons_desconto": "2026-12-25T16:40:25.742706+00:00"
@@ -130073,31 +130050,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T19:30:25.059482+00:00"
+   "ultimo_ok": "2026-12-25T19:40:36.796538+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T19:30:24.342526+00:00"
+   "ultimo_ok": "2026-12-25T19:40:35.732670+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T19:30:25.795151+00:00"
+   "ultimo_ok": "2026-12-25T19:40:37.417286+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T19:30:26.244968+00:00"
+   "ultimo_ok": "2026-12-25T19:40:37.747611+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T19:30:26.494569+00:00"
+   "ultimo_ok": "2026-12-25T19:40:38.478331+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T19:30:25.491527+00:00"
+   "ultimo_ok": "2026-12-25T19:40:37.113570+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T19:30:24.633389+00:00"
+   "ultimo_ok": "2026-12-25T19:40:36.234238+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -130108,7 +130085,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-25T16:30:30-03:00",
+ "ultima_execucao": "2026-12-25T16:40:38-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -130699,7 +130676,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16128",
    "achadosdotb/16129",
    "achadosdotb/16130",
    "achadosdotb/16131",
@@ -130998,7 +130974,8 @@
    "achadosdotb/16425",
    "achadosdotb/16426",
    "achadosdotb/16427",
-   "achadosdotb/16428"
+   "achadosdotb/16428",
+   "achadosdotb/16429"
   ],
   "cupons_desconto": [
    "cupons_desconto/85273",
@@ -131303,7 +131280,6 @@
    "cupons_desconto/85572"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56292",
    "gurudaspromos/56293",
    "gurudaspromos/56294",
    "gurudaspromos/56295",
@@ -131602,7 +131578,8 @@
    "gurudaspromos/56589",
    "gurudaspromos/56590",
    "gurudaspromos/56591",
-   "gurudaspromos/56592"
+   "gurudaspromos/56592",
+   "gurudaspromos/56593"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -131905,7 +131882,6 @@
    "melhoresdestinos/20822"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/30019",
    "passageirodeprimeira/30020",
    "passageirodeprimeira/30021",
    "passageirodeprimeira/30022",
@@ -132204,10 +132180,10 @@
    "passageirodeprimeira/30315",
    "passageirodeprimeira/30316",
    "passageirodeprimeira/30317",
-   "passageirodeprimeira/30318"
+   "passageirodeprimeira/30318",
+   "passageirodeprimeira/30319"
   ],
   "pechinchou": [
-   "pechinchou/247925",
    "pechinchou/247926",
    "pechinchou/247927",
    "pechinchou/247928",
@@ -132506,7 +132482,8 @@
    "pechinchou/248221",
    "pechinchou/248222",
    "pechinchou/248223",
-   "pechinchou/248224"
+   "pechinchou/248224",
+   "pechinchou/248225"
   ],
   "pelandobr": [
    "pelandobr/106500",
