@@ -130381,9 +130381,6 @@
   "4 5 af01 airfryer interna litros luz prosdocimo|240": {
    "pechinchou": "2026-12-25T14:50:40.050155+00:00"
   },
-  "40 afn air bi family fryer mondial|240": {
-   "gurudaspromos": "2026-12-24T22:10:22.074631+00:00"
-  },
   "458l duplex geladeira inverse inverter philco titanium|2880": {
    "cupons_desconto": "2026-12-25T16:40:25.742706+00:00"
   },
@@ -130469,31 +130466,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T22:00:29.711721+00:00"
+   "ultimo_ok": "2026-12-25T22:10:24.060190+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T22:00:29.248451+00:00"
+   "ultimo_ok": "2026-12-25T22:10:23.420120+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T22:00:30.267031+00:00"
+   "ultimo_ok": "2026-12-25T22:10:24.620900+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T22:00:30.484003+00:00"
+   "ultimo_ok": "2026-12-25T22:10:24.890283+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T22:00:30.700201+00:00"
+   "ultimo_ok": "2026-12-25T22:10:25.199795+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T22:00:29.999080+00:00"
+   "ultimo_ok": "2026-12-25T22:10:24.328156+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T22:00:29.467930+00:00"
+   "ultimo_ok": "2026-12-25T22:10:23.692517+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -130504,7 +130501,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-25T19:00:33-03:00",
+ "ultima_execucao": "2026-12-25T19:10:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -131095,7 +131092,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16132",
    "achadosdotb/16133",
    "achadosdotb/16134",
    "achadosdotb/16135",
@@ -131394,7 +131390,8 @@
    "achadosdotb/16429",
    "achadosdotb/16430",
    "achadosdotb/16431",
-   "achadosdotb/16432"
+   "achadosdotb/16432",
+   "achadosdotb/16433"
   ],
   "cupons_desconto": [
    "cupons_desconto/85276",
@@ -131699,7 +131696,6 @@
    "cupons_desconto/85575"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56306",
    "gurudaspromos/56307",
    "gurudaspromos/56308",
    "gurudaspromos/56309",
@@ -131998,7 +131994,8 @@
    "gurudaspromos/56603",
    "gurudaspromos/56604",
    "gurudaspromos/56605",
-   "gurudaspromos/56606"
+   "gurudaspromos/56606",
+   "gurudaspromos/56607"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -132905,7 +132902,6 @@
    "pechinchou/248240"
   ],
   "pelandobr": [
-   "pelandobr/106505",
    "pelandobr/106506",
    "pelandobr/106507",
    "pelandobr/106508",
@@ -133204,7 +133200,8 @@
    "pelandobr/106801",
    "pelandobr/106802",
    "pelandobr/106803",
-   "pelandobr/106804"
+   "pelandobr/106804",
+   "pelandobr/106805"
   ]
  }
 }
