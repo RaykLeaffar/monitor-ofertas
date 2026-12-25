@@ -454,7 +454,6 @@
    "CUPOMDIADOCE": "2026-12-22T13:20:25.117137+00:00",
    "CUPOMESCOVA10": "2026-12-21T19:50:23.340154+00:00",
    "CUPOMLENCOL": "2026-12-21T17:40:23.292104+00:00",
-   "CUPOMPACOCA": "2026-12-18T15:40:23.878945+00:00",
    "CUPOMRETRO26": "2026-12-21T03:10:34.980152+00:00",
    "CUPOMTACA": "2026-12-18T19:40:25.587790+00:00",
    "FULLGIFT": "2026-12-19T20:40:27.245450+00:00",
@@ -483,7 +482,6 @@
    "AJMELI": "2026-12-20T20:30:43.971123+00:00",
    "APROVEITAMELI": "2026-12-23T23:20:42.648004+00:00",
    "ATENTU12": "2026-12-19T12:40:21.161660+00:00",
-   "B8MELI": "2026-12-18T15:40:23.878945+00:00",
    "BASICOS": "2026-12-21T13:40:18.694711+00:00",
    "BDNUJEN": "2026-12-19T17:40:24.599890+00:00",
    "BEAUTY20": "2026-12-23T01:50:23.243875+00:00",
@@ -506,7 +504,6 @@
    "FORTUNAPRAIA": "2026-12-23T22:30:25.756946+00:00",
    "FORTUNAVERAO20": "2026-12-21T17:20:25.211617+00:00",
    "GARANTIDO": "2026-12-19T18:10:30.500350+00:00",
-   "GVMEL1": "2026-12-18T15:40:23.878945+00:00",
    "HSMELI": "2026-12-21T15:40:26.151526+00:00",
    "ICMELI": "2026-12-21T18:30:26.435255+00:00",
    "IDMELI356": "2026-12-23T18:30:27.545487+00:00",
@@ -129037,9 +129034,6 @@
   "32 audio dolby fi full hd roku semp|800": {
    "achadosdotb": "2026-12-25T14:00:34.538573+00:00"
   },
-  "32 full hd semp shopee smart tv|780": {
-   "achadosdotb": "2026-12-24T15:30:35.876130+00:00"
-  },
   "347 347bmfffs airflow black flex free frost geladeira|2560": {
    "pechinchou": "2026-12-24T17:20:42.638109+00:00"
   },
@@ -129183,31 +129177,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T15:30:28.637163+00:00"
+   "ultimo_ok": "2026-12-25T15:40:23.361800+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T15:30:28.053065+00:00"
+   "ultimo_ok": "2026-12-25T15:40:22.851095+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T15:30:29.143867+00:00"
+   "ultimo_ok": "2026-12-25T15:40:23.884830+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T15:30:29.429166+00:00"
+   "ultimo_ok": "2026-12-25T15:40:24.140407+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T15:30:29.724827+00:00"
+   "ultimo_ok": "2026-12-25T15:40:24.413890+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T15:30:28.902018+00:00"
+   "ultimo_ok": "2026-12-25T15:40:23.638012+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T15:30:28.361371+00:00"
+   "ultimo_ok": "2026-12-25T15:40:23.090799+00:00"
   },
   "Buscapé": {
    "falhas": 1,
@@ -129218,7 +129212,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-25T12:30:30-03:00",
+ "ultima_execucao": "2026-12-25T12:40:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -130413,7 +130407,6 @@
    "cupons_desconto/85566"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56266",
    "gurudaspromos/56267",
    "gurudaspromos/56268",
    "gurudaspromos/56269",
@@ -130712,7 +130705,8 @@
    "gurudaspromos/56563",
    "gurudaspromos/56564",
    "gurudaspromos/56565",
-   "gurudaspromos/56566"
+   "gurudaspromos/56566",
+   "gurudaspromos/56567"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
