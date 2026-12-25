@@ -421,7 +421,7 @@
    "BEBIDAS15OFF": "2026-12-21T19:00:32.532627+00:00",
    "COLLECT20": "2026-12-22T12:30:29.284985+00:00",
    "ELETROPORT10": "2026-12-19T18:20:26.504844+00:00",
-   "LIMPA15": "2026-12-25T17:00:30.602673+00:00",
+   "LIMPA15": "2026-12-25T17:10:20.715460+00:00",
    "LIMPEZA20": "2026-12-23T14:00:33.175262+00:00",
    "NIIMBOTB1": "2026-12-22T12:10:24.850790+00:00",
    "NOTE400": "2026-12-22T00:20:23.965644+00:00",
@@ -129533,9 +129533,6 @@
   "4 5 af01 airfryer interna litros luz prosdocimo|240": {
    "pechinchou": "2026-12-25T14:50:40.050155+00:00"
   },
-  "4 beam bluetooth fio fone jbl live ouvido|800": {
-   "pelandobr": "2026-12-24T17:00:38.585911+00:00"
-  },
   "40 afn air bi family fryer mondial|240": {
    "gurudaspromos": "2026-12-24T22:10:22.074631+00:00"
   },
@@ -129642,31 +129639,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T17:00:32.019156+00:00"
+   "ultimo_ok": "2026-12-25T17:10:21.972603+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T17:00:31.265273+00:00"
+   "ultimo_ok": "2026-12-25T17:10:21.285937+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T17:00:32.735031+00:00"
+   "ultimo_ok": "2026-12-25T17:10:22.617394+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T17:00:33.004967+00:00"
+   "ultimo_ok": "2026-12-25T17:10:22.897691+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T17:00:33.292222+00:00"
+   "ultimo_ok": "2026-12-25T17:10:23.257652+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T17:00:32.440827+00:00"
+   "ultimo_ok": "2026-12-25T17:10:22.227764+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-25T17:00:31.637814+00:00"
+   "ultimo_ok": "2026-12-25T17:10:21.699782+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -129677,7 +129674,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-25T14:00:38-03:00",
+ "ultima_execucao": "2026-12-25T14:10:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -130872,7 +130869,6 @@
    "cupons_desconto/85569"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56279",
    "gurudaspromos/56280",
    "gurudaspromos/56281",
    "gurudaspromos/56282",
@@ -131171,7 +131167,8 @@
    "gurudaspromos/56576",
    "gurudaspromos/56577",
    "gurudaspromos/56578",
-   "gurudaspromos/56579"
+   "gurudaspromos/56579",
+   "gurudaspromos/56580"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -131776,8 +131773,6 @@
    "passageirodeprimeira/30317"
   ],
   "pechinchou": [
-   "pechinchou/247904",
-   "pechinchou/247905",
    "pechinchou/247906",
    "pechinchou/247907",
    "pechinchou/247908",
@@ -132075,7 +132070,9 @@
    "pechinchou/248200",
    "pechinchou/248201",
    "pechinchou/248202",
-   "pechinchou/248203"
+   "pechinchou/248203",
+   "pechinchou/248204",
+   "pechinchou/248205"
   ],
   "pelandobr": [
    "pelandobr/106483",
