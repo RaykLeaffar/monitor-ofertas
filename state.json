@@ -391,7 +391,6 @@
    "150OFF": "2026-12-23T02:10:25.246305+00:00",
    "15MARVEL": "2026-12-24T20:50:30.616245+00:00",
    "15OFF": "2026-12-21T11:30:26.527686+00:00",
-   "20OFFAPP": "2026-12-19T20:10:22.726533+00:00",
    "20PAGINA": "2026-12-26T14:00:32.782361+00:00",
    "BEBIDAS15OFF": "2026-12-21T19:00:32.532627+00:00",
    "COLLECT20": "2026-12-22T12:30:29.284985+00:00",
@@ -128293,18 +128292,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-18T20:10:29.154019+00:00",
-   "final": 1139.88,
-   "link": "https://s.shopee.com.br/6q39lePWGK",
-   "loja": "shopee",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "O HUAWEI WATCH FIT 5 PRO VEM CHEIO DE RECURSOS",
-   "normal": 1139.88,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/55662"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-18T21:00:35.591291+00:00",
    "final": 300.0,
@@ -131788,9 +131775,6 @@
   "3 assinatura bros bundle mario meses nintendo online|1600": {
    "pechinchou": "2026-12-26T13:30:26.560740+00:00"
   },
-  "3 ideapad lenovo notebook slim|4060": {
-   "gurudaspromos": "2026-12-25T20:00:45.708790+00:00"
-  },
   "3 mario meses nintendo online super switch wonder|1600": {
    "achadosdotb": "2026-12-26T13:30:26.036544+00:00"
   },
@@ -131969,31 +131953,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T20:00:31.186717+00:00"
+   "ultimo_ok": "2026-12-26T20:10:40.511867+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T20:00:30.487338+00:00"
+   "ultimo_ok": "2026-12-26T20:10:39.858308+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T20:00:35.988248+00:00"
+   "ultimo_ok": "2026-12-26T20:10:41.230540+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T20:00:36.360106+00:00"
+   "ultimo_ok": "2026-12-26T20:10:41.916973+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T20:00:36.692811+00:00"
+   "ultimo_ok": "2026-12-26T20:10:42.239535+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T20:00:35.614164+00:00"
+   "ultimo_ok": "2026-12-26T20:10:40.877454+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T20:00:30.823567+00:00"
+   "ultimo_ok": "2026-12-26T20:10:40.184708+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -132004,7 +131988,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-26T17:00:41-03:00",
+ "ultima_execucao": "2026-12-26T17:10:42-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -133199,7 +133183,6 @@
    "cupons_desconto/85596"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56423",
    "gurudaspromos/56424",
    "gurudaspromos/56425",
    "gurudaspromos/56426",
@@ -133498,7 +133481,8 @@
    "gurudaspromos/56720",
    "gurudaspromos/56721",
    "gurudaspromos/56722",
-   "gurudaspromos/56723"
+   "gurudaspromos/56723",
+   "gurudaspromos/56724"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -134104,8 +134088,6 @@
    "passageirodeprimeira/30324"
   ],
   "pechinchou": [
-   "pechinchou/248067",
-   "pechinchou/248068",
    "pechinchou/248069",
    "pechinchou/248070",
    "pechinchou/248071",
@@ -134403,7 +134385,9 @@
    "pechinchou/248363",
    "pechinchou/248364",
    "pechinchou/248365",
-   "pechinchou/248366"
+   "pechinchou/248366",
+   "pechinchou/248367",
+   "pechinchou/248368"
   ],
   "pelandobr": [
    "pelandobr/106568",
