@@ -455,6 +455,7 @@
    "BOASFESTAS": "2026-12-24T14:30:27.214177+00:00",
    "BOASOFERTAS": "2026-12-24T19:10:47.046259+00:00",
    "CLIENTETOP": "2026-12-22T12:00:32.604770+00:00",
+   "CLIENTEVIP": "2026-12-26T13:10:43.773442+00:00",
    "COMPRAS": "2026-12-19T22:30:25.779345+00:00",
    "CORREAQUIML25": "2026-12-19T16:10:24.362187+00:00",
    "CUPOMNAHORA30": "2026-12-21T18:40:24.993919+00:00",
@@ -85824,7 +85825,7 @@
    ]
   },
   "512gb air dourado esim iphone ultraleve": {
-   "quando": "2026-12-23T01:20:36.918149+00:00",
+   "quando": "2026-12-26T13:10:47.852096+00:00",
    "regs": []
   },
   "53 a57 agressiva galaxy livre mercado queda relampago tem": {
@@ -127185,30 +127186,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pechinchou",
-   "data": "2026-12-18T13:10:35.295146+00:00",
-   "final": 69.0,
-   "link": "https://pechin.co/153466",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (12 promoções em 2 meses)",
-   "nome": "Creatina Monohidratada 500g Pouch - Growth Supplements",
-   "normal": 58.5,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/246901"
-  },
-  {
-   "canal": "gurudaspromos",
-   "data": "2026-12-18T13:10:41.037306+00:00",
-   "final": 278.0,
-   "link": "https://meli.la/2c8JQ5v",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "TÊNIS ADIDAS LIGHTBLAZE PRA QUEM CURTE CONFORTO E ESTILO NO DIA A DIA",
-   "normal": 278.0,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/55570"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-18T13:21:17.181903+00:00",
    "final": 1701.91,
@@ -130686,6 +130663,18 @@
    "normal": 3599.0,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/56640"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-26T13:10:47.852132+00:00",
+   "final": 5669.1,
+   "link": "https://tecno.click/5vx",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "iPhone Air 512GB Dourado - Ultraleve e eSIM",
+   "normal": 5669.1,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16465"
   }
  ],
  "radar_vistos": {
@@ -130730,6 +130719,9 @@
   },
   "1500w 2l 4 air bfr38 britania dura fryer|180": {
    "cupons_desconto": "2026-12-25T22:50:41.785126+00:00"
+  },
+  "15kg lavadora midea roupas wave|1700": {
+   "pechinchou": "2026-12-26T13:10:47.862224+00:00"
   },
   "17 1tb autorizado cosmico distribuidor iphone laranja pro|9500": {
    "cupons_desconto": "2026-12-25T14:50:40.049315+00:00"
@@ -130848,6 +130840,9 @@
   "500gb confiavel iii plus rapido sandisk sata ssd|580": {
    "achadosdotb": "2026-12-25T21:20:55.332342+00:00"
   },
+  "512gb air dourado esim iphone ultraleve|5660": {
+   "achadosdotb": "2026-12-26T13:10:46.806962+00:00"
+  },
   "90cm ar depurador electrolux retratil|1200": {
    "gurudaspromos": "2026-12-25T22:00:33.055752+00:00"
   },
@@ -130927,31 +130922,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T13:00:26.369766+00:00"
+   "ultimo_ok": "2026-12-26T13:10:45.357224+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T13:00:25.779854+00:00"
+   "ultimo_ok": "2026-12-26T13:10:44.483214+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T13:00:26.879017+00:00"
+   "ultimo_ok": "2026-12-26T13:10:46.141892+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T13:00:27.191767+00:00"
+   "ultimo_ok": "2026-12-26T13:10:46.469253+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T13:00:27.425467+00:00"
+   "ultimo_ok": "2026-12-26T13:10:46.790246+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T13:00:26.627210+00:00"
+   "ultimo_ok": "2026-12-26T13:10:45.731793+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T13:00:26.041935+00:00"
+   "ultimo_ok": "2026-12-26T13:10:44.886635+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -130962,7 +130957,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-26T10:00:30-03:00",
+ "ultima_execucao": "2026-12-26T10:10:47-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -131553,8 +131548,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16164",
-   "achadosdotb/16165",
    "achadosdotb/16166",
    "achadosdotb/16167",
    "achadosdotb/16168",
@@ -131852,7 +131845,9 @@
    "achadosdotb/16461",
    "achadosdotb/16462",
    "achadosdotb/16463",
-   "achadosdotb/16464"
+   "achadosdotb/16464",
+   "achadosdotb/16465",
+   "achadosdotb/16466"
   ],
   "cupons_desconto": [
    "cupons_desconto/85287",
@@ -132157,7 +132152,6 @@
    "cupons_desconto/85586"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56342",
    "gurudaspromos/56343",
    "gurudaspromos/56344",
    "gurudaspromos/56345",
@@ -132456,7 +132450,8 @@
    "gurudaspromos/56639",
    "gurudaspromos/56640",
    "gurudaspromos/56641",
-   "gurudaspromos/56642"
+   "gurudaspromos/56642",
+   "gurudaspromos/56643"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -132756,7 +132751,8 @@
    "melhoresdestinos/20819",
    "melhoresdestinos/20820",
    "melhoresdestinos/20821",
-   "melhoresdestinos/20822"
+   "melhoresdestinos/20822",
+   "melhoresdestinos/20823"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/30022",
@@ -133061,15 +133057,6 @@
    "passageirodeprimeira/30321"
   ],
   "pechinchou": [
-   "pechinchou/247980",
-   "pechinchou/247981",
-   "pechinchou/247982",
-   "pechinchou/247983",
-   "pechinchou/247984",
-   "pechinchou/247985",
-   "pechinchou/247986",
-   "pechinchou/247987",
-   "pechinchou/247988",
    "pechinchou/247989",
    "pechinchou/247990",
    "pechinchou/247991",
@@ -133360,10 +133347,18 @@
    "pechinchou/248276",
    "pechinchou/248277",
    "pechinchou/248278",
-   "pechinchou/248279"
+   "pechinchou/248279",
+   "pechinchou/248280",
+   "pechinchou/248281",
+   "pechinchou/248282",
+   "pechinchou/248283",
+   "pechinchou/248284",
+   "pechinchou/248285",
+   "pechinchou/248286",
+   "pechinchou/248287",
+   "pechinchou/248288"
   ],
   "pelandobr": [
-   "pelandobr/106536",
    "pelandobr/106537",
    "pelandobr/106538",
    "pelandobr/106539",
@@ -133662,7 +133657,8 @@
    "pelandobr/106832",
    "pelandobr/106833",
    "pelandobr/106834",
-   "pelandobr/106835"
+   "pelandobr/106835",
+   "pelandobr/106836"
   ]
  }
 }
