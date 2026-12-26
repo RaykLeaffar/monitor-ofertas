@@ -131513,6 +131513,9 @@
   "100 144hz 4k hisense qled smart tv|9900": {
    "achadosdotb": "2026-12-26T11:00:40.685558+00:00"
   },
+  "100 bluetooth caixa infinite som torre waaw|740": {
+   "achadosdotb": "2026-12-26T18:10:26.923767+00:00"
+  },
   "11 128gb 15 4gb 5 90hz android caneta|1460": {
    "pechinchou": "2026-12-26T16:30:35.334182+00:00"
   },
@@ -131841,31 +131844,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T18:00:50.544800+00:00"
+   "ultimo_ok": "2026-12-26T18:10:25.839310+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T18:00:49.766948+00:00"
+   "ultimo_ok": "2026-12-26T18:10:25.116959+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T18:00:51.310011+00:00"
+   "ultimo_ok": "2026-12-26T18:10:26.358646+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T18:00:51.650912+00:00"
+   "ultimo_ok": "2026-12-26T18:10:26.630019+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T18:00:51.973481+00:00"
+   "ultimo_ok": "2026-12-26T18:10:26.900323+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T18:00:50.884446+00:00"
+   "ultimo_ok": "2026-12-26T18:10:26.111692+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T18:00:50.153554+00:00"
+   "ultimo_ok": "2026-12-26T18:10:25.435753+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -131876,7 +131879,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-26T15:00:55-03:00",
+ "ultima_execucao": "2026-12-26T15:10:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -132467,7 +132470,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16204",
    "achadosdotb/16205",
    "achadosdotb/16206",
    "achadosdotb/16207",
@@ -132766,7 +132768,8 @@
    "achadosdotb/16501",
    "achadosdotb/16502",
    "achadosdotb/16503",
-   "achadosdotb/16504"
+   "achadosdotb/16504",
+   "achadosdotb/16505"
   ],
   "cupons_desconto": [
    "cupons_desconto/85294",
@@ -133071,7 +133074,6 @@
    "cupons_desconto/85593"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56407",
    "gurudaspromos/56408",
    "gurudaspromos/56409",
    "gurudaspromos/56410",
@@ -133370,7 +133372,8 @@
    "gurudaspromos/56704",
    "gurudaspromos/56705",
    "gurudaspromos/56706",
-   "gurudaspromos/56707"
+   "gurudaspromos/56707",
+   "gurudaspromos/56708"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
