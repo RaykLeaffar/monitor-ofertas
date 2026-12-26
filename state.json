@@ -105148,6 +105148,20 @@
     }
    ]
   },
+  "balance bb80 genero liso new sem tenis": {
+   "quando": "2026-12-26T21:40:25.886090+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-26",
+     "id": "pechinchou/248383",
+     "nome": "Tênis New Balance Sem Gênero Bb80 Preto Liso",
+     "preco": 183.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/248383"
+    }
+   ]
+  },
   "balance bb80 new tenis": {
    "quando": "2026-12-25T17:40:31.951068+00:00",
    "regs": [
@@ -131654,6 +131668,18 @@
    "normal": 11199.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16525"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-26T21:40:25.886130+00:00",
+   "final": 183.0,
+   "link": "https://pechin.co/167380",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Tênis New Balance Sem Gênero Bb80 Preto Liso",
+   "normal": 183.0,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/248383"
   }
  ],
  "radar_vistos": {
@@ -131961,6 +131987,9 @@
   "atinge gamesir lite menor preco|160": {
    "achadosdotb": "2026-12-26T15:00:38.255569+00:00"
   },
+  "balance bb80 genero liso new sem tenis|180": {
+   "pechinchou": "2026-12-26T21:40:25.287618+00:00"
+  },
   "balance fuelcell new rebel tenis v5|580": {
    "gurudaspromos": "2026-12-26T00:30:35.647862+00:00"
   },
@@ -132025,31 +132054,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T21:30:24.406269+00:00"
+   "ultimo_ok": "2026-12-26T21:40:24.337939+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T21:30:23.822583+00:00"
+   "ultimo_ok": "2026-12-26T21:40:23.853742+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T21:30:25.006391+00:00"
+   "ultimo_ok": "2026-12-26T21:40:24.817724+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T21:30:25.262663+00:00"
+   "ultimo_ok": "2026-12-26T21:40:25.026885+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T21:30:25.540709+00:00"
+   "ultimo_ok": "2026-12-26T21:40:25.267854+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T21:30:24.720072+00:00"
+   "ultimo_ok": "2026-12-26T21:40:24.582783+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T21:30:24.090541+00:00"
+   "ultimo_ok": "2026-12-26T21:40:24.091047+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -132060,7 +132089,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-26T18:30:29-03:00",
+ "ultima_execucao": "2026-12-26T18:40:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -133255,7 +133284,6 @@
    "cupons_desconto/85599"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56432",
    "gurudaspromos/56433",
    "gurudaspromos/56434",
    "gurudaspromos/56435",
@@ -133554,7 +133582,8 @@
    "gurudaspromos/56729",
    "gurudaspromos/56730",
    "gurudaspromos/56731",
-   "gurudaspromos/56732"
+   "gurudaspromos/56732",
+   "gurudaspromos/56733"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -134160,8 +134189,6 @@
    "passageirodeprimeira/30325"
   ],
   "pechinchou": [
-   "pechinchou/248082",
-   "pechinchou/248083",
    "pechinchou/248084",
    "pechinchou/248085",
    "pechinchou/248086",
@@ -134459,7 +134486,9 @@
    "pechinchou/248378",
    "pechinchou/248379",
    "pechinchou/248380",
-   "pechinchou/248381"
+   "pechinchou/248381",
+   "pechinchou/248382",
+   "pechinchou/248383"
   ],
   "pelandobr": [
    "pelandobr/106571",
