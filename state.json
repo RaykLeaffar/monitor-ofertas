@@ -130437,9 +130437,6 @@
   "377l consul duplex free frost geladeira inox refrigerador|2580": {
    "gurudaspromos": "2026-12-25T16:30:37.851285+00:00"
   },
-  "395l duplex geladeira lg|2780": {
-   "gurudaspromos": "2026-12-25T00:00:51.635408+00:00"
-  },
   "4 5 af01 airfryer interna litros luz prosdocimo|240": {
    "pechinchou": "2026-12-25T14:50:40.050155+00:00"
   },
@@ -130534,31 +130531,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T00:00:33.283438+00:00"
+   "ultimo_ok": "2026-12-26T00:10:36.651542+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T00:00:32.590554+00:00"
+   "ultimo_ok": "2026-12-26T00:10:36.017631+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T00:00:33.921316+00:00"
+   "ultimo_ok": "2026-12-26T00:10:37.319913+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T00:00:34.238519+00:00"
+   "ultimo_ok": "2026-12-26T00:10:37.665779+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T00:00:34.538086+00:00"
+   "ultimo_ok": "2026-12-26T00:10:37.971979+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T00:00:33.615544+00:00"
+   "ultimo_ok": "2026-12-26T00:10:36.987570+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T00:00:32.940952+00:00"
+   "ultimo_ok": "2026-12-26T00:10:36.320989+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -130569,7 +130566,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-25T21:00:40-03:00",
+ "ultima_execucao": "2026-12-25T21:10:38-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -131764,7 +131761,6 @@
    "cupons_desconto/85578"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56317",
    "gurudaspromos/56318",
    "gurudaspromos/56319",
    "gurudaspromos/56320",
@@ -132063,7 +132059,8 @@
    "gurudaspromos/56614",
    "gurudaspromos/56615",
    "gurudaspromos/56616",
-   "gurudaspromos/56617"
+   "gurudaspromos/56617",
+   "gurudaspromos/56618"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -132668,8 +132665,6 @@
    "passageirodeprimeira/30320"
   ],
   "pechinchou": [
-   "pechinchou/247944",
-   "pechinchou/247945",
    "pechinchou/247946",
    "pechinchou/247947",
    "pechinchou/247948",
@@ -132967,7 +132962,9 @@
    "pechinchou/248240",
    "pechinchou/248241",
    "pechinchou/248242",
-   "pechinchou/248243"
+   "pechinchou/248243",
+   "pechinchou/248244",
+   "pechinchou/248245"
   ],
   "pelandobr": [
    "pelandobr/106511",
