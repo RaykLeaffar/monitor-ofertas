@@ -128292,18 +128292,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pelandobr",
-   "data": "2026-12-18T19:00:45.352456+00:00",
-   "final": 192.0,
-   "link": "https://pelando.promo/Rr8Cx",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (2 promoções em 1 meses)",
-   "nome": "Tênis Reserva Horizon Social Escritório",
-   "normal": 165.5,
-   "nota": 55,
-   "post": "https://t.me/pelandobr/106132"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-18T19:21:17.882724+00:00",
    "final": 185.0,
@@ -131636,6 +131624,19 @@
    "normal": 144.49,
    "nota": 55,
    "post": "https://t.me/cupons_desconto/85596"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-26T19:10:29.668464+00:00",
+   "final": 1348.0,
+   "link": "https://tecno.click/8ac",
+   "loja": "mercadolivre",
+   "minimo": 1133.0,
+   "motivo": "+19% do menor preço do histórico",
+   "nome": "Galaxy Watch9 40mm Preto Smartwatch Galaxy AI",
+   "normal": 1357.14,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16513"
   }
  ],
  "radar_vistos": {
@@ -131685,11 +131686,11 @@
   "11 16 desempenho estudar pra tela windows|3600": {
    "gurudaspromos": "2026-12-26T12:50:47.452221+00:00"
   },
-  "11 book galaxy go notebook portabilidade samsung windows|2060": {
-   "achadosdotb": "2026-12-25T19:00:35.945784+00:00"
-  },
   "12000 220v ar btu condicionado haier inverter split|1700": {
    "pelandobr": "2026-12-26T18:40:30.262478+00:00"
+  },
+  "127v 50 8 electrolux lava lb08e louca min|1800": {
+   "pechinchou": "2026-12-26T19:10:29.675138+00:00"
   },
   "128 15 apple gb iphone|3500": {
    "pechinchou": "2026-12-26T13:40:49.096456+00:00"
@@ -131775,9 +131776,6 @@
   "2 nacional nf nintendo switch|3480": {
    "achadosdotb": "2026-12-26T03:30:27.198315+00:00"
   },
-  "200ml 70 corporal fps fresh locao neutrogena protetor|60": {
-   "pechinchou": "2026-12-25T19:00:37.398472+00:00"
-  },
   "2026 4k 50p7l google otimo preco qled tcl|2180": {
    "achadosdotb": "2026-12-26T17:10:28.036013+00:00"
   },
@@ -131852,6 +131850,9 @@
   },
   "40mm ai bt galaxy samsung watch8|1040": {
    "achadosdotb": "2026-12-26T13:00:30.324194+00:00"
+  },
+  "40mm ai galaxy smartwatch watch9|1340": {
+   "achadosdotb": "2026-12-26T19:10:29.668420+00:00"
   },
   "415l free frost geladeira inox inverter samsung|2980": {
    "pelandobr": "2026-12-26T15:40:29.329419+00:00"
@@ -132010,31 +132011,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T19:00:28.879934+00:00"
+   "ultimo_ok": "2026-12-26T19:10:27.959738+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T19:00:28.309862+00:00"
+   "ultimo_ok": "2026-12-26T19:10:27.060531+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T19:00:29.703789+00:00"
+   "ultimo_ok": "2026-12-26T19:10:28.798670+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T19:00:29.939634+00:00"
+   "ultimo_ok": "2026-12-26T19:10:29.212420+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T19:00:30.232371+00:00"
+   "ultimo_ok": "2026-12-26T19:10:29.637662+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T19:00:29.338075+00:00"
+   "ultimo_ok": "2026-12-26T19:10:28.436253+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T19:00:28.596353+00:00"
+   "ultimo_ok": "2026-12-26T19:10:27.496069+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -132045,7 +132046,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-26T16:00:33-03:00",
+ "ultima_execucao": "2026-12-26T16:10:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -132636,8 +132637,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16212",
-   "achadosdotb/16213",
    "achadosdotb/16214",
    "achadosdotb/16215",
    "achadosdotb/16216",
@@ -132935,7 +132934,9 @@
    "achadosdotb/16509",
    "achadosdotb/16510",
    "achadosdotb/16511",
-   "achadosdotb/16512"
+   "achadosdotb/16512",
+   "achadosdotb/16513",
+   "achadosdotb/16514"
   ],
   "cupons_desconto": [
    "cupons_desconto/85297",
@@ -133240,7 +133241,6 @@
    "cupons_desconto/85596"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56413",
    "gurudaspromos/56414",
    "gurudaspromos/56415",
    "gurudaspromos/56416",
@@ -133539,7 +133539,8 @@
    "gurudaspromos/56710",
    "gurudaspromos/56711",
    "gurudaspromos/56712",
-   "gurudaspromos/56713"
+   "gurudaspromos/56713",
+   "gurudaspromos/56714"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -133843,7 +133844,6 @@
    "melhoresdestinos/20823"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/30024",
    "passageirodeprimeira/30025",
    "passageirodeprimeira/30026",
    "passageirodeprimeira/30027",
@@ -134142,12 +134142,10 @@
    "passageirodeprimeira/30320",
    "passageirodeprimeira/30321",
    "passageirodeprimeira/30322",
-   "passageirodeprimeira/30323"
+   "passageirodeprimeira/30323",
+   "passageirodeprimeira/30324"
   ],
   "pechinchou": [
-   "pechinchou/248058",
-   "pechinchou/248059",
-   "pechinchou/248060",
    "pechinchou/248061",
    "pechinchou/248062",
    "pechinchou/248063",
@@ -134444,7 +134442,10 @@
    "pechinchou/248354",
    "pechinchou/248355",
    "pechinchou/248356",
-   "pechinchou/248357"
+   "pechinchou/248357",
+   "pechinchou/248358",
+   "pechinchou/248359",
+   "pechinchou/248360"
   ],
   "pelandobr": [
    "pelandobr/106563",
