@@ -128322,18 +128322,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-18T21:00:35.591291+00:00",
-   "final": 300.0,
-   "link": "https://tecno.click/3te",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Novo Echo Dot com Alexa sai R$ 300 mais barato em até 10x com cupom",
-   "normal": 300.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15680"
-  },
-  {
    "canal": "pechinchou",
    "data": "2026-12-18T22:30:37.185496+00:00",
    "final": 88.0,
@@ -132040,31 +132028,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T21:00:28.590354+00:00"
+   "ultimo_ok": "2026-12-26T21:10:39.297839+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T21:00:28.128908+00:00"
+   "ultimo_ok": "2026-12-26T21:10:38.664227+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T21:00:29.069240+00:00"
+   "ultimo_ok": "2026-12-26T21:10:39.955360+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T21:00:29.287994+00:00"
+   "ultimo_ok": "2026-12-26T21:10:40.241836+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T21:00:29.501696+00:00"
+   "ultimo_ok": "2026-12-26T21:10:40.581402+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T21:00:28.839953+00:00"
+   "ultimo_ok": "2026-12-26T21:10:39.636525+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T21:00:28.351162+00:00"
+   "ultimo_ok": "2026-12-26T21:10:38.976811+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -132075,7 +132063,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-26T18:00:34-03:00",
+ "ultima_execucao": "2026-12-26T18:10:40-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -132666,7 +132654,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16226",
    "achadosdotb/16227",
    "achadosdotb/16228",
    "achadosdotb/16229",
@@ -132965,7 +132952,8 @@
    "achadosdotb/16522",
    "achadosdotb/16523",
    "achadosdotb/16524",
-   "achadosdotb/16525"
+   "achadosdotb/16525",
+   "achadosdotb/16526"
   ],
   "cupons_desconto": [
    "cupons_desconto/85300",
@@ -133873,7 +133861,6 @@
    "melhoresdestinos/20823"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/30025",
    "passageirodeprimeira/30026",
    "passageirodeprimeira/30027",
    "passageirodeprimeira/30028",
@@ -134172,10 +134159,10 @@
    "passageirodeprimeira/30321",
    "passageirodeprimeira/30322",
    "passageirodeprimeira/30323",
-   "passageirodeprimeira/30324"
+   "passageirodeprimeira/30324",
+   "passageirodeprimeira/30325"
   ],
   "pechinchou": [
-   "pechinchou/248079",
    "pechinchou/248080",
    "pechinchou/248081",
    "pechinchou/248082",
@@ -134474,7 +134461,8 @@
    "pechinchou/248375",
    "pechinchou/248376",
    "pechinchou/248377",
-   "pechinchou/248378"
+   "pechinchou/248378",
+   "pechinchou/248379"
   ],
   "pelandobr": [
    "pelandobr/106568",
