@@ -130,26 +130,6 @@
    "tipo": "radar",
    "ultimo": "2026-12-20T18:10:43.963613+00:00"
   },
-  "75e8111549": {
-   "ativo_ate": null,
-   "chave": "radar|16 256 apple gb iphone plus|5700|amazon",
-   "chave_produto": "radar|16 256 apple gb iphone plus|5700|amazon",
-   "destino": "radar",
-   "enviado": "2026-12-18T22:00:48.699323+00:00",
-   "ids": [
-    205
-   ],
-   "link": "https://pelando.promo/vwMnW",
-   "loja": "amazon",
-   "msg": "⚡ <b>RADAR · no menor preço do histórico</b>\n<b>Apple iPhone 16 Plus 256 GB Branco</b>\n<b>R$ 5.699</b> final\n📉 Menor em promoção: R$ 5.699 em 18/12/2026 (<a href=\"https://t.me/pechinchou/247010\">@pechinchou</a>) · típico em promoção: R$ 6.564,60\nHistórico: 12 promoções em 20 meses nos canais\nAmazon: R$ 5.699\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @pelandobr · <a href=\"https://t.me/pelandobr/106160\">post</a> · <a href=\"https://pelando.promo/vwMnW\">oferta</a>",
-   "nome": "Apple iPhone 16 Plus 256 GB Branco",
-   "preco": 5699.0,
-   "rep": 0,
-   "status": "enviado",
-   "termo": "Apple iPhone 16 Plus 256 GB Branco",
-   "tipo": "radar",
-   "ultimo": "2026-12-18T22:00:48.699341+00:00"
-  },
   "778fa60174": {
    "ativo_ate": null,
    "chave": "radar|200ml 70 fps hidrata nivea protect protetor solar|40|mercadolivre",
@@ -2619,10 +2599,6 @@
   "radar|145g creme hidratacao hidratante nivea profunda|20|mercadolivre": {
    "final": 25.0,
    "quando": "2026-12-22T12:50:44.543336+00:00"
-  },
-  "radar|16 256 apple gb iphone plus|5700|amazon": {
-   "final": 5699.0,
-   "quando": "2026-12-18T22:00:48.699349+00:00"
   },
   "radar|1820 320l duplex electrolux free frost geladeira|1820|amazon": {
    "final": 1820.0,
@@ -131980,9 +131956,6 @@
   "80w ambiente animar estereo potencia pra qualquer rgb|360": {
    "gurudaspromos": "2026-12-26T21:50:55.810507+00:00"
   },
-  "90cm ar depurador electrolux retratil|1200": {
-   "gurudaspromos": "2026-12-25T22:00:33.055752+00:00"
-  },
   "960gb armazenamento kingston rapido sa400 silencioso ssd|1040": {
    "achadosdotb": "2026-12-26T20:50:49.299124+00:00"
   },
@@ -132086,31 +132059,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T22:00:28.458702+00:00"
+   "ultimo_ok": "2026-12-26T22:10:36.251407+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T22:00:27.922876+00:00"
+   "ultimo_ok": "2026-12-26T22:10:35.591414+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T22:00:28.923995+00:00"
+   "ultimo_ok": "2026-12-26T22:10:36.920429+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T22:00:29.135243+00:00"
+   "ultimo_ok": "2026-12-26T22:10:37.229812+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T22:00:29.395398+00:00"
+   "ultimo_ok": "2026-12-26T22:10:37.571322+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T22:00:28.697405+00:00"
+   "ultimo_ok": "2026-12-26T22:10:36.569158+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T22:00:28.208353+00:00"
+   "ultimo_ok": "2026-12-26T22:10:35.903810+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -132121,7 +132094,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-26T19:00:32-03:00",
+ "ultima_execucao": "2026-12-26T19:10:37-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -133316,7 +133289,6 @@
    "cupons_desconto/85599"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56436",
    "gurudaspromos/56437",
    "gurudaspromos/56438",
    "gurudaspromos/56439",
@@ -133615,7 +133587,8 @@
    "gurudaspromos/56733",
    "gurudaspromos/56734",
    "gurudaspromos/56735",
-   "gurudaspromos/56736"
+   "gurudaspromos/56736",
+   "gurudaspromos/56737"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -134221,7 +134194,6 @@
    "passageirodeprimeira/30325"
   ],
   "pechinchou": [
-   "pechinchou/248087",
    "pechinchou/248088",
    "pechinchou/248089",
    "pechinchou/248090",
@@ -134520,7 +134492,8 @@
    "pechinchou/248383",
    "pechinchou/248384",
    "pechinchou/248385",
-   "pechinchou/248386"
+   "pechinchou/248386",
+   "pechinchou/248387"
   ],
   "pelandobr": [
    "pelandobr/106571",
