@@ -457,7 +457,6 @@
    "CLIENTETOP": "2026-12-22T12:00:32.604770+00:00",
    "CLIENTEVIP": "2026-12-26T13:10:43.773442+00:00",
    "COMPRAS": "2026-12-19T22:30:25.779345+00:00",
-   "CORREAQUIML25": "2026-12-19T16:10:24.362187+00:00",
    "CUPOMNAHORA30": "2026-12-21T18:40:24.993919+00:00",
    "DESCONTOAQUI": "2026-12-22T01:50:47.862447+00:00",
    "DESCONTOJUSTO": "2026-12-23T14:20:28.717648+00:00",
@@ -131418,6 +131417,9 @@
   "26 27 camisa feminina palmeiras puma torcedor|160": {
    "pelandobr": "2026-12-26T14:40:24.249147+00:00"
   },
+  "27 ea edicao fc fisica ps5 sports|240": {
+   "achadosdotb": "2026-12-26T16:10:26.576559+00:00"
+  },
   "2x 300g creatina max titanium|80": {
    "pechinchou": "2026-12-25T17:40:28.728972+00:00"
   },
@@ -131611,31 +131613,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T16:00:27.828388+00:00"
+   "ultimo_ok": "2026-12-26T16:10:25.423760+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T16:00:27.363404+00:00"
+   "ultimo_ok": "2026-12-26T16:10:24.890962+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T16:00:28.297688+00:00"
+   "ultimo_ok": "2026-12-26T16:10:26.041134+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T16:00:28.513605+00:00"
+   "ultimo_ok": "2026-12-26T16:10:26.271762+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T16:00:28.745475+00:00"
+   "ultimo_ok": "2026-12-26T16:10:26.546860+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T16:00:28.050283+00:00"
+   "ultimo_ok": "2026-12-26T16:10:25.754810+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T16:00:27.580611+00:00"
+   "ultimo_ok": "2026-12-26T16:10:25.161252+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -131646,7 +131648,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-26T13:00:31-03:00",
+ "ultima_execucao": "2026-12-26T13:10:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -132237,7 +132239,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16197",
    "achadosdotb/16198",
    "achadosdotb/16199",
    "achadosdotb/16200",
@@ -132536,7 +132537,8 @@
    "achadosdotb/16494",
    "achadosdotb/16495",
    "achadosdotb/16496",
-   "achadosdotb/16497"
+   "achadosdotb/16497",
+   "achadosdotb/16498"
   ],
   "cupons_desconto": [
    "cupons_desconto/85291",
@@ -132841,7 +132843,6 @@
    "cupons_desconto/85590"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56368",
    "gurudaspromos/56369",
    "gurudaspromos/56370",
    "gurudaspromos/56371",
@@ -133140,7 +133141,8 @@
    "gurudaspromos/56665",
    "gurudaspromos/56666",
    "gurudaspromos/56667",
-   "gurudaspromos/56668"
+   "gurudaspromos/56668",
+   "gurudaspromos/56669"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -133746,7 +133748,6 @@
    "passageirodeprimeira/30322"
   ],
   "pechinchou": [
-   "pechinchou/248025",
    "pechinchou/248026",
    "pechinchou/248027",
    "pechinchou/248028",
@@ -134045,7 +134046,8 @@
    "pechinchou/248321",
    "pechinchou/248322",
    "pechinchou/248323",
-   "pechinchou/248324"
+   "pechinchou/248324",
+   "pechinchou/248325"
   ],
   "pelandobr": [
    "pelandobr/106551",
