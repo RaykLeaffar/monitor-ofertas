@@ -4730,7 +4730,7 @@
    ]
   },
   "0 250gb 3 bom netac nvme pcie preco velocidade": {
-   "quando": "2026-12-09T05:41:03.341196+00:00",
+   "quando": "2026-12-26T14:40:25.360900+00:00",
    "regs": []
   },
   "0 3 36 adidas amarelo br corrida laranja latin leve lilas respiravel run tenis": {
@@ -58886,6 +58886,20 @@
      "preco": 199.0,
      "qtd": null,
      "url": "https://t.me/pechinchou/245483"
+    }
+   ]
+  },
+  "26 27 camisa feminina palmeiras puma torcedor": {
+   "quando": "2026-12-26T14:40:24.803624+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-26",
+     "id": "pelandobr/106840",
+     "nome": "Camisa Feminina Do Palmeiras 26/27 Torcedor Puma",
+     "preco": 160.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/106840"
     }
    ]
   },
@@ -127394,30 +127408,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-18T14:30:41.911363+00:00",
-   "final": 5224.0,
-   "link": "https://tecno.click/un3",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "iPhone Air 256 GB tem desconto de 49% no Mercado Livre",
-   "normal": 6569.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15617"
-  },
-  {
-   "canal": "gurudaspromos",
-   "data": "2026-12-18T14:30:43.040063+00:00",
-   "final": 359.0,
-   "link": "https://meli.la/22QRY21",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "PRA QUEM GOSTA DE CORRER COM NIKE NOS PÉS",
-   "normal": 359.0,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/55592"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-18T14:40:40.542938+00:00",
    "final": 5699.05,
    "link": "https://tecno.click/8jh",
@@ -130821,9 +130811,36 @@
    "normal": 1049.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16471"
+  },
+  {
+   "canal": "pelandobr",
+   "data": "2026-12-26T14:40:24.803655+00:00",
+   "final": 160.0,
+   "link": "https://pelando.promo/jZwWo",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Camisa Feminina Do Palmeiras 26/27 Torcedor Puma",
+   "normal": 160.0,
+   "nota": 55,
+   "post": "https://t.me/pelandobr/106840"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-26T14:40:25.360930+00:00",
+   "final": 758.75,
+   "link": "https://tecno.click/ipm",
+   "loja": "aliexpress",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Netac NVMe 250GB Velocidade PCIe 3.0 a Bom Preço",
+   "normal": 758.75,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16483"
   }
  ],
  "radar_vistos": {
+  "0 250gb 3 bom netac nvme pcie preco|760": {
+   "achadosdotb": "2026-12-26T14:40:24.806176+00:00"
+  },
   "0 3 5 anc bluetooth dolby fone liberty|480": {
    "achadosdotb": "2026-12-26T03:30:27.799141+00:00"
   },
@@ -130935,6 +130952,9 @@
   "220v 426 426mdff free frost geladeira hq litros|3300": {
    "pechinchou": "2026-12-26T13:00:30.324837+00:00"
   },
+  "220v 44l dupla eletrico forno philco resistencia|340": {
+   "cupons_desconto": "2026-12-26T14:40:24.248600+00:00"
+  },
   "220v 460 460sbsff by free frost geladeira hq|2980": {
    "pechinchou": "2026-12-26T13:00:30.324509+00:00"
   },
@@ -130943,6 +130963,9 @@
   },
   "24gl600f gamer lg monitor|1200": {
    "gurudaspromos": "2026-12-26T14:30:35.194818+00:00"
+  },
+  "26 27 camisa feminina palmeiras puma torcedor|160": {
+   "pelandobr": "2026-12-26T14:40:24.249147+00:00"
   },
   "2x 300g creatina max titanium|80": {
    "pechinchou": "2026-12-25T17:40:28.728972+00:00"
@@ -131128,31 +131151,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T14:30:29.251125+00:00"
+   "ultimo_ok": "2026-12-26T14:40:23.329058+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T14:30:28.776943+00:00"
+   "ultimo_ok": "2026-12-26T14:40:22.842984+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T14:30:29.739832+00:00"
+   "ultimo_ok": "2026-12-26T14:40:23.802693+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T14:30:30.005743+00:00"
+   "ultimo_ok": "2026-12-26T14:40:23.998215+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T14:30:30.283164+00:00"
+   "ultimo_ok": "2026-12-26T14:40:24.225814+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T14:30:29.515063+00:00"
+   "ultimo_ok": "2026-12-26T14:40:23.581431+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T14:30:29.010665+00:00"
+   "ultimo_ok": "2026-12-26T14:40:23.060204+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -131163,7 +131186,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-26T11:30:38-03:00",
+ "ultima_execucao": "2026-12-26T11:40:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -131754,9 +131777,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16181",
-   "achadosdotb/16182",
-   "achadosdotb/16183",
    "achadosdotb/16184",
    "achadosdotb/16185",
    "achadosdotb/16186",
@@ -132053,11 +132073,12 @@
    "achadosdotb/16478",
    "achadosdotb/16479",
    "achadosdotb/16480",
-   "achadosdotb/16481"
+   "achadosdotb/16481",
+   "achadosdotb/16482",
+   "achadosdotb/16483",
+   "achadosdotb/16484"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85288",
-   "cupons_desconto/85289",
    "cupons_desconto/85290",
    "cupons_desconto/85291",
    "cupons_desconto/85292",
@@ -132355,10 +132376,11 @@
    "cupons_desconto/85584",
    "cupons_desconto/85585",
    "cupons_desconto/85586",
-   "cupons_desconto/85587"
+   "cupons_desconto/85587",
+   "cupons_desconto/85588",
+   "cupons_desconto/85589"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56356",
    "gurudaspromos/56357",
    "gurudaspromos/56358",
    "gurudaspromos/56359",
@@ -132657,7 +132679,8 @@
    "gurudaspromos/56653",
    "gurudaspromos/56654",
    "gurudaspromos/56655",
-   "gurudaspromos/56656"
+   "gurudaspromos/56656",
+   "gurudaspromos/56657"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -133565,8 +133588,6 @@
    "pechinchou/248310"
   ],
   "pelandobr": [
-   "pelandobr/106540",
-   "pelandobr/106541",
    "pelandobr/106542",
    "pelandobr/106543",
    "pelandobr/106544",
@@ -133864,7 +133885,9 @@
    "pelandobr/106836",
    "pelandobr/106837",
    "pelandobr/106838",
-   "pelandobr/106839"
+   "pelandobr/106839",
+   "pelandobr/106840",
+   "pelandobr/106841"
   ]
  }
 }
