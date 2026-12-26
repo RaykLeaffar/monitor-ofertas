@@ -530,7 +530,6 @@
    "PROTETORSOLAR": "2026-12-21T14:20:45.097076+00:00",
    "SALVAMEUBOLSO": "2026-12-22T13:50:22.834356+00:00",
    "SEUCUPOM": "2026-12-22T14:00:30.764856+00:00",
-   "SOECONOMIA": "2026-12-19T13:30:28.212856+00:00",
    "SONOMELI": "2026-12-21T12:10:21.016852+00:00",
    "SUPERDESCONTO": "2026-12-25T13:50:20.791544+00:00",
    "SUPERPROMO15": "2026-12-21T11:00:29.981929+00:00",
@@ -130697,6 +130696,9 @@
   "1 5k camera g86 lytia moto poled resistencia|1800": {
    "achadosdotb": "2026-12-26T12:50:47.450523+00:00"
   },
+  "1 6 fit3 galaxy grafite samsung|180": {
+   "achadosdotb": "2026-12-26T13:40:24.233296+00:00"
+  },
   "10 antiaderente house jogo marrom organizer panelas pecas|180": {
    "pechinchou": "2026-12-26T13:30:26.561549+00:00"
   },
@@ -130712,6 +130714,9 @@
   "12000 12tw2rurck00 220v ar btus condicionado eco frio|1480": {
    "cupons_desconto": "2026-12-25T14:50:40.049731+00:00"
   },
+  "128 15 apple gb iphone|3500": {
+   "pechinchou": "2026-12-26T13:40:24.234399+00:00"
+  },
   "128 16e apple gb iphone|3040": {
    "pechinchou": "2026-12-25T23:50:38.770454+00:00"
   },
@@ -130726,6 +130731,9 @@
   },
   "144hz 27 fhd freesync hdr10 ips lg monitor|640": {
    "pelandobr": "2026-12-26T11:51:09.426842+00:00"
+  },
+  "15 256 apple autorizado distribuidor gb iphone|4220": {
+   "pechinchou": "2026-12-26T13:40:24.234890+00:00"
   },
   "1500w 2l 4 air bfr38 britania dura fryer|180": {
    "cupons_desconto": "2026-12-25T22:50:41.785126+00:00"
@@ -130834,6 +130842,9 @@
   },
   "42 adidas aphaboost masculino tam tenis v1 verde|860": {
    "cupons_desconto": "2026-12-26T12:50:46.628865+00:00"
+  },
+  "43 acessivel f6000f full hd pol samsung smart|1800": {
+   "achadosdotb": "2026-12-26T13:40:24.233977+00:00"
   },
   "458l duplex geladeira inverse inverter philco titanium|2880": {
    "cupons_desconto": "2026-12-25T16:40:25.742706+00:00"
@@ -130947,31 +130958,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T13:30:22.628440+00:00"
+   "ultimo_ok": "2026-12-26T13:40:22.800796+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T13:30:22.108071+00:00"
+   "ultimo_ok": "2026-12-26T13:40:22.046552+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T13:30:23.232748+00:00"
+   "ultimo_ok": "2026-12-26T13:40:23.537843+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T13:30:23.458983+00:00"
+   "ultimo_ok": "2026-12-26T13:40:23.880797+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T13:30:23.703228+00:00"
+   "ultimo_ok": "2026-12-26T13:40:24.216715+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T13:30:22.992749+00:00"
+   "ultimo_ok": "2026-12-26T13:40:23.148849+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T13:30:22.347314+00:00"
+   "ultimo_ok": "2026-12-26T13:40:22.356493+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -130982,7 +130993,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-26T10:30:26-03:00",
+ "ultima_execucao": "2026-12-26T10:40:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -131573,8 +131584,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16171",
-   "achadosdotb/16172",
    "achadosdotb/16173",
    "achadosdotb/16174",
    "achadosdotb/16175",
@@ -131872,7 +131881,9 @@
    "achadosdotb/16468",
    "achadosdotb/16469",
    "achadosdotb/16470",
-   "achadosdotb/16471"
+   "achadosdotb/16471",
+   "achadosdotb/16472",
+   "achadosdotb/16473"
   ],
   "cupons_desconto": [
    "cupons_desconto/85288",
@@ -132177,7 +132188,6 @@
    "cupons_desconto/85587"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56347",
    "gurudaspromos/56348",
    "gurudaspromos/56349",
    "gurudaspromos/56350",
@@ -132476,7 +132486,8 @@
    "gurudaspromos/56644",
    "gurudaspromos/56645",
    "gurudaspromos/56646",
-   "gurudaspromos/56647"
+   "gurudaspromos/56647",
+   "gurudaspromos/56648"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -133082,8 +133093,6 @@
    "passageirodeprimeira/30321"
   ],
   "pechinchou": [
-   "pechinchou/247996",
-   "pechinchou/247997",
    "pechinchou/247998",
    "pechinchou/247999",
    "pechinchou/248000",
@@ -133381,7 +133390,9 @@
    "pechinchou/248292",
    "pechinchou/248293",
    "pechinchou/248294",
-   "pechinchou/248295"
+   "pechinchou/248295",
+   "pechinchou/248296",
+   "pechinchou/248297"
   ],
   "pelandobr": [
    "pelandobr/106538",
