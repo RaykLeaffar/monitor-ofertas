@@ -127067,30 +127067,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pechinchou",
-   "data": "2026-12-18T10:30:45.979966+00:00",
-   "final": 26.99,
-   "link": "https://pechin.co/108951",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (2 promoções em 1 meses)",
-   "nome": "Head & Shoulders Shampoo Anticaspa Anticoceira 650 Ml",
-   "normal": 25.01,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/246860"
-  },
-  {
-   "canal": "cupons_desconto",
-   "data": "2026-12-18T10:40:19.171909+00:00",
-   "final": 446.49,
-   "link": "https://promoby.me/mx2w6nmohy",
-   "loja": "netshoes",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Tênis Puma Voltra",
-   "normal": 446.49,
-   "nota": 55,
-   "post": "https://t.me/cupons_desconto/85400"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-18T11:50:50.230042+00:00",
    "final": 283.96,
@@ -130774,31 +130750,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T10:30:24.538014+00:00"
+   "ultimo_ok": "2026-12-26T10:40:23.824174+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T10:30:24.006346+00:00"
+   "ultimo_ok": "2026-12-26T10:40:23.278196+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T10:30:25.044656+00:00"
+   "ultimo_ok": "2026-12-26T10:40:24.255757+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T10:30:25.353241+00:00"
+   "ultimo_ok": "2026-12-26T10:40:24.458111+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T10:30:25.668556+00:00"
+   "ultimo_ok": "2026-12-26T10:40:24.682018+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T10:30:24.812549+00:00"
+   "ultimo_ok": "2026-12-26T10:40:24.046420+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T10:30:24.259970+00:00"
+   "ultimo_ok": "2026-12-26T10:40:23.536200+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -130809,7 +130785,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-26T07:30:29-03:00",
+ "ultima_execucao": "2026-12-26T07:40:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -133210,8 +133186,6 @@
    "pechinchou/248252"
   ],
   "pelandobr": [
-   "pelandobr/106512",
-   "pelandobr/106513",
    "pelandobr/106514",
    "pelandobr/106515",
    "pelandobr/106516",
@@ -133509,7 +133483,9 @@
    "pelandobr/106808",
    "pelandobr/106809",
    "pelandobr/106810",
-   "pelandobr/106811"
+   "pelandobr/106811",
+   "pelandobr/106812",
+   "pelandobr/106813"
   ]
  }
 }
