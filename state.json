@@ -461,7 +461,7 @@
    "DESCONTOMAGICO": "2026-12-26T16:30:29.797721+00:00",
    "ECONOMIACOMMELI25": "2026-12-23T13:40:27.279801+00:00",
    "ESPECIAL": "2026-12-22T11:20:25.531066+00:00",
-   "EXCLUSIVONOMELI": "2026-12-22T14:30:32.311959+00:00",
+   "EXCLUSIVONOMELI": "2026-12-26T19:40:26.179358+00:00",
    "FORTUNAPRAIA": "2026-12-23T22:30:25.756946+00:00",
    "FORTUNAVERAO20": "2026-12-21T17:20:25.211617+00:00",
    "HSMELI": "2026-12-21T15:40:26.151526+00:00",
@@ -128292,19 +128292,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-18T19:30:36.519580+00:00",
-   "final": 3127.08,
-   "link": "https://tecno.click/qvf",
-   "loja": "magalu",
-   "minimo": 2678.0,
-   "motivo": "+17% do menor preço do histórico",
-   "nome": "Smart TV Philips 65 polegadas 4K Ambilight",
-   "normal": 2778.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15665"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-18T19:48:48.403632+00:00",
    "final": 189.05,
@@ -131990,31 +131977,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T19:30:29.860035+00:00"
+   "ultimo_ok": "2026-12-26T19:40:27.688054+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T19:30:29.053794+00:00"
+   "ultimo_ok": "2026-12-26T19:40:26.984783+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T19:30:30.572100+00:00"
+   "ultimo_ok": "2026-12-26T19:40:28.414063+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T19:30:30.875101+00:00"
+   "ultimo_ok": "2026-12-26T19:40:28.756905+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T19:30:31.215717+00:00"
+   "ultimo_ok": "2026-12-26T19:40:29.103297+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T19:30:30.182552+00:00"
+   "ultimo_ok": "2026-12-26T19:40:28.056220+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T19:30:29.380718+00:00"
+   "ultimo_ok": "2026-12-26T19:40:27.286409+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -132025,7 +132012,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-26T16:30:35-03:00",
+ "ultima_execucao": "2026-12-26T16:40:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -133220,11 +133207,6 @@
    "cupons_desconto/85596"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56415",
-   "gurudaspromos/56416",
-   "gurudaspromos/56417",
-   "gurudaspromos/56418",
-   "gurudaspromos/56419",
    "gurudaspromos/56420",
    "gurudaspromos/56421",
    "gurudaspromos/56422",
@@ -133519,7 +133501,12 @@
    "gurudaspromos/56712",
    "gurudaspromos/56713",
    "gurudaspromos/56714",
-   "gurudaspromos/56715"
+   "gurudaspromos/56715",
+   "gurudaspromos/56716",
+   "gurudaspromos/56717",
+   "gurudaspromos/56718",
+   "gurudaspromos/56719",
+   "gurudaspromos/56720"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -134427,8 +134414,6 @@
    "pechinchou/248362"
   ],
   "pelandobr": [
-   "pelandobr/106565",
-   "pelandobr/106566",
    "pelandobr/106567",
    "pelandobr/106568",
    "pelandobr/106569",
@@ -134726,7 +134711,9 @@
    "pelandobr/106861",
    "pelandobr/106862",
    "pelandobr/106863",
-   "pelandobr/106864"
+   "pelandobr/106864",
+   "pelandobr/106865",
+   "pelandobr/106866"
   ]
  }
 }
