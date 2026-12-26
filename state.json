@@ -451,7 +451,6 @@
    "AJMELI": "2026-12-20T20:30:43.971123+00:00",
    "APROVEITAMELI": "2026-12-23T23:20:42.648004+00:00",
    "BASICOS": "2026-12-21T13:40:18.694711+00:00",
-   "BDNUJEN": "2026-12-19T17:40:24.599890+00:00",
    "BEAUTY20": "2026-12-23T01:50:23.243875+00:00",
    "BOASFESTAS": "2026-12-24T14:30:27.214177+00:00",
    "BOASOFERTAS": "2026-12-24T19:10:47.046259+00:00",
@@ -501,7 +500,7 @@
    "MELILI": "2026-12-24T09:20:22.528462+00:00",
    "MELINOCARRINHO": "2026-12-20T13:30:22.124837+00:00",
    "MELIPROMOJA": "2026-12-19T18:30:27.297562+00:00",
-   "MELISUPERCLUB": "2026-12-26T17:30:27.172110+00:00",
+   "MELISUPERCLUB": "2026-12-26T17:40:25.359397+00:00",
    "MELITD": "2026-12-21T18:30:26.435255+00:00",
    "MELIWE": "2026-12-24T19:40:27.319056+00:00",
    "MELIZN": "2026-12-20T22:40:29.091120+00:00",
@@ -127971,18 +127970,6 @@
  "radar_quase": [
   {
    "canal": "gurudaspromos",
-   "data": "2026-12-18T17:30:40.551995+00:00",
-   "final": 825.07,
-   "link": "https://meli.la/14jgB1M",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (4 promoções em 3 meses)",
-   "nome": "Positivo Vision Tab 10 com Capa Teclado 4GB RAM 128GB",
-   "normal": 724.0,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/55631"
-  },
-  {
-   "canal": "gurudaspromos",
    "data": "2026-12-18T17:50:50.492181+00:00",
    "final": 1627.48,
    "link": "https://s.shopee.com.br/5AuvcHpzQS",
@@ -131732,31 +131719,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T17:30:28.659861+00:00"
+   "ultimo_ok": "2026-12-26T17:40:26.521992+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T17:30:27.916168+00:00"
+   "ultimo_ok": "2026-12-26T17:40:25.978661+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T17:30:29.367687+00:00"
+   "ultimo_ok": "2026-12-26T17:40:27.039423+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T17:30:29.729995+00:00"
+   "ultimo_ok": "2026-12-26T17:40:27.269726+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T17:30:30.054855+00:00"
+   "ultimo_ok": "2026-12-26T17:40:27.571607+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T17:30:28.978074+00:00"
+   "ultimo_ok": "2026-12-26T17:40:26.787632+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T17:30:28.267978+00:00"
+   "ultimo_ok": "2026-12-26T17:40:26.232364+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -131767,7 +131754,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-26T14:30:35-03:00",
+ "ultima_execucao": "2026-12-26T14:40:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -132962,7 +132949,6 @@
    "cupons_desconto/85593"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56400",
    "gurudaspromos/56401",
    "gurudaspromos/56402",
    "gurudaspromos/56403",
@@ -133261,7 +133247,8 @@
    "gurudaspromos/56697",
    "gurudaspromos/56698",
    "gurudaspromos/56699",
-   "gurudaspromos/56700"
+   "gurudaspromos/56700",
+   "gurudaspromos/56701"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -133867,7 +133854,6 @@
    "passageirodeprimeira/30323"
   ],
   "pechinchou": [
-   "pechinchou/248042",
    "pechinchou/248043",
    "pechinchou/248044",
    "pechinchou/248045",
@@ -134166,10 +134152,10 @@
    "pechinchou/248338",
    "pechinchou/248339",
    "pechinchou/248340",
-   "pechinchou/248341"
+   "pechinchou/248341",
+   "pechinchou/248342"
   ],
   "pelandobr": [
-   "pelandobr/106555",
    "pelandobr/106556",
    "pelandobr/106557",
    "pelandobr/106558",
@@ -134468,7 +134454,8 @@
    "pelandobr/106851",
    "pelandobr/106852",
    "pelandobr/106853",
-   "pelandobr/106854"
+   "pelandobr/106854",
+   "pelandobr/106855"
   ]
  }
 }
