@@ -121339,7 +121339,7 @@
    ]
   },
   "flyer mesh puma runner tenis": {
-   "quando": "2026-12-16T19:40:50.576056+00:00",
+   "quando": "2026-12-26T01:10:29.343212+00:00",
    "regs": [
     {
      "canal": "cupons_desconto",
@@ -121694,42 +121694,6 @@
     },
     {
      "canal": "pechinchou",
-     "data": "2026-10-14",
-     "id": "pechinchou/227700",
-     "nome": "Tênis Flyer Runner Mesh Feminino Puma",
-     "preco": 151.0,
-     "qtd": null,
-     "url": "https://t.me/pechinchou/227700"
-    },
-    {
-     "canal": "pechinchou",
-     "data": "2026-10-19",
-     "id": "pechinchou/228579",
-     "nome": "Tênis Flyer Runner Mesh Bdp Puma",
-     "preco": 151.0,
-     "qtd": null,
-     "url": "https://t.me/pechinchou/228579"
-    },
-    {
-     "canal": "pechinchou",
-     "data": "2026-10-21",
-     "id": "pechinchou/229135",
-     "nome": "Tênis Flyer Runner Mesh Feminino Puma",
-     "preco": 157.0,
-     "qtd": null,
-     "url": "https://t.me/pechinchou/229135"
-    },
-    {
-     "canal": "pechinchou",
-     "data": "2026-10-22",
-     "id": "pechinchou/229386",
-     "nome": "Tênis Flyer Runner Mesh Feminino Puma",
-     "preco": 151.0,
-     "qtd": null,
-     "url": "https://t.me/pechinchou/229386"
-    },
-    {
-     "canal": "pechinchou",
      "data": "2026-10-29",
      "id": "pechinchou/231041",
      "nome": "Tênis Flyer Runner Mesh Feminino Puma",
@@ -121873,13 +121837,40 @@
      "url": "https://t.me/pechinchou/246571"
     },
     {
-     "canal": "gurudaspromos",
-     "data": "2026-10-07",
-     "id": "gurudaspromos/44472",
-     "nome": "Tênis Flyer Runner Mesh Puma",
-     "preco": 169.0,
+     "canal": "pechinchou",
+     "data": "2026-12-20",
+     "id": "pechinchou/247333",
+     "nome": "Tênis Flyer Runner Mesh Bdp Puma",
+     "preco": 179.0,
      "qtd": null,
-     "url": "https://t.me/gurudaspromos/44472"
+     "url": "https://t.me/pechinchou/247333"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-22",
+     "id": "pechinchou/247731",
+     "nome": "Tênis Flyer Runner Mesh Bdp Puma",
+     "preco": 179.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/247731"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-24",
+     "id": "pechinchou/248130",
+     "nome": "Tênis Flyer Runner Mesh Bdp Puma",
+     "preco": 170.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/248130"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-25",
+     "id": "pechinchou/248234",
+     "nome": "Tênis Flyer Runner Mesh Bdp Puma",
+     "preco": 199.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/248234"
     },
     {
      "canal": "gurudaspromos",
@@ -121970,6 +121961,15 @@
      "preco": 179.0,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/55317"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-26",
+     "id": "gurudaspromos/56623",
+     "nome": "Tenis Puma Flyer Runner Mesh",
+     "preco": 199.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56623"
     }
    ]
   },
@@ -130661,6 +130661,9 @@
   "fio jbl mic microfone par partybox receptor sem|480": {
    "cupons_desconto": "2026-12-26T00:50:39.804344+00:00"
   },
+  "flyer mesh puma runner tenis|200": {
+   "gurudaspromos": "2026-12-26T01:10:27.804943+00:00"
+  },
   "full hd q5f qled samsung smart tizen tv|1940": {
    "gurudaspromos": "2026-12-25T18:00:40.051830+00:00"
   }
@@ -130668,31 +130671,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T01:00:26.628389+00:00"
+   "ultimo_ok": "2026-12-26T01:10:26.672691+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T01:00:26.210808+00:00"
+   "ultimo_ok": "2026-12-26T01:10:26.128821+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T01:00:27.050393+00:00"
+   "ultimo_ok": "2026-12-26T01:10:27.281735+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T01:00:27.251458+00:00"
+   "ultimo_ok": "2026-12-26T01:10:27.522953+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T01:00:27.480762+00:00"
+   "ultimo_ok": "2026-12-26T01:10:27.787148+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T01:00:26.847996+00:00"
+   "ultimo_ok": "2026-12-26T01:10:27.006478+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T01:00:26.401437+00:00"
+   "ultimo_ok": "2026-12-26T01:10:26.398207+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -130703,7 +130706,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-25T22:00:31-03:00",
+ "ultima_execucao": "2026-12-25T22:10:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -131898,7 +131901,6 @@
    "cupons_desconto/85581"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56322",
    "gurudaspromos/56323",
    "gurudaspromos/56324",
    "gurudaspromos/56325",
@@ -132197,7 +132199,8 @@
    "gurudaspromos/56619",
    "gurudaspromos/56620",
    "gurudaspromos/56621",
-   "gurudaspromos/56622"
+   "gurudaspromos/56622",
+   "gurudaspromos/56623"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
