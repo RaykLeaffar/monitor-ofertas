@@ -131456,6 +131456,9 @@
   "40mm ai bt galaxy samsung watch8|1040": {
    "achadosdotb": "2026-12-26T13:00:30.324194+00:00"
   },
+  "415l free frost geladeira inox inverter samsung|2980": {
+   "pelandobr": "2026-12-26T15:40:29.329419+00:00"
+  },
   "42 adidas aphaboost masculino tam tenis v1 verde|860": {
    "cupons_desconto": "2026-12-26T12:50:46.628865+00:00"
   },
@@ -131601,31 +131604,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T15:30:47.042730+00:00"
+   "ultimo_ok": "2026-12-26T15:40:25.521134+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T15:30:46.367909+00:00"
+   "ultimo_ok": "2026-12-26T15:40:25.014926+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T15:30:47.757464+00:00"
+   "ultimo_ok": "2026-12-26T15:40:28.770891+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T15:30:48.084486+00:00"
+   "ultimo_ok": "2026-12-26T15:40:29.030418+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T15:30:48.440155+00:00"
+   "ultimo_ok": "2026-12-26T15:40:29.317070+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T15:30:47.381137+00:00"
+   "ultimo_ok": "2026-12-26T15:40:28.521011+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-26T15:30:46.688713+00:00"
+   "ultimo_ok": "2026-12-26T15:40:25.249223+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -131636,7 +131639,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-26T12:30:52-03:00",
+ "ultima_execucao": "2026-12-26T12:40:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -132227,9 +132230,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16193",
-   "achadosdotb/16194",
-   "achadosdotb/16195",
    "achadosdotb/16196",
    "achadosdotb/16197",
    "achadosdotb/16198",
@@ -132526,7 +132526,10 @@
    "achadosdotb/16490",
    "achadosdotb/16491",
    "achadosdotb/16492",
-   "achadosdotb/16493"
+   "achadosdotb/16493",
+   "achadosdotb/16494",
+   "achadosdotb/16495",
+   "achadosdotb/16496"
   ],
   "cupons_desconto": [
    "cupons_desconto/85291",
@@ -132831,8 +132834,6 @@
    "cupons_desconto/85590"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56364",
-   "gurudaspromos/56365",
    "gurudaspromos/56366",
    "gurudaspromos/56367",
    "gurudaspromos/56368",
@@ -133130,7 +133131,9 @@
    "gurudaspromos/56661",
    "gurudaspromos/56662",
    "gurudaspromos/56663",
-   "gurudaspromos/56664"
+   "gurudaspromos/56664",
+   "gurudaspromos/56665",
+   "gurudaspromos/56666"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -134038,7 +134041,6 @@
    "pechinchou/248321"
   ],
   "pelandobr": [
-   "pelandobr/106548",
    "pelandobr/106549",
    "pelandobr/106550",
    "pelandobr/106551",
@@ -134337,7 +134339,8 @@
    "pelandobr/106844",
    "pelandobr/106845",
    "pelandobr/106846",
-   "pelandobr/106847"
+   "pelandobr/106847",
+   "pelandobr/106848"
   ]
  }
 }
