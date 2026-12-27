@@ -408,7 +408,7 @@
    "IPHONE200": "2026-12-23T22:50:26.659991+00:00",
    "LU150": "2026-12-22T01:10:41.907324+00:00",
    "LU250": "2026-12-26T17:10:25.379988+00:00",
-   "LU300": "2026-12-24T16:00:30.516374+00:00",
+   "LU300": "2026-12-27T00:10:18.912635+00:00",
    "MGSHLEQUE20": "2026-12-21T15:10:21.699381+00:00",
    "RELOGIO300": "2026-12-23T13:50:24.805477+00:00",
    "SAUDADE30": "2026-12-22T22:30:28.988250+00:00",
@@ -81619,6 +81619,29 @@
    "quando": "2026-12-13T17:20:32.568652+00:00",
    "regs": []
   },
+  "4k 75 google imersao qled tcl total tv": {
+   "quando": "2026-12-27T00:10:22.001108+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-09-11",
+     "id": "pelandobr/94700",
+     "nome": "Smart TV TCL 75 QLED 4K WiFi Bluetooth Google TV",
+     "preco": 3960.92,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/94700"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-08-28",
+     "id": "gurudaspromos/38344",
+     "nome": "Smart TV TCL 75 4K QLED",
+     "preco": 4999.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/38344"
+    }
+   ]
+  },
   "4k 75 google qled tcl tv uhd": {
    "quando": "2026-12-25T23:20:44.152626+00:00",
    "regs": [
@@ -131631,6 +131654,18 @@
    "normal": 354.35,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/56734"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-27T00:10:22.001133+00:00",
+   "final": 4649.1,
+   "link": "https://tecno.click/z0h",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (2 promoções em 0 meses)",
+   "nome": "TV TCL 75 QLED 4K Google TV Imersão Total",
+   "normal": 4479.96,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16535"
   }
  ],
  "radar_vistos": {
@@ -131866,6 +131901,9 @@
   "4k 50 50un85cbpsa ai bwz lg nano smart|2160": {
    "pechinchou": "2026-12-26T14:30:35.183953+00:00"
   },
+  "4k 75 google imersao qled tcl total tv|4640": {
+   "achadosdotb": "2026-12-27T00:10:20.622707+00:00"
+  },
   "4k automatico c950 emeet foco uhd webcam|160": {
    "achadosdotb": "2026-12-26T11:20:49.066370+00:00"
   },
@@ -131977,6 +132015,9 @@
   "escova pes19sg philco secadora|160": {
    "gurudaspromos": "2026-12-26T17:50:55.355160+00:00"
   },
+  "fio g305 gamer logitech mouse sem|180": {
+   "achadosdotb": "2026-12-27T00:10:20.621764+00:00"
+  },
   "fio jbl mic microfone par partybox receptor sem|480": {
    "cupons_desconto": "2026-12-26T00:50:39.804344+00:00"
   },
@@ -131993,31 +132034,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T00:00:31.804807+00:00"
+   "ultimo_ok": "2026-12-27T00:10:19.786527+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T00:00:31.333657+00:00"
+   "ultimo_ok": "2026-12-27T00:10:19.358842+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T00:00:32.348770+00:00"
+   "ultimo_ok": "2026-12-27T00:10:20.202079+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T00:00:32.557109+00:00"
+   "ultimo_ok": "2026-12-27T00:10:20.390969+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T00:00:32.794110+00:00"
+   "ultimo_ok": "2026-12-27T00:10:20.605321+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T00:00:32.054320+00:00"
+   "ultimo_ok": "2026-12-27T00:10:19.999846+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T00:00:31.555391+00:00"
+   "ultimo_ok": "2026-12-27T00:10:19.567962+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -132028,7 +132069,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-26T21:00:35-03:00",
+ "ultima_execucao": "2026-12-26T21:10:22-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -132619,8 +132660,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16234",
-   "achadosdotb/16235",
    "achadosdotb/16236",
    "achadosdotb/16237",
    "achadosdotb/16238",
@@ -132918,7 +132957,9 @@
    "achadosdotb/16530",
    "achadosdotb/16531",
    "achadosdotb/16532",
-   "achadosdotb/16533"
+   "achadosdotb/16533",
+   "achadosdotb/16534",
+   "achadosdotb/16535"
   ],
   "cupons_desconto": [
    "cupons_desconto/85303",
@@ -133223,7 +133264,6 @@
    "cupons_desconto/85602"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56448",
    "gurudaspromos/56449",
    "gurudaspromos/56450",
    "gurudaspromos/56451",
@@ -133522,7 +133562,8 @@
    "gurudaspromos/56745",
    "gurudaspromos/56746",
    "gurudaspromos/56747",
-   "gurudaspromos/56748"
+   "gurudaspromos/56748",
+   "gurudaspromos/56749"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
