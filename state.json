@@ -130316,18 +130316,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-19T19:10:35.301081+00:00",
-   "final": 303.05,
-   "link": "https://tecno.click/qq0",
-   "loja": "shopee",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Mesa de Escritório Regulável Manual",
-   "normal": 303.05,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15757"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-19T19:20:56.489753+00:00",
    "final": 696.35,
@@ -133970,31 +133958,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T19:10:30.215750+00:00"
+   "ultimo_ok": "2026-12-27T19:13:59.570195+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T19:10:29.384262+00:00"
+   "ultimo_ok": "2026-12-27T19:13:58.540157+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T19:10:31.025397+00:00"
+   "ultimo_ok": "2026-12-27T19:14:00.264891+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T19:10:31.367594+00:00"
+   "ultimo_ok": "2026-12-27T19:14:00.821480+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T19:10:31.813795+00:00"
+   "ultimo_ok": "2026-12-27T19:14:01.164906+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T19:10:30.629710+00:00"
+   "ultimo_ok": "2026-12-27T19:13:59.928474+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T19:10:29.774258+00:00"
+   "ultimo_ok": "2026-12-27T19:13:59.031438+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -134005,7 +133993,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-27T16:10:31-03:00",
+ "ultima_execucao": "2026-12-27T16:14:01-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -135200,7 +135188,6 @@
    "cupons_desconto/85617"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56521",
    "gurudaspromos/56522",
    "gurudaspromos/56523",
    "gurudaspromos/56524",
@@ -135499,7 +135486,8 @@
    "gurudaspromos/56818",
    "gurudaspromos/56819",
    "gurudaspromos/56820",
-   "gurudaspromos/56821"
+   "gurudaspromos/56821",
+   "gurudaspromos/56822"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -136407,7 +136395,6 @@
    "pechinchou/248494"
   ],
   "pelandobr": [
-   "pelandobr/106621",
    "pelandobr/106622",
    "pelandobr/106623",
    "pelandobr/106624",
@@ -136706,7 +136693,8 @@
    "pelandobr/106917",
    "pelandobr/106918",
    "pelandobr/106919",
-   "pelandobr/106920"
+   "pelandobr/106920",
+   "pelandobr/106921"
   ]
  }
 }
