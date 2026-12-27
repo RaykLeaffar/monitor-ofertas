@@ -7946,6 +7946,20 @@
     }
    ]
   },
+  "1 3 amvox asp aspirador controle po robo": {
+   "quando": "2026-12-27T13:10:30.014341+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-27",
+     "id": "gurudaspromos/56771",
+     "nome": "Robô Aspirador De Pó Asp 3 Em 1 C/ Controle Amvox",
+     "preco": 179.9,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56771"
+    }
+   ]
+  },
   "1 3 aspirador bivolt mop philco po robo": {
    "quando": "2026-12-19T12:30:30.199786+00:00",
    "regs": [
@@ -121885,6 +121899,10 @@
    "quando": "2026-12-25T00:30:36.139672+00:00",
    "regs": []
   },
+  "fisico metaphor ps5 refantazio rpg": {
+   "quando": "2026-12-27T13:10:29.219220+00:00",
+   "regs": []
+  },
   "fit3 galaxy grafite samsung smartwatch": {
    "quando": "2026-12-22T19:30:41.675706+00:00",
    "regs": [
@@ -132043,6 +132061,30 @@
    "normal": 1319.05,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16561"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-27T13:10:29.219248+00:00",
+   "final": 156.94,
+   "link": "https://tecno.click/43h",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Metaphor ReFantazio - RPG PS5 Físico",
+   "normal": 156.94,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16563"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-27T13:10:30.014368+00:00",
+   "final": 179.9,
+   "link": "https://meli.la/2ikhquw",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Robô Aspirador De Pó Asp 3 Em 1 C/ Controle Amvox",
+   "normal": 179.9,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/56771"
   }
  ],
  "radar_vistos": {
@@ -132081,6 +132123,9 @@
   },
   "1 2 galaxy mario nintendo super switch|300": {
    "achadosdotb": "2026-12-27T12:50:45.681711+00:00"
+  },
+  "1 3 amvox asp aspirador controle po robo|180": {
+   "gurudaspromos": "2026-12-27T13:10:29.220995+00:00"
   },
   "1 6 fit3 galaxy grafite samsung|180": {
    "achadosdotb": "2026-12-26T13:40:49.095141+00:00"
@@ -132407,6 +132452,9 @@
   "fio g305 gamer logitech mouse sem|180": {
    "achadosdotb": "2026-12-27T00:10:20.621764+00:00"
   },
+  "fisico metaphor ps5 refantazio rpg|160": {
+   "achadosdotb": "2026-12-27T13:10:28.401640+00:00"
+  },
   "gamer montar pc pra seu|480": {
    "gurudaspromos": "2026-12-26T17:10:28.046820+00:00"
   }
@@ -132414,31 +132462,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T13:00:33.478450+00:00"
+   "ultimo_ok": "2026-12-27T13:10:27.212912+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T13:00:32.719615+00:00"
+   "ultimo_ok": "2026-12-27T13:10:26.268209+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T13:00:34.384024+00:00"
+   "ultimo_ok": "2026-12-27T13:10:27.798822+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T13:00:34.672376+00:00"
+   "ultimo_ok": "2026-12-27T13:10:28.087427+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T13:00:34.938391+00:00"
+   "ultimo_ok": "2026-12-27T13:10:28.371676+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T13:00:34.017521+00:00"
+   "ultimo_ok": "2026-12-27T13:10:27.504670+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T13:00:33.072100+00:00"
+   "ultimo_ok": "2026-12-27T13:10:26.827780+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -132449,7 +132497,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-27T10:00:38-03:00",
+ "ultima_execucao": "2026-12-27T10:10:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -133040,7 +133088,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16263",
    "achadosdotb/16264",
    "achadosdotb/16265",
    "achadosdotb/16266",
@@ -133339,7 +133386,8 @@
    "achadosdotb/16559",
    "achadosdotb/16560",
    "achadosdotb/16561",
-   "achadosdotb/16562"
+   "achadosdotb/16562",
+   "achadosdotb/16563"
   ],
   "cupons_desconto": [
    "cupons_desconto/85309",
@@ -133644,7 +133692,6 @@
    "cupons_desconto/85608"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56470",
    "gurudaspromos/56471",
    "gurudaspromos/56472",
    "gurudaspromos/56473",
@@ -133943,7 +133990,8 @@
    "gurudaspromos/56767",
    "gurudaspromos/56768",
    "gurudaspromos/56769",
-   "gurudaspromos/56770"
+   "gurudaspromos/56770",
+   "gurudaspromos/56771"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -134549,8 +134597,6 @@
    "passageirodeprimeira/30326"
   ],
   "pechinchou": [
-   "pechinchou/248125",
-   "pechinchou/248126",
    "pechinchou/248127",
    "pechinchou/248128",
    "pechinchou/248129",
@@ -134848,7 +134894,9 @@
    "pechinchou/248421",
    "pechinchou/248422",
    "pechinchou/248423",
-   "pechinchou/248424"
+   "pechinchou/248424",
+   "pechinchou/248425",
+   "pechinchou/248426"
   ],
   "pelandobr": [
    "pelandobr/106589",
