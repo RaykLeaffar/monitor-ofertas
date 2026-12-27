@@ -381,7 +381,7 @@
    "NOTE400": "2026-12-22T00:20:23.965644+00:00",
    "PEST25": "2026-12-23T15:30:51.559373+00:00",
    "PRIMEELETRO": "2026-12-24T01:30:35.297790+00:00",
-   "VENTILAR10": "2026-12-27T15:00:29.878807+00:00",
+   "VENTILAR10": "2026-12-27T15:10:26.658191+00:00",
    "WOLFF20OFF": "2026-12-22T00:10:35.071233+00:00"
   },
   "centauro": {
@@ -133245,6 +133245,9 @@
   "120 4k 55 55p7l aipq bluetooth google hdr10|2380": {
    "pechinchou": "2026-12-27T14:10:36.750119+00:00"
   },
+  "12000 12rc1map 220v active ar btu condicionado cool|1700": {
+   "pechinchou": "2026-12-27T15:10:29.795478+00:00"
+  },
   "12000 220v ar btu condicionado haier inverter split|1700": {
    "pelandobr": "2026-12-26T18:40:30.262478+00:00"
   },
@@ -133301,9 +133304,6 @@
   },
   "18000 220 45hjqi18c2wc ar btu condicionado eco elgin|2840": {
    "pechinchou": "2026-12-27T14:10:36.751229+00:00"
-  },
-  "192h bateria fone p41i powerbank soundcore|340": {
-   "achadosdotb": "2026-12-26T15:10:22.611458+00:00"
   },
   "2 3 bundle meses nintendo nso resort sports|4000": {
    "achadosdotb": "2026-12-26T16:50:49.476399+00:00"
@@ -133449,9 +133449,6 @@
   "9k ar aufit condicionado connect fi frio hw|1600": {
    "pechinchou": "2026-12-27T14:50:50.637748+00:00"
   },
-  "ajazz ak820 hot mecanico red swappable switch teclado|160": {
-   "achadosdotb": "2026-12-26T15:00:38.256611+00:00"
-  },
   "alimentos armazenar congelados espaco mais manter pra seus|1820": {
    "gurudaspromos": "2026-12-26T16:20:49.448380+00:00"
   },
@@ -133460,9 +133457,6 @@
   },
   "aspirador autolimpante estacao r11 redroad robo|1360": {
    "achadosdotb": "2026-12-26T15:20:53.995089+00:00"
-  },
-  "atinge gamesir lite menor preco|160": {
-   "achadosdotb": "2026-12-26T15:00:38.255569+00:00"
   },
   "balance bb80 genero liso new sem tenis|180": {
    "pechinchou": "2026-12-26T21:40:25.287618+00:00"
@@ -133504,31 +133498,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T15:00:31.223915+00:00"
+   "ultimo_ok": "2026-12-27T15:10:28.277340+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T15:00:30.549331+00:00"
+   "ultimo_ok": "2026-12-27T15:10:27.567953+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T15:00:31.856856+00:00"
+   "ultimo_ok": "2026-12-27T15:10:28.997319+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T15:00:32.202286+00:00"
+   "ultimo_ok": "2026-12-27T15:10:29.410418+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T15:00:32.608908+00:00"
+   "ultimo_ok": "2026-12-27T15:10:29.770651+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T15:00:31.519749+00:00"
+   "ultimo_ok": "2026-12-27T15:10:28.665307+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T15:00:30.858172+00:00"
+   "ultimo_ok": "2026-12-27T15:10:27.897650+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -133539,7 +133533,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-27T12:00:37-03:00",
+ "ultima_execucao": "2026-12-27T12:10:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -134734,7 +134728,6 @@
    "cupons_desconto/85611"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56483",
    "gurudaspromos/56484",
    "gurudaspromos/56485",
    "gurudaspromos/56486",
@@ -135033,7 +135026,8 @@
    "gurudaspromos/56780",
    "gurudaspromos/56781",
    "gurudaspromos/56782",
-   "gurudaspromos/56783"
+   "gurudaspromos/56783",
+   "gurudaspromos/56784"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -135639,9 +135633,6 @@
    "passageirodeprimeira/30327"
   ],
   "pechinchou": [
-   "pechinchou/248150",
-   "pechinchou/248151",
-   "pechinchou/248152",
    "pechinchou/248153",
    "pechinchou/248154",
    "pechinchou/248155",
@@ -135938,7 +135929,10 @@
    "pechinchou/248446",
    "pechinchou/248447",
    "pechinchou/248448",
-   "pechinchou/248449"
+   "pechinchou/248449",
+   "pechinchou/248450",
+   "pechinchou/248451",
+   "pechinchou/248452"
   ],
   "pelandobr": [
    "pelandobr/106603",
