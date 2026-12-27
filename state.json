@@ -130167,18 +130167,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "gurudaspromos",
-   "data": "2026-12-19T18:30:38.596078+00:00",
-   "final": 599.9,
-   "link": "https://meli.la/1nWZhRu",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "DRONE COMPLETO PRA FAZER IMAGENS INCRÍVEIS",
-   "normal": 599.9,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/55786"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-19T18:50:45.640308+00:00",
    "final": 541.0,
@@ -133848,31 +133836,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T18:30:27.893324+00:00"
+   "ultimo_ok": "2026-12-27T18:40:26.002820+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T18:30:27.315201+00:00"
+   "ultimo_ok": "2026-12-27T18:40:25.331980+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T18:30:28.604425+00:00"
+   "ultimo_ok": "2026-12-27T18:40:26.585436+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T18:30:28.874437+00:00"
+   "ultimo_ok": "2026-12-27T18:40:26.926756+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T18:30:29.187885+00:00"
+   "ultimo_ok": "2026-12-27T18:40:27.238436+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T18:30:28.180849+00:00"
+   "ultimo_ok": "2026-12-27T18:40:26.279766+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T18:30:27.572993+00:00"
+   "ultimo_ok": "2026-12-27T18:40:25.688188+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -133883,7 +133871,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-27T15:30:32-03:00",
+ "ultima_execucao": "2026-12-27T15:40:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -135078,7 +135066,6 @@
    "cupons_desconto/85614"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56518",
    "gurudaspromos/56519",
    "gurudaspromos/56520",
    "gurudaspromos/56521",
@@ -135377,7 +135364,8 @@
    "gurudaspromos/56815",
    "gurudaspromos/56816",
    "gurudaspromos/56817",
-   "gurudaspromos/56818"
+   "gurudaspromos/56818",
+   "gurudaspromos/56819"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -136285,8 +136273,6 @@
    "pechinchou/248493"
   ],
   "pelandobr": [
-   "pelandobr/106614",
-   "pelandobr/106615",
    "pelandobr/106616",
    "pelandobr/106617",
    "pelandobr/106618",
@@ -136584,7 +136570,9 @@
    "pelandobr/106910",
    "pelandobr/106911",
    "pelandobr/106912",
-   "pelandobr/106913"
+   "pelandobr/106913",
+   "pelandobr/106914",
+   "pelandobr/106915"
   ]
  }
 }
