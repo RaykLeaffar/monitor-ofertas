@@ -390,7 +390,7 @@
    "LU250": "2026-12-26T17:10:25.379988+00:00",
    "LU300": "2026-12-27T00:10:18.912635+00:00",
    "MGSHLEQUE20": "2026-12-21T15:10:21.699381+00:00",
-   "MGSHOPGRACALOR10": "2026-12-27T00:20:28.600094+00:00",
+   "MGSHOPGRACALOR10": "2026-12-27T16:40:21.853537+00:00",
    "RELOGIO300": "2026-12-27T14:40:25.815303+00:00",
    "SAUDADE30": "2026-12-22T22:30:28.988250+00:00",
    "TEL200": "2026-12-22T20:40:25.681515+00:00",
@@ -403,6 +403,7 @@
   },
   "mercadolivre": {
    "41MELI": "2026-12-22T16:10:39.957482+00:00",
+   "ACHEINOMELI": "2026-12-27T16:40:21.853537+00:00",
    "ACHEIOFF": "2026-12-21T22:50:24.146530+00:00",
    "AJMELI": "2026-12-20T20:30:43.971123+00:00",
    "APROVEITAMELI": "2026-12-23T23:20:42.648004+00:00",
@@ -133278,9 +133279,6 @@
   "1080p c100 emeet privacidade webcam|160": {
    "achadosdotb": "2026-12-27T11:20:49.042988+00:00"
   },
-  "11 128gb 15 4gb 5 90hz android caneta|1460": {
-   "pechinchou": "2026-12-26T16:30:35.334182+00:00"
-  },
   "11 128gb 16 6gb a9 android galaxy ram|1660": {
    "achadosdotb": "2026-12-27T01:36:27.697632+00:00"
   },
@@ -133328,6 +133326,9 @@
   },
   "12kg 220v ai eos esr212vb piso roupas secadora|1600": {
    "pechinchou": "2026-12-27T13:00:38.708523+00:00"
+  },
+  "1300w belffe concreto corta marmore piso profissional serra|160": {
+   "pechinchou": "2026-12-27T16:40:24.202315+00:00"
   },
   "13a 16 asus core geracao i7 notebook vivobook|5100": {
    "achadosdotb": "2026-12-27T01:20:43.916731+00:00"
@@ -133458,6 +133459,9 @@
   "40mm ai galaxy smartwatch watch9|1340": {
    "achadosdotb": "2026-12-26T19:10:29.668420+00:00"
   },
+  "43 43q6qvv 4k alexa atmos dolby hdr10 hiqled|1480": {
+   "pechinchou": "2026-12-27T16:40:24.201189+00:00"
+  },
   "46h 500w bateria bluetooth caixa ipx6 som|2280": {
    "achadosdotb": "2026-12-26T20:30:29.201785+00:00"
   },
@@ -133469,6 +133473,9 @@
   },
   "4k 75 google imersao qled tcl total tv|4640": {
    "achadosdotb": "2026-12-27T00:10:20.622707+00:00"
+  },
+  "50 50s42r full hd led roku semp smart|1780": {
+   "pechinchou": "2026-12-27T16:40:24.201576+00:00"
   },
   "50 50v45ss ai audio fhd hg inteligencia multicanal|1900": {
    "pechinchou": "2026-12-26T17:00:34.726411+00:00"
@@ -133524,9 +133531,6 @@
   "box cama ortobom solteiro|1840": {
    "gurudaspromos": "2026-12-27T16:00:33.000080+00:00"
   },
-  "c14 lumina notebook positivo vision|1780": {
-   "gurudaspromos": "2026-12-26T16:30:35.343576+00:00"
-  },
   "cadeiras cara duas ganha ja jantar novas outra|920": {
    "gurudaspromos": "2026-12-27T15:20:49.310041+00:00"
   },
@@ -133561,31 +133565,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T16:30:27.883912+00:00"
+   "ultimo_ok": "2026-12-27T16:40:23.103180+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T16:30:27.301932+00:00"
+   "ultimo_ok": "2026-12-27T16:40:22.426119+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T16:30:28.374345+00:00"
+   "ultimo_ok": "2026-12-27T16:40:23.647406+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T16:30:28.625043+00:00"
+   "ultimo_ok": "2026-12-27T16:40:23.914762+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T16:30:28.869573+00:00"
+   "ultimo_ok": "2026-12-27T16:40:24.182629+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T16:30:28.145728+00:00"
+   "ultimo_ok": "2026-12-27T16:40:23.354970+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T16:30:27.535082+00:00"
+   "ultimo_ok": "2026-12-27T16:40:22.761693+00:00"
   },
   "Buscapé": {
    "falhas": 1,
@@ -133596,7 +133600,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-27T13:30:29-03:00",
+ "ultima_execucao": "2026-12-27T13:40:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -134791,7 +134795,6 @@
    "cupons_desconto/85611"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56507",
    "gurudaspromos/56508",
    "gurudaspromos/56509",
    "gurudaspromos/56510",
@@ -135090,7 +135093,8 @@
    "gurudaspromos/56804",
    "gurudaspromos/56805",
    "gurudaspromos/56806",
-   "gurudaspromos/56807"
+   "gurudaspromos/56807",
+   "gurudaspromos/56808"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -135696,13 +135700,6 @@
    "passageirodeprimeira/30327"
   ],
   "pechinchou": [
-   "pechinchou/248166",
-   "pechinchou/248167",
-   "pechinchou/248168",
-   "pechinchou/248169",
-   "pechinchou/248170",
-   "pechinchou/248171",
-   "pechinchou/248172",
    "pechinchou/248173",
    "pechinchou/248174",
    "pechinchou/248175",
@@ -135995,7 +135992,14 @@
    "pechinchou/248462",
    "pechinchou/248463",
    "pechinchou/248464",
-   "pechinchou/248465"
+   "pechinchou/248465",
+   "pechinchou/248466",
+   "pechinchou/248467",
+   "pechinchou/248468",
+   "pechinchou/248469",
+   "pechinchou/248470",
+   "pechinchou/248471",
+   "pechinchou/248472"
   ],
   "pelandobr": [
    "pelandobr/106608",
