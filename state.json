@@ -372,6 +372,7 @@
    "15MARVEL": "2026-12-24T20:50:30.616245+00:00",
    "15OFF": "2026-12-27T13:00:32.147012+00:00",
    "20PAGINA": "2026-12-26T14:00:32.782361+00:00",
+   "5OFFBRPROMO": "2026-12-27T15:40:41.677482+00:00",
    "BEBIDAS15OFF": "2026-12-21T19:00:32.532627+00:00",
    "COLLECT20": "2026-12-22T12:30:29.284985+00:00",
    "CUPOM": "2026-12-26T13:50:24.202717+00:00",
@@ -425,6 +426,7 @@
    "ACHEIOFF": "2026-12-21T22:50:24.146530+00:00",
    "AJMELI": "2026-12-20T20:30:43.971123+00:00",
    "APROVEITAMELI": "2026-12-23T23:20:42.648004+00:00",
+   "ATIVE": "2026-12-27T15:40:41.677482+00:00",
    "BASICOS": "2026-12-21T13:40:18.694711+00:00",
    "BEAUTY20": "2026-12-23T01:50:23.243875+00:00",
    "BOASFESTAS": "2026-12-24T14:30:27.214177+00:00",
@@ -501,7 +503,6 @@
    "SUPERPROMO15": "2026-12-21T11:00:29.981929+00:00",
    "SUPERPROMO35": "2026-12-22T10:20:26.390804+00:00",
    "TOPACHADO": "2026-12-24T17:50:21.570915+00:00",
-   "TOYPLUS10": "2026-12-20T15:40:25.884677+00:00",
    "TOYSPLUS10": "2026-12-20T18:30:24.936225+00:00",
    "TUDOEMPROMO": "2026-12-24T19:30:25.244395+00:00",
    "VALEMUITO": "2026-12-22T23:00:28.540946+00:00",
@@ -133325,9 +133326,6 @@
   "14 900 android ansi hy350 magcubic projetor|700": {
    "achadosdotb": "2026-12-27T03:10:26.066147+00:00"
   },
-  "15 6 bettdow fhd monitor portatil usb|380": {
-   "achadosdotb": "2026-12-26T15:30:52.715305+00:00"
-  },
   "15 asus go notebook vivobook|3260": {
    "gurudaspromos": "2026-12-27T14:10:36.752908+00:00"
   },
@@ -133357,9 +133355,6 @@
   },
   "2 4k 65 989 ambilight philips smart tv|2980": {
    "achadosdotb": "2026-12-27T00:20:57.000369+00:00"
-  },
-  "2 acao classica espacial fox nintendo star switch|260": {
-   "achadosdotb": "2026-12-26T15:30:52.714305+00:00"
   },
   "2 algodao camisetas futebol gota gremio raiz reserva|100": {
    "gurudaspromos": "2026-12-27T01:20:45.440927+00:00"
@@ -133450,9 +133445,6 @@
   },
   "40mm ai galaxy smartwatch watch9|1340": {
    "achadosdotb": "2026-12-26T19:10:29.668420+00:00"
-  },
-  "415l free frost geladeira inox inverter samsung|2980": {
-   "pelandobr": "2026-12-26T15:40:29.329419+00:00"
   },
   "46h 500w bateria bluetooth caixa ipx6 som|2280": {
    "achadosdotb": "2026-12-26T20:30:29.201785+00:00"
@@ -133548,31 +133540,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T15:30:32.494884+00:00"
+   "ultimo_ok": "2026-12-27T15:40:43.140994+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T15:30:31.681196+00:00"
+   "ultimo_ok": "2026-12-27T15:40:42.346561+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T15:30:33.276781+00:00"
+   "ultimo_ok": "2026-12-27T15:40:43.926337+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T15:30:33.612002+00:00"
+   "ultimo_ok": "2026-12-27T15:40:44.333053+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T15:30:34.061844+00:00"
+   "ultimo_ok": "2026-12-27T15:40:44.679791+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T15:30:32.933239+00:00"
+   "ultimo_ok": "2026-12-27T15:40:43.452378+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T15:30:32.057789+00:00"
+   "ultimo_ok": "2026-12-27T15:40:42.680465+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -133583,7 +133575,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-27T12:30:39-03:00",
+ "ultima_execucao": "2026-12-27T12:40:44-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -134778,9 +134770,6 @@
    "cupons_desconto/85611"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56496",
-   "gurudaspromos/56497",
-   "gurudaspromos/56498",
    "gurudaspromos/56499",
    "gurudaspromos/56500",
    "gurudaspromos/56501",
@@ -135077,7 +135066,10 @@
    "gurudaspromos/56793",
    "gurudaspromos/56794",
    "gurudaspromos/56795",
-   "gurudaspromos/56796"
+   "gurudaspromos/56796",
+   "gurudaspromos/56797",
+   "gurudaspromos/56798",
+   "gurudaspromos/56799"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -135683,9 +135675,6 @@
    "passageirodeprimeira/30327"
   ],
   "pechinchou": [
-   "pechinchou/248157",
-   "pechinchou/248158",
-   "pechinchou/248159",
    "pechinchou/248160",
    "pechinchou/248161",
    "pechinchou/248162",
@@ -135982,7 +135971,10 @@
    "pechinchou/248453",
    "pechinchou/248454",
    "pechinchou/248455",
-   "pechinchou/248456"
+   "pechinchou/248456",
+   "pechinchou/248457",
+   "pechinchou/248458",
+   "pechinchou/248459"
   ],
   "pelandobr": [
    "pelandobr/106603",
