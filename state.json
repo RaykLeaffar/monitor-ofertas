@@ -132153,9 +132153,6 @@
   "10 bonita completa cozinha deixar mais muito pecas|400": {
    "gurudaspromos": "2026-12-26T15:20:54.922266+00:00"
   },
-  "100 144hz 4k hisense qled smart tv|9900": {
-   "achadosdotb": "2026-12-26T11:00:40.685558+00:00"
-  },
   "100 bluetooth caixa infinite som torre waaw|740": {
    "achadosdotb": "2026-12-26T18:10:26.923767+00:00",
    "cupons_desconto": "2026-12-26T18:40:28.260235+00:00"
@@ -132276,6 +132273,9 @@
   },
   "2026 4k 50p7l google otimo preco qled tcl|2180": {
    "achadosdotb": "2026-12-26T17:10:28.036013+00:00"
+  },
+  "20l espelhada mastercook micro midea ondas porta prata|460": {
+   "gurudaspromos": "2026-12-27T11:10:23.944889+00:00"
   },
   "21 22mp410 5 75hz amd freesync full gamer|400": {
    "cupons_desconto": "2026-12-26T16:50:49.470512+00:00"
@@ -132500,31 +132500,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T11:00:31.200039+00:00"
+   "ultimo_ok": "2026-12-27T11:10:22.922207+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T11:00:30.656508+00:00"
+   "ultimo_ok": "2026-12-27T11:10:22.356437+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T11:00:31.686238+00:00"
+   "ultimo_ok": "2026-12-27T11:10:23.453928+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T11:00:32.023994+00:00"
+   "ultimo_ok": "2026-12-27T11:10:23.686374+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T11:00:32.331946+00:00"
+   "ultimo_ok": "2026-12-27T11:10:23.925057+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T11:00:31.447839+00:00"
+   "ultimo_ok": "2026-12-27T11:10:23.203465+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T11:00:30.909031+00:00"
+   "ultimo_ok": "2026-12-27T11:10:22.623772+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -132535,7 +132535,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-27T08:00:35-03:00",
+ "ultima_execucao": "2026-12-27T08:10:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -133730,7 +133730,6 @@
    "cupons_desconto/85605"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56459",
    "gurudaspromos/56460",
    "gurudaspromos/56461",
    "gurudaspromos/56462",
@@ -134029,7 +134028,8 @@
    "gurudaspromos/56756",
    "gurudaspromos/56757",
    "gurudaspromos/56758",
-   "gurudaspromos/56759"
+   "gurudaspromos/56759",
+   "gurudaspromos/56760"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -134635,8 +134635,6 @@
    "passageirodeprimeira/30325"
   ],
   "pechinchou": [
-   "pechinchou/248099",
-   "pechinchou/248100",
    "pechinchou/248101",
    "pechinchou/248102",
    "pechinchou/248103",
@@ -134934,10 +134932,11 @@
    "pechinchou/248395",
    "pechinchou/248396",
    "pechinchou/248397",
-   "pechinchou/248398"
+   "pechinchou/248398",
+   "pechinchou/248399",
+   "pechinchou/248400"
   ],
   "pelandobr": [
-   "pelandobr/106581",
    "pelandobr/106582",
    "pelandobr/106583",
    "pelandobr/106584",
@@ -135236,7 +135235,8 @@
    "pelandobr/106877",
    "pelandobr/106878",
    "pelandobr/106879",
-   "pelandobr/106880"
+   "pelandobr/106880",
+   "pelandobr/106881"
   ]
  }
 }
