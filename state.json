@@ -133744,9 +133744,6 @@
   "127v 2l 4 cadence delicook fritadeira fryer oleo|180": {
    "pelandobr": "2026-12-27T14:50:50.636024+00:00"
   },
-  "127v 50 8 electrolux lava lb08e louca min|1800": {
-   "pechinchou": "2026-12-26T19:10:29.675138+00:00"
-  },
   "128gb 12mp 5g 6 7 8gb cam fe|2700": {
    "pechinchou": "2026-12-27T14:20:55.924030+00:00"
   },
@@ -133876,9 +133873,6 @@
   "40ml 70 alta antissinais brilho contra controla facial|20": {
    "pechinchou": "2026-12-27T18:10:42.512175+00:00"
   },
-  "40mm ai galaxy smartwatch watch9|1340": {
-   "achadosdotb": "2026-12-26T19:10:29.668420+00:00"
-  },
   "43 43q6qvv 4k alexa atmos dolby hdr10 hiqled|1480": {
    "pechinchou": "2026-12-27T16:40:24.201189+00:00"
   },
@@ -133976,31 +133970,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T19:00:29.869498+00:00"
+   "ultimo_ok": "2026-12-27T19:10:30.215750+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T19:00:29.199615+00:00"
+   "ultimo_ok": "2026-12-27T19:10:29.384262+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T19:00:30.465248+00:00"
+   "ultimo_ok": "2026-12-27T19:10:31.025397+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T19:00:30.708305+00:00"
+   "ultimo_ok": "2026-12-27T19:10:31.367594+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T19:00:31.055772+00:00"
+   "ultimo_ok": "2026-12-27T19:10:31.813795+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T19:00:30.204680+00:00"
+   "ultimo_ok": "2026-12-27T19:10:30.629710+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T19:00:29.439884+00:00"
+   "ultimo_ok": "2026-12-27T19:10:29.774258+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -134011,7 +134005,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-27T16:00:34-03:00",
+ "ultima_execucao": "2026-12-27T16:10:31-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -135809,7 +135803,6 @@
    "melhoresdestinos/20823"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/30029",
    "passageirodeprimeira/30030",
    "passageirodeprimeira/30031",
    "passageirodeprimeira/30032",
@@ -136108,10 +136101,10 @@
    "passageirodeprimeira/30325",
    "passageirodeprimeira/30326",
    "passageirodeprimeira/30327",
-   "passageirodeprimeira/30328"
+   "passageirodeprimeira/30328",
+   "passageirodeprimeira/30329"
   ],
   "pechinchou": [
-   "pechinchou/248194",
    "pechinchou/248195",
    "pechinchou/248196",
    "pechinchou/248197",
@@ -136410,10 +136403,10 @@
    "pechinchou/248490",
    "pechinchou/248491",
    "pechinchou/248492",
-   "pechinchou/248493"
+   "pechinchou/248493",
+   "pechinchou/248494"
   ],
   "pelandobr": [
-   "pelandobr/106620",
    "pelandobr/106621",
    "pelandobr/106622",
    "pelandobr/106623",
@@ -136712,7 +136705,8 @@
    "pelandobr/106916",
    "pelandobr/106917",
    "pelandobr/106918",
-   "pelandobr/106919"
+   "pelandobr/106919",
+   "pelandobr/106920"
   ]
  }
 }
