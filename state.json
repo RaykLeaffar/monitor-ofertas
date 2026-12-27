@@ -306,26 +306,6 @@
    "tipo": "radar",
    "ultimo": "2026-12-21T22:00:41.654075+00:00"
   },
-  "f163645f26": {
-   "ativo_ate": null,
-   "chave": "radar|144hz 27 gamer ips lg monitor ultragear|620|mercadolivre",
-   "chave_produto": "radar|144hz 27 gamer ips lg monitor ultragear|620|mercadolivre",
-   "destino": "radar",
-   "enviado": "2026-12-19T16:00:43.025447+00:00",
-   "ids": [
-    206
-   ],
-   "link": "https://tecno.click/8lg",
-   "loja": "mercadolivre",
-   "msg": "⚡ <b>RADAR · no menor preço do histórico</b>\n<b>Monitor Gamer LG UltraGear 27 144Hz IPS</b>\n<b>R$ 620</b> final\n📉 Menor em promoção: R$ 619,92 em 16/10/2026 (<a href=\"https://t.me/gurudaspromos/45876\">@gurudaspromos</a>) · típico em promoção: R$ 676,87\nHistórico: 8 promoções em 11 meses nos canais\nMercado Livre: R$ 620 · cupom MELIGARANTEHOJE (já no preço do post) · pix (já no preço do post)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @achadosdotb · <a href=\"https://t.me/achadosdotb/15735\">post</a> · <a href=\"https://tecno.click/8lg\">oferta</a>",
-   "nome": "Monitor Gamer LG UltraGear 27 144Hz IPS",
-   "preco": 620.0,
-   "rep": 0,
-   "status": "enviado",
-   "termo": "Monitor Gamer LG UltraGear 27 144Hz IPS",
-   "tipo": "radar",
-   "ultimo": "2026-12-19T16:00:43.025465+00:00"
-  },
   "f3102b3bb9": {
    "ativo_ate": null,
    "chave": "radar|2x40g 70 facial fps neutrogena protetor solar|40|amazon",
@@ -2600,10 +2580,6 @@
   "radar|128 16e amazon atual beneficio custo gb iphone|3040|amazon": {
    "final": 3035.08,
    "quando": "2026-12-21T14:21:12.129091+00:00"
-  },
-  "radar|144hz 27 gamer ips lg monitor ultragear|620|mercadolivre": {
-   "final": 620.0,
-   "quando": "2026-12-19T16:00:43.025472+00:00"
   },
   "radar|145g creme hidratacao hidratante nivea profunda|20|mercadolivre": {
    "final": 25.0,
@@ -103669,6 +103645,20 @@
     }
    ]
   },
+  "aqui ar ate calor casa condicionado manda mas pode quem tentar": {
+   "quando": "2026-12-27T16:10:24.982462+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-27",
+     "id": "gurudaspromos/56804",
+     "nome": "O CALOR PODE ATÉ TENTAR, MAS AQUI EM CASA QUEM MANDA É O AR-CONDICIONADO",
+     "preco": 1699.01,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56804"
+    }
+   ]
+  },
   "aqui cuponzinho salvou": {
    "quando": "2026-12-17T21:50:37.028241+00:00",
    "regs": [
@@ -133220,6 +133210,18 @@
    "normal": 248.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16578"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-27T16:10:24.982495+00:00",
+   "final": 1699.01,
+   "link": "https://s.shopee.com.br/1D3icwPIb",
+   "loja": "shopee",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "O CALOR PODE ATÉ TENTAR, MAS AQUI EM CASA QUEM MANDA É O AR-CONDICIONADO",
+   "normal": 1699.01,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/56804"
   }
  ],
  "radar_vistos": {
@@ -133503,6 +133505,9 @@
   "anc bluetooth fi fone hi portatil som|160": {
    "pelandobr": "2026-12-27T14:50:50.635689+00:00"
   },
+  "aqui ar ate calor casa condicionado manda mas|1700": {
+   "gurudaspromos": "2026-12-27T16:10:24.270087+00:00"
+  },
   "balance bb80 genero liso new sem tenis|180": {
    "pechinchou": "2026-12-26T21:40:25.287618+00:00"
   },
@@ -133555,31 +133560,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T16:00:27.579902+00:00"
+   "ultimo_ok": "2026-12-27T16:10:23.034834+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T16:00:27.131417+00:00"
+   "ultimo_ok": "2026-12-27T16:10:22.484916+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T16:00:28.123002+00:00"
+   "ultimo_ok": "2026-12-27T16:10:23.670039+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T16:00:28.324614+00:00"
+   "ultimo_ok": "2026-12-27T16:10:23.963740+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T16:00:28.608475+00:00"
+   "ultimo_ok": "2026-12-27T16:10:24.251882+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T16:00:27.816964+00:00"
+   "ultimo_ok": "2026-12-27T16:10:23.357424+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T16:00:27.347772+00:00"
+   "ultimo_ok": "2026-12-27T16:10:22.750829+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -133590,7 +133595,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-27T13:00:33-03:00",
+ "ultima_execucao": "2026-12-27T13:10:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -134181,7 +134186,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16280",
    "achadosdotb/16281",
    "achadosdotb/16282",
    "achadosdotb/16283",
@@ -134480,7 +134484,8 @@
    "achadosdotb/16576",
    "achadosdotb/16577",
    "achadosdotb/16578",
-   "achadosdotb/16579"
+   "achadosdotb/16579",
+   "achadosdotb/16580"
   ],
   "cupons_desconto": [
    "cupons_desconto/85312",
@@ -134785,8 +134790,6 @@
    "cupons_desconto/85611"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56502",
-   "gurudaspromos/56503",
    "gurudaspromos/56504",
    "gurudaspromos/56505",
    "gurudaspromos/56506",
@@ -135084,7 +135087,9 @@
    "gurudaspromos/56799",
    "gurudaspromos/56800",
    "gurudaspromos/56801",
-   "gurudaspromos/56802"
+   "gurudaspromos/56802",
+   "gurudaspromos/56803",
+   "gurudaspromos/56804"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -135690,7 +135695,6 @@
    "passageirodeprimeira/30327"
   ],
   "pechinchou": [
-   "pechinchou/248162",
    "pechinchou/248163",
    "pechinchou/248164",
    "pechinchou/248165",
@@ -135989,11 +135993,10 @@
    "pechinchou/248458",
    "pechinchou/248459",
    "pechinchou/248460",
-   "pechinchou/248461"
+   "pechinchou/248461",
+   "pechinchou/248462"
   ],
   "pelandobr": [
-   "pelandobr/106605",
-   "pelandobr/106606",
    "pelandobr/106607",
    "pelandobr/106608",
    "pelandobr/106609",
@@ -136291,7 +136294,9 @@
    "pelandobr/106901",
    "pelandobr/106902",
    "pelandobr/106903",
-   "pelandobr/106904"
+   "pelandobr/106904",
+   "pelandobr/106905",
+   "pelandobr/106906"
   ]
  }
 }
