@@ -132123,6 +132123,9 @@
   "0 4 adidas lite masculino racer tenis|180": {
    "pelandobr": "2026-12-26T15:20:51.541314+00:00"
   },
+  "000 18 220v ar btu condicionado frio inverter|2220": {
+   "pelandobr": "2026-12-27T11:40:23.328493+00:00"
+  },
   "000 220 9 ar btus condicionado eco frio|1520": {
    "cupons_desconto": "2026-12-26T20:50:49.294606+00:00"
   },
@@ -132500,31 +132503,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T11:30:25.319210+00:00"
+   "ultimo_ok": "2026-12-27T11:40:22.233629+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T11:30:24.843361+00:00"
+   "ultimo_ok": "2026-12-27T11:40:21.670322+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T11:30:25.771051+00:00"
+   "ultimo_ok": "2026-12-27T11:40:22.768977+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T11:30:25.999230+00:00"
+   "ultimo_ok": "2026-12-27T11:40:23.026831+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T11:30:26.216809+00:00"
+   "ultimo_ok": "2026-12-27T11:40:23.307681+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T11:30:25.550437+00:00"
+   "ultimo_ok": "2026-12-27T11:40:22.506186+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T11:30:25.077235+00:00"
+   "ultimo_ok": "2026-12-27T11:40:21.958523+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -132535,7 +132538,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-27T08:30:28-03:00",
+ "ultima_execucao": "2026-12-27T08:40:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -133730,7 +133733,6 @@
    "cupons_desconto/85605"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56462",
    "gurudaspromos/56463",
    "gurudaspromos/56464",
    "gurudaspromos/56465",
@@ -134029,7 +134031,8 @@
    "gurudaspromos/56759",
    "gurudaspromos/56760",
    "gurudaspromos/56761",
-   "gurudaspromos/56762"
+   "gurudaspromos/56762",
+   "gurudaspromos/56763"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -134635,9 +134638,6 @@
    "passageirodeprimeira/30325"
   ],
   "pechinchou": [
-   "pechinchou/248105",
-   "pechinchou/248106",
-   "pechinchou/248107",
    "pechinchou/248108",
    "pechinchou/248109",
    "pechinchou/248110",
@@ -134934,11 +134934,12 @@
    "pechinchou/248401",
    "pechinchou/248402",
    "pechinchou/248403",
-   "pechinchou/248404"
+   "pechinchou/248404",
+   "pechinchou/248405",
+   "pechinchou/248406",
+   "pechinchou/248407"
   ],
   "pelandobr": [
-   "pelandobr/106585",
-   "pelandobr/106586",
    "pelandobr/106587",
    "pelandobr/106588",
    "pelandobr/106589",
@@ -135236,7 +135237,9 @@
    "pelandobr/106881",
    "pelandobr/106882",
    "pelandobr/106883",
-   "pelandobr/106884"
+   "pelandobr/106884",
+   "pelandobr/106885",
+   "pelandobr/106886"
   ]
  }
 }
