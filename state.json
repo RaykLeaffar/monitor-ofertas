@@ -406,7 +406,7 @@
    "CUPOMLENCOL": "2026-12-21T17:40:23.292104+00:00",
    "CUPOMRETRO26": "2026-12-21T03:10:34.980152+00:00",
    "IPHONE200": "2026-12-23T22:50:26.659991+00:00",
-   "LU150": "2026-12-22T01:10:41.907324+00:00",
+   "LU150": "2026-12-27T01:36:25.567742+00:00",
    "LU250": "2026-12-26T17:10:25.379988+00:00",
    "LU300": "2026-12-27T00:10:18.912635+00:00",
    "MGSHLEQUE20": "2026-12-21T15:10:21.699381+00:00",
@@ -131790,6 +131790,9 @@
   "11 128gb 15 4gb 5 90hz android caneta|1460": {
    "pechinchou": "2026-12-26T16:30:35.334182+00:00"
   },
+  "11 128gb 16 6gb a9 android galaxy ram|1660": {
+   "achadosdotb": "2026-12-27T01:36:27.697632+00:00"
+  },
   "11 16 desempenho estudar pra tela windows|3600": {
    "gurudaspromos": "2026-12-26T12:50:47.452221+00:00"
   },
@@ -132115,31 +132118,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T01:30:47.121819+00:00"
+   "ultimo_ok": "2026-12-27T01:36:26.623284+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T01:30:46.507389+00:00"
+   "ultimo_ok": "2026-12-27T01:36:26.107353+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T01:30:47.765787+00:00"
+   "ultimo_ok": "2026-12-27T01:36:27.139336+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T01:30:48.052843+00:00"
+   "ultimo_ok": "2026-12-27T01:36:27.408163+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T01:30:48.360194+00:00"
+   "ultimo_ok": "2026-12-27T01:36:27.683633+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T01:30:47.440929+00:00"
+   "ultimo_ok": "2026-12-27T01:36:26.886435+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T01:30:46.800006+00:00"
+   "ultimo_ok": "2026-12-27T01:36:26.342598+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -132150,7 +132153,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-26T22:30:53-03:00",
+ "ultima_execucao": "2026-12-26T22:36:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -132741,7 +132744,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16246",
    "achadosdotb/16247",
    "achadosdotb/16248",
    "achadosdotb/16249",
@@ -133040,7 +133042,8 @@
    "achadosdotb/16542",
    "achadosdotb/16543",
    "achadosdotb/16544",
-   "achadosdotb/16545"
+   "achadosdotb/16545",
+   "achadosdotb/16546"
   ],
   "cupons_desconto": [
    "cupons_desconto/85306",
@@ -133345,7 +133348,6 @@
    "cupons_desconto/85605"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56456",
    "gurudaspromos/56457",
    "gurudaspromos/56458",
    "gurudaspromos/56459",
@@ -133644,7 +133646,8 @@
    "gurudaspromos/56753",
    "gurudaspromos/56754",
    "gurudaspromos/56755",
-   "gurudaspromos/56756"
+   "gurudaspromos/56756",
+   "gurudaspromos/56757"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
