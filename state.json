@@ -131182,30 +131182,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pechinchou",
-   "data": "2026-12-19T22:50:57.471014+00:00",
-   "final": 2649.0,
-   "link": "https://pechin.co/154929",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "Smart Tv Neo Vizzion 65 Uhd 4k Google Tv",
-   "normal": 2944.0,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/247192"
-  },
-  {
-   "canal": "pechinchou",
-   "data": "2026-12-19T22:50:59.509299+00:00",
-   "final": 2214.0,
-   "link": "https://pechin.co/145790",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (7 promoções em 1 meses)",
-   "nome": "Geladeira Frost Free Duplex 394l Inverter Cor Inox Midea",
-   "normal": 2186.6,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/247193"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-19T23:00:34.635095+00:00",
    "final": 392.35,
@@ -134714,9 +134690,6 @@
   "256gb 8gb a17 amoled galaxy ram samsung super|1160": {
    "achadosdotb": "2026-12-27T22:40:42.079621+00:00"
   },
-  "256gb 8gb a17 buds core galaxy ram samsung|1160": {
-   "cupons_desconto": "2026-12-26T22:50:41.677692+00:00"
-  },
   "3 8 aparelho barbear carga gillette laminas mach3|40": {
    "pechinchou": "2026-12-27T12:30:42.303804+00:00"
   },
@@ -134788,6 +134761,9 @@
   },
   "4k 75 google imersao qled tcl total tv|4640": {
    "achadosdotb": "2026-12-27T00:10:20.622707+00:00"
+  },
+  "4k hisense laser m2 portatil potente pro projetor|7500": {
+   "achadosdotb": "2026-12-27T22:55:10.463704+00:00"
   },
   "50 50s42r full hd led roku semp smart|1780": {
    "pechinchou": "2026-12-27T16:40:24.201576+00:00"
@@ -134869,31 +134845,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T22:50:23.827091+00:00"
+   "ultimo_ok": "2026-12-27T22:55:09.294324+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T22:50:23.353094+00:00"
+   "ultimo_ok": "2026-12-27T22:55:08.707930+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T22:50:24.276928+00:00"
+   "ultimo_ok": "2026-12-27T22:55:09.864849+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T22:50:24.478221+00:00"
+   "ultimo_ok": "2026-12-27T22:55:10.133271+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T22:50:24.680213+00:00"
+   "ultimo_ok": "2026-12-27T22:55:10.434940+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T22:50:24.069250+00:00"
+   "ultimo_ok": "2026-12-27T22:55:09.580981+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-27T22:50:23.567272+00:00"
+   "ultimo_ok": "2026-12-27T22:55:08.982579+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -134904,7 +134880,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-27T19:50:38-03:00",
+ "ultima_execucao": "2026-12-27T19:55:10-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-20",
  "viagens": {
@@ -135495,7 +135471,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16301",
    "achadosdotb/16302",
    "achadosdotb/16303",
    "achadosdotb/16304",
@@ -135794,7 +135769,8 @@
    "achadosdotb/16597",
    "achadosdotb/16598",
    "achadosdotb/16599",
-   "achadosdotb/16600"
+   "achadosdotb/16600",
+   "achadosdotb/16601"
   ],
   "cupons_desconto": [
    "cupons_desconto/85324",
@@ -137004,7 +136980,6 @@
    "passageirodeprimeira/30330"
   ],
   "pechinchou": [
-   "pechinchou/248231",
    "pechinchou/248232",
    "pechinchou/248233",
    "pechinchou/248234",
@@ -137303,7 +137278,8 @@
    "pechinchou/248527",
    "pechinchou/248528",
    "pechinchou/248529",
-   "pechinchou/248530"
+   "pechinchou/248530",
+   "pechinchou/248531"
   ],
   "pelandobr": [
    "pelandobr/106651",
