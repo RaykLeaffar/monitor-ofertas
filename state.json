@@ -18072,6 +18072,65 @@
     }
    ]
   },
+  "120x60cm 4 aluminio banquetas dobravel mesa portatil": {
+   "quando": "2026-12-28T21:10:24.007447+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2020-11-20",
+     "id": "pechinchou/6634",
+     "nome": "Dobrável e portátil Frete GRÁTIS",
+     "preco": 110.99,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/6634"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2021-07-05",
+     "id": "pechinchou/15006",
+     "nome": "Dobrável e portátil",
+     "preco": 114.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/15006"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2021-10-10",
+     "id": "pechinchou/19579",
+     "nome": "Mesa dobrável e portátil",
+     "preco": 129.5,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/19579"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2022-05-07",
+     "id": "pechinchou/31144",
+     "nome": "Mesa dobrável e portátil",
+     "preco": 137.2,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/31144"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-10-19",
+     "id": "pechinchou/228569",
+     "nome": "Mesa Dobrável Portátil Alumínio 120x60cm 4 Banquetas Zelt",
+     "preco": 159.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/228569"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-28",
+     "id": "gurudaspromos/56947",
+     "nome": "Mesa Dobravel Portatil Aluminio 120x60cm 4 Banquetas",
+     "preco": 219.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56947"
+    }
+   ]
+  },
   "1215u 15 256gb 8gb acer aspire core go i3 intel ssd": {
    "quando": "2026-12-12T00:11:29.487234+00:00",
    "regs": [
@@ -136480,18 +136539,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-20T21:01:00.410486+00:00",
-   "final": 9599.1,
-   "link": "https://tecno.click/uhs",
-   "loja": "magalu",
-   "motivo": "sem histórico suficiente (2 promoções em 4 meses)",
-   "nome": "Smart TV Hisense 100 QLED 4K 144Hz",
-   "normal": 17069.03,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15836"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-20T22:34:53.860704+00:00",
    "final": 174.9,
    "link": "https://tecno.click/t5y",
@@ -139934,6 +139981,9 @@
   "120w 80w basike bluetooth caixa estereo pico portatil|280": {
    "pechinchou": "2026-12-28T19:00:39.947858+00:00"
   },
+  "120x60cm 4 aluminio banquetas dobravel mesa portatil|220": {
+   "gurudaspromos": "2026-12-28T21:10:23.334097+00:00"
+  },
   "127v 458l duplex eco free frost geladeira inox|2880": {
    "pechinchou": "2026-12-28T18:40:28.570044+00:00"
   },
@@ -140390,31 +140440,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T21:00:45.688344+00:00"
+   "ultimo_ok": "2026-12-28T21:10:22.391344+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T21:00:45.062544+00:00"
+   "ultimo_ok": "2026-12-28T21:10:21.928400+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T21:00:46.330902+00:00"
+   "ultimo_ok": "2026-12-28T21:10:22.862786+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T21:00:46.616968+00:00"
+   "ultimo_ok": "2026-12-28T21:10:23.073235+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T21:00:46.915048+00:00"
+   "ultimo_ok": "2026-12-28T21:10:23.311479+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T21:00:46.002322+00:00"
+   "ultimo_ok": "2026-12-28T21:10:22.637081+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T21:00:45.364093+00:00"
+   "ultimo_ok": "2026-12-28T21:10:22.141983+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -140425,7 +140475,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-28T18:00:50-03:00",
+ "ultima_execucao": "2026-12-28T18:10:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -141638,7 +141688,6 @@
    "cupons_desconto/85648"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56647",
    "gurudaspromos/56648",
    "gurudaspromos/56649",
    "gurudaspromos/56650",
@@ -141937,10 +141986,10 @@
    "gurudaspromos/56943",
    "gurudaspromos/56944",
    "gurudaspromos/56945",
-   "gurudaspromos/56946"
+   "gurudaspromos/56946",
+   "gurudaspromos/56947"
   ],
   "melhoresdestinos": [
-   "melhoresdestinos/20534",
    "melhoresdestinos/20535",
    "melhoresdestinos/20536",
    "melhoresdestinos/20537",
@@ -142239,7 +142288,8 @@
    "melhoresdestinos/20830",
    "melhoresdestinos/20831",
    "melhoresdestinos/20832",
-   "melhoresdestinos/20833"
+   "melhoresdestinos/20833",
+   "melhoresdestinos/20834"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/30047",
@@ -142544,7 +142594,6 @@
    "passageirodeprimeira/30346"
   ],
   "pechinchou": [
-   "pechinchou/248416",
    "pechinchou/248417",
    "pechinchou/248418",
    "pechinchou/248419",
@@ -142843,11 +142892,10 @@
    "pechinchou/248715",
    "pechinchou/248716",
    "pechinchou/248717",
-   "pechinchou/248718"
+   "pechinchou/248718",
+   "pechinchou/248719"
   ],
   "pelandobr": [
-   "pelandobr/106748",
-   "pelandobr/106749",
    "pelandobr/106750",
    "pelandobr/106751",
    "pelandobr/106752",
@@ -143145,7 +143193,9 @@
    "pelandobr/107044",
    "pelandobr/107045",
    "pelandobr/107046",
-   "pelandobr/107047"
+   "pelandobr/107047",
+   "pelandobr/107048",
+   "pelandobr/107049"
   ]
  }
 }
