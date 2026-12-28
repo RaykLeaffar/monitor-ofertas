@@ -136098,31 +136098,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T10:30:28.308083+00:00"
+   "ultimo_ok": "2026-12-28T10:40:20.104804+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T10:30:27.817366+00:00"
+   "ultimo_ok": "2026-12-28T10:40:19.610056+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T10:30:28.836511+00:00"
+   "ultimo_ok": "2026-12-28T10:40:20.556676+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T10:30:29.048058+00:00"
+   "ultimo_ok": "2026-12-28T10:40:20.762214+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T10:30:29.283929+00:00"
+   "ultimo_ok": "2026-12-28T10:40:21.017545+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T10:30:28.567018+00:00"
+   "ultimo_ok": "2026-12-28T10:40:20.343510+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T10:30:28.041907+00:00"
+   "ultimo_ok": "2026-12-28T10:40:19.815086+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -136133,7 +136133,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-28T07:30:32-03:00",
+ "ultima_execucao": "2026-12-28T07:40:21-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -138233,8 +138233,6 @@
    "passageirodeprimeira/30330"
   ],
   "pechinchou": [
-   "pechinchou/248242",
-   "pechinchou/248243",
    "pechinchou/248244",
    "pechinchou/248245",
    "pechinchou/248246",
@@ -138532,10 +138530,11 @@
    "pechinchou/248538",
    "pechinchou/248539",
    "pechinchou/248540",
-   "pechinchou/248541"
+   "pechinchou/248541",
+   "pechinchou/248542",
+   "pechinchou/248543"
   ],
   "pelandobr": [
-   "pelandobr/106657",
    "pelandobr/106658",
    "pelandobr/106659",
    "pelandobr/106660",
@@ -138834,7 +138833,8 @@
    "pelandobr/106953",
    "pelandobr/106954",
    "pelandobr/106955",
-   "pelandobr/106956"
+   "pelandobr/106956",
+   "pelandobr/106957"
   ]
  }
 }
