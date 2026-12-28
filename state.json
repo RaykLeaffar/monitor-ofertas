@@ -135223,31 +135223,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-20T20:40:24.757222+00:00",
-   "final": 2849.0,
-   "link": "https://tecno.click/419",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (6 promoções em 2 meses)",
-   "nome": "Notebook HP 200 G2i Core 3 100U 16 pol 8GB SSD 256GB",
-   "normal": 3293.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15831"
-  },
-  {
-   "canal": "achadosdotb",
-   "data": "2026-12-20T20:40:25.639342+00:00",
-   "final": 2896.75,
-   "link": "https://tecno.click/m9v",
-   "loja": "mercadolivre",
-   "minimo": 2639.0,
-   "motivo": "+10% do menor preço do histórico",
-   "nome": "Acer Aspire 5 i7-12650H 256GB SSD 8GB",
-   "normal": 2899.99,
-   "nota": 65,
-   "post": "https://t.me/achadosdotb/15832"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-20T20:50:24.098208+00:00",
    "final": 2999.0,
    "link": "https://tecno.click/w5c",
@@ -139046,6 +139021,9 @@
    "pechinchou": "2026-12-27T22:20:43.735144+00:00",
    "pelandobr": "2026-12-27T22:30:34.295189+00:00"
   },
+  "a5 bateria militar monstro oppo resistencia|1040": {
+   "achadosdotb": "2026-12-28T20:40:39.848673+00:00"
+  },
   "abre conforto mao nao pra quem|360": {
    "gurudaspromos": "2026-12-28T16:40:33.428890+00:00"
   },
@@ -139149,31 +139127,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T20:30:28.970617+00:00"
+   "ultimo_ok": "2026-12-28T20:40:38.941279+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T20:30:28.362694+00:00"
+   "ultimo_ok": "2026-12-28T20:40:38.530720+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T20:30:29.583586+00:00"
+   "ultimo_ok": "2026-12-28T20:40:39.387668+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T20:30:29.817747+00:00"
+   "ultimo_ok": "2026-12-28T20:40:39.571623+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T20:30:30.061405+00:00"
+   "ultimo_ok": "2026-12-28T20:40:39.826087+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T20:30:29.287140+00:00"
+   "ultimo_ok": "2026-12-28T20:40:39.190567+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T20:30:28.687067+00:00"
+   "ultimo_ok": "2026-12-28T20:40:38.723985+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -139184,7 +139162,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-28T17:30:33-03:00",
+ "ultima_execucao": "2026-12-28T17:40:39-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -139793,8 +139771,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16431",
-   "achadosdotb/16432",
    "achadosdotb/16433",
    "achadosdotb/16434",
    "achadosdotb/16435",
@@ -140092,7 +140068,9 @@
    "achadosdotb/16727",
    "achadosdotb/16728",
    "achadosdotb/16729",
-   "achadosdotb/16730"
+   "achadosdotb/16730",
+   "achadosdotb/16731",
+   "achadosdotb/16732"
   ],
   "cupons_desconto": [
    "cupons_desconto/85346",
@@ -141001,7 +140979,6 @@
    "melhoresdestinos/20833"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/30046",
    "passageirodeprimeira/30047",
    "passageirodeprimeira/30048",
    "passageirodeprimeira/30049",
@@ -141300,13 +141277,10 @@
    "passageirodeprimeira/30342",
    "passageirodeprimeira/30343",
    "passageirodeprimeira/30344",
-   "passageirodeprimeira/30345"
+   "passageirodeprimeira/30345",
+   "passageirodeprimeira/30346"
   ],
   "pechinchou": [
-   "pechinchou/248407",
-   "pechinchou/248408",
-   "pechinchou/248409",
-   "pechinchou/248410",
    "pechinchou/248411",
    "pechinchou/248412",
    "pechinchou/248413",
@@ -141602,11 +141576,13 @@
    "pechinchou/248706",
    "pechinchou/248707",
    "pechinchou/248708",
-   "pechinchou/248709"
+   "pechinchou/248709",
+   "pechinchou/248710",
+   "pechinchou/248711",
+   "pechinchou/248712",
+   "pechinchou/248713"
   ],
   "pelandobr": [
-   "pelandobr/106743",
-   "pelandobr/106744",
    "pelandobr/106745",
    "pelandobr/106746",
    "pelandobr/106747",
@@ -141904,7 +141880,9 @@
    "pelandobr/107039",
    "pelandobr/107040",
    "pelandobr/107041",
-   "pelandobr/107042"
+   "pelandobr/107042",
+   "pelandobr/107043",
+   "pelandobr/107044"
   ]
  }
 }
