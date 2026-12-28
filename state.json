@@ -460,10 +460,12 @@
    "DESCONTOMAGICO": "2026-12-26T16:30:29.797721+00:00",
    "DESCONTOSUPREMO": "2026-12-27T14:30:23.842850+00:00",
    "ECONOMIACOMMELI25": "2026-12-23T13:40:27.279801+00:00",
+   "ECONOMIACOMMELI30": "2026-12-28T13:10:25.867261+00:00",
    "ESPECIAL": "2026-12-22T11:20:25.531066+00:00",
    "EXCLUSIVONOMELI": "2026-12-26T19:40:26.179358+00:00",
    "FORTUNAPRAIA": "2026-12-23T22:30:25.756946+00:00",
    "FORTUNAVERAO20": "2026-12-21T17:20:25.211617+00:00",
+   "FRESQUINHO": "2026-12-28T13:10:25.867261+00:00",
    "HSMELI": "2026-12-21T15:40:26.151526+00:00",
    "ICMELI": "2026-12-21T18:30:26.435255+00:00",
    "IDMELI356": "2026-12-23T18:30:27.545487+00:00",
@@ -136159,9 +136161,6 @@
   "fio g321 gamer headset logitech sem|300": {
    "achadosdotb": "2026-12-28T12:20:37.600214+00:00"
   },
-  "fisico metaphor ps5 refantazio rpg|160": {
-   "achadosdotb": "2026-12-27T13:10:28.401640+00:00"
-  },
   "musicas ouvir paz pra suas|160": {
    "gurudaspromos": "2026-12-28T12:20:38.934005+00:00"
   }
@@ -136169,31 +136168,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T13:00:33.572956+00:00"
+   "ultimo_ok": "2026-12-28T13:10:27.267535+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T13:00:32.884589+00:00"
+   "ultimo_ok": "2026-12-28T13:10:26.554538+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T13:00:34.224414+00:00"
+   "ultimo_ok": "2026-12-28T13:10:28.016787+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T13:00:34.547874+00:00"
+   "ultimo_ok": "2026-12-28T13:10:28.477060+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T13:00:34.810597+00:00"
+   "ultimo_ok": "2026-12-28T13:10:28.870132+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T13:00:33.895403+00:00"
+   "ultimo_ok": "2026-12-28T13:10:27.639483+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T13:00:33.180049+00:00"
+   "ultimo_ok": "2026-12-28T13:10:26.877742+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -136204,7 +136203,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-28T10:00:39-03:00",
+ "ultima_execucao": "2026-12-28T10:10:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -136803,8 +136802,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16329",
-   "achadosdotb/16330",
    "achadosdotb/16331",
    "achadosdotb/16332",
    "achadosdotb/16333",
@@ -137102,7 +137099,9 @@
    "achadosdotb/16625",
    "achadosdotb/16626",
    "achadosdotb/16627",
-   "achadosdotb/16628"
+   "achadosdotb/16628",
+   "achadosdotb/16629",
+   "achadosdotb/16630"
   ],
   "cupons_desconto": [
    "cupons_desconto/85333",
@@ -137407,7 +137406,6 @@
    "cupons_desconto/85632"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56588",
    "gurudaspromos/56589",
    "gurudaspromos/56590",
    "gurudaspromos/56591",
@@ -137706,10 +137704,10 @@
    "gurudaspromos/56884",
    "gurudaspromos/56885",
    "gurudaspromos/56886",
-   "gurudaspromos/56887"
+   "gurudaspromos/56887",
+   "gurudaspromos/56888"
   ],
   "melhoresdestinos": [
-   "melhoresdestinos/20528",
    "melhoresdestinos/20529",
    "melhoresdestinos/20530",
    "melhoresdestinos/20531",
@@ -138008,7 +138006,8 @@
    "melhoresdestinos/20824",
    "melhoresdestinos/20825",
    "melhoresdestinos/20826",
-   "melhoresdestinos/20827"
+   "melhoresdestinos/20827",
+   "melhoresdestinos/20828"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/30035",
@@ -138313,11 +138312,6 @@
    "passageirodeprimeira/30334"
   ],
   "pechinchou": [
-   "pechinchou/248275",
-   "pechinchou/248276",
-   "pechinchou/248277",
-   "pechinchou/248278",
-   "pechinchou/248279",
    "pechinchou/248280",
    "pechinchou/248281",
    "pechinchou/248282",
@@ -138612,7 +138606,12 @@
    "pechinchou/248571",
    "pechinchou/248572",
    "pechinchou/248573",
-   "pechinchou/248574"
+   "pechinchou/248574",
+   "pechinchou/248575",
+   "pechinchou/248576",
+   "pechinchou/248577",
+   "pechinchou/248578",
+   "pechinchou/248579"
   ],
   "pelandobr": [
    "pelandobr/106680",
