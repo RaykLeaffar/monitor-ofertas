@@ -95231,6 +95231,35 @@
     }
    ]
   },
+  "85g cerave creme hidratante": {
+   "quando": "2026-12-28T01:10:22.598193+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-27",
+     "id": "pelandobr/106938",
+     "nome": "Creme Hidratante Facial Corporal CeraVe 85g",
+     "preco": 34.9,
+     "qtd": [
+      0.085,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/106938"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-28",
+     "id": "gurudaspromos/56863",
+     "nome": "Creme Hidratante CeraVe 85g",
+     "preco": 39.9,
+     "qtd": [
+      0.085,
+      "kg"
+     ],
+     "url": "https://t.me/gurudaspromos/56863"
+    }
+   ]
+  },
   "887ml copo cream quencher stanley": {
    "quando": "2026-12-14T22:30:31.715044+00:00",
    "regs": [
@@ -134910,6 +134939,18 @@
    "normal": 238.9,
    "nota": 55,
    "post": "https://t.me/pelandobr/106954"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-28T01:10:22.598244+00:00",
+   "final": 39.9,
+   "link": "https://meli.la/2NJtj23",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Creme Hidratante CeraVe 85g",
+   "normal": 34.9,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/56863"
   }
  ],
  "radar_vistos": {
@@ -135100,9 +135141,6 @@
   "2025 43 fhd samsung smart tizen tv|1520": {
    "achadosdotb": "2026-12-27T13:00:38.707792+00:00"
   },
-  "2026 4k 50 aoc roku smart tv uhd|2040": {
-   "achadosdotb": "2026-12-27T01:00:36.801377+00:00"
-  },
   "209 99 anc buds core fone galaxy samsung|200": {
    "achadosdotb": "2026-12-27T21:10:29.775258+00:00"
   },
@@ -135226,6 +135264,9 @@
   "85g cerave corporal creme facial hidratante|40": {
    "pelandobr": "2026-12-27T21:10:28.694937+00:00"
   },
+  "85g cerave creme hidratante|40": {
+   "gurudaspromos": "2026-12-28T01:10:22.053956+00:00"
+  },
   "9k ar aufit condicionado connect fi frio hw|1480": {
    "pechinchou": "2026-12-27T22:20:43.735144+00:00",
    "pelandobr": "2026-12-27T22:30:34.295189+00:00"
@@ -135288,31 +135329,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T01:00:26.356555+00:00"
+   "ultimo_ok": "2026-12-28T01:10:21.160087+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T01:00:25.767771+00:00"
+   "ultimo_ok": "2026-12-28T01:10:20.725824+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T01:00:26.838633+00:00"
+   "ultimo_ok": "2026-12-28T01:10:21.595032+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T01:00:27.064353+00:00"
+   "ultimo_ok": "2026-12-28T01:10:21.795191+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T01:00:27.297602+00:00"
+   "ultimo_ok": "2026-12-28T01:10:22.041036+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T01:00:26.591523+00:00"
+   "ultimo_ok": "2026-12-28T01:10:21.382122+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T01:00:26.004727+00:00"
+   "ultimo_ok": "2026-12-28T01:10:20.930949+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -135323,7 +135364,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-27T22:00:30-03:00",
+ "ultima_execucao": "2026-12-27T22:10:22-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -136518,7 +136559,6 @@
    "cupons_desconto/85626"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56563",
    "gurudaspromos/56564",
    "gurudaspromos/56565",
    "gurudaspromos/56566",
@@ -136817,7 +136857,8 @@
    "gurudaspromos/56859",
    "gurudaspromos/56860",
    "gurudaspromos/56861",
-   "gurudaspromos/56862"
+   "gurudaspromos/56862",
+   "gurudaspromos/56863"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
