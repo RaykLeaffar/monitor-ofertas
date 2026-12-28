@@ -402,14 +402,15 @@
    "LIMPA15": "2026-12-25T17:50:31.154461+00:00",
    "LIMPEZA20": "2026-12-23T14:00:33.175262+00:00",
    "NIIMBOTB1": "2026-12-22T12:10:24.850790+00:00",
-   "NOTE400": "2026-12-28T16:50:24.744642+00:00",
+   "NOTE400": "2026-12-28T18:10:23.790266+00:00",
    "PEST25": "2026-12-23T15:30:51.559373+00:00",
    "PRIMEELETRO": "2026-12-28T12:20:20.747215+00:00",
    "VENTILAR10": "2026-12-27T20:30:26.081122+00:00",
    "WOLFF20OFF": "2026-12-22T00:10:35.071233+00:00"
   },
   "centauro": {
-   "PRESENTE15": "2026-12-23T00:10:28.936530+00:00"
+   "PRESENTE15": "2026-12-23T00:10:28.936530+00:00",
+   "TOMA10": "2026-12-28T18:10:23.790266+00:00"
   },
   "epoca": {},
   "kabum": {
@@ -511,6 +512,7 @@
    "PROMOVALE": "2026-12-26T12:00:47.705200+00:00",
    "SALVAMEUBOLSO": "2026-12-22T13:50:22.834356+00:00",
    "SEUCUPOM": "2026-12-22T14:00:30.764856+00:00",
+   "SNEAKERS": "2026-12-28T18:10:23.790266+00:00",
    "SONOMELI": "2026-12-26T17:00:29.216146+00:00",
    "SUPERDESCONTO": "2026-12-25T13:50:20.791544+00:00",
    "SUPERPROMO35": "2026-12-22T10:20:26.390804+00:00",
@@ -107295,6 +107297,155 @@
     }
    ]
   },
+  "aquele corrida dar gas pra": {
+   "quando": "2026-12-28T18:10:27.362268+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-09-16",
+     "id": "gurudaspromos/41130",
+     "nome": "6 LATAS DE PROIBIDO FUEL PRA DAR AQUELE GÁS NO TREINO",
+     "preco": 45.98,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/41130"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-09-19",
+     "id": "gurudaspromos/41558",
+     "nome": "RYZEN 5 5500 PRA DAR AQUELE GÁS NO PC",
+     "preco": 539.9,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/41558"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-09-23",
+     "id": "gurudaspromos/42174",
+     "nome": "RYZEN 5 5500 PRA DAR AQUELE GÁS NO PC",
+     "preco": 539.9,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/42174"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-09-29",
+     "id": "gurudaspromos/43225",
+     "nome": "HIDRATAÇÃO FÁCIL PRA DAR AQUELE GÁS NO TREINO",
+     "preco": 39.9,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/43225"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-10-10",
+     "id": "gurudaspromos/44975",
+     "nome": "MIZUNO NO PÉ PRA DAR AQUELE GÁS NA CORRIDA",
+     "preco": 455.9,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/44975"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-10-12",
+     "id": "gurudaspromos/45281",
+     "nome": "BOTA UM SSD KINGSTON PRA DAR AQUELE GÁS",
+     "preco": 214.8,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/45281"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-10-16",
+     "id": "gurudaspromos/45907",
+     "nome": "PRA DAR AQUELE GÁS NAS CORRIDAS",
+     "preco": 269.85,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/45907"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-10-28",
+     "id": "gurudaspromos/47818",
+     "nome": "ASICS NO PÉ PRA DAR AQUELE GÁS NA CORRIDA",
+     "preco": 559.99,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/47818"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-10",
+     "id": "gurudaspromos/49729",
+     "nome": "ENERGIA NA MEDIDA PRA DAR AQUELE GÁS",
+     "preco": 89.99,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/49729"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-13",
+     "id": "gurudaspromos/50268",
+     "nome": "PRA DAR AQUELE GÁS QUANDO A ENERGIA TÁ NO MODO ECONOMIA",
+     "preco": 128.41,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/50268"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-21",
+     "id": "gurudaspromos/51293",
+     "nome": "PRA DAR AQUELE GÁS A MAIS NAS CORRIDAS",
+     "preco": 534.65,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/51293"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-26",
+     "id": "gurudaspromos/52180",
+     "nome": "MAIS 16 GB PRA DAR AQUELE GÁS NO PC",
+     "preco": 777.52,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/52180"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-11-26",
+     "id": "gurudaspromos/52239",
+     "nome": "RYZEN 5 PRA DAR AQUELE GÁS NO PC",
+     "preco": 445.53,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/52239"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-01",
+     "id": "gurudaspromos/53073",
+     "nome": "LEVEZA E DESEMPENHO PRA DAR AQUELE GÁS NOS TREINOS",
+     "preco": 642.9,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/53073"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-27",
+     "id": "gurudaspromos/56845",
+     "nome": "AQUELE CAFÉ TURBINADO PRA DAR UM GÁS NA ROTINA E ENCARAR O DIA",
+     "preco": 170.17,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56845"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-28",
+     "id": "gurudaspromos/56926",
+     "nome": "PRA DAR AQUELE GÁS NA CORRIDA",
+     "preco": 403.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56926"
+    }
+   ]
+  },
   "aqui ar ate calor casa condicionado manda mas pode quem tentar": {
    "quando": "2026-12-27T16:10:24.982462+00:00",
    "regs": [
@@ -137166,6 +137317,9 @@
   "15 46 6 999 acer achados amazon aspire|3800": {
    "achadosdotb": "2026-12-28T16:50:41.959204+00:00"
   },
+  "15 5 512gb 6 8gb book4 core fhd|3540": {
+   "achadosdotb": "2026-12-28T18:10:26.343503+00:00"
+  },
   "15 acer amazon aspire fica go notebook parcelamento|3800": {
    "achadosdotb": "2026-12-28T16:50:40.506344+00:00"
   },
@@ -137222,6 +137376,9 @@
   },
   "200ml 90 corporal fps neutrogena protetor solar|80": {
    "pelandobr": "2026-12-27T20:20:38.686346+00:00"
+  },
+  "200mp 5g 7000mah bateria jovi v70|3960": {
+   "achadosdotb": "2026-12-28T18:10:26.342722+00:00"
   },
   "2024 40 aoc full hd roku smart tv|1220": {
    "achadosdotb": "2026-12-28T17:50:40.450908+00:00"
@@ -137438,6 +137595,9 @@
   "aparece desconto desses dia nao todo|200": {
    "gurudaspromos": "2026-12-28T12:20:38.311949+00:00"
   },
+  "aquele corrida dar gas pra|400": {
+   "gurudaspromos": "2026-12-28T18:10:26.349840+00:00"
+  },
   "armazenamento estilo extra galaxy watch8|860": {
    "achadosdotb": "2026-12-28T15:40:30.970442+00:00"
   },
@@ -137496,31 +137656,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T18:00:43.863254+00:00"
+   "ultimo_ok": "2026-12-28T18:10:25.061689+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T18:00:43.447619+00:00"
+   "ultimo_ok": "2026-12-28T18:10:24.446872+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T18:00:44.337451+00:00"
+   "ultimo_ok": "2026-12-28T18:10:25.724982+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T18:00:44.525551+00:00"
+   "ultimo_ok": "2026-12-28T18:10:26.058669+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T18:00:44.730529+00:00"
+   "ultimo_ok": "2026-12-28T18:10:26.328907+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T18:00:44.114059+00:00"
+   "ultimo_ok": "2026-12-28T18:10:25.425442+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T18:00:43.640034+00:00"
+   "ultimo_ok": "2026-12-28T18:10:24.727354+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -137531,7 +137691,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-28T15:00:47-03:00",
+ "ultima_execucao": "2026-12-28T15:10:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -138140,8 +138300,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16398",
-   "achadosdotb/16399",
    "achadosdotb/16400",
    "achadosdotb/16401",
    "achadosdotb/16402",
@@ -138439,7 +138597,9 @@
    "achadosdotb/16694",
    "achadosdotb/16695",
    "achadosdotb/16696",
-   "achadosdotb/16697"
+   "achadosdotb/16697",
+   "achadosdotb/16698",
+   "achadosdotb/16699"
   ],
   "cupons_desconto": [
    "cupons_desconto/85343",
@@ -138744,9 +138904,6 @@
    "cupons_desconto/85642"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56624",
-   "gurudaspromos/56625",
-   "gurudaspromos/56626",
    "gurudaspromos/56627",
    "gurudaspromos/56628",
    "gurudaspromos/56629",
@@ -139043,10 +139200,12 @@
    "gurudaspromos/56920",
    "gurudaspromos/56921",
    "gurudaspromos/56922",
-   "gurudaspromos/56923"
+   "gurudaspromos/56923",
+   "gurudaspromos/56924",
+   "gurudaspromos/56925",
+   "gurudaspromos/56926"
   ],
   "melhoresdestinos": [
-   "melhoresdestinos/20531",
    "melhoresdestinos/20532",
    "melhoresdestinos/20533",
    "melhoresdestinos/20534",
@@ -139345,7 +139504,8 @@
    "melhoresdestinos/20827",
    "melhoresdestinos/20828",
    "melhoresdestinos/20829",
-   "melhoresdestinos/20830"
+   "melhoresdestinos/20830",
+   "melhoresdestinos/20831"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/30042",
@@ -139650,9 +139810,6 @@
    "passageirodeprimeira/30341"
   ],
   "pechinchou": [
-   "pechinchou/248350",
-   "pechinchou/248351",
-   "pechinchou/248352",
    "pechinchou/248353",
    "pechinchou/248354",
    "pechinchou/248355",
@@ -139949,11 +140106,12 @@
    "pechinchou/248649",
    "pechinchou/248650",
    "pechinchou/248651",
-   "pechinchou/248652"
+   "pechinchou/248652",
+   "pechinchou/248653",
+   "pechinchou/248654",
+   "pechinchou/248655"
   ],
   "pelandobr": [
-   "pelandobr/106723",
-   "pelandobr/106724",
    "pelandobr/106725",
    "pelandobr/106726",
    "pelandobr/106727",
@@ -140251,7 +140409,9 @@
    "pelandobr/107019",
    "pelandobr/107020",
    "pelandobr/107021",
-   "pelandobr/107022"
+   "pelandobr/107022",
+   "pelandobr/107023",
+   "pelandobr/107024"
   ]
  }
 }
