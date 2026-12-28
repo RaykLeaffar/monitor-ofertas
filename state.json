@@ -51,6 +51,26 @@
    "tipo": "radar",
    "ultimo": "2026-12-25T23:20:44.579207+00:00"
   },
+  "3b57c54416": {
+   "ativo_ate": null,
+   "chave": "radar|balance fuelcell masculino new rebel tenis v5|560|mercadolivre",
+   "chave_produto": "radar|balance fuelcell masculino new rebel tenis v5|560|mercadolivre",
+   "destino": "radar",
+   "enviado": "2026-12-28T23:10:27.373534+00:00",
+   "ids": [
+    236
+   ],
+   "link": "https://pechin.co/147813",
+   "loja": "mercadolivre",
+   "msg": "⚡ <b>RADAR · 4% acima do menor do histórico</b>\n<b>Tênis New Balance Fuelcell Rebel V5 Masculino</b>\n<b>R$ 554</b> final\n📉 Menor em promoção: R$ 535 em 08/08/2026 (<a href=\"https://t.me/pechinchou/213387\">@pechinchou</a>) · típico em promoção: R$ 656\nHistórico: 16 promoções em 9 meses nos canais\nMercado Livre: R$ 554 · à vista (já no preço do post)\nCondições: aplicar/resgatar cupom na página do produto\n⚠️ conferir tamanho (camiseta G, calça 42/44, tênis 41)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @pechinchou · <a href=\"https://t.me/pechinchou/248733\">post</a> · <a href=\"https://pechin.co/147813\">oferta</a>",
+   "nome": "Tênis New Balance Fuelcell Rebel V5 Masculino",
+   "preco": 554.0,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Tênis New Balance Fuelcell Rebel V5 Masculino",
+   "tipo": "radar",
+   "ultimo": "2026-12-28T23:10:27.373551+00:00"
+  },
   "3edbbb8a3f": {
    "ativo_ate": null,
    "chave": "radar|air fire masculino max new nike tenis|360|centauro",
@@ -2620,6 +2640,10 @@
   "radar|air fire masculino max new nike tenis|360|centauro": {
    "final": 360.79,
    "quando": "2026-12-22T16:50:56.030163+00:00"
+  },
+  "radar|balance fuelcell masculino new rebel tenis v5|560|mercadolivre": {
+   "final": 554.0,
+   "quando": "2026-12-28T23:10:27.373560+00:00"
   },
   "radar|camisa masculina polo tommy|120|mercadolivre": {
    "final": 119.0,
@@ -114748,7 +114772,7 @@
    ]
   },
   "balance fuelcell masculino new rebel tenis v5": {
-   "quando": "2026-12-24T17:50:38.957811+00:00",
+   "quando": "2026-12-28T23:10:26.911979+00:00",
    "regs": [
     {
      "canal": "pelandobr",
@@ -114841,6 +114865,15 @@
      "url": "https://t.me/pechinchou/248119"
     },
     {
+     "canal": "pechinchou",
+     "data": "2026-12-28",
+     "id": "pechinchou/248733",
+     "nome": "Tênis New Balance Fuelcell Rebel V5 Masculino",
+     "preco": 554.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/248733"
+    },
+    {
      "canal": "gurudaspromos",
      "data": "2026-04-07",
      "id": "gurudaspromos/23213",
@@ -114884,6 +114917,15 @@
      "preco": 642.9,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/55982"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-26",
+     "id": "gurudaspromos/56620",
+     "nome": "Tenis New Balance FuelCell Rebel V5",
+     "preco": 583.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56620"
     }
    ]
   },
@@ -137128,18 +137170,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-20T23:00:46.928936+00:00",
-   "final": 443.42,
-   "link": "https://tecno.click/pni",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "Monitor Gamer Samsung 24 120Hz FHD",
-   "normal": 435.78,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15856"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-21T01:43:15.256837+00:00",
    "final": 1046.09,
    "link": "https://tecno.click/p16",
@@ -140570,6 +140600,9 @@
   "128gb 50mp 5g 6gb a36 camera galaxy ram|1000": {
    "pelandobr": "2026-12-28T15:20:37.875666+00:00"
   },
+  "128gb 5g fe pistache s26 samsung verde|3500": {
+   "achadosdotb": "2026-12-28T23:10:25.774161+00:00"
+  },
   "128gb desempenho gamer jogos mode rise ssd|180": {
    "achadosdotb": "2026-12-28T18:40:28.568637+00:00"
   },
@@ -140868,6 +140901,9 @@
   "500gb confiabilidade gen4 kingston nv3 nvme ssd velocidade|700": {
    "achadosdotb": "2026-12-28T11:30:50.765772+00:00"
   },
+  "5060 512gb 8gb acer nitro ram rtx ssd|7600": {
+   "achadosdotb": "2026-12-28T23:10:25.773097+00:00"
+  },
   "5g bateria desempenho g37 incriveis moto|980": {
    "achadosdotb": "2026-12-28T17:40:29.914460+00:00"
   },
@@ -140943,6 +140979,9 @@
   "atinge cai encontrado galaxy ja menor preco s12|7600": {
    "achadosdotb": "2026-12-28T15:50:44.046498+00:00"
   },
+  "balance fuelcell masculino new rebel tenis v5|560": {
+   "pechinchou": "2026-12-28T23:10:25.774778+00:00"
+  },
   "base king m999 mode mouse redragon tri ultra|160": {
    "achadosdotb": "2026-12-27T23:10:40.305565+00:00"
   },
@@ -141004,31 +141043,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T23:00:28.525308+00:00"
+   "ultimo_ok": "2026-12-28T23:10:24.788445+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T23:00:27.973410+00:00"
+   "ultimo_ok": "2026-12-28T23:10:24.327010+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T23:00:29.197852+00:00"
+   "ultimo_ok": "2026-12-28T23:10:25.295237+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T23:00:29.450252+00:00"
+   "ultimo_ok": "2026-12-28T23:10:25.532328+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T23:00:29.761242+00:00"
+   "ultimo_ok": "2026-12-28T23:10:25.752696+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T23:00:28.784425+00:00"
+   "ultimo_ok": "2026-12-28T23:10:25.074110+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T23:00:28.255155+00:00"
+   "ultimo_ok": "2026-12-28T23:10:24.549317+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -141039,7 +141078,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-28T20:00:34-03:00",
+ "ultima_execucao": "2026-12-28T20:10:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -141648,9 +141687,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16456",
-   "achadosdotb/16457",
-   "achadosdotb/16458",
    "achadosdotb/16459",
    "achadosdotb/16460",
    "achadosdotb/16461",
@@ -141947,7 +141983,10 @@
    "achadosdotb/16752",
    "achadosdotb/16753",
    "achadosdotb/16754",
-   "achadosdotb/16755"
+   "achadosdotb/16755",
+   "achadosdotb/16756",
+   "achadosdotb/16757",
+   "achadosdotb/16758"
   ],
   "cupons_desconto": [
    "cupons_desconto/85352",
@@ -142252,7 +142291,6 @@
    "cupons_desconto/85651"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56659",
    "gurudaspromos/56660",
    "gurudaspromos/56661",
    "gurudaspromos/56662",
@@ -142551,7 +142589,8 @@
    "gurudaspromos/56955",
    "gurudaspromos/56956",
    "gurudaspromos/56957",
-   "gurudaspromos/56958"
+   "gurudaspromos/56958",
+   "gurudaspromos/56959"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20535",
@@ -143158,8 +143197,6 @@
    "passageirodeprimeira/30348"
   ],
   "pechinchou": [
-   "pechinchou/248430",
-   "pechinchou/248431",
    "pechinchou/248432",
    "pechinchou/248433",
    "pechinchou/248434",
@@ -143457,10 +143494,11 @@
    "pechinchou/248729",
    "pechinchou/248730",
    "pechinchou/248731",
-   "pechinchou/248732"
+   "pechinchou/248732",
+   "pechinchou/248733",
+   "pechinchou/248734"
   ],
   "pelandobr": [
-   "pelandobr/106762",
    "pelandobr/106763",
    "pelandobr/106764",
    "pelandobr/106765",
@@ -143759,7 +143797,8 @@
    "pelandobr/107058",
    "pelandobr/107059",
    "pelandobr/107060",
-   "pelandobr/107061"
+   "pelandobr/107061",
+   "pelandobr/107062"
   ]
  }
 }
