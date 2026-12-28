@@ -132415,18 +132415,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-20T11:40:26.724612+00:00",
-   "final": 2287.0,
-   "link": "https://tecno.click/tnx",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "Caixa de Som Bluetooth 500W 46h Bateria IPX6",
-   "normal": 2187.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15793"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-20T11:50:54.776328+00:00",
    "final": 376.19,
    "link": "https://tecno.click/9e6",
@@ -135729,9 +135717,6 @@
   "000 12 ar btus condicionado haier ia inverter|1700": {
    "achadosdotb": "2026-12-28T02:30:31.086320+00:00"
   },
-  "000 18 220v ar btu condicionado frio inverter|2220": {
-   "pelandobr": "2026-12-27T11:40:23.328493+00:00"
-  },
   "01 16 40ml 5 60 filtros fps mix|40": {
    "pechinchou": "2026-12-27T14:50:50.639361+00:00"
   },
@@ -135758,6 +135743,9 @@
   },
   "1 3 amvox asp aspirador controle po robo|180": {
    "gurudaspromos": "2026-12-27T13:10:29.220995+00:00"
+  },
+  "1 43 4k 676 ai lg nanocell smart|1580": {
+   "achadosdotb": "2026-12-28T11:40:29.791533+00:00"
   },
   "10 11 airfryer forno fritadeira litros ovenwaod4 receitas|380": {
    "pechinchou": "2026-12-27T18:20:39.025197+00:00"
@@ -136098,31 +136086,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T11:30:46.306603+00:00"
+   "ultimo_ok": "2026-12-28T11:40:28.352810+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T11:30:45.452366+00:00"
+   "ultimo_ok": "2026-12-28T11:40:27.433697+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T11:30:46.938290+00:00"
+   "ultimo_ok": "2026-12-28T11:40:29.058866+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T11:30:47.318871+00:00"
+   "ultimo_ok": "2026-12-28T11:40:29.414284+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T11:30:47.640403+00:00"
+   "ultimo_ok": "2026-12-28T11:40:29.756796+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T11:30:46.633685+00:00"
+   "ultimo_ok": "2026-12-28T11:40:28.702582+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T11:30:45.929929+00:00"
+   "ultimo_ok": "2026-12-28T11:40:27.871115+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -136133,7 +136121,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-28T08:30:53-03:00",
+ "ultima_execucao": "2026-12-28T08:40:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -136724,7 +136712,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16316",
    "achadosdotb/16317",
    "achadosdotb/16318",
    "achadosdotb/16319",
@@ -137023,7 +137010,8 @@
    "achadosdotb/16612",
    "achadosdotb/16613",
    "achadosdotb/16614",
-   "achadosdotb/16615"
+   "achadosdotb/16615",
+   "achadosdotb/16616"
   ],
   "cupons_desconto": [
    "cupons_desconto/85330",
@@ -138536,7 +138524,6 @@
    "pechinchou/248552"
   ],
   "pelandobr": [
-   "pelandobr/106667",
    "pelandobr/106668",
    "pelandobr/106669",
    "pelandobr/106670",
@@ -138835,7 +138822,8 @@
    "pelandobr/106963",
    "pelandobr/106964",
    "pelandobr/106965",
-   "pelandobr/106966"
+   "pelandobr/106966",
+   "pelandobr/106967"
   ]
  }
 }
