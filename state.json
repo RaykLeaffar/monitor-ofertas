@@ -387,7 +387,6 @@
  },
  "cupons_vistos": {
   "aliexpress": {
-   "BDBR1": "2026-12-21T14:00:40.491190+00:00",
    "IFPRBCKE": "2026-12-24T14:00:44.893875+00:00"
   },
   "amazon": {
@@ -431,7 +430,7 @@
    "LU150": "2026-12-27T01:36:25.567742+00:00",
    "LU250": "2026-12-26T17:10:25.379988+00:00",
    "LU300": "2026-12-27T00:10:18.912635+00:00",
-   "MAGA300": "2026-12-28T13:40:34.539835+00:00",
+   "MAGA300": "2026-12-28T14:10:25.148611+00:00",
    "MGSHLEQUE20": "2026-12-21T15:10:21.699381+00:00",
    "MGSHOPGRACALOR10": "2026-12-27T17:40:23.296637+00:00",
    "RELOGIO300": "2026-12-27T14:40:25.815303+00:00",
@@ -486,7 +485,6 @@
    "MELI5L": "2026-12-22T12:40:44.408967+00:00",
    "MELI8W": "2026-12-24T14:30:27.214177+00:00",
    "MELICOMPRAS": "2026-12-21T21:20:24.377510+00:00",
-   "MELIELSEVE": "2026-12-21T14:00:40.491190+00:00",
    "MELIGARANTE35": "2026-12-23T15:30:51.559373+00:00",
    "MELIGE": "2026-12-24T03:10:23.672583+00:00",
    "MELILI": "2026-12-24T09:20:22.528462+00:00",
@@ -537,7 +535,6 @@
   "shopee": {
    "5D3Z25UP": "2026-12-23T14:10:21.146850+00:00",
    "F1N4LD04N0SH0": "2026-12-23T04:00:49.476716+00:00",
-   "SH0F3L1ZN4TAL": "2026-12-21T14:00:40.491190+00:00",
    "SHOPEE": "2026-12-24T03:10:23.672583+00:00",
    "VALOR": "2026-12-28T13:00:32.177808+00:00"
   }
@@ -55331,20 +55328,8 @@
    ]
   },
   "256gb 5g ai camera galaxy s26 samsung tripla": {
-   "quando": "2026-12-22T20:40:30.282196+00:00",
+   "quando": "2026-12-28T14:10:29.391778+00:00",
    "regs": [
-    {
-     "canal": "cupons_desconto",
-     "data": "2026-05-21",
-     "id": "cupons_desconto/79804",
-     "nome": "Celular Samsung Galaxy S26 Ultra 5G, 512GB, 12GB RAM - Violeta",
-     "preco": 5066.0,
-     "qtd": [
-      0.005,
-      "kg"
-     ],
-     "url": "https://t.me/cupons_desconto/79804"
-    },
     {
      "canal": "cupons_desconto",
      "data": "2026-05-22",
@@ -55572,6 +55557,18 @@
       "kg"
      ],
      "url": "https://t.me/cupons_desconto/85100"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-12-27",
+     "id": "cupons_desconto/85614",
+     "nome": "Frete grátis Smartphone Samsung Galaxy S26 FE 128GB 5G",
+     "preco": 2698.6,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/cupons_desconto/85614"
     },
     {
      "canal": "pelandobr",
@@ -55816,30 +55813,6 @@
     {
      "canal": "pechinchou",
      "data": "2026-11-26",
-     "id": "pechinchou/240902",
-     "nome": "Smartphone Samsung Galaxy S26 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla, Tela ",
-     "preco": 5799.0,
-     "qtd": [
-      0.005,
-      "kg"
-     ],
-     "url": "https://t.me/pechinchou/240902"
-    },
-    {
-     "canal": "pechinchou",
-     "data": "2026-11-26",
-     "id": "pechinchou/241049",
-     "nome": "APP Smartphone Samsung Galaxy S26 256GB Azul - 5G + Fone de Ouvido Bluetooth Gal",
-     "preco": 4096.0,
-     "qtd": [
-      0.005,
-      "kg"
-     ],
-     "url": "https://t.me/pechinchou/241049"
-    },
-    {
-     "canal": "pechinchou",
-     "data": "2026-11-26",
      "id": "pechinchou/241051",
      "nome": "Smartphone Samsung Galaxy S26+ 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Tripla de ",
      "preco": 3994.0,
@@ -56052,6 +56025,30 @@
       "kg"
      ],
      "url": "https://t.me/pechinchou/247097"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-22",
+     "id": "pechinchou/247794",
+     "nome": "Smartphone Samsung Galaxy S26 FE 128GB 5G 8GB RAM Azul Cobalto 6,7 Câm. Tripla +",
+     "preco": 2998.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/247794"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-27",
+     "id": "pechinchou/248436",
+     "nome": "Smartphone Samsung Galaxy S26 FE 128GB 5G 8GB RAM Grafite 6,7 Câm. Tripla + Self",
+     "preco": 2698.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/248436"
     },
     {
      "canal": "gurudaspromos",
@@ -133025,18 +133022,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-20T14:00:40.981250+00:00",
-   "final": 824.4,
-   "link": "https://tecno.click/whq",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Moto Watch Smartwatch Polar com GPS e Bateria de 13 Dias",
-   "normal": 824.4,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15803"
-  },
-  {
    "canal": "pelandobr",
    "data": "2026-12-20T14:30:31.209174+00:00",
    "final": 249.0,
@@ -136510,6 +136495,9 @@
   "220v 9000 ar btu condicionado eco frio inverter|1840": {
    "pechinchou": "2026-12-27T20:50:44.830295+00:00"
   },
+  "256gb 5g ai camera galaxy s26 samsung tripla|3900": {
+   "achadosdotb": "2026-12-28T14:10:27.314449+00:00"
+  },
   "256gb 5g bluetooth buds core fone galaxy ouvido|3240": {
    "pechinchou": "2026-12-28T13:40:36.735353+00:00"
   },
@@ -136518,6 +136506,9 @@
   },
   "256gb 8gb a17 amoled galaxy ram samsung super|1160": {
    "achadosdotb": "2026-12-27T22:40:42.079621+00:00"
+  },
+  "256gb anc buds combo core fone galaxy s25|3240": {
+   "pelandobr": "2026-12-28T14:10:27.312861+00:00"
   },
   "256gb buds core desconto galaxy prata s25|3240": {
    "achadosdotb": "2026-12-28T13:30:31.994722+00:00"
@@ -136746,31 +136737,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T14:00:29.773734+00:00"
+   "ultimo_ok": "2026-12-28T14:10:26.242196+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T14:00:29.154128+00:00"
+   "ultimo_ok": "2026-12-28T14:10:25.662005+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T14:00:30.383333+00:00"
+   "ultimo_ok": "2026-12-28T14:10:26.795237+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T14:00:30.658792+00:00"
+   "ultimo_ok": "2026-12-28T14:10:27.021907+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T14:00:30.992245+00:00"
+   "ultimo_ok": "2026-12-28T14:10:27.290432+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T14:00:30.141080+00:00"
+   "ultimo_ok": "2026-12-28T14:10:26.554067+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T14:00:29.439849+00:00"
+   "ultimo_ok": "2026-12-28T14:10:25.890890+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -136781,7 +136772,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-28T11:00:33-03:00",
+ "ultima_execucao": "2026-12-28T11:10:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -137385,8 +137376,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16341",
-   "achadosdotb/16342",
    "achadosdotb/16343",
    "achadosdotb/16344",
    "achadosdotb/16345",
@@ -137684,7 +137673,9 @@
    "achadosdotb/16637",
    "achadosdotb/16638",
    "achadosdotb/16639",
-   "achadosdotb/16640"
+   "achadosdotb/16640",
+   "achadosdotb/16641",
+   "achadosdotb/16642"
   ],
   "cupons_desconto": [
    "cupons_desconto/85334",
@@ -137989,7 +137980,6 @@
    "cupons_desconto/85633"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56593",
    "gurudaspromos/56594",
    "gurudaspromos/56595",
    "gurudaspromos/56596",
@@ -138288,7 +138278,8 @@
    "gurudaspromos/56889",
    "gurudaspromos/56890",
    "gurudaspromos/56891",
-   "gurudaspromos/56892"
+   "gurudaspromos/56892",
+   "gurudaspromos/56893"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20530",
@@ -138895,11 +138886,6 @@
    "passageirodeprimeira/30336"
   ],
   "pechinchou": [
-   "pechinchou/248298",
-   "pechinchou/248299",
-   "pechinchou/248300",
-   "pechinchou/248301",
-   "pechinchou/248302",
    "pechinchou/248303",
    "pechinchou/248304",
    "pechinchou/248305",
@@ -139194,11 +139180,14 @@
    "pechinchou/248595",
    "pechinchou/248596",
    "pechinchou/248597",
-   "pechinchou/248598"
+   "pechinchou/248598",
+   "pechinchou/248599",
+   "pechinchou/248600",
+   "pechinchou/248601",
+   "pechinchou/248602",
+   "pechinchou/248603"
   ],
   "pelandobr": [
-   "pelandobr/106687",
-   "pelandobr/106688",
    "pelandobr/106689",
    "pelandobr/106690",
    "pelandobr/106691",
@@ -139496,7 +139485,9 @@
    "pelandobr/106983",
    "pelandobr/106984",
    "pelandobr/106985",
-   "pelandobr/106986"
+   "pelandobr/106986",
+   "pelandobr/106987",
+   "pelandobr/106988"
   ]
  }
 }
