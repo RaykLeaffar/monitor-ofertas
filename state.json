@@ -436,7 +436,6 @@
    "SAUDADE30": "2026-12-22T22:30:28.988250+00:00",
    "TEL200": "2026-12-22T20:40:25.681515+00:00",
    "TEL500": "2026-12-27T15:30:30.936296+00:00",
-   "TOMA150": "2026-12-21T15:30:31.329167+00:00",
    "TOMA300": "2026-12-22T00:50:27.540534+00:00",
    "UD5FULL": "2026-12-22T17:10:23.287738+00:00",
    "WHP150": "2026-12-24T12:40:28.265029+00:00",
@@ -469,6 +468,7 @@
    "HSMELI": "2026-12-21T15:40:26.151526+00:00",
    "ICMELI": "2026-12-21T18:30:26.435255+00:00",
    "IDMELI356": "2026-12-23T18:30:27.545487+00:00",
+   "KITSDEPRESENTE": "2026-12-28T15:30:27.808273+00:00",
    "LEVEAGORA": "2026-12-26T16:00:26.775595+00:00",
    "LEVEAGORA18": "2026-12-22T17:30:28.173980+00:00",
    "LEVEAGORA25": "2026-12-22T13:30:29.725226+00:00",
@@ -562,12 +562,12 @@
   }
  },
  "paginas": {
-  "buscape:gree g-side 12000": "2026-12-28T15:00:47.846127+00:00",
+  "buscape:gree g-side 12000": "2026-12-28T15:30:32.248431+00:00",
   "buscape:jbl boombox 3": "2026-12-28T15:20:37.504516+00:00",
   "buscape:jbl boombox 4": "2026-12-28T15:20:37.101572+00:00",
   "buscape:lava louças 10 serviços": "2026-12-28T15:20:25.924678+00:00",
   "buscape:lava louças 14 serviços": "2026-12-28T15:20:30.188731+00:00",
-  "buscape:midea ai ecomaster 12000": "2026-12-28T15:00:44.588500+00:00",
+  "buscape:midea ai ecomaster 12000": "2026-12-28T15:30:29.816860+00:00",
   "buscape:playstation 5 digital": "2026-12-28T15:20:24.378403+00:00",
   "buscape:xiaomi robot vacuum s40": "2026-12-28T15:20:25.565622+00:00",
   "buscape:xiaomi robot vacuum x20 pro": "2026-12-28T15:20:25.163444+00:00"
@@ -593,36 +593,6 @@
    "ultimos": [
     {
      "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582981172",
-     "preco": 2518.2,
-     "quando": "2026-12-28T09:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582568034",
-     "preco": 2510.96,
-     "quando": "2026-12-28T09:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1565233029",
-     "preco": 2350.32,
-     "quando": "2026-12-28T09:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1564172661",
-     "preco": 3386.47,
-     "quando": "2026-12-28T10:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1571191342",
-     "preco": 2510.96,
-     "quando": "2026-12-28T10:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1584655817",
      "preco": 2829.9,
      "quando": "2026-12-28T10:00-03:00"
@@ -770,6 +740,36 @@
      "link": "https://www.buscape.com.br/lead?oid=1565233029",
      "preco": 2350.32,
      "quando": "2026-12-28T12:00-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1571191342",
+     "preco": 2510.96,
+     "quando": "2026-12-28T12:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1584655817",
+     "preco": 2829.9,
+     "quando": "2026-12-28T12:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1582981172",
+     "preco": 2518.2,
+     "quando": "2026-12-28T12:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1582568034",
+     "preco": 2510.96,
+     "quando": "2026-12-28T12:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1565233029",
+     "preco": 2350.32,
+     "quando": "2026-12-28T12:30-03:00"
     }
    ]
   },
@@ -794,54 +794,6 @@
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvca12m5-38ezvca12m5",
      "preco": 2389.99,
-     "quando": "2026-12-28T10:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-quente-frio-inverter-42ezvca12m5-38ezvca12m5",
-     "preco": 2825.76,
-     "quando": "2026-12-28T10:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1563092753",
-     "preco": 3118.53,
-     "quando": "2026-12-28T10:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1584769921",
-     "preco": 2988.9,
-     "quando": "2026-12-28T10:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1543935859",
-     "preco": 3221.11,
-     "quando": "2026-12-28T10:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1562671089",
-     "preco": 3060.05,
-     "quando": "2026-12-28T10:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvcc12m5-38ezvcc12m5",
-     "preco": 2677.86,
-     "quando": "2026-12-28T11:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-quente-frio-inverter-42emvqa12m5-38emvqa12m5",
-     "preco": 2744.1,
-     "quando": "2026-12-28T11:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvca12m5-38ezvca12m5",
-     "preco": 2389.99,
      "quando": "2026-12-28T11:00-03:00"
     },
     {
@@ -969,6 +921,54 @@
      "link": "https://www.buscape.com.br/lead?oid=1543935859",
      "preco": 3221.11,
      "quando": "2026-12-28T12:00-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvcc12m5-38ezvcc12m5",
+     "preco": 2677.86,
+     "quando": "2026-12-28T12:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-quente-frio-inverter-42emvqa12m5-38emvqa12m5",
+     "preco": 2679.0,
+     "quando": "2026-12-28T12:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvca12m5-38ezvca12m5",
+     "preco": 2389.99,
+     "quando": "2026-12-28T12:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-quente-frio-inverter-42ezvca12m5-38ezvca12m5",
+     "preco": 2793.28,
+     "quando": "2026-12-28T12:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1563092753",
+     "preco": 3118.53,
+     "quando": "2026-12-28T12:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1584769921",
+     "preco": 2988.9,
+     "quando": "2026-12-28T12:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1543935859",
+     "preco": 3221.11,
+     "quando": "2026-12-28T12:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1562671089",
+     "preco": 3060.05,
+     "quando": "2026-12-28T12:30-03:00"
     }
    ]
   },
@@ -136557,6 +136557,9 @@
   "144hz 24 full gamer hd ips lg monitor|480": {
    "achadosdotb": "2026-12-27T23:00:32.324166+00:00"
   },
+  "144hz 27 645 full hd ips lg monitor|640": {
+   "achadosdotb": "2026-12-28T15:30:32.602399+00:00"
+  },
   "16 256gb 3 8gb core hp notebook ssd|2760": {
    "achadosdotb": "2026-12-28T14:30:32.703536+00:00"
   },
@@ -136844,9 +136847,6 @@
   "c214 cadeira gamer hela redragon|420": {
    "achadosdotb": "2026-12-28T13:50:38.452611+00:00"
   },
-  "cadeiras cara duas ganha ja jantar novas outra|920": {
-   "gurudaspromos": "2026-12-27T15:20:49.310041+00:00"
-  },
   "camera full hd im5 intelbras noturna sc visao|320": {
    "achadosdotb": "2026-12-28T12:50:45.340352+00:00"
   },
@@ -136872,42 +136872,42 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T15:20:23.045404+00:00"
+   "ultimo_ok": "2026-12-28T15:30:28.891692+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T15:20:22.505638+00:00"
+   "ultimo_ok": "2026-12-28T15:30:28.387561+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T15:20:23.702253+00:00"
+   "ultimo_ok": "2026-12-28T15:30:29.396746+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T15:20:24.075440+00:00"
+   "ultimo_ok": "2026-12-28T15:30:29.604760+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T15:20:24.378334+00:00"
+   "ultimo_ok": "2026-12-28T15:30:29.816736+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T15:20:23.315857+00:00"
+   "ultimo_ok": "2026-12-28T15:30:29.153803+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T15:20:22.761477+00:00"
+   "ultimo_ok": "2026-12-28T15:30:28.650227+00:00"
   },
   "Buscapé": {
    "falhas": 0,
    "ultimo_erro": "'midea ai ecomaster 12000': 403 Client Error: Forbidden for url: https://www.buscape.com.br/search?q=midea+ai+ecomaster+12000; 'gree g-side 12000': 403 Client Error: Forbidden for url: https://www.bus",
-   "ultimo_ok": "2026-12-28T15:20:37.858278+00:00"
+   "ultimo_ok": "2026-12-28T15:30:32.565902+00:00"
   }
  },
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-28T12:20:39-03:00",
+ "ultima_execucao": "2026-12-28T12:30:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -137516,8 +137516,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16363",
-   "achadosdotb/16364",
    "achadosdotb/16365",
    "achadosdotb/16366",
    "achadosdotb/16367",
@@ -137815,7 +137813,9 @@
    "achadosdotb/16659",
    "achadosdotb/16660",
    "achadosdotb/16661",
-   "achadosdotb/16662"
+   "achadosdotb/16662",
+   "achadosdotb/16663",
+   "achadosdotb/16664"
   ],
   "cupons_desconto": [
    "cupons_desconto/85338",
@@ -138120,7 +138120,6 @@
    "cupons_desconto/85637"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56600",
    "gurudaspromos/56601",
    "gurudaspromos/56602",
    "gurudaspromos/56603",
@@ -138419,7 +138418,8 @@
    "gurudaspromos/56896",
    "gurudaspromos/56897",
    "gurudaspromos/56898",
-   "gurudaspromos/56899"
+   "gurudaspromos/56899",
+   "gurudaspromos/56900"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20531",
@@ -139026,9 +139026,6 @@
    "passageirodeprimeira/30338"
   ],
   "pechinchou": [
-   "pechinchou/248316",
-   "pechinchou/248317",
-   "pechinchou/248318",
    "pechinchou/248319",
    "pechinchou/248320",
    "pechinchou/248321",
@@ -139325,11 +139322,12 @@
    "pechinchou/248613",
    "pechinchou/248614",
    "pechinchou/248615",
-   "pechinchou/248617"
+   "pechinchou/248617",
+   "pechinchou/248618",
+   "pechinchou/248619",
+   "pechinchou/248620"
   ],
   "pelandobr": [
-   "pelandobr/106698",
-   "pelandobr/106699",
    "pelandobr/106700",
    "pelandobr/106701",
    "pelandobr/106702",
@@ -139627,7 +139625,9 @@
    "pelandobr/106994",
    "pelandobr/106995",
    "pelandobr/106996",
-   "pelandobr/106997"
+   "pelandobr/106997",
+   "pelandobr/106998",
+   "pelandobr/106999"
   ]
  }
 }
