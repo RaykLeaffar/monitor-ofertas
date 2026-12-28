@@ -424,12 +424,14 @@
    "CONSTRU50OFF": "2026-12-22T19:40:24.884530+00:00",
    "CUPOMDIAAMAC": "2026-12-23T13:20:24.318830+00:00",
    "CUPOMDIADOCE": "2026-12-22T13:20:25.117137+00:00",
+   "CUPOMDIATIXAN": "2026-12-28T13:30:26.265894+00:00",
    "CUPOMESCOVA10": "2026-12-21T19:50:23.340154+00:00",
    "CUPOMLENCOL": "2026-12-21T17:40:23.292104+00:00",
    "IPHONE200": "2026-12-23T22:50:26.659991+00:00",
    "LU150": "2026-12-27T01:36:25.567742+00:00",
    "LU250": "2026-12-26T17:10:25.379988+00:00",
    "LU300": "2026-12-27T00:10:18.912635+00:00",
+   "MAGA300": "2026-12-28T13:30:26.265894+00:00",
    "MGSHLEQUE20": "2026-12-21T15:10:21.699381+00:00",
    "MGSHOPGRACALOR10": "2026-12-27T17:40:23.296637+00:00",
    "RELOGIO300": "2026-12-27T14:40:25.815303+00:00",
@@ -567,12 +569,12 @@
   }
  },
  "paginas": {
-  "buscape:gree g-side 12000": "2026-12-28T13:00:37.213688+00:00",
+  "buscape:gree g-side 12000": "2026-12-28T13:30:31.493295+00:00",
   "buscape:jbl boombox 3": "2026-12-28T13:20:39.536265+00:00",
   "buscape:jbl boombox 4": "2026-12-28T13:20:39.173322+00:00",
   "buscape:lava louças 10 serviços": "2026-12-28T13:20:29.333472+00:00",
   "buscape:lava louças 14 serviços": "2026-12-28T13:20:32.915943+00:00",
-  "buscape:midea ai ecomaster 12000": "2026-12-28T13:00:34.810694+00:00",
+  "buscape:midea ai ecomaster 12000": "2026-12-28T13:30:28.606112+00:00",
   "buscape:playstation 5 digital": "2026-12-28T13:20:27.554628+00:00",
   "buscape:xiaomi robot vacuum s40": "2026-12-28T13:20:29.024232+00:00",
   "buscape:xiaomi robot vacuum x20 pro": "2026-12-28T13:20:28.653379+00:00"
@@ -598,36 +600,6 @@
    "ultimos": [
     {
      "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1564172661",
-     "preco": 3386.47,
-     "quando": "2026-12-28T08:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1571191342",
-     "preco": 2510.96,
-     "quando": "2026-12-28T08:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1584655817",
-     "preco": 2829.9,
-     "quando": "2026-12-28T08:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582981172",
-     "preco": 2518.2,
-     "quando": "2026-12-28T08:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1582568034",
-     "preco": 2510.96,
-     "quando": "2026-12-28T08:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/lead?oid=1565233029",
      "preco": 2350.32,
      "quando": "2026-12-28T08:00-03:00"
@@ -775,6 +747,36 @@
      "link": "https://www.buscape.com.br/lead?oid=1565233029",
      "preco": 2350.32,
      "quando": "2026-12-28T10:00-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1571191342",
+     "preco": 2510.96,
+     "quando": "2026-12-28T10:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1584655817",
+     "preco": 2829.9,
+     "quando": "2026-12-28T10:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1582981172",
+     "preco": 2518.2,
+     "quando": "2026-12-28T10:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1582568034",
+     "preco": 2510.96,
+     "quando": "2026-12-28T10:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1565233029",
+     "preco": 2350.32,
+     "quando": "2026-12-28T10:30-03:00"
     }
    ]
   },
@@ -795,54 +797,6 @@
     "quando": "2026-12-06T06:10-03:00"
    },
    "ultimos": [
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvca12m5-38ezvca12m5",
-     "preco": 2389.99,
-     "quando": "2026-12-28T08:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-quente-frio-inverter-42ezvca12m5-38ezvca12m5",
-     "preco": 2825.76,
-     "quando": "2026-12-28T08:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1563092753",
-     "preco": 3118.53,
-     "quando": "2026-12-28T08:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1584769921",
-     "preco": 2988.9,
-     "quando": "2026-12-28T08:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1543935859",
-     "preco": 3221.11,
-     "quando": "2026-12-28T08:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/lead?oid=1562671089",
-     "preco": 3060.05,
-     "quando": "2026-12-28T08:30-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvcc12m5-38ezvcc12m5",
-     "preco": 2495.16,
-     "quando": "2026-12-28T09:00-03:00"
-    },
-    {
-     "fonte": "Buscapé",
-     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-quente-frio-inverter-42emvqa12m5-38emvqa12m5",
-     "preco": 2744.1,
-     "quando": "2026-12-28T09:00-03:00"
-    },
     {
      "fonte": "Buscapé",
      "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvca12m5-38ezvca12m5",
@@ -974,6 +928,54 @@
      "link": "https://www.buscape.com.br/lead?oid=1562671089",
      "preco": 3060.05,
      "quando": "2026-12-28T10:00-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvcc12m5-38ezvcc12m5",
+     "preco": 2677.86,
+     "quando": "2026-12-28T10:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-midea-ai-ecomaster-12000-btus-quente-frio-inverter-42emvqa12m5-38emvqa12m5",
+     "preco": 2744.1,
+     "quando": "2026-12-28T10:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-frio-inverter-42ezvca12m5-38ezvca12m5",
+     "preco": 2389.99,
+     "quando": "2026-12-28T10:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/ar-condicionado/ar-condicionado-split-hi-wall-springer-midea-ai-ecomaster-12000-btus-quente-frio-inverter-42ezvca12m5-38ezvca12m5",
+     "preco": 2825.76,
+     "quando": "2026-12-28T10:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1563092753",
+     "preco": 3118.53,
+     "quando": "2026-12-28T10:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1584769921",
+     "preco": 2988.9,
+     "quando": "2026-12-28T10:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1543935859",
+     "preco": 3221.11,
+     "quando": "2026-12-28T10:30-03:00"
+    },
+    {
+     "fonte": "Buscapé",
+     "link": "https://www.buscape.com.br/lead?oid=1562671089",
+     "preco": 3060.05,
+     "quando": "2026-12-28T10:30-03:00"
     }
    ]
   },
@@ -60974,6 +60976,548 @@
      "preco": 3908.7,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/53426"
+    }
+   ]
+  },
+  "256gb buds core desconto galaxy prata s25": {
+   "quando": "2026-12-28T13:30:33.631220+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-05-27",
+     "id": "cupons_desconto/65802",
+     "nome": "Samsung Galaxy S25 5G 256GB 12GB Câmera Tripla - Prata",
+     "preco": 3703.75,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/cupons_desconto/65802"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-08-20",
+     "id": "cupons_desconto/69570",
+     "nome": "Samsung Galaxy S25 5G 256GB Galaxy AI Prata 62 12GB RAM Câm Tripla 50+12+10MP Ba",
+     "preco": 3928.7,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/cupons_desconto/69570"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-03-07",
+     "id": "cupons_desconto/77659",
+     "nome": "Smartphone Samsung Galaxy S25+ 5G, 256GB, 12GB RAM, Câmera Tripla de 50+12+10, T",
+     "preco": 3939.1,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/cupons_desconto/77659"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-03-22",
+     "id": "cupons_desconto/78126",
+     "nome": "Magalu Samsung Galaxy S25 5G 256GB Galaxy AI Prata 6,2 12GB RAM Câm. Tripla 50+1",
+     "preco": 3524.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/cupons_desconto/78126"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-10-06",
+     "id": "cupons_desconto/83570",
+     "nome": "Celular Samsung Galaxy S25+ 5G 256GB 12GB RAM Câmera Tripla de 50+12+10 Tela Gra",
+     "preco": 3998.55,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/cupons_desconto/83570"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-11-07",
+     "id": "cupons_desconto/84344",
+     "nome": "Celular Samsung Galaxy S25 Ultra 5g 256gb 12gb Câm Quád Cor Prata",
+     "preco": 4884.82,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/cupons_desconto/84344"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-11-26",
+     "id": "cupons_desconto/84838",
+     "nome": "OFERTA RELÂMPAGO Celular Samsung Galaxy S25 5G 256GB 12GB RAM Câmera Tripla de 5",
+     "preco": 2999.2,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/cupons_desconto/84838"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-08-23",
+     "id": "pelandobr/78083",
+     "nome": "294 - Samsung Galaxy S25 5G 256GB Galaxy AI Prata 6,2 12GB RAM Câm. Tripla 50+12",
+     "preco": 3800.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/78083"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-08-26",
+     "id": "pelandobr/78215",
+     "nome": "CORREEEEE 66 - Galaxy S25 5G 256GB 12GB RAM Câm. Tripla 6.2 Azul + Galaxy Watch8",
+     "preco": 4007.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/78215"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-10-20",
+     "id": "pelandobr/80404",
+     "nome": "406 - Galaxy S25 5G 256GB 12GB Câmera Tripla Prata",
+     "preco": 3652.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/80404"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-12-01",
+     "id": "pelandobr/82162",
+     "nome": "219 - Samsung Galaxy S25 5G 256GB Prata 12GB RAM",
+     "preco": 3369.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/82162"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-12-17",
+     "id": "pelandobr/82846",
+     "nome": "222 - Samsung Galaxy S25 Ultra 5G 256GB 12GB Prata",
+     "preco": 5399.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/82846"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-12-21",
+     "id": "pelandobr/82975",
+     "nome": "272 - Smartphone Samsung Galaxy S25 Ultra 5G 256GB 12GB RAM Cor Prata",
+     "preco": 4898.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/82975"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2025-12-21",
+     "id": "pelandobr/82979",
+     "nome": "225 - Samsung Galaxy S25 Ultra 5G 256GB 12GB RAM Prata",
+     "preco": 4898.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/82979"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-01-06",
+     "id": "pelandobr/83663",
+     "nome": "283 - c.ouro Smartphone Samsung Galaxy S25 5G 256GB Prata 12GB RAM",
+     "preco": 3338.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/83663"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-01-09",
+     "id": "pelandobr/83761",
+     "nome": "214 - Samsung Galaxy S25 5G 256GB Prata 12GB RAM",
+     "preco": 3148.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/83761"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-01-09",
+     "id": "pelandobr/83778",
+     "nome": "254 - Samsung Galaxy S25 5G 256GB Galaxy AI Prata 6,2 12GB RAM Câm. Tripla 50+12",
+     "preco": 3238.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/83778"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-01-10",
+     "id": "pelandobr/83820",
+     "nome": "235 - Cliente Ouro Samsung Galaxy S25 5G 256GB Galaxy AI Prata 6,2 12GB RAM Câm.",
+     "preco": 3193.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/83820"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-03-08",
+     "id": "pelandobr/86211",
+     "nome": "232 - Samsung Galaxy S25+ 5G 256GB 12GB RAM Azul, Prata e Azul Marinho",
+     "preco": 4139.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/86211"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-26",
+     "id": "pelandobr/103062",
+     "nome": "Celular Samsung Galaxy S25 5G, 256GB, Prata",
+     "preco": 2799.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/103062"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-26",
+     "id": "pelandobr/103073",
+     "nome": "Celular Samsung Galaxy S25 5G, 256GB, Prata",
+     "preco": 2999.2,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/103073"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-11-26",
+     "id": "pelandobr/103127",
+     "nome": "Celular Samsung Galaxy S25 5G, 256GB, Prata",
+     "preco": 2999.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/103127"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-02",
+     "id": "pelandobr/104044",
+     "nome": "Smartphone Samsung Galaxy S25 256GB Prata - 5G + Smartwatch Samsung Galaxy Watch",
+     "preco": 3917.4,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/104044"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-05",
+     "id": "pelandobr/104434",
+     "nome": "Smartphone Samsung Galaxy S25 256GB Prata",
+     "preco": 3917.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/104434"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-12",
+     "id": "pelandobr/105335",
+     "nome": "Celular Samsung Galaxy S25 5G, 256GB, Prata",
+     "preco": 3304.61,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pelandobr/105335"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-06-04",
+     "id": "pechinchou/199375",
+     "nome": "Samsung Galaxy S25 Ultra 5G 256GB Galaxy AI Titânio Prata 6,9 12GB RAM Câm. Quád",
+     "preco": 4679.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/199375"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-06-08",
+     "id": "pechinchou/199948",
+     "nome": "Smartphone Samsung Galaxy S25 Ultra 256gb 5g - Titânio Prata, Com Caneta S Pen, ",
+     "preco": 4679.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/199948"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-06-17",
+     "id": "pechinchou/201600",
+     "nome": "Smartphone Samsung Galaxy S25+ 5g, 256gb, 12gb Ram, Câmera Tripla De 50+12+10, T",
+     "preco": 4099.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/201600"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-06-18",
+     "id": "pechinchou/201833",
+     "nome": "Smartphone Samsung Galaxy S25+ 5g, 256gb, 12gb Ram, Câmera Tripla De 50+12+10, T",
+     "preco": 4099.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/201833"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-07-01",
+     "id": "pechinchou/204571",
+     "nome": "Smartphone Samsung Galaxy S25+ 5g, 256gb, 12gb Ram, Câmera Tripla De 50+12+10, T",
+     "preco": 3839.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/204571"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-07-01",
+     "id": "pechinchou/204714",
+     "nome": "Smartphone Samsung Galaxy S25+ 5g, 256gb, 12gb Ram, Câmera Tripla De 50+12+10, T",
+     "preco": 3849.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/204714"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-08-13",
+     "id": "pechinchou/214498",
+     "nome": "Samsung Galaxy S25 5g, 256gb, 12gb, Câmera Tripla - Prata",
+     "preco": 3401.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/214498"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-08-19",
+     "id": "pechinchou/216011",
+     "nome": "Samsung Galaxy S25 5G, 256GB, 12GB, Câmera Tripla - Prata",
+     "preco": 3626.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/216011"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-08-20",
+     "id": "pechinchou/216290",
+     "nome": "Samsung Galaxy S25 5G, 256GB, 12GB, Câmera Tripla - Prata",
+     "preco": 3509.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/216290"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-21",
+     "id": "pechinchou/222887",
+     "nome": "Samsung Galaxy S25 5g, 256gb, 12gb, Câmera Tripla - Prata",
+     "preco": 3419.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/222887"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-09-22",
+     "id": "pechinchou/223248",
+     "nome": "Samsung Galaxy S25 5g, 256gb, 12gb, Câmera Tripla - Prata",
+     "preco": 3419.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/223248"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-07",
+     "id": "pechinchou/234237",
+     "nome": "Smartphone Samsung Galaxy S25 5g, 256gb, 12gb Ram, Câmera Tripla De 50+12+10, Te",
+     "preco": 3372.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/234237"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-24",
+     "id": "pechinchou/240326",
+     "nome": "Samsung Galaxy S25 5G 256GB Galaxy AI Prata 6,2 12GB RAM Câm. Tripla 50+12+10MP ",
+     "preco": 3219.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/240326"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-26",
+     "id": "pechinchou/240879",
+     "nome": "Smartphone Samsung Galaxy S25 5G, 256GB, 12GB RAM, Câmera Tripla de 50+12+10, Te",
+     "preco": 2799.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/240879"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-28",
+     "id": "pechinchou/242362",
+     "nome": "Samsung Galaxy S25 5G 256GB Galaxy AI Prata 6,2 12GB RAM Câm. Tripla 50+12+10MP ",
+     "preco": 3219.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/242362"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-30",
+     "id": "pechinchou/243113",
+     "nome": "Magalu Samsung Galaxy S25 5G 256GB Galaxy AI Prata 6,2 12GB RAM Câm. Tripla 50+1",
+     "preco": 3289.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/243113"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-30",
+     "id": "pechinchou/243237",
+     "nome": "Smartphone Samsung Galaxy S25 5G 256GB Galaxy AI Prata 6,2 12GB RAM Câm. Tripla ",
+     "preco": 3199.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/243237"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-04",
+     "id": "pechinchou/244002",
+     "nome": "Smartphone Samsung Galaxy S25 256GB Prata - 5G + Fone de Ouvido Bluetooth Samsun",
+     "preco": 3647.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/244002"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-04",
+     "id": "pechinchou/244004",
+     "nome": "Smartphone Samsung Galaxy S25 5G 256GB Galaxy AI Prata 6,2 12GB RAM Câm. Tripla ",
+     "preco": 3199.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/244004"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-07",
+     "id": "pechinchou/244462",
+     "nome": "Smartphone Samsung Galaxy S25 256GB Prata - 5G + Fone de Ouvido Bluetooth Samsun",
+     "preco": 3647.0,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/244462"
     }
    ]
   },
@@ -132480,18 +133024,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-20T13:30:30.503755+00:00",
-   "final": 1746.07,
-   "link": "https://tecno.click/fza",
-   "loja": "shopee",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "Smart TV AOC 50 4K UHD Roku 50U706678G",
-   "normal": 1709.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15801"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-20T14:00:40.981250+00:00",
    "final": 824.4,
    "link": "https://tecno.click/whq",
@@ -135770,6 +136302,19 @@
    "normal": 199.99,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/56881"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-28T13:30:33.631295+00:00",
+   "final": 3242.0,
+   "link": "https://tecno.click/eg4",
+   "loja": "magalu",
+   "minimo": 2799.0,
+   "motivo": "+16% do menor preço do histórico",
+   "nome": "Galaxy S25 256GB Prata + Buds Core com desconto",
+   "normal": 3626.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16635"
   }
  ],
  "radar_vistos": {
@@ -135957,6 +136502,9 @@
   "256gb 8gb a17 amoled galaxy ram samsung super|1160": {
    "achadosdotb": "2026-12-27T22:40:42.079621+00:00"
   },
+  "256gb buds core desconto galaxy prata s25|3240": {
+   "achadosdotb": "2026-12-28T13:30:31.994722+00:00"
+  },
   "276l compressor cycle defrost duplex esmaltec geladeira inverter|1480": {
    "pechinchou": "2026-12-28T12:10:24.734156+00:00"
   },
@@ -136043,6 +136591,9 @@
   },
   "4k 55 55s62r led semp smart tv uhd|2600": {
    "gurudaspromos": "2026-12-27T16:30:29.249330+00:00"
+  },
+  "4k 55 55t6c bluetooth google hdr10 hva polegadas|2520": {
+   "pechinchou": "2026-12-28T13:30:33.632723+00:00"
   },
   "4k 55 55un85cbpsa ai bwz lg nano smart|2280": {
    "pechinchou": "2026-12-27T21:30:32.388281+00:00"
@@ -136175,42 +136726,42 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T13:20:26.426902+00:00"
+   "ultimo_ok": "2026-12-28T13:30:27.431377+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T13:20:25.902726+00:00"
+   "ultimo_ok": "2026-12-28T13:30:26.896231+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T13:20:27.005562+00:00"
+   "ultimo_ok": "2026-12-28T13:30:27.965911+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T13:20:27.229978+00:00"
+   "ultimo_ok": "2026-12-28T13:30:28.213041+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T13:20:27.553394+00:00"
+   "ultimo_ok": "2026-12-28T13:30:28.606011+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T13:20:26.756760+00:00"
+   "ultimo_ok": "2026-12-28T13:30:27.707837+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T13:20:26.143713+00:00"
+   "ultimo_ok": "2026-12-28T13:30:27.133212+00:00"
   },
   "Buscapé": {
    "falhas": 0,
    "ultimo_erro": "'midea ai ecomaster 12000': 403 Client Error: Forbidden for url: https://www.buscape.com.br/search?q=midea+ai+ecomaster+12000; 'gree g-side 12000': 403 Client Error: Forbidden for url: https://www.bus",
-   "ultimo_ok": "2026-12-28T13:20:39.822035+00:00"
+   "ultimo_ok": "2026-12-28T13:30:31.973288+00:00"
   }
  },
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-28T10:20:39-03:00",
+ "ultima_execucao": "2026-12-28T10:30:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -136809,8 +137360,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16334",
-   "achadosdotb/16335",
    "achadosdotb/16336",
    "achadosdotb/16337",
    "achadosdotb/16338",
@@ -137108,7 +137657,9 @@
    "achadosdotb/16630",
    "achadosdotb/16631",
    "achadosdotb/16632",
-   "achadosdotb/16633"
+   "achadosdotb/16633",
+   "achadosdotb/16634",
+   "achadosdotb/16635"
   ],
   "cupons_desconto": [
    "cupons_desconto/85334",
@@ -137413,7 +137964,6 @@
    "cupons_desconto/85633"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56590",
    "gurudaspromos/56591",
    "gurudaspromos/56592",
    "gurudaspromos/56593",
@@ -137712,7 +138262,8 @@
    "gurudaspromos/56886",
    "gurudaspromos/56887",
    "gurudaspromos/56888",
-   "gurudaspromos/56889"
+   "gurudaspromos/56889",
+   "gurudaspromos/56890"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20529",
@@ -138319,9 +138870,6 @@
    "passageirodeprimeira/30335"
   ],
   "pechinchou": [
-   "pechinchou/248282",
-   "pechinchou/248283",
-   "pechinchou/248284",
    "pechinchou/248285",
    "pechinchou/248286",
    "pechinchou/248287",
@@ -138618,10 +139166,12 @@
    "pechinchou/248578",
    "pechinchou/248579",
    "pechinchou/248581",
-   "pechinchou/248582"
+   "pechinchou/248582",
+   "pechinchou/248583",
+   "pechinchou/248584",
+   "pechinchou/248585"
   ],
   "pelandobr": [
-   "pelandobr/106681",
    "pelandobr/106682",
    "pelandobr/106683",
    "pelandobr/106684",
@@ -138920,7 +139470,8 @@
    "pelandobr/106977",
    "pelandobr/106978",
    "pelandobr/106979",
-   "pelandobr/106980"
+   "pelandobr/106980",
+   "pelandobr/106981"
   ]
  }
 }
