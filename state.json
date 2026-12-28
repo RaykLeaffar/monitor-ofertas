@@ -364,7 +364,7 @@
    "NIIMBOTB1": "2026-12-22T12:10:24.850790+00:00",
    "NOTE400": "2026-12-28T18:10:23.790266+00:00",
    "PEST25": "2026-12-23T15:30:51.559373+00:00",
-   "PRIMEELETRO": "2026-12-28T19:00:32.584275+00:00",
+   "PRIMEELETRO": "2026-12-28T19:10:22.561033+00:00",
    "VENTILAR10": "2026-12-28T18:20:22.718786+00:00",
    "WOLFF20OFF": "2026-12-22T00:10:35.071233+00:00"
   },
@@ -118474,6 +118474,20 @@
     }
    ]
   },
+  "caindo fone orelha pra sem treinar": {
+   "quando": "2026-12-28T19:10:26.565701+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-28",
+     "id": "gurudaspromos/56934",
+     "nome": "PRA TREINAR SEM FONE CAINDO DA ORELHA",
+     "preco": 407.0,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56934"
+    }
+   ]
+  },
   "caixa go graves lg potentes som xboom xg8t": {
    "quando": "2026-12-27T14:40:30.739627+00:00",
    "regs": [
@@ -137668,6 +137682,18 @@
    "normal": 33.0,
    "nota": 55,
    "post": "https://t.me/pelandobr/107022"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-28T19:10:26.565735+00:00",
+   "final": 407.0,
+   "link": "https://www.amazon.com.br/dp/B0CRT6HQ82?linkCode=sl1&tag=gurudaspro0b8-20",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "PRA TREINAR SEM FONE CAINDO DA ORELHA",
+   "normal": 407.0,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/56934"
   }
  ],
  "radar_vistos": {
@@ -137713,6 +137739,9 @@
   },
   "10 11l airfryer forno fritadeira receitas touch|380": {
    "pelandobr": "2026-12-27T19:30:31.529961+00:00"
+  },
+  "10 amazfit bateria dias helio monitor sem strap|740": {
+   "achadosdotb": "2026-12-28T19:10:25.750228+00:00"
   },
   "10 antiaderente ceramica jogo panelas pecas|280": {
    "pelandobr": "2026-12-27T20:20:38.685489+00:00"
@@ -138130,6 +138159,9 @@
   "c214 cadeira gamer hela redragon|420": {
    "achadosdotb": "2026-12-28T13:50:38.452611+00:00"
   },
+  "caindo fone orelha pra sem treinar|400": {
+   "gurudaspromos": "2026-12-28T19:10:25.752469+00:00"
+  },
   "calvin camiseta klein piquet|120": {
    "gurudaspromos": "2026-12-28T17:50:40.452536+00:00"
   },
@@ -138170,31 +138202,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T19:00:34.014044+00:00"
+   "ultimo_ok": "2026-12-28T19:10:23.734000+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T19:00:33.288650+00:00"
+   "ultimo_ok": "2026-12-28T19:10:23.150348+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T19:00:34.744717+00:00"
+   "ultimo_ok": "2026-12-28T19:10:24.378537+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T19:00:35.036136+00:00"
+   "ultimo_ok": "2026-12-28T19:10:25.054065+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T19:00:35.347192+00:00"
+   "ultimo_ok": "2026-12-28T19:10:25.729131+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T19:00:34.312198+00:00"
+   "ultimo_ok": "2026-12-28T19:10:24.060247+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T19:00:33.580711+00:00"
+   "ultimo_ok": "2026-12-28T19:10:23.443971+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -138205,7 +138237,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-28T16:00:39-03:00",
+ "ultima_execucao": "2026-12-28T16:10:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -138814,8 +138846,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16411",
-   "achadosdotb/16412",
    "achadosdotb/16413",
    "achadosdotb/16414",
    "achadosdotb/16415",
@@ -139113,7 +139143,9 @@
    "achadosdotb/16707",
    "achadosdotb/16708",
    "achadosdotb/16709",
-   "achadosdotb/16710"
+   "achadosdotb/16710",
+   "achadosdotb/16711",
+   "achadosdotb/16712"
   ],
   "cupons_desconto": [
    "cupons_desconto/85346",
@@ -139418,8 +139450,6 @@
    "cupons_desconto/85645"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56633",
-   "gurudaspromos/56634",
    "gurudaspromos/56635",
    "gurudaspromos/56636",
    "gurudaspromos/56637",
@@ -139717,7 +139747,9 @@
    "gurudaspromos/56929",
    "gurudaspromos/56930",
    "gurudaspromos/56931",
-   "gurudaspromos/56932"
+   "gurudaspromos/56932",
+   "gurudaspromos/56933",
+   "gurudaspromos/56934"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20534",
@@ -140324,9 +140356,6 @@
    "passageirodeprimeira/30342"
   ],
   "pechinchou": [
-   "pechinchou/248378",
-   "pechinchou/248379",
-   "pechinchou/248380",
    "pechinchou/248381",
    "pechinchou/248382",
    "pechinchou/248383",
@@ -140623,7 +140652,10 @@
    "pechinchou/248677",
    "pechinchou/248678",
    "pechinchou/248679",
-   "pechinchou/248680"
+   "pechinchou/248680",
+   "pechinchou/248681",
+   "pechinchou/248682",
+   "pechinchou/248683"
   ],
   "pelandobr": [
    "pelandobr/106731",
