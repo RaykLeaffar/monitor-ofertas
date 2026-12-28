@@ -509,7 +509,9 @@
    "CHINELO": "2026-12-21T22:30:23.586908+00:00",
    "CONVERSE20": "2026-12-23T00:00:33.863714+00:00"
   },
-  "outras": {},
+  "outras": {
+   "VOUVIRARNUU": "2026-12-28T11:10:23.488343+00:00"
+  },
   "shopee": {
    "5D3Z25UP": "2026-12-23T14:10:21.146850+00:00",
    "F1N4LD04N0SH0": "2026-12-23T04:00:49.476716+00:00",
@@ -135887,9 +135889,6 @@
   "209 99 anc buds core fone galaxy samsung|200": {
    "achadosdotb": "2026-12-27T21:10:29.775258+00:00"
   },
-  "20l espelhada mastercook micro midea ondas porta prata|460": {
-   "gurudaspromos": "2026-12-27T11:10:23.944889+00:00"
-  },
   "220v 9000 ar btu condicionado connect eco elgin|1780": {
    "pechinchou": "2026-12-27T22:20:43.736352+00:00"
   },
@@ -136084,31 +136083,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T11:00:29.963485+00:00"
+   "ultimo_ok": "2026-12-28T11:10:24.859267+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T11:00:29.375072+00:00"
+   "ultimo_ok": "2026-12-28T11:10:24.285372+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T11:00:30.593843+00:00"
+   "ultimo_ok": "2026-12-28T11:10:25.343521+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T11:00:30.830641+00:00"
+   "ultimo_ok": "2026-12-28T11:10:25.599018+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T11:00:31.065323+00:00"
+   "ultimo_ok": "2026-12-28T11:10:25.840175+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T11:00:30.323311+00:00"
+   "ultimo_ok": "2026-12-28T11:10:25.120665+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-28T11:00:29.622392+00:00"
+   "ultimo_ok": "2026-12-28T11:10:24.567269+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -136119,7 +136118,7 @@
  "telegram": {
   "offset": 617969580
  },
- "ultima_execucao": "2026-12-28T08:00:34-03:00",
+ "ultima_execucao": "2026-12-28T08:10:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -137012,8 +137011,6 @@
    "achadosdotb/16614"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85327",
-   "cupons_desconto/85328",
    "cupons_desconto/85329",
    "cupons_desconto/85330",
    "cupons_desconto/85331",
@@ -137311,10 +137308,11 @@
    "cupons_desconto/85623",
    "cupons_desconto/85624",
    "cupons_desconto/85625",
-   "cupons_desconto/85626"
+   "cupons_desconto/85626",
+   "cupons_desconto/85627",
+   "cupons_desconto/85628"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56569",
    "gurudaspromos/56570",
    "gurudaspromos/56571",
    "gurudaspromos/56572",
@@ -137613,7 +137611,8 @@
    "gurudaspromos/56865",
    "gurudaspromos/56866",
    "gurudaspromos/56867",
-   "gurudaspromos/56868"
+   "gurudaspromos/56868",
+   "gurudaspromos/56869"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20525",
@@ -137917,7 +137916,6 @@
    "melhoresdestinos/20823"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/30031",
    "passageirodeprimeira/30032",
    "passageirodeprimeira/30033",
    "passageirodeprimeira/30034",
@@ -138216,7 +138214,8 @@
    "passageirodeprimeira/30327",
    "passageirodeprimeira/30328",
    "passageirodeprimeira/30329",
-   "passageirodeprimeira/30330"
+   "passageirodeprimeira/30330",
+   "passageirodeprimeira/30331"
   ],
   "pechinchou": [
    "pechinchou/248249",
@@ -138521,8 +138520,6 @@
    "pechinchou/248548"
   ],
   "pelandobr": [
-   "pelandobr/106661",
-   "pelandobr/106662",
    "pelandobr/106663",
    "pelandobr/106664",
    "pelandobr/106665",
@@ -138820,7 +138817,9 @@
    "pelandobr/106957",
    "pelandobr/106958",
    "pelandobr/106959",
-   "pelandobr/106960"
+   "pelandobr/106960",
+   "pelandobr/106961",
+   "pelandobr/106962"
   ]
  }
 }
