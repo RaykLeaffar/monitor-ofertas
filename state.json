@@ -408,6 +408,7 @@
    "BEAUTY20": "2026-12-23T01:50:23.243875+00:00",
    "BOASFESTAS": "2026-12-24T14:30:27.214177+00:00",
    "BOASOFERTAS": "2026-12-24T19:10:47.046259+00:00",
+   "C20252026542513": "2026-12-29T23:20:25.150666+00:00",
    "CLIENTETOP": "2026-12-29T19:40:20.947072+00:00",
    "CLIENTEVIP": "2026-12-26T13:10:43.773442+00:00",
    "CUPOMRELAMPAGO25": "2026-12-28T13:20:25.208180+00:00",
@@ -428,7 +429,6 @@
    "MAISOFERTAS20": "2026-12-24T17:50:21.570915+00:00",
    "MAISOFERTAS35": "2026-12-23T14:50:44.066998+00:00",
    "MEGADESCONTO": "2026-12-23T13:30:32.034943+00:00",
-   "MELHORNATAL": "2026-12-22T23:10:31.630117+00:00",
    "MELI8W": "2026-12-24T14:30:27.214177+00:00",
    "MELICOMPRAAI": "2026-12-29T17:40:25.206433+00:00",
    "MELIGARANTE35": "2026-12-23T15:30:51.559373+00:00",
@@ -439,7 +439,7 @@
    "MELIOFF18": "2026-12-27T20:50:27.323751+00:00",
    "MELIOFF35": "2026-12-29T16:10:27.121970+00:00",
    "MELIOI": "2026-12-27T15:30:30.936296+00:00",
-   "MELISUPERCLUB": "2026-12-29T16:50:36.730502+00:00",
+   "MELISUPERCLUB": "2026-12-29T23:20:25.150666+00:00",
    "MELIWE": "2026-12-24T19:40:27.319056+00:00",
    "MERCADO": "2026-12-24T03:10:23.672583+00:00",
    "MILIKBS": "2026-12-27T23:10:36.137874+00:00",
@@ -98896,6 +98896,10 @@
     }
    ]
   },
+  "6 ac1082 bettdow fi full hd projetor wi": {
+   "quando": "2026-12-29T23:20:27.364345+00:00",
+   "regs": []
+  },
   "6 adidas amortecimento caminhada corrida runfalcon tenis": {
    "quando": "2026-12-26T15:50:46.238076+00:00",
    "regs": [
@@ -140335,18 +140339,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-21T23:10:30.844075+00:00",
-   "final": 3994.15,
-   "link": "https://tecno.click/tio",
-   "loja": "magalu",
-   "motivo": "sem histórico suficiente (2 promoções em 0 meses)",
-   "nome": "ASUS Vivobook 15 Core 5, 16GB RAM, SSD 512GB",
-   "normal": 3564.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/16021"
-  },
-  {
    "canal": "pelandobr",
    "data": "2026-12-21T23:40:26.987885+00:00",
    "final": 65.2,
@@ -143568,6 +143560,18 @@
    "normal": 1747.08,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16929"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-29T23:20:27.364376+00:00",
+   "final": 1059.0,
+   "link": "https://tecno.click/5kh",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Projetor Bettdow AC1082 Full HD com Wi-Fi 6",
+   "normal": 1059.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16932"
   }
  ],
  "radar_vistos": {
@@ -143903,6 +143907,9 @@
   "3s bluetooth fio grafite logitech master mouse mx|420": {
    "achadosdotb": "2026-12-29T19:20:30.821454+00:00"
   },
+  "3s bluetooth grafite logitech master mouse mx|420": {
+   "pelandobr": "2026-12-29T23:20:26.875237+00:00"
+  },
   "4 5 af01 airfryer interna litros luz prosdocimo|240": {
    "pechinchou": "2026-12-29T12:20:46.250660+00:00"
   },
@@ -144029,6 +144036,9 @@
   },
   "6 80w carro equilibrado jbl potente som triaxial|280": {
    "achadosdotb": "2026-12-29T18:40:41.087006+00:00"
+  },
+  "6 ac1082 bettdow fi full hd projetor wi|1060": {
+   "achadosdotb": "2026-12-29T23:20:26.876045+00:00"
   },
   "6 auto controle dualsense edicao grand gta limitada|600": {
    "pelandobr": "2026-12-29T19:10:25.555079+00:00"
@@ -144181,31 +144191,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:10:24.367074+00:00"
+   "ultimo_ok": "2026-12-29T23:20:26.039155+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:10:23.888895+00:00"
+   "ultimo_ok": "2026-12-29T23:20:25.599972+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:10:24.877096+00:00"
+   "ultimo_ok": "2026-12-29T23:20:26.459735+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:10:25.107315+00:00"
+   "ultimo_ok": "2026-12-29T23:20:26.644797+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:10:25.337784+00:00"
+   "ultimo_ok": "2026-12-29T23:20:26.852822+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:10:24.613007+00:00"
+   "ultimo_ok": "2026-12-29T23:20:26.256490+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:10:24.128129+00:00"
+   "ultimo_ok": "2026-12-29T23:20:25.826105+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -144216,7 +144226,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-29T20:10:26-03:00",
+ "ultima_execucao": "2026-12-29T20:20:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -144841,7 +144851,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16632",
    "achadosdotb/16633",
    "achadosdotb/16634",
    "achadosdotb/16635",
@@ -145140,7 +145149,8 @@
    "achadosdotb/16928",
    "achadosdotb/16929",
    "achadosdotb/16930",
-   "achadosdotb/16931"
+   "achadosdotb/16931",
+   "achadosdotb/16932"
   ],
   "cupons_desconto": [
    "cupons_desconto/85372",
@@ -145445,7 +145455,6 @@
    "cupons_desconto/85671"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56797",
    "gurudaspromos/56798",
    "gurudaspromos/56799",
    "gurudaspromos/56800",
@@ -145744,7 +145753,8 @@
    "gurudaspromos/57093",
    "gurudaspromos/57094",
    "gurudaspromos/57095",
-   "gurudaspromos/57096"
+   "gurudaspromos/57096",
+   "gurudaspromos/57097"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20542",
@@ -146351,7 +146361,6 @@
    "passageirodeprimeira/30365"
   ],
   "pechinchou": [
-   "pechinchou/248693",
    "pechinchou/248694",
    "pechinchou/248695",
    "pechinchou/248696",
@@ -146650,11 +146659,10 @@
    "pechinchou/248989",
    "pechinchou/248990",
    "pechinchou/248991",
-   "pechinchou/248992"
+   "pechinchou/248992",
+   "pechinchou/248993"
   ],
   "pelandobr": [
-   "pelandobr/106869",
-   "pelandobr/106870",
    "pelandobr/106871",
    "pelandobr/106872",
    "pelandobr/106873",
@@ -146952,7 +146960,9 @@
    "pelandobr/107165",
    "pelandobr/107166",
    "pelandobr/107167",
-   "pelandobr/107168"
+   "pelandobr/107168",
+   "pelandobr/107169",
+   "pelandobr/107170"
   ]
  }
 }
