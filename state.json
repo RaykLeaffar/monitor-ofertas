@@ -422,9 +422,10 @@
    "FORTUNAPRAIA": "2026-12-23T22:30:25.756946+00:00",
    "FRESQUINHO": "2026-12-28T13:10:25.867261+00:00",
    "IDMELI356": "2026-12-23T18:30:27.545487+00:00",
+   "JO2022026241523": "2026-12-29T23:40:25.077992+00:00",
    "KITSDEPRESENTE": "2026-12-28T15:30:27.808273+00:00",
    "LEVEAGORA": "2026-12-26T16:00:26.775595+00:00",
-   "LEVEAGORA35": "2026-12-23T16:20:22.173099+00:00",
+   "LEVEAGORA35": "2026-12-29T23:40:25.077992+00:00",
    "LIQUIDA": "2026-12-24T13:20:20.971614+00:00",
    "MAISOFERTAS20": "2026-12-24T17:50:21.570915+00:00",
    "MAISOFERTAS35": "2026-12-23T14:50:44.066998+00:00",
@@ -143683,6 +143684,9 @@
   "100hz 29 desconto lg livre mercado monitor polegadas|920": {
    "achadosdotb": "2026-12-29T20:50:26.909581+00:00"
   },
+  "1080p 30000 bettdow full hd lumens projetor|1520": {
+   "achadosdotb": "2026-12-29T23:40:26.953787+00:00"
+  },
   "1080p 320 ajuste full hd hp luz webcam|180": {
    "achadosdotb": "2026-12-29T19:50:29.666323+00:00"
   },
@@ -144229,31 +144233,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:30:44.628957+00:00"
+   "ultimo_ok": "2026-12-29T23:40:26.036437+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:30:43.985192+00:00"
+   "ultimo_ok": "2026-12-29T23:40:25.558458+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:30:45.291454+00:00"
+   "ultimo_ok": "2026-12-29T23:40:26.476298+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:30:45.577492+00:00"
+   "ultimo_ok": "2026-12-29T23:40:26.702456+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:30:45.903467+00:00"
+   "ultimo_ok": "2026-12-29T23:40:26.923389+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:30:44.971823+00:00"
+   "ultimo_ok": "2026-12-29T23:40:26.265482+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:30:44.297567+00:00"
+   "ultimo_ok": "2026-12-29T23:40:25.803677+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -144264,7 +144268,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-29T20:31:11-03:00",
+ "ultima_execucao": "2026-12-29T20:40:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -144889,8 +144893,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16636",
-   "achadosdotb/16637",
    "achadosdotb/16638",
    "achadosdotb/16639",
    "achadosdotb/16640",
@@ -145188,7 +145190,9 @@
    "achadosdotb/16932",
    "achadosdotb/16933",
    "achadosdotb/16934",
-   "achadosdotb/16935"
+   "achadosdotb/16935",
+   "achadosdotb/16936",
+   "achadosdotb/16937"
   ],
   "cupons_desconto": [
    "cupons_desconto/85372",
@@ -145493,7 +145497,6 @@
    "cupons_desconto/85671"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56799",
    "gurudaspromos/56800",
    "gurudaspromos/56801",
    "gurudaspromos/56802",
@@ -145792,7 +145795,8 @@
    "gurudaspromos/57095",
    "gurudaspromos/57096",
    "gurudaspromos/57097",
-   "gurudaspromos/57098"
+   "gurudaspromos/57098",
+   "gurudaspromos/57099"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20542",
@@ -146399,9 +146403,6 @@
    "passageirodeprimeira/30365"
   ],
   "pechinchou": [
-   "pechinchou/248696",
-   "pechinchou/248697",
-   "pechinchou/248698",
    "pechinchou/248699",
    "pechinchou/248700",
    "pechinchou/248701",
@@ -146698,7 +146699,10 @@
    "pechinchou/248992",
    "pechinchou/248993",
    "pechinchou/248994",
-   "pechinchou/248995"
+   "pechinchou/248995",
+   "pechinchou/248996",
+   "pechinchou/248997",
+   "pechinchou/248998"
   ],
   "pelandobr": [
    "pelandobr/106873",
