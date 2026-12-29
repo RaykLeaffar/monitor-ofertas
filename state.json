@@ -367,7 +367,8 @@
  "cupons_vistos": {
   "aliexpress": {
    "HYLXHLT": "2026-12-28T16:50:24.744642+00:00",
-   "IFPRBCKE": "2026-12-24T14:00:44.893875+00:00"
+   "IFPRBCKE": "2026-12-24T14:00:44.893875+00:00",
+   "KOOTION50": "2026-12-29T14:50:27.488225+00:00"
   },
   "amazon": {
    "150OFF": "2026-12-23T02:10:25.246305+00:00",
@@ -53373,6 +53374,10 @@
   },
   "250 38 55 barata cupom mais qled sai smart tcl tv": {
    "quando": "2026-12-17T21:20:40.667219+00:00",
+   "regs": []
+  },
+  "250 90 kootion sata3 ssd": {
+   "quando": "2026-12-29T14:50:30.322915+00:00",
    "regs": []
   },
   "250w autonomia caixa lg potencia som xboom xl7t": {
@@ -138095,18 +138100,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-21T14:40:43.605498+00:00",
-   "final": 2698.0,
-   "link": "https://tecno.click/qra",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Motorola Edge 60 Pro 256 GB cai de preço em oferta por até 12x sem juros",
-   "normal": 2698.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15917"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-21T14:50:39.620687+00:00",
    "final": 4231.08,
@@ -141264,6 +141257,18 @@
    "normal": 2489.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16827"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-29T14:50:30.322957+00:00",
+   "final": 250.9,
+   "link": "https://tecno.click/jzp",
+   "loja": "aliexpress",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Kootion SSD SATA3 - R$250,90",
+   "normal": 250.9,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16831"
   }
  ],
  "radar_vistos": {
@@ -141307,9 +141312,6 @@
   "1 2 670 jbl sb180 soundbar subwoofer|840": {
    "achadosdotb": "2026-12-28T22:00:46.128907+00:00"
   },
-  "1 3 aspirador karcher rcv robo|540": {
-   "achadosdotb": "2026-12-28T14:40:26.554666+00:00"
-  },
   "1 4 alarme anti arrombamento biometrica cartao chave|160": {
    "pechinchou": "2026-12-29T13:00:49.191781+00:00"
   },
@@ -141324,6 +141326,9 @@
   },
   "1080p 14 322 99 fhd monitor portatil|320": {
    "achadosdotb": "2026-12-28T19:20:45.243580+00:00"
+  },
+  "10h 5 bateria go ip68 jbl potente som|260": {
+   "achadosdotb": "2026-12-29T14:50:29.596712+00:00"
   },
   "11 13420h 15 165hz 16gb 4050 512gb 6|5900": {
    "pelandobr": "2026-12-28T21:40:26.509493+00:00"
@@ -141521,6 +141526,9 @@
   "24 android fi hd led smart tv weyon|740": {
    "achadosdotb": "2026-12-29T13:31:11.055831+00:00"
   },
+  "250 90 kootion sata3 ssd|260": {
+   "achadosdotb": "2026-12-29T14:50:29.597235+00:00"
+  },
   "256 48 galaxy gb grande magalu off preco|3900": {
    "achadosdotb": "2026-12-28T14:50:38.086043+00:00"
   },
@@ -141577,6 +141585,9 @@
   },
   "30 55 beneficio custo qled queda registra smart|2480": {
    "achadosdotb": "2026-12-29T14:40:22.311912+00:00"
+  },
+  "30 aparelho brasil ceramica jantar organico pecas petroleum|620": {
+   "pechinchou": "2026-12-29T14:50:30.325167+00:00"
   },
   "300 bluetooth cancelamento headset logitech ruido zone|300": {
    "achadosdotb": "2026-12-29T12:10:24.661198+00:00"
@@ -141863,31 +141874,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T14:40:21.462480+00:00"
+   "ultimo_ok": "2026-12-29T14:50:28.555787+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T14:40:21.007285+00:00"
+   "ultimo_ok": "2026-12-29T14:50:28.030587+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T14:40:21.890848+00:00"
+   "ultimo_ok": "2026-12-29T14:50:29.069804+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T14:40:22.087211+00:00"
+   "ultimo_ok": "2026-12-29T14:50:29.320317+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T14:40:22.293220+00:00"
+   "ultimo_ok": "2026-12-29T14:50:29.569773+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T14:40:21.688204+00:00"
+   "ultimo_ok": "2026-12-29T14:50:28.811124+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T14:40:21.226420+00:00"
+   "ultimo_ok": "2026-12-29T14:50:28.297375+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -141898,7 +141909,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-29T11:40:23-03:00",
+ "ultima_execucao": "2026-12-29T11:50:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -142511,8 +142522,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16530",
-   "achadosdotb/16531",
    "achadosdotb/16532",
    "achadosdotb/16533",
    "achadosdotb/16534",
@@ -142810,11 +142819,11 @@
    "achadosdotb/16826",
    "achadosdotb/16827",
    "achadosdotb/16828",
-   "achadosdotb/16829"
+   "achadosdotb/16829",
+   "achadosdotb/16830",
+   "achadosdotb/16831"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85358",
-   "cupons_desconto/85359",
    "cupons_desconto/85360",
    "cupons_desconto/85361",
    "cupons_desconto/85362",
@@ -143112,10 +143121,11 @@
    "cupons_desconto/85654",
    "cupons_desconto/85655",
    "cupons_desconto/85656",
-   "cupons_desconto/85657"
+   "cupons_desconto/85657",
+   "cupons_desconto/85658",
+   "cupons_desconto/85659"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56720",
    "gurudaspromos/56721",
    "gurudaspromos/56722",
    "gurudaspromos/56723",
@@ -143414,7 +143424,8 @@
    "gurudaspromos/57016",
    "gurudaspromos/57017",
    "gurudaspromos/57018",
-   "gurudaspromos/57019"
+   "gurudaspromos/57019",
+   "gurudaspromos/57020"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20538",
@@ -144021,9 +144032,6 @@
    "passageirodeprimeira/30352"
   ],
   "pechinchou": [
-   "pechinchou/248556",
-   "pechinchou/248557",
-   "pechinchou/248558",
    "pechinchou/248559",
    "pechinchou/248560",
    "pechinchou/248561",
@@ -144320,10 +144328,12 @@
    "pechinchou/248855",
    "pechinchou/248856",
    "pechinchou/248857",
-   "pechinchou/248858"
+   "pechinchou/248858",
+   "pechinchou/248859",
+   "pechinchou/248860",
+   "pechinchou/248861"
   ],
   "pelandobr": [
-   "pelandobr/106809",
    "pelandobr/106810",
    "pelandobr/106811",
    "pelandobr/106812",
@@ -144622,7 +144632,8 @@
    "pelandobr/107105",
    "pelandobr/107106",
    "pelandobr/107107",
-   "pelandobr/107108"
+   "pelandobr/107108",
+   "pelandobr/107109"
   ]
  }
 }
