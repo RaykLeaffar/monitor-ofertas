@@ -7,7 +7,8 @@
   "2026-12-16-aviso-varredura": "2026-12-16T10:10:23.849357+00:00"
  },
  "alertados": {
-  "viagem|melhoresdestinos/20825|europa": "2026-12-28T11:50:52.874450+00:00"
+  "viagem|melhoresdestinos/20825|europa": "2026-12-28T11:50:52.874450+00:00",
+  "viagem|passageirodeprimeira/30357|america-sul-campanha": "2026-12-29T17:50:28.811243+00:00"
  },
  "alertas": {
   "11593b2aea": {
@@ -347,6 +348,25 @@
    "termo": "Protetor Solar Facial Neutrogena FPS 70, 2x40g",
    "tipo": "radar",
    "ultimo": "2026-12-26T12:20:54.614282+00:00"
+  },
+  "f46c8a278f": {
+   "ativo_ate": "2026-12-29T23:44:04+00:00",
+   "chave": "viagem|passageirodeprimeira/30357|america-sul-campanha",
+   "chave_produto": "viagem|america-sul-campanha|723",
+   "destino": "lista",
+   "enviado": "2026-12-29T17:50:28.811216+00:00",
+   "ids": [
+    238
+   ],
+   "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-30-mil-milhas-smiles-taxas/",
+   "msg": "✈️ <b>Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul) — R$ 722,60 por pessoa</b> (teto R$ 1.000)\nGatilho: ≤ teto de R$ 1.000\n30 mil milhas Smiles × R$ 12,42 = R$ 372,60 + ~R$ 350 de taxas = <b>R$ 722,60</b> por pessoa (milheiro: melhor compra vista em 30 dias (2026-12-15)), contra R$ 801,24 em dinheiro\nTotal para 4: ~R$ 2.890,40\n📉 Recorde conhecido: Gol vendeu internacional ida e volta por R$ 999 (nov/2026)\n📅 Conferir se há datas em abril ou agosto de 2027\n👥 Conferir 4 lugares nas datas.\n<i>5 sugestões de voos internacionais a partir de 30 mil milhas Smiles + taxas</i>\nFonte: @passageirodeprimeira · <a href=\"https://t.me/passageirodeprimeira/30357\">post</a> · <a href=\"https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-30-mil-milhas-smiles-taxas/\">matéria/oferta</a>",
+   "nome": "Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul)",
+   "preco": 722.6,
+   "rep": 0,
+   "rota": "america-sul-campanha",
+   "status": "pendente",
+   "tipo": "viagem",
+   "ultimo": "2026-12-29T17:50:28.811232+00:00"
   }
  },
  "compras": {},
@@ -4778,7 +4798,7 @@
    ]
   },
   "0 350w 4 cinema dolby dts soundbar sua transforme tv": {
-   "quando": "2026-12-21T13:30:33.212582+00:00",
+   "quando": "2026-12-29T17:50:26.121291+00:00",
    "regs": []
   },
   "0 4 adidas lite masculino racer tenis": {
@@ -18195,6 +18215,20 @@
      "preco": 549.31,
      "qtd": null,
      "url": "https://t.me/gurudaspromos/55123"
+    }
+   ]
+  },
+  "120w deixar experiencia filmes jogos outra potencia pra series": {
+   "quando": "2026-12-29T17:50:26.809245+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-29",
+     "id": "gurudaspromos/57051",
+     "nome": "120W DE POTÊNCIA PRA DEIXAR FILMES, SÉRIES E JOGOS COM OUTRA EXPERIÊNCIA",
+     "preco": 537.28,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/57051"
     }
    ]
   },
@@ -142265,9 +142299,36 @@
    "normal": 407.0,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/57047"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-29T17:50:26.121341+00:00",
+   "final": 359.93,
+   "link": "https://tecno.click/l6u",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Soundbar 350W 4.0 Dolby DTS - Transforme sua TV em Cinema",
+   "normal": 359.93,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16873"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-29T17:50:26.809281+00:00",
+   "final": 537.28,
+   "link": "https://s.shopee.com.br/5q0qoV4Dws",
+   "loja": "shopee",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "120W DE POTÊNCIA PRA DEIXAR FILMES, SÉRIES E JOGOS COM OUTRA EXPERIÊNCIA",
+   "normal": 537.28,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/57051"
   }
  ],
  "radar_vistos": {
+  "0 350w 4 cinema dolby dts soundbar sua|360": {
+   "achadosdotb": "2026-12-29T17:50:25.443211+00:00"
+  },
   "000 12 12f 220v ac aiwa ar aws|1940": {
    "pechinchou": "2026-12-29T13:40:27.307425+00:00"
   },
@@ -142366,6 +142427,9 @@
   "120w 80w basike bluetooth caixa estereo pico portatil|280": {
    "pechinchou": "2026-12-28T19:00:39.947858+00:00"
   },
+  "120w deixar experiencia filmes jogos outra potencia pra|540": {
+   "gurudaspromos": "2026-12-29T17:50:26.124133+00:00"
+  },
   "120x60cm 4 aluminio banquetas dobravel mesa portatil|220": {
    "gurudaspromos": "2026-12-28T21:10:23.334097+00:00"
   },
@@ -142405,9 +142469,6 @@
   },
   "12gb 2 5g 70 buds edge fusion moto|2160": {
    "achadosdotb": "2026-12-29T15:20:38.428380+00:00"
-  },
-  "140 2 bege cm lubeck lugares plush retratil|620": {
-   "pechinchou": "2026-12-28T17:40:29.915484+00:00"
   },
   "140w basike bateria boombox caixa gigante som|480": {
    "achadosdotb": "2026-12-29T12:40:27.791901+00:00"
@@ -142496,9 +142557,6 @@
   "220w 4 6 falantes jbl ohms pol triaxial|280": {
    "pelandobr": "2026-12-29T17:30:59.772323+00:00"
   },
-  "239 controle drift g7 gamesir precisao se sem|240": {
-   "achadosdotb": "2026-12-28T17:40:29.913179+00:00"
-  },
   "24 24g54 bivolt full gamer hd monitor tcl|560": {
    "pelandobr": "2026-12-29T14:40:22.309792+00:00"
   },
@@ -142579,6 +142637,9 @@
   },
   "32 fi hd philips smart tv wi|1020": {
    "achadosdotb": "2026-12-28T22:30:30.024982+00:00"
+  },
+  "32 full hd roku semp smart tv|980": {
+   "achadosdotb": "2026-12-29T17:50:26.122105+00:00"
   },
   "32 philco roku smart tv|920": {
    "achadosdotb": "2026-12-28T22:51:01.238849+00:00"
@@ -142716,9 +142777,6 @@
   "5g 60 edge fusion motorola smartphone|1800": {
    "pechinchou": "2026-12-29T01:20:26.076102+00:00"
   },
-  "5g bateria desempenho g37 incriveis moto|980": {
-   "achadosdotb": "2026-12-28T17:40:29.914460+00:00"
-  },
   "5g conectividade poco potencia x7 xiaomi|2600": {
    "achadosdotb": "2026-12-29T15:30:55.143839+00:00"
   },
@@ -142733,9 +142791,6 @@
   },
   "6 cadeiras conjunto fenix jantar mesa sala|1320": {
    "gurudaspromos": "2026-12-29T17:20:30.972924+00:00"
-  },
-  "6 cozinha equipada pecas|160": {
-   "gurudaspromos": "2026-12-28T17:40:29.916493+00:00"
   },
   "60 assa ate forno frango inteiro litros|460": {
    "gurudaspromos": "2026-12-29T00:50:24.015333+00:00"
@@ -142873,31 +142928,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T17:40:26.152453+00:00"
+   "ultimo_ok": "2026-12-29T17:50:24.337695+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T17:40:25.695572+00:00"
+   "ultimo_ok": "2026-12-29T17:50:23.813425+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T17:40:26.610010+00:00"
+   "ultimo_ok": "2026-12-29T17:50:24.884681+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T17:40:26.818924+00:00"
+   "ultimo_ok": "2026-12-29T17:50:25.136752+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T17:40:27.047734+00:00"
+   "ultimo_ok": "2026-12-29T17:50:25.421268+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T17:40:26.385883+00:00"
+   "ultimo_ok": "2026-12-29T17:50:24.622644+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T17:40:25.906459+00:00"
+   "ultimo_ok": "2026-12-29T17:50:24.055904+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -142908,7 +142963,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-29T14:40:27-03:00",
+ "ultima_execucao": "2026-12-29T14:50:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -142921,19 +142976,23 @@
     [
      "2026-12-08",
      801.24
+    ],
+    [
+     "2026-12-29",
+     722.6
     ]
    ],
    "melhor": {
-    "link": "https://t.me/passageirodeprimeira/30023",
+    "link": "https://t.me/passageirodeprimeira/30357",
     "nome": "Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul)",
-    "quando": "2026-12-08T17:20+00:00",
-    "valor": 801.24
+    "quando": "2026-12-29T17:50+00:00",
+    "valor": 722.6
    },
    "ultimo": {
-    "link": "https://t.me/passageirodeprimeira/30023",
+    "link": "https://t.me/passageirodeprimeira/30357",
     "nome": "Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul)",
-    "quando": "2026-12-08T17:20+00:00",
-    "valor": 801.24
+    "quando": "2026-12-29T17:50+00:00",
+    "valor": 722.6
    }
   },
   "buenos-aires": {
@@ -143387,6 +143446,10 @@
    "datas": "?",
    "quando": "2026-12-08T17:20:29.217359+00:00"
   },
+  "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-30-mil-milhas-smiles-taxas/": {
+   "datas": "?",
+   "quando": "2026-12-29T17:50:27.799656+00:00"
+  },
   "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas/": {
    "datas": "?",
    "quando": "2026-12-04T14:30:27.471825+00:00"
@@ -143525,8 +143588,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16573",
-   "achadosdotb/16574",
    "achadosdotb/16575",
    "achadosdotb/16576",
    "achadosdotb/16577",
@@ -143824,7 +143885,9 @@
    "achadosdotb/16869",
    "achadosdotb/16870",
    "achadosdotb/16871",
-   "achadosdotb/16872"
+   "achadosdotb/16872",
+   "achadosdotb/16873",
+   "achadosdotb/16874"
   ],
   "cupons_desconto": [
    "cupons_desconto/85362",
@@ -144129,8 +144192,6 @@
    "cupons_desconto/85661"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56751",
-   "gurudaspromos/56752",
    "gurudaspromos/56753",
    "gurudaspromos/56754",
    "gurudaspromos/56755",
@@ -144428,7 +144489,9 @@
    "gurudaspromos/57047",
    "gurudaspromos/57048",
    "gurudaspromos/57049",
-   "gurudaspromos/57050"
+   "gurudaspromos/57050",
+   "gurudaspromos/57051",
+   "gurudaspromos/57052"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20542",
@@ -144733,7 +144796,6 @@
    "melhoresdestinos/20841"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/30057",
    "passageirodeprimeira/30058",
    "passageirodeprimeira/30059",
    "passageirodeprimeira/30060",
@@ -145032,11 +145094,10 @@
    "passageirodeprimeira/30353",
    "passageirodeprimeira/30354",
    "passageirodeprimeira/30355",
-   "passageirodeprimeira/30356"
+   "passageirodeprimeira/30356",
+   "passageirodeprimeira/30357"
   ],
   "pechinchou": [
-   "pechinchou/248598",
-   "pechinchou/248599",
    "pechinchou/248600",
    "pechinchou/248601",
    "pechinchou/248602",
@@ -145334,11 +145395,11 @@
    "pechinchou/248896",
    "pechinchou/248897",
    "pechinchou/248898",
-   "pechinchou/248899"
+   "pechinchou/248899",
+   "pechinchou/248900",
+   "pechinchou/248901"
   ],
   "pelandobr": [
-   "pelandobr/106831",
-   "pelandobr/106832",
    "pelandobr/106833",
    "pelandobr/106834",
    "pelandobr/106835",
@@ -145636,7 +145697,9 @@
    "pelandobr/107127",
    "pelandobr/107128",
    "pelandobr/107129",
-   "pelandobr/107130"
+   "pelandobr/107130",
+   "pelandobr/107131",
+   "pelandobr/107132"
   ]
  }
 }
