@@ -404,7 +404,7 @@
    "NIIMBOTB1": "2026-12-22T12:10:24.850790+00:00",
    "NOTE400": "2026-12-28T21:20:23.250825+00:00",
    "PEST25": "2026-12-23T15:30:51.559373+00:00",
-   "PRIMEELETRO": "2026-12-29T00:03:24.085722+00:00",
+   "PRIMEELETRO": "2026-12-29T00:10:21.824624+00:00",
    "VENTILAR10": "2026-12-28T20:20:25.348152+00:00",
    "WOLFF20OFF": "2026-12-22T00:10:35.071233+00:00"
   },
@@ -122833,6 +122833,20 @@
     }
    ]
   },
+  "conforto dia esforco estilo sem": {
+   "quando": "2026-12-29T00:10:25.898286+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-29",
+     "id": "gurudaspromos/56968",
+     "nome": "ESTILO E CONFORTO PARA O DIA A DIA SEM ESFORÇO",
+     "preco": 339.99,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/56968"
+    }
+   ]
+  },
   "conforto encarar horas mais trabalho": {
    "quando": "2026-12-22T11:40:26.429618+00:00",
    "regs": [
@@ -140736,6 +140750,18 @@
    "normal": 149.0,
    "nota": 55,
    "post": "https://t.me/pelandobr/107055"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-29T00:10:25.898331+00:00",
+   "final": 339.99,
+   "link": "https://meli.la/1Sng1b8",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "ESTILO E CONFORTO PARA O DIA A DIA SEM ESFORÇO",
+   "normal": 339.99,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/56968"
   }
  ],
  "radar_vistos": {
@@ -141263,6 +141289,9 @@
   "camera full hd im5 intelbras noturna sc visao|320": {
    "achadosdotb": "2026-12-28T12:50:45.340352+00:00"
   },
+  "conforto dia esforco estilo sem|340": {
+   "gurudaspromos": "2026-12-29T00:10:24.533751+00:00"
+  },
   "conforto dia frescor hora qualquer|1560": {
    "gurudaspromos": "2026-12-28T18:20:40.455776+00:00"
   },
@@ -141297,31 +141326,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T00:03:25.515218+00:00"
+   "ultimo_ok": "2026-12-29T00:10:23.214741+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T00:03:24.849155+00:00"
+   "ultimo_ok": "2026-12-29T00:10:22.550047+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T00:03:26.151518+00:00"
+   "ultimo_ok": "2026-12-29T00:10:23.864731+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T00:03:26.452616+00:00"
+   "ultimo_ok": "2026-12-29T00:10:24.185787+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T00:03:26.790435+00:00"
+   "ultimo_ok": "2026-12-29T00:10:24.516140+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T00:03:25.839873+00:00"
+   "ultimo_ok": "2026-12-29T00:10:23.541215+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T00:03:25.175597+00:00"
+   "ultimo_ok": "2026-12-29T00:10:22.855225+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -141332,7 +141361,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-28T21:03:34-03:00",
+ "ultima_execucao": "2026-12-28T21:10:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -141941,7 +141970,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16469",
    "achadosdotb/16470",
    "achadosdotb/16471",
    "achadosdotb/16472",
@@ -142240,7 +142268,8 @@
    "achadosdotb/16765",
    "achadosdotb/16766",
    "achadosdotb/16767",
-   "achadosdotb/16768"
+   "achadosdotb/16768",
+   "achadosdotb/16769"
   ],
   "cupons_desconto": [
    "cupons_desconto/85352",
@@ -142545,8 +142574,6 @@
    "cupons_desconto/85651"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56668",
-   "gurudaspromos/56669",
    "gurudaspromos/56670",
    "gurudaspromos/56671",
    "gurudaspromos/56672",
@@ -142844,7 +142871,9 @@
    "gurudaspromos/56964",
    "gurudaspromos/56965",
    "gurudaspromos/56966",
-   "gurudaspromos/56967"
+   "gurudaspromos/56967",
+   "gurudaspromos/56968",
+   "gurudaspromos/56969"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20535",
@@ -143451,7 +143480,6 @@
    "passageirodeprimeira/30348"
   ],
   "pechinchou": [
-   "pechinchou/248441",
    "pechinchou/248442",
    "pechinchou/248443",
    "pechinchou/248444",
@@ -143750,10 +143778,10 @@
    "pechinchou/248740",
    "pechinchou/248741",
    "pechinchou/248742",
-   "pechinchou/248743"
+   "pechinchou/248743",
+   "pechinchou/248744"
   ],
   "pelandobr": [
-   "pelandobr/106768",
    "pelandobr/106769",
    "pelandobr/106770",
    "pelandobr/106771",
@@ -144052,7 +144080,8 @@
    "pelandobr/107064",
    "pelandobr/107065",
    "pelandobr/107066",
-   "pelandobr/107067"
+   "pelandobr/107067",
+   "pelandobr/107068"
   ]
  }
 }
