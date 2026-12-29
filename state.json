@@ -421,7 +421,6 @@
    "BUDS30": "2026-12-27T15:00:29.878807+00:00",
    "CONSTRU50OFF": "2026-12-22T19:40:24.884530+00:00",
    "CUPOMDIAAMAC": "2026-12-23T13:20:24.318830+00:00",
-   "CUPOMDIADOCE": "2026-12-22T13:20:25.117137+00:00",
    "CUPOMDIATIXAN": "2026-12-28T13:30:26.265894+00:00",
    "IPHONE200": "2026-12-23T22:50:26.659991+00:00",
    "LU150": "2026-12-27T01:36:25.567742+00:00",
@@ -451,6 +450,7 @@
    "CUPOMRELAMPAGO25": "2026-12-28T13:20:25.208180+00:00",
    "DESCONTOJUSTO": "2026-12-23T14:20:28.717648+00:00",
    "DESCONTOMAGICO": "2026-12-26T16:30:29.797721+00:00",
+   "DESCONTOSML": "2026-12-29T13:20:25.803853+00:00",
    "DESCONTOSUPREMO": "2026-12-27T14:30:23.842850+00:00",
    "ECONOMIACOMMELI25": "2026-12-23T13:40:27.279801+00:00",
    "ECONOMIACOMMELI30": "2026-12-28T13:10:25.867261+00:00",
@@ -7996,6 +7996,10 @@
    "quando": "2026-12-22T12:50:45.336678+00:00",
    "regs": []
   },
+  "1 17 barato black fica friday iphone mais meli pro que tb": {
+   "quando": "2026-12-29T13:20:29.264947+00:00",
+   "regs": []
+  },
   "1 18l copo flip protour quencher stanley straw": {
    "quando": "2026-12-09T22:20:26.564550+00:00",
    "regs": [
@@ -15364,6 +15368,35 @@
   "1129 2tb green sata3 ssd wd": {
    "quando": "2026-12-12T14:10:53.346665+00:00",
    "regs": []
+  },
+  "113 antitranspirante cool desodorante gel gillette wave": {
+   "quando": "2026-12-29T13:20:30.812488+00:00",
+   "regs": [
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-15",
+     "id": "pechinchou/246393",
+     "nome": "Gillette Desodorante Antitranspirante Em Gel Cool Wave 113 G",
+     "preco": 23.64,
+     "qtd": [
+      0.113,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/246393"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-29",
+     "id": "pechinchou/248829",
+     "nome": "Gillette Desodorante Antitranspirante em Gel Cool Wave 113 g",
+     "preco": 26.04,
+     "qtd": [
+      0.113,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/248829"
+    }
+   ]
   },
   "11kg inverter lava midea motor seca": {
    "quando": "2026-12-17T17:21:07.040207+00:00",
@@ -138076,31 +138109,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pechinchou",
-   "data": "2026-12-21T13:10:49.433023+00:00",
-   "final": 68.4,
-   "link": "https://pechin.co/61152",
-   "loja": "amazon",
-   "minimo": 59.0,
-   "motivo": "+16% do menor preço do histórico",
-   "nome": "Kit 2x Creatina 300g Max Titanium",
-   "normal": 69.78,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/247399"
-  },
-  {
-   "canal": "gurudaspromos",
-   "data": "2026-12-21T13:10:50.575457+00:00",
-   "final": 1789.01,
-   "link": "https://s.shopee.com.br/W9AXq7FeE",
-   "loja": "shopee",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "TELÃO DE 50 PRA CURTIR SEUS FILMES E SÉRIES",
-   "normal": 2097.51,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/55997"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-21T13:30:33.212623+00:00",
    "final": 312.14,
@@ -141258,6 +141266,30 @@
    "normal": 359.0,
    "nota": 55,
    "post": "https://t.me/pelandobr/107097"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-29T13:20:29.264986+00:00",
+   "final": 9699.03,
+   "link": "https://tecno.click/ajq",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "iPhone 17 Pro 1 TB fica mais barato que na Black Friday no MeLi",
+   "normal": 9699.03,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16808"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-29T13:20:30.812548+00:00",
+   "final": 26.04,
+   "link": "https://pechin.co/15588",
+   "loja": "amazon",
+   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
+   "nome": "Gillette Desodorante Antitranspirante em Gel Cool Wave 113 g",
+   "normal": 23.64,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/248829"
   }
  ],
  "radar_vistos": {
@@ -141292,6 +141324,9 @@
   "1 144hz 16gb 256gb 50mp 5g 5k 70|1960": {
    "pechinchou": "2026-12-29T00:20:43.337788+00:00"
   },
+  "1 17 barato black fica friday iphone mais|9700": {
+   "achadosdotb": "2026-12-29T13:20:28.266346+00:00"
+  },
   "1 2 670 jbl sb180 soundbar subwoofer|840": {
    "achadosdotb": "2026-12-28T22:00:46.128907+00:00"
   },
@@ -141321,6 +141356,9 @@
   },
   "110v 5 65w 7l ar cadence cli306 climatizador|280": {
    "cupons_desconto": "2026-12-28T16:50:40.495659+00:00"
+  },
+  "113 antitranspirante cool desodorante gel gillette wave|20": {
+   "pechinchou": "2026-12-29T13:20:29.275459+00:00"
   },
   "115v 1200va 600w bivolt nobreak sms tech|440": {
    "pelandobr": "2026-12-28T13:50:37.634780+00:00"
@@ -141658,6 +141696,9 @@
   "4k 65 dolby google philips smart tv uhd|3280": {
    "achadosdotb": "2026-12-28T23:20:51.448806+00:00"
   },
+  "4k 65 google led mini philco qled smart|3440": {
+   "achadosdotb": "2026-12-29T13:20:28.265385+00:00"
+  },
   "4k 75 crystal samsung smart tv u8000h uhd|4960": {
    "achadosdotb": "2026-12-28T20:50:48.339080+00:00"
   },
@@ -141669,6 +141710,9 @@
   },
   "5 aluminio antiaderente bege ceramico jogo oikos panelas|260": {
    "pechinchou": "2026-12-28T21:40:27.243916+00:00"
+  },
+  "5 bluetooth caixa go jbl portatil som|260": {
+   "pelandobr": "2026-12-29T13:20:28.263019+00:00"
   },
   "50 50v45ss 60hz band bivolt bluetooth dual fi|1700": {
    "pechinchou": "2026-12-29T03:24:09.273529+00:00"
@@ -141832,6 +141876,9 @@
   "creme facial hidratante karite principia|40": {
    "pelandobr": "2026-12-28T18:00:47.160445+00:00"
   },
+  "daquelas falam hilfiger marcas que si tommy|120": {
+   "gurudaspromos": "2026-12-29T13:20:30.813854+00:00"
+  },
   "dasher lite puma tenis unissex|220": {
    "pelandobr": "2026-12-28T21:50:34.759042+00:00"
   },
@@ -141854,31 +141901,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T13:10:40.437110+00:00"
+   "ultimo_ok": "2026-12-29T13:20:27.028328+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T13:10:39.815477+00:00"
+   "ultimo_ok": "2026-12-29T13:20:26.426020+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T13:10:41.156927+00:00"
+   "ultimo_ok": "2026-12-29T13:20:27.660678+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T13:10:41.458574+00:00"
+   "ultimo_ok": "2026-12-29T13:20:27.926424+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T13:10:41.769925+00:00"
+   "ultimo_ok": "2026-12-29T13:20:28.239091+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T13:10:40.782447+00:00"
+   "ultimo_ok": "2026-12-29T13:20:27.359650+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T13:10:40.115719+00:00"
+   "ultimo_ok": "2026-12-29T13:20:26.712307+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -141889,7 +141936,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-29T10:10:43-03:00",
+ "ultima_execucao": "2026-12-29T10:20:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -142498,10 +142545,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16506",
-   "achadosdotb/16507",
-   "achadosdotb/16508",
-   "achadosdotb/16509",
    "achadosdotb/16510",
    "achadosdotb/16511",
    "achadosdotb/16512",
@@ -142797,7 +142840,11 @@
    "achadosdotb/16802",
    "achadosdotb/16803",
    "achadosdotb/16804",
-   "achadosdotb/16805"
+   "achadosdotb/16805",
+   "achadosdotb/16806",
+   "achadosdotb/16807",
+   "achadosdotb/16808",
+   "achadosdotb/16809"
   ],
   "cupons_desconto": [
    "cupons_desconto/85358",
@@ -143102,9 +143149,6 @@
    "cupons_desconto/85657"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56706",
-   "gurudaspromos/56707",
-   "gurudaspromos/56708",
    "gurudaspromos/56709",
    "gurudaspromos/56710",
    "gurudaspromos/56711",
@@ -143401,7 +143445,10 @@
    "gurudaspromos/57002",
    "gurudaspromos/57003",
    "gurudaspromos/57004",
-   "gurudaspromos/57005"
+   "gurudaspromos/57005",
+   "gurudaspromos/57006",
+   "gurudaspromos/57007",
+   "gurudaspromos/57008"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20536",
@@ -144008,11 +144055,6 @@
    "passageirodeprimeira/30350"
   ],
   "pechinchou": [
-   "pechinchou/248522",
-   "pechinchou/248523",
-   "pechinchou/248524",
-   "pechinchou/248525",
-   "pechinchou/248526",
    "pechinchou/248527",
    "pechinchou/248528",
    "pechinchou/248529",
@@ -144307,11 +144349,14 @@
    "pechinchou/248821",
    "pechinchou/248822",
    "pechinchou/248823",
-   "pechinchou/248824"
+   "pechinchou/248824",
+   "pechinchou/248825",
+   "pechinchou/248826",
+   "pechinchou/248827",
+   "pechinchou/248828",
+   "pechinchou/248829"
   ],
   "pelandobr": [
-   "pelandobr/106799",
-   "pelandobr/106800",
    "pelandobr/106801",
    "pelandobr/106802",
    "pelandobr/106803",
@@ -144609,7 +144654,9 @@
    "pelandobr/107095",
    "pelandobr/107096",
    "pelandobr/107097",
-   "pelandobr/107098"
+   "pelandobr/107098",
+   "pelandobr/107099",
+   "pelandobr/107100"
   ]
  }
 }
