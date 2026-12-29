@@ -456,7 +456,6 @@
    "MGSHOPGRACALOR10": "2026-12-27T17:40:23.296637+00:00",
    "RELOGIO300": "2026-12-28T15:40:26.485001+00:00",
    "SAUDADE30": "2026-12-22T22:30:28.988250+00:00",
-   "TEL200": "2026-12-22T20:40:25.681515+00:00",
    "TEL500": "2026-12-29T10:40:25.225623+00:00",
    "WHP150": "2026-12-24T12:40:28.265029+00:00",
    "WOOFDEZ": "2026-12-26T13:30:21.674562+00:00"
@@ -68787,7 +68786,7 @@
    ]
   },
   "2x 300g creatina max titanium": {
-   "quando": "2026-12-25T17:40:30.401849+00:00",
+   "quando": "2026-12-29T20:40:48.586098+00:00",
    "regs": [
     {
      "canal": "pelandobr",
@@ -68992,6 +68991,18 @@
       "kg"
      ],
      "url": "https://t.me/pechinchou/248208"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-29",
+     "id": "pechinchou/248960",
+     "nome": "Kit 2x Creatina 300g Max Titanium",
+     "preco": 68.0,
+     "qtd": [
+      0.6,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/248960"
     },
     {
      "canal": "gurudaspromos",
@@ -142857,6 +142868,19 @@
    "normal": 218.0,
    "nota": 55,
    "post": "https://t.me/pechinchou/248944"
+  },
+  {
+   "canal": "pechinchou",
+   "data": "2026-12-29T20:40:48.586165+00:00",
+   "final": 68.0,
+   "link": "https://pechin.co/61152",
+   "loja": "amazon",
+   "minimo": 59.0,
+   "motivo": "+15% do menor preço do histórico",
+   "nome": "Kit 2x Creatina 300g Max Titanium",
+   "normal": 69.2,
+   "nota": 55,
+   "post": "https://t.me/pechinchou/248960"
   }
  ],
  "radar_vistos": {
@@ -143009,6 +143033,9 @@
   "12gb 256gb 4g 5g 5mp a5 camera nao|1080": {
    "achadosdotb": "2026-12-29T20:31:11.256832+00:00"
   },
+  "12gb 256gb air apple esim iphone oficial ram|5420": {
+   "achadosdotb": "2026-12-29T20:40:47.422349+00:00"
+  },
   "140w basike bateria boombox caixa gigante som|480": {
    "achadosdotb": "2026-12-29T12:40:27.791901+00:00"
   },
@@ -143153,6 +143180,9 @@
   "2l 4 cadence delicook fritadeira oleo sem|180": {
    "achadosdotb": "2026-12-29T15:20:38.427614+00:00"
   },
+  "2x 300g creatina max titanium|60": {
+   "pechinchou": "2026-12-29T20:40:47.424343+00:00"
+  },
   "3 46 despenca jbl livre mercado modos sb180|780": {
    "achadosdotb": "2026-12-29T16:10:29.793699+00:00"
   },
@@ -143274,6 +143304,9 @@
   "4k 55 led lg mini qned smart tv|2440": {
    "pelandobr": "2026-12-28T22:10:26.483006+00:00"
   },
+  "4k 65 65pug7231 78 atmos dolby google philips|3000": {
+   "pechinchou": "2026-12-29T20:40:48.586926+00:00"
+  },
   "4k 65 65pug8100 78 allm ambilight atmos bluetooth|2980": {
    "pechinchou": "2026-12-29T18:20:26.062841+00:00"
   },
@@ -143391,9 +143424,6 @@
   "99 bastao fps praticidade protecao|120": {
    "gurudaspromos": "2026-12-29T18:50:26.652621+00:00"
   },
-  "a5 bateria militar monstro oppo resistencia|1040": {
-   "achadosdotb": "2026-12-28T20:40:39.848673+00:00"
-  },
   "a520m beneficio custo gigabyte mae otimo placa v2|360": {
    "achadosdotb": "2026-12-29T11:50:25.339396+00:00"
   },
@@ -143488,31 +143518,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T20:30:46.118068+00:00"
+   "ultimo_ok": "2026-12-29T20:40:46.029390+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T20:30:45.497108+00:00"
+   "ultimo_ok": "2026-12-29T20:40:45.384560+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T20:30:46.747176+00:00"
+   "ultimo_ok": "2026-12-29T20:40:46.678368+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T20:30:47.040271+00:00"
+   "ultimo_ok": "2026-12-29T20:40:46.967362+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T20:30:47.373142+00:00"
+   "ultimo_ok": "2026-12-29T20:40:47.396807+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T20:30:46.433365+00:00"
+   "ultimo_ok": "2026-12-29T20:40:46.347859+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T20:30:45.796414+00:00"
+   "ultimo_ok": "2026-12-29T20:40:45.685788+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -143523,7 +143553,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-29T17:31:11-03:00",
+ "ultima_execucao": "2026-12-29T17:40:48-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -144148,8 +144178,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16613",
-   "achadosdotb/16614",
    "achadosdotb/16615",
    "achadosdotb/16616",
    "achadosdotb/16617",
@@ -144447,7 +144475,9 @@
    "achadosdotb/16909",
    "achadosdotb/16910",
    "achadosdotb/16911",
-   "achadosdotb/16912"
+   "achadosdotb/16912",
+   "achadosdotb/16913",
+   "achadosdotb/16914"
   ],
   "cupons_desconto": [
    "cupons_desconto/85366",
@@ -145356,7 +145386,6 @@
    "melhoresdestinos/20841"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/30063",
    "passageirodeprimeira/30064",
    "passageirodeprimeira/30065",
    "passageirodeprimeira/30066",
@@ -145655,14 +145684,10 @@
    "passageirodeprimeira/30359",
    "passageirodeprimeira/30360",
    "passageirodeprimeira/30361",
-   "passageirodeprimeira/30362"
+   "passageirodeprimeira/30362",
+   "passageirodeprimeira/30363"
   ],
   "pechinchou": [
-   "pechinchou/248658",
-   "pechinchou/248659",
-   "pechinchou/248660",
-   "pechinchou/248661",
-   "pechinchou/248662",
    "pechinchou/248663",
    "pechinchou/248664",
    "pechinchou/248665",
@@ -145957,11 +145982,14 @@
    "pechinchou/248954",
    "pechinchou/248955",
    "pechinchou/248956",
-   "pechinchou/248957"
+   "pechinchou/248957",
+   "pechinchou/248958",
+   "pechinchou/248959",
+   "pechinchou/248960",
+   "pechinchou/248961",
+   "pechinchou/248962"
   ],
   "pelandobr": [
-   "pelandobr/106857",
-   "pelandobr/106858",
    "pelandobr/106859",
    "pelandobr/106860",
    "pelandobr/106861",
@@ -146259,7 +146287,9 @@
    "pelandobr/107153",
    "pelandobr/107154",
    "pelandobr/107155",
-   "pelandobr/107156"
+   "pelandobr/107156",
+   "pelandobr/107157",
+   "pelandobr/107158"
   ]
  }
 }
