@@ -2595,6 +2595,16 @@
    "teto": 2300.0,
    "tipo": "item",
    "valor": 2488.81
+  },
+  {
+   "data": "2026-12-29",
+   "fonte": "@melhoresdestinos",
+   "link": "https://t.me/melhoresdestinos/20838",
+   "nome": "Pacote América do Sul (voo + hotel com café, 4–7 noites)",
+   "nota": null,
+   "teto": 1400,
+   "tipo": "viagem",
+   "valor": 1466.0
   }
  ],
  "radar_alertados": {
@@ -80110,7 +80120,7 @@
    ]
   },
   "40mm ai galaxy smartwatch watch9": {
-   "quando": "2026-12-23T23:30:31.835643+00:00",
+   "quando": "2026-12-29T15:10:29.721252+00:00",
    "regs": [
     {
      "canal": "cupons_desconto",
@@ -83505,7 +83515,7 @@
    ]
   },
   "47mm galaxy lte titanio ultra2 watch": {
-   "quando": "2026-12-11T18:20:33.971364+00:00",
+   "quando": "2026-12-29T15:10:28.832329+00:00",
    "regs": [
     {
      "canal": "pelandobr",
@@ -141257,6 +141267,31 @@
    "normal": 250.9,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16831"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-29T15:10:28.832381+00:00",
+   "final": 2067.0,
+   "link": "https://tecno.click/592",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (2 promoções em 3 meses)",
+   "nome": "Galaxy Watch Ultra2 47mm LTE Titânio",
+   "normal": 4504.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16835"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-29T15:10:29.721297+00:00",
+   "final": 1290.0,
+   "link": "https://tecno.click/nif",
+   "loja": "mercadolivre",
+   "minimo": 1133.0,
+   "motivo": "+14% do menor preço do histórico",
+   "nome": "Galaxy Watch9 40mm Preto Smartwatch Galaxy AI",
+   "normal": 1357.14,
+   "nota": 60,
+   "post": "https://t.me/achadosdotb/16836"
   }
  ],
  "radar_vistos": {
@@ -141592,6 +141627,9 @@
   "4 bege bracos cadeiras cozinha decor jantar magazine|560": {
    "pechinchou": "2026-12-29T12:30:57.148725+00:00"
   },
+  "40mm ai galaxy smartwatch watch9|1280": {
+   "achadosdotb": "2026-12-29T15:10:28.833249+00:00"
+  },
   "415 brastemp brm52mk duplex free frost geladeira inox|3180": {
    "pechinchou": "2026-12-28T19:00:39.955787+00:00"
   },
@@ -141606,6 +141644,9 @@
   },
   "473l duplex free frost geladeira inox inverter midea|2980": {
    "pechinchou": "2026-12-28T16:50:42.537484+00:00"
+  },
+  "47mm galaxy lte titanio ultra2 watch|2060": {
+   "achadosdotb": "2026-12-29T15:10:28.028322+00:00"
   },
   "4gb 6 9 desbloqueado g06 moto motorola ram|900": {
    "achadosdotb": "2026-12-29T13:10:42.678855+00:00"
@@ -141837,31 +141878,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T15:00:35.607278+00:00"
+   "ultimo_ok": "2026-12-29T15:10:26.791013+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T15:00:34.897318+00:00"
+   "ultimo_ok": "2026-12-29T15:10:26.122052+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T15:00:36.273342+00:00"
+   "ultimo_ok": "2026-12-29T15:10:27.404460+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T15:00:36.564513+00:00"
+   "ultimo_ok": "2026-12-29T15:10:27.699133+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T15:00:36.895555+00:00"
+   "ultimo_ok": "2026-12-29T15:10:28.009314+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T15:00:35.930099+00:00"
+   "ultimo_ok": "2026-12-29T15:10:27.082708+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T15:00:35.281186+00:00"
+   "ultimo_ok": "2026-12-29T15:10:26.424963+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -141872,7 +141913,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-29T12:01:00-03:00",
+ "ultima_execucao": "2026-12-29T12:10:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -142077,19 +142118,23 @@
     [
      "2026-12-04",
      2270.0
+    ],
+    [
+     "2026-12-29",
+     1466.0
     ]
    ],
    "melhor": {
-    "link": "https://t.me/melhoresdestinos/20541",
+    "link": "https://t.me/melhoresdestinos/20838",
     "nome": "Pacote América do Sul (voo + hotel com café, 4–7 noites)",
-    "quando": "2026-12-03T12:46+00:00",
-    "valor": 1789.0
+    "quando": "2026-12-29T15:10+00:00",
+    "valor": 1466.0
    },
    "ultimo": {
-    "link": "https://t.me/melhoresdestinos/20558",
+    "link": "https://t.me/melhoresdestinos/20838",
     "nome": "Pacote América do Sul (voo + hotel com café, 4–7 noites)",
-    "quando": "2026-12-04T11:10+00:00",
-    "valor": 2270.0
+    "quando": "2026-12-29T15:10+00:00",
+    "valor": 1466.0
    }
   },
   "pacote-caribe-ai": {
@@ -142485,8 +142530,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16535",
-   "achadosdotb/16536",
    "achadosdotb/16537",
    "achadosdotb/16538",
    "achadosdotb/16539",
@@ -142784,7 +142827,9 @@
    "achadosdotb/16831",
    "achadosdotb/16832",
    "achadosdotb/16833",
-   "achadosdotb/16834"
+   "achadosdotb/16834",
+   "achadosdotb/16835",
+   "achadosdotb/16836"
   ],
   "cupons_desconto": [
    "cupons_desconto/85360",
@@ -143089,7 +143134,6 @@
    "cupons_desconto/85659"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56722",
    "gurudaspromos/56723",
    "gurudaspromos/56724",
    "gurudaspromos/56725",
@@ -143388,10 +143432,10 @@
    "gurudaspromos/57018",
    "gurudaspromos/57019",
    "gurudaspromos/57020",
-   "gurudaspromos/57021"
+   "gurudaspromos/57021",
+   "gurudaspromos/57022"
   ],
   "melhoresdestinos": [
-   "melhoresdestinos/20538",
    "melhoresdestinos/20539",
    "melhoresdestinos/20540",
    "melhoresdestinos/20541",
@@ -143690,10 +143734,10 @@
    "melhoresdestinos/20834",
    "melhoresdestinos/20835",
    "melhoresdestinos/20836",
-   "melhoresdestinos/20837"
+   "melhoresdestinos/20837",
+   "melhoresdestinos/20838"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/30053",
    "passageirodeprimeira/30054",
    "passageirodeprimeira/30055",
    "passageirodeprimeira/30056",
@@ -143992,10 +144036,10 @@
    "passageirodeprimeira/30349",
    "passageirodeprimeira/30350",
    "passageirodeprimeira/30351",
-   "passageirodeprimeira/30352"
+   "passageirodeprimeira/30352",
+   "passageirodeprimeira/30353"
   ],
   "pechinchou": [
-   "pechinchou/248562",
    "pechinchou/248563",
    "pechinchou/248564",
    "pechinchou/248565",
@@ -144294,11 +144338,10 @@
    "pechinchou/248861",
    "pechinchou/248862",
    "pechinchou/248863",
-   "pechinchou/248864"
+   "pechinchou/248864",
+   "pechinchou/248865"
   ],
   "pelandobr": [
-   "pelandobr/106810",
-   "pelandobr/106811",
    "pelandobr/106812",
    "pelandobr/106813",
    "pelandobr/106814",
@@ -144596,7 +144639,9 @@
    "pelandobr/107106",
    "pelandobr/107107",
    "pelandobr/107108",
-   "pelandobr/107109"
+   "pelandobr/107109",
+   "pelandobr/107110",
+   "pelandobr/107111"
   ]
  }
 }
