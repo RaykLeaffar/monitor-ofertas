@@ -397,6 +397,7 @@
    "20PAGINA": "2026-12-26T14:00:32.782361+00:00",
    "5OFFBRPROMO": "2026-12-27T15:40:41.677482+00:00",
    "BRINK20": "2026-12-28T18:20:22.718786+00:00",
+   "CC15": "2026-12-29T11:40:26.074745+00:00",
    "COLLECT20": "2026-12-22T12:30:29.284985+00:00",
    "CUPOM": "2026-12-26T13:50:24.202717+00:00",
    "LIMPA15": "2026-12-25T17:50:31.154461+00:00",
@@ -483,7 +484,7 @@
    "MELINOCARRINHO": "2026-12-27T16:30:26.759652+00:00",
    "MELIOFF18": "2026-12-27T20:50:27.323751+00:00",
    "MELIOI": "2026-12-27T15:30:30.936296+00:00",
-   "MELISUPERCLUB": "2026-12-28T23:20:26.813438+00:00",
+   "MELISUPERCLUB": "2026-12-29T11:40:26.074745+00:00",
    "MELIWE": "2026-12-24T19:40:27.319056+00:00",
    "MERCADO": "2026-12-24T03:10:23.672583+00:00",
    "MEUVALE": "2026-12-22T18:20:25.222360+00:00",
@@ -501,6 +502,7 @@
    "PRECINHO": "2026-12-23T18:20:31.371212+00:00",
    "PRECOSPECIALML25": "2026-12-22T18:30:44.033897+00:00",
    "PROMOCERTAML": "2026-12-26T16:40:22.552407+00:00",
+   "PROMOFACIL": "2026-12-29T11:40:26.074745+00:00",
    "PROMOFLASH18": "2026-12-22T13:00:30.947351+00:00",
    "PROMOVALE": "2026-12-26T12:00:47.705200+00:00",
    "SALVAMEUBOLSO": "2026-12-22T13:50:22.834356+00:00",
@@ -138052,18 +138054,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pechinchou",
-   "data": "2026-12-21T11:40:27.773405+00:00",
-   "final": 219.0,
-   "link": "https://pechin.co/165427",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Tenis Asics Raiden 5 Masculino",
-   "normal": 219.0,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/247375"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-21T11:50:40.051663+00:00",
    "final": 699.0,
@@ -141516,9 +141506,6 @@
   "16 256gb 3 8gb core hp notebook ssd|2760": {
    "achadosdotb": "2026-12-28T14:30:32.703536+00:00"
   },
-  "16 aparelho barbear carga gillette mach3|80": {
-   "gurudaspromos": "2026-12-28T11:30:51.749983+00:00"
-  },
   "163 2 essential go ip67 jbl som|160": {
    "achadosdotb": "2026-12-28T15:10:49.891840+00:00"
   },
@@ -141757,9 +141744,6 @@
   "500 bluetooth boombox caixa dr sabala som|2280": {
    "achadosdotb": "2026-12-28T20:10:26.105841+00:00"
   },
-  "500gb confiabilidade gen4 kingston nv3 nvme ssd velocidade|700": {
-   "achadosdotb": "2026-12-28T11:30:50.765772+00:00"
-  },
   "5060 512gb 8gb acer nitro ram rtx ssd|7600": {
    "achadosdotb": "2026-12-28T23:10:25.773097+00:00"
   },
@@ -141822,9 +141806,6 @@
   },
   "acabamento apple design dourado elegante experiencia mundo que|5420": {
    "gurudaspromos": "2026-12-28T11:50:48.839741+00:00"
-  },
-  "academia adidas caminhada duramo rc2 tenis treino|200": {
-   "pechinchou": "2026-12-28T11:30:50.766386+00:00"
   },
   "adidas adizero drive masculino rc tenis|700": {
    "pechinchou": "2026-12-28T19:40:28.548854+00:00"
@@ -141935,31 +141916,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T11:30:27.511134+00:00"
+   "ultimo_ok": "2026-12-29T11:40:27.273574+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T11:30:27.027814+00:00"
+   "ultimo_ok": "2026-12-29T11:40:26.669657+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T11:30:27.963015+00:00"
+   "ultimo_ok": "2026-12-29T11:40:27.913609+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T11:30:28.199117+00:00"
+   "ultimo_ok": "2026-12-29T11:40:28.182936+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T11:30:28.436056+00:00"
+   "ultimo_ok": "2026-12-29T11:40:28.479887+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T11:30:27.747609+00:00"
+   "ultimo_ok": "2026-12-29T11:40:27.609613+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T11:30:27.262440+00:00"
+   "ultimo_ok": "2026-12-29T11:40:26.948462+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -141970,7 +141951,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-29T08:30:42-03:00",
+ "ultima_execucao": "2026-12-29T08:40:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -142579,7 +142560,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16488",
    "achadosdotb/16489",
    "achadosdotb/16490",
    "achadosdotb/16491",
@@ -142878,7 +142858,8 @@
    "achadosdotb/16784",
    "achadosdotb/16785",
    "achadosdotb/16786",
-   "achadosdotb/16787"
+   "achadosdotb/16787",
+   "achadosdotb/16788"
   ],
   "cupons_desconto": [
    "cupons_desconto/85355",
@@ -143183,13 +143164,6 @@
    "cupons_desconto/85654"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56684",
-   "gurudaspromos/56685",
-   "gurudaspromos/56686",
-   "gurudaspromos/56687",
-   "gurudaspromos/56688",
-   "gurudaspromos/56689",
-   "gurudaspromos/56690",
    "gurudaspromos/56691",
    "gurudaspromos/56692",
    "gurudaspromos/56693",
@@ -143482,7 +143456,14 @@
    "gurudaspromos/56980",
    "gurudaspromos/56981",
    "gurudaspromos/56982",
-   "gurudaspromos/56983"
+   "gurudaspromos/56983",
+   "gurudaspromos/56984",
+   "gurudaspromos/56985",
+   "gurudaspromos/56986",
+   "gurudaspromos/56987",
+   "gurudaspromos/56988",
+   "gurudaspromos/56989",
+   "gurudaspromos/56990"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20535",
@@ -144089,9 +144070,6 @@
    "passageirodeprimeira/30349"
   ],
   "pechinchou": [
-   "pechinchou/248497",
-   "pechinchou/248498",
-   "pechinchou/248499",
    "pechinchou/248500",
    "pechinchou/248501",
    "pechinchou/248502",
@@ -144388,11 +144366,12 @@
    "pechinchou/248796",
    "pechinchou/248797",
    "pechinchou/248798",
-   "pechinchou/248799"
+   "pechinchou/248799",
+   "pechinchou/248800",
+   "pechinchou/248801",
+   "pechinchou/248802"
   ],
   "pelandobr": [
-   "pelandobr/106783",
-   "pelandobr/106784",
    "pelandobr/106785",
    "pelandobr/106786",
    "pelandobr/106787",
@@ -144690,7 +144669,9 @@
    "pelandobr/107079",
    "pelandobr/107080",
    "pelandobr/107081",
-   "pelandobr/107082"
+   "pelandobr/107082",
+   "pelandobr/107083",
+   "pelandobr/107084"
   ]
  }
 }
