@@ -24024,20 +24024,8 @@
    ]
   },
   "128gb 5g 6 7 amoled camera fe galaxy s25 tela tripla": {
-   "quando": "2026-12-21T21:00:35.741007+00:00",
+   "quando": "2026-12-29T22:10:27.010444+00:00",
    "regs": [
-    {
-     "canal": "cupons_desconto",
-     "data": "2025-12-05",
-     "id": "cupons_desconto/74928",
-     "nome": "Amazon Prime Smartphone Samsung Galaxy S25 FE 5G 256GB 8GB Câmera 50MP 6,7 Dynam",
-     "preco": 2849.05,
-     "qtd": [
-      0.005,
-      "kg"
-     ],
-     "url": "https://t.me/cupons_desconto/74928"
-    },
     {
      "canal": "cupons_desconto",
      "data": "2025-12-12",
@@ -24265,6 +24253,18 @@
       "kg"
      ],
      "url": "https://t.me/cupons_desconto/82541"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-12-27",
+     "id": "cupons_desconto/85607",
+     "nome": "Celular Samsung Galaxy S25 FE 5G 256GB 8GB Câmera Tripla - Azul",
+     "preco": 3276.55,
+     "qtd": [
+      0.005,
+      "kg"
+     ],
+     "url": "https://t.me/cupons_desconto/85607"
     },
     {
      "canal": "pelandobr",
@@ -143452,6 +143452,9 @@
   "128gb 50mp 5g 6gb a36 camera galaxy parcelado|1000": {
    "cupons_desconto": "2026-12-28T22:51:01.237870+00:00"
   },
+  "128gb 5g 6 7 amoled camera fe galaxy|3000": {
+   "achadosdotb": "2026-12-29T22:10:25.252335+00:00"
+  },
   "128gb 5g 6 7 g47 moto motorola smartphone|1120": {
    "achadosdotb": "2026-12-29T01:50:28.163516+00:00"
   },
@@ -143478,9 +143481,6 @@
   },
   "144hz 24 399 ips lg monitor|400": {
    "achadosdotb": "2026-12-29T21:10:22.668257+00:00"
-  },
-  "144hz 27 acer gamer kg270 monitor nitro va|700": {
-   "achadosdotb": "2026-12-28T22:10:26.487679+00:00"
   },
   "14kg brastemp bwj14a9 lavar maquina parcelado sensor smart|2080": {
    "cupons_desconto": "2026-12-28T22:51:01.231016+00:00"
@@ -143593,9 +143593,6 @@
   "256gb desempenho incriveis poco pro tela x8 xiaomi|2900": {
    "achadosdotb": "2026-12-29T12:20:46.247495+00:00"
   },
-  "25h basike bateria cancelamento ear headset over ruido|160": {
-   "achadosdotb": "2026-12-28T22:10:26.486119+00:00"
-  },
   "26000 dpi gamer king mode mouse pro redragon|180": {
    "achadosdotb": "2026-12-28T22:51:03.059482+00:00"
   },
@@ -143680,6 +143677,9 @@
   "435l bivolt black free frost geladeira inox inverse|3220": {
    "pechinchou": "2026-12-29T19:10:26.141222+00:00"
   },
+  "44mm galaxy grafite samsung smartwatch watch8|860": {
+   "pelandobr": "2026-12-29T22:10:25.251264+00:00"
+  },
   "47 galaxy lte mm relogio ultra2|2100": {
    "pelandobr": "2026-12-29T15:30:55.135078+00:00"
   },
@@ -143725,9 +143725,6 @@
   },
   "4k 55 google qled t6c tcl tv|2460": {
    "achadosdotb": "2026-12-29T19:20:30.822440+00:00"
-  },
-  "4k 55 led lg mini qned smart tv|2440": {
-   "pelandobr": "2026-12-28T22:10:26.483006+00:00"
   },
   "4k 65 65pug7231 78 atmos dolby google philips|3000": {
    "pechinchou": "2026-12-29T20:40:48.586926+00:00"
@@ -143940,31 +143937,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T22:00:32.843636+00:00"
+   "ultimo_ok": "2026-12-29T22:10:24.289671+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T22:00:32.398675+00:00"
+   "ultimo_ok": "2026-12-29T22:10:23.814460+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T22:00:33.360453+00:00"
+   "ultimo_ok": "2026-12-29T22:10:24.761590+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T22:00:33.554676+00:00"
+   "ultimo_ok": "2026-12-29T22:10:24.969367+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T22:00:33.784279+00:00"
+   "ultimo_ok": "2026-12-29T22:10:25.233309+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T22:00:33.103014+00:00"
+   "ultimo_ok": "2026-12-29T22:10:24.502029+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T22:00:32.612984+00:00"
+   "ultimo_ok": "2026-12-29T22:10:24.042367+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -143975,7 +143972,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-29T19:00:47-03:00",
+ "ultima_execucao": "2026-12-29T19:10:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -144600,7 +144597,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16624",
    "achadosdotb/16625",
    "achadosdotb/16626",
    "achadosdotb/16627",
@@ -144899,7 +144895,8 @@
    "achadosdotb/16920",
    "achadosdotb/16921",
    "achadosdotb/16922",
-   "achadosdotb/16923"
+   "achadosdotb/16923",
+   "achadosdotb/16924"
   ],
   "cupons_desconto": [
    "cupons_desconto/85369",
@@ -145204,7 +145201,6 @@
    "cupons_desconto/85668"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56791",
    "gurudaspromos/56792",
    "gurudaspromos/56793",
    "gurudaspromos/56794",
@@ -145503,7 +145499,8 @@
    "gurudaspromos/57087",
    "gurudaspromos/57088",
    "gurudaspromos/57089",
-   "gurudaspromos/57090"
+   "gurudaspromos/57090",
+   "gurudaspromos/57091"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20542",
@@ -146110,8 +146107,6 @@
    "passageirodeprimeira/30365"
   ],
   "pechinchou": [
-   "pechinchou/248678",
-   "pechinchou/248679",
    "pechinchou/248680",
    "pechinchou/248681",
    "pechinchou/248682",
@@ -146409,10 +146404,11 @@
    "pechinchou/248974",
    "pechinchou/248975",
    "pechinchou/248976",
-   "pechinchou/248977"
+   "pechinchou/248977",
+   "pechinchou/248978",
+   "pechinchou/248979"
   ],
   "pelandobr": [
-   "pelandobr/106867",
    "pelandobr/106868",
    "pelandobr/106869",
    "pelandobr/106870",
@@ -146711,7 +146707,8 @@
    "pelandobr/107163",
    "pelandobr/107164",
    "pelandobr/107165",
-   "pelandobr/107166"
+   "pelandobr/107166",
+   "pelandobr/107167"
   ]
  }
 }
