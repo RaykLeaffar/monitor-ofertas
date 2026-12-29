@@ -502,7 +502,6 @@
    "MELISUPERCLUB": "2026-12-29T16:50:36.730502+00:00",
    "MELIWE": "2026-12-24T19:40:27.319056+00:00",
    "MERCADO": "2026-12-24T03:10:23.672583+00:00",
-   "MEUVALE": "2026-12-22T18:20:25.222360+00:00",
    "MILIKBS": "2026-12-27T23:10:36.137874+00:00",
    "MIMOTOP": "2026-12-27T11:20:23.678494+00:00",
    "OFERTACOMDESCONTO25": "2026-12-29T15:00:34.159118+00:00",
@@ -139185,18 +139184,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-21T18:10:35.912207+00:00",
-   "final": 5549.0,
-   "link": "https://tecno.click/cwq",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "iPhone 17 256GB Sálvia Tela incrível e câmera de 48MP",
-   "normal": 6284.0,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15961"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-21T18:20:49.376201+00:00",
    "final": 2399.0,
@@ -142520,6 +142507,9 @@
   "120hz 50mp 5g camera g67 moto tela|1160": {
    "achadosdotb": "2026-12-28T19:00:39.944961+00:00"
   },
+  "120w 3 5 bluetooth gcz soundbar subwoofer|540": {
+   "achadosdotb": "2026-12-29T18:20:26.060923+00:00"
+  },
   "120w 80w basike bluetooth caixa estereo pico portatil|280": {
    "pechinchou": "2026-12-28T19:00:39.947858+00:00"
   },
@@ -142622,6 +142612,9 @@
   },
   "2 400ml extrasseca hidratante locao milk nivea pele|40": {
    "pechinchou": "2026-12-28T20:20:48.285079+00:00"
+  },
+  "2 400n 4ah baterias chave escova impacto sem|280": {
+   "pechinchou": "2026-12-29T18:20:26.062335+00:00"
   },
   "2 4k baterias camera drone dupla gps gt8|600": {
    "achadosdotb": "2026-12-29T16:20:28.709239+00:00"
@@ -142807,8 +142800,14 @@
   "4k 55 ai conectividade lg nano smart tv|2680": {
    "achadosdotb": "2026-12-28T19:30:37.334466+00:00"
   },
+  "4k 55 alexa atmos dolby hi hisense qled|2280": {
+   "achadosdotb": "2026-12-29T18:20:26.061580+00:00"
+  },
   "4k 55 led lg mini qned smart tv|2440": {
    "pelandobr": "2026-12-28T22:10:26.483006+00:00"
+  },
+  "4k 65 65pug8100 78 allm ambilight atmos bluetooth|2980": {
+   "pechinchou": "2026-12-29T18:20:26.062841+00:00"
   },
   "4k 65 ai led mini samsung smart tv|4400": {
    "gurudaspromos": "2026-12-28T20:20:50.311691+00:00"
@@ -143015,31 +143014,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T18:10:29.530758+00:00"
+   "ultimo_ok": "2026-12-29T18:20:24.892110+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T18:10:28.828980+00:00"
+   "ultimo_ok": "2026-12-29T18:20:24.346085+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T18:10:30.176475+00:00"
+   "ultimo_ok": "2026-12-29T18:20:25.478713+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T18:10:30.471436+00:00"
+   "ultimo_ok": "2026-12-29T18:20:25.728964+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T18:10:30.779179+00:00"
+   "ultimo_ok": "2026-12-29T18:20:26.041424+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T18:10:29.855290+00:00"
+   "ultimo_ok": "2026-12-29T18:20:25.175165+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T18:10:29.119661+00:00"
+   "ultimo_ok": "2026-12-29T18:20:24.615431+00:00"
   },
   "Buscapé": {
    "falhas": 1,
@@ -143048,9 +143047,9 @@
   }
  },
  "telegram": {
-  "offset": 617969585
+  "offset": 617969586
  },
- "ultima_execucao": "2026-12-29T15:10:32-03:00",
+ "ultima_execucao": "2026-12-29T15:20:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -143675,9 +143674,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16579",
-   "achadosdotb/16580",
-   "achadosdotb/16581",
    "achadosdotb/16582",
    "achadosdotb/16583",
    "achadosdotb/16584",
@@ -143974,7 +143970,10 @@
    "achadosdotb/16875",
    "achadosdotb/16876",
    "achadosdotb/16877",
-   "achadosdotb/16878"
+   "achadosdotb/16878",
+   "achadosdotb/16879",
+   "achadosdotb/16880",
+   "achadosdotb/16881"
   ],
   "cupons_desconto": [
    "cupons_desconto/85362",
@@ -144279,7 +144278,6 @@
    "cupons_desconto/85661"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56757",
    "gurudaspromos/56758",
    "gurudaspromos/56759",
    "gurudaspromos/56760",
@@ -144578,7 +144576,8 @@
    "gurudaspromos/57053",
    "gurudaspromos/57054",
    "gurudaspromos/57055",
-   "gurudaspromos/57056"
+   "gurudaspromos/57056",
+   "gurudaspromos/57057"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20542",
@@ -145185,9 +145184,6 @@
    "passageirodeprimeira/30357"
   ],
   "pechinchou": [
-   "pechinchou/248603",
-   "pechinchou/248604",
-   "pechinchou/248605",
    "pechinchou/248606",
    "pechinchou/248607",
    "pechinchou/248608",
@@ -145484,11 +145480,12 @@
    "pechinchou/248901",
    "pechinchou/248902",
    "pechinchou/248903",
-   "pechinchou/248904"
+   "pechinchou/248904",
+   "pechinchou/248905",
+   "pechinchou/248906",
+   "pechinchou/248907"
   ],
   "pelandobr": [
-   "pelandobr/106835",
-   "pelandobr/106836",
    "pelandobr/106837",
    "pelandobr/106838",
    "pelandobr/106839",
@@ -145786,7 +145783,9 @@
    "pelandobr/107131",
    "pelandobr/107132",
    "pelandobr/107133",
-   "pelandobr/107134"
+   "pelandobr/107134",
+   "pelandobr/107135",
+   "pelandobr/107136"
   ]
  }
 }
