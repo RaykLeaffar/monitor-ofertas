@@ -97748,6 +97748,23 @@
     }
    ]
   },
+  "60 assa ate forno frango inteiro litros": {
+   "quando": "2026-12-29T00:50:24.524104+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-29",
+     "id": "gurudaspromos/56972",
+     "nome": "FORNO DE 60 LITROS ASSA ATÉ UM FRANGO INTEIRO",
+     "preco": 452.2,
+     "qtd": [
+      60000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/56972"
+    }
+   ]
+  },
   "60 completo fps livre mercado pele principia sensivel": {
    "quando": "2026-12-18T22:30:36.617221+00:00",
    "regs": [
@@ -140777,6 +140794,18 @@
    "normal": 186.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16772"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-29T00:50:24.524133+00:00",
+   "final": 452.2,
+   "link": "https://s.shopee.com.br/6AnjDsFnsp",
+   "loja": "shopee",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "FORNO DE 60 LITROS ASSA ATÉ UM FRANGO INTEIRO",
+   "normal": 452.2,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/56972"
   }
  ],
  "radar_vistos": {
@@ -140855,6 +140884,9 @@
   },
   "12000 12ctg3 220v ai ar breezein btus condicionado|2000": {
    "pelandobr": "2026-12-28T23:30:25.212331+00:00"
+  },
+  "12000 220v ar btus condicionado connect eco elgin|1960": {
+   "cupons_desconto": "2026-12-29T00:50:24.013526+00:00"
   },
   "120cm 4 cadeiras mdf mesa olimpia|1200": {
    "gurudaspromos": "2026-12-28T01:20:38.151820+00:00"
@@ -141214,6 +141246,9 @@
   "6 cozinha equipada pecas|160": {
    "gurudaspromos": "2026-12-28T17:40:29.916493+00:00"
   },
+  "60 assa ate forno frango inteiro litros|460": {
+   "gurudaspromos": "2026-12-29T00:50:24.015333+00:00"
+  },
   "8 aluminio antiaderente ceramico ecoglide jogo panelas pecas|200": {
    "pechinchou": "2026-12-28T18:20:40.454069+00:00"
   },
@@ -141347,31 +141382,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T00:40:26.024995+00:00"
+   "ultimo_ok": "2026-12-29T00:50:23.120429+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T00:40:25.587304+00:00"
+   "ultimo_ok": "2026-12-29T00:50:22.688933+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T00:40:26.471865+00:00"
+   "ultimo_ok": "2026-12-29T00:50:23.568177+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T00:40:26.677854+00:00"
+   "ultimo_ok": "2026-12-29T00:50:23.765290+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T00:40:26.896096+00:00"
+   "ultimo_ok": "2026-12-29T00:50:23.991707+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T00:40:26.254141+00:00"
+   "ultimo_ok": "2026-12-29T00:50:23.353027+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T00:40:25.787282+00:00"
+   "ultimo_ok": "2026-12-29T00:50:22.892044+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -141382,7 +141417,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-28T21:40:29-03:00",
+ "ultima_execucao": "2026-12-28T21:50:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -142293,9 +142328,6 @@
    "achadosdotb/16775"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85352",
-   "cupons_desconto/85353",
-   "cupons_desconto/85354",
    "cupons_desconto/85355",
    "cupons_desconto/85356",
    "cupons_desconto/85357",
@@ -142592,11 +142624,12 @@
    "cupons_desconto/85648",
    "cupons_desconto/85649",
    "cupons_desconto/85650",
-   "cupons_desconto/85651"
+   "cupons_desconto/85651",
+   "cupons_desconto/85652",
+   "cupons_desconto/85653",
+   "cupons_desconto/85654"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56672",
-   "gurudaspromos/56673",
    "gurudaspromos/56674",
    "gurudaspromos/56675",
    "gurudaspromos/56676",
@@ -142894,7 +142927,9 @@
    "gurudaspromos/56968",
    "gurudaspromos/56969",
    "gurudaspromos/56970",
-   "gurudaspromos/56971"
+   "gurudaspromos/56971",
+   "gurudaspromos/56972",
+   "gurudaspromos/56973"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20535",
@@ -143501,9 +143536,6 @@
    "passageirodeprimeira/30348"
   ],
   "pechinchou": [
-   "pechinchou/248450",
-   "pechinchou/248451",
-   "pechinchou/248452",
    "pechinchou/248453",
    "pechinchou/248454",
    "pechinchou/248455",
@@ -143800,7 +143832,10 @@
    "pechinchou/248749",
    "pechinchou/248750",
    "pechinchou/248751",
-   "pechinchou/248752"
+   "pechinchou/248752",
+   "pechinchou/248753",
+   "pechinchou/248754",
+   "pechinchou/248755"
   ],
   "pelandobr": [
    "pelandobr/106773",
