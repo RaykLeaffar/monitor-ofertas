@@ -141091,6 +141091,9 @@
    "cupons_desconto": "2026-12-28T18:50:49.727637+00:00",
    "pelandobr": "2026-12-28T14:20:52.404120+00:00"
   },
+  "000 18 220v agratto ar btu condicionado frio|2620": {
+   "pechinchou": "2026-12-29T03:20:23.193745+00:00"
+  },
   "01 200w aiwa bbs bluetooth caixa ip66 som|1300": {
    "achadosdotb": "2026-12-28T23:40:27.942546+00:00"
   },
@@ -141651,31 +141654,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T03:10:25.447521+00:00"
+   "ultimo_ok": "2026-12-29T03:20:22.311716+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T03:10:24.938131+00:00"
+   "ultimo_ok": "2026-12-29T03:20:21.867005+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T03:10:25.921691+00:00"
+   "ultimo_ok": "2026-12-29T03:20:22.747881+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T03:10:26.168536+00:00"
+   "ultimo_ok": "2026-12-29T03:20:22.947591+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T03:10:26.407803+00:00"
+   "ultimo_ok": "2026-12-29T03:20:23.176722+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T03:10:25.679356+00:00"
+   "ultimo_ok": "2026-12-29T03:20:22.528825+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T03:10:25.200627+00:00"
+   "ultimo_ok": "2026-12-29T03:20:22.072058+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -141686,7 +141689,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-29T00:10:29-03:00",
+ "ultima_execucao": "2026-12-29T00:20:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -143805,7 +143808,6 @@
    "passageirodeprimeira/30348"
   ],
   "pechinchou": [
-   "pechinchou/248471",
    "pechinchou/248472",
    "pechinchou/248473",
    "pechinchou/248474",
@@ -144104,7 +144106,8 @@
    "pechinchou/248770",
    "pechinchou/248771",
    "pechinchou/248772",
-   "pechinchou/248773"
+   "pechinchou/248773",
+   "pechinchou/248774"
   ],
   "pelandobr": [
    "pelandobr/106774",
