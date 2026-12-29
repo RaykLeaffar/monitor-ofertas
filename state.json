@@ -471,6 +471,7 @@
    "BEAUTY20": "2026-12-23T01:50:23.243875+00:00",
    "BOASFESTAS": "2026-12-24T14:30:27.214177+00:00",
    "BOASOFERTAS": "2026-12-24T19:10:47.046259+00:00",
+   "CLIENTETOP": "2026-12-29T19:40:20.947072+00:00",
    "CLIENTEVIP": "2026-12-26T13:10:43.773442+00:00",
    "CUPOMRELAMPAGO25": "2026-12-28T13:20:25.208180+00:00",
    "DESCONTOJUSTO": "2026-12-23T14:20:28.717648+00:00",
@@ -143152,6 +143153,9 @@
   "3 br combo dji dji033 drone fly mini|5000": {
    "pechinchou": "2026-12-28T20:00:39.064401+00:00"
   },
+  "3 criacao gokeys musical roland teclado|2560": {
+   "achadosdotb": "2026-12-29T19:40:23.610105+00:00"
+  },
   "30 55 beneficio custo qled queda registra smart|2480": {
    "achadosdotb": "2026-12-29T14:40:22.311912+00:00"
   },
@@ -143487,31 +143491,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T19:30:31.680164+00:00"
+   "ultimo_ok": "2026-12-29T19:40:22.176279+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T19:30:30.921318+00:00"
+   "ultimo_ok": "2026-12-29T19:40:21.591531+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T19:30:32.304662+00:00"
+   "ultimo_ok": "2026-12-29T19:40:22.761915+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T19:30:32.588701+00:00"
+   "ultimo_ok": "2026-12-29T19:40:23.316094+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T19:30:32.900258+00:00"
+   "ultimo_ok": "2026-12-29T19:40:23.595107+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T19:30:31.992053+00:00"
+   "ultimo_ok": "2026-12-29T19:40:22.482203+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T19:30:31.277834+00:00"
+   "ultimo_ok": "2026-12-29T19:40:21.881929+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -143522,7 +143526,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-29T16:30:58-03:00",
+ "ultima_execucao": "2026-12-29T16:40:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -144147,7 +144151,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16599",
    "achadosdotb/16600",
    "achadosdotb/16601",
    "achadosdotb/16602",
@@ -144446,7 +144449,8 @@
    "achadosdotb/16895",
    "achadosdotb/16896",
    "achadosdotb/16897",
-   "achadosdotb/16898"
+   "achadosdotb/16898",
+   "achadosdotb/16899"
   ],
   "cupons_desconto": [
    "cupons_desconto/85366",
@@ -144751,8 +144755,6 @@
    "cupons_desconto/85665"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56773",
-   "gurudaspromos/56774",
    "gurudaspromos/56775",
    "gurudaspromos/56776",
    "gurudaspromos/56777",
@@ -145050,7 +145052,9 @@
    "gurudaspromos/57069",
    "gurudaspromos/57070",
    "gurudaspromos/57071",
-   "gurudaspromos/57072"
+   "gurudaspromos/57072",
+   "gurudaspromos/57073",
+   "gurudaspromos/57074"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20542",
@@ -145657,8 +145661,6 @@
    "passageirodeprimeira/30360"
   ],
   "pechinchou": [
-   "pechinchou/248641",
-   "pechinchou/248642",
    "pechinchou/248643",
    "pechinchou/248644",
    "pechinchou/248645",
@@ -145956,7 +145958,9 @@
    "pechinchou/248937",
    "pechinchou/248938",
    "pechinchou/248939",
-   "pechinchou/248940"
+   "pechinchou/248940",
+   "pechinchou/248941",
+   "pechinchou/248942"
   ],
   "pelandobr": [
    "pelandobr/106849",
