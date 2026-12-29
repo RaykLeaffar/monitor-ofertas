@@ -140369,18 +140369,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pelandobr",
-   "data": "2026-12-21T23:40:26.987885+00:00",
-   "final": 65.2,
-   "link": "https://pelando.promo/VeaZD",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Refil Philips Colgate Branqueador 2 Unidades",
-   "normal": 65.2,
-   "nota": 55,
-   "post": "https://t.me/pelandobr/106442"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-22T00:50:50.164117+00:00",
    "final": 4084.05,
@@ -143633,9 +143621,6 @@
   "000 18 220v agratto ar btu condicionado frio|2620": {
    "pechinchou": "2026-12-29T03:20:23.193745+00:00"
   },
-  "01 200w aiwa bbs bluetooth caixa ip66 som|1300": {
-   "achadosdotb": "2026-12-28T23:40:27.942546+00:00"
-  },
   "079 1 300hz led mini monitor qd tcl|1080": {
    "achadosdotb": "2026-12-29T17:01:13.082132+00:00"
   },
@@ -143828,9 +143813,6 @@
   },
   "189 fit3 galaxy samsung shopee smartband|180": {
    "achadosdotb": "2026-12-29T19:30:57.843723+00:00"
-  },
-  "199 flyer mesh partir puma runner tenis|200": {
-   "achadosdotb": "2026-12-28T23:40:27.943510+00:00"
   },
   "2 39 amazon desconto grafite k380s keys logitech|160": {
    "achadosdotb": "2026-12-29T16:00:48.561641+00:00"
@@ -144233,31 +144215,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:40:26.036437+00:00"
+   "ultimo_ok": "2026-12-29T23:50:28.260957+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:40:25.558458+00:00"
+   "ultimo_ok": "2026-12-29T23:50:27.615924+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:40:26.476298+00:00"
+   "ultimo_ok": "2026-12-29T23:50:28.945090+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:40:26.702456+00:00"
+   "ultimo_ok": "2026-12-29T23:50:29.244276+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:40:26.923389+00:00"
+   "ultimo_ok": "2026-12-29T23:50:29.551804+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:40:26.265482+00:00"
+   "ultimo_ok": "2026-12-29T23:50:28.606751+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T23:40:25.803677+00:00"
+   "ultimo_ok": "2026-12-29T23:50:27.924643+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -144268,7 +144250,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-29T20:40:29-03:00",
+ "ultima_execucao": "2026-12-29T20:50:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -145497,7 +145479,6 @@
    "cupons_desconto/85671"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56800",
    "gurudaspromos/56801",
    "gurudaspromos/56802",
    "gurudaspromos/56803",
@@ -145796,7 +145777,8 @@
    "gurudaspromos/57096",
    "gurudaspromos/57097",
    "gurudaspromos/57098",
-   "gurudaspromos/57099"
+   "gurudaspromos/57099",
+   "gurudaspromos/57100"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20542",
@@ -146403,7 +146385,6 @@
    "passageirodeprimeira/30365"
   ],
   "pechinchou": [
-   "pechinchou/248699",
    "pechinchou/248700",
    "pechinchou/248701",
    "pechinchou/248702",
@@ -146702,7 +146683,8 @@
    "pechinchou/248995",
    "pechinchou/248996",
    "pechinchou/248997",
-   "pechinchou/248998"
+   "pechinchou/248998",
+   "pechinchou/248999"
   ],
   "pelandobr": [
    "pelandobr/106873",
