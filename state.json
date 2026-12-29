@@ -12101,7 +12101,7 @@
    ]
   },
   "100hz 24 24g54 full gamer hd monitor tcl": {
-   "quando": "2026-12-11T14:10:47.064256+00:00",
+   "quando": "2026-12-29T22:50:27.061228+00:00",
    "regs": [
     {
      "canal": "cupons_desconto",
@@ -12138,6 +12138,24 @@
      "preco": 489.0,
      "qtd": null,
      "url": "https://t.me/pelandobr/105136"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-14",
+     "id": "pelandobr/105533",
+     "nome": "Monitor Gamer TCL 24G54 24 Full HD Branco Bivolt",
+     "preco": 505.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/105533"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-29",
+     "id": "pelandobr/107108",
+     "nome": "Monitor Gamer TCL 24G54 24 Full HD Branco Bivolt",
+     "preco": 565.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/107108"
     }
    ]
   },
@@ -143535,6 +143553,18 @@
    "normal": 919.08,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16916"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-29T22:50:27.061271+00:00",
+   "final": 611.1,
+   "link": "https://tecno.click/4ll",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (6 promoções em 2 meses)",
+   "nome": "Monitor Gamer TCL 24G54 24 Full HD 100Hz Branco",
+   "normal": 617.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/16926"
   }
  ],
  "radar_vistos": {
@@ -143599,6 +143629,9 @@
   "10000 110v ar btus condicionado eaj10000f eos frio|1740": {
    "pechinchou": "2026-12-29T17:40:27.084115+00:00"
   },
+  "100hz 24 24g54 full gamer hd monitor tcl|620": {
+   "achadosdotb": "2026-12-29T22:50:26.424648+00:00"
+  },
   "100hz 29 desconto lg livre mercado monitor polegadas|920": {
    "achadosdotb": "2026-12-29T20:50:26.909581+00:00"
   },
@@ -143625,6 +143658,9 @@
   },
   "11kg digital inox inverter lava look samsung seca|3240": {
    "pechinchou": "2026-12-29T22:20:28.943596+00:00"
+  },
+  "11kg digital inverter lava samsung seca wd11m|3040": {
+   "pechinchou": "2026-12-29T22:50:27.062182+00:00"
   },
   "12 12kg comfort programas roupas secadora swsa120p wanke|1620": {
    "pechinchou": "2026-12-29T22:30:43.874753+00:00"
@@ -144160,31 +144196,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T22:40:42.712429+00:00"
+   "ultimo_ok": "2026-12-29T22:50:25.508295+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T22:40:41.633134+00:00"
+   "ultimo_ok": "2026-12-29T22:50:25.052107+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T22:40:43.341648+00:00"
+   "ultimo_ok": "2026-12-29T22:50:25.971745+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T22:40:43.699705+00:00"
+   "ultimo_ok": "2026-12-29T22:50:26.183291+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T22:40:44.033414+00:00"
+   "ultimo_ok": "2026-12-29T22:50:26.402258+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T22:40:43.022993+00:00"
+   "ultimo_ok": "2026-12-29T22:50:25.745426+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T22:40:41.952792+00:00"
+   "ultimo_ok": "2026-12-29T22:50:25.274047+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -144195,7 +144231,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-29T19:40:45-03:00",
+ "ultima_execucao": "2026-12-29T19:50:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -144820,7 +144856,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16626",
    "achadosdotb/16627",
    "achadosdotb/16628",
    "achadosdotb/16629",
@@ -145119,7 +145154,8 @@
    "achadosdotb/16922",
    "achadosdotb/16923",
    "achadosdotb/16924",
-   "achadosdotb/16925"
+   "achadosdotb/16925",
+   "achadosdotb/16926"
   ],
   "cupons_desconto": [
    "cupons_desconto/85372",
@@ -145424,7 +145460,6 @@
    "cupons_desconto/85671"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56794",
    "gurudaspromos/56795",
    "gurudaspromos/56796",
    "gurudaspromos/56797",
@@ -145723,7 +145758,8 @@
    "gurudaspromos/57090",
    "gurudaspromos/57091",
    "gurudaspromos/57092",
-   "gurudaspromos/57093"
+   "gurudaspromos/57093",
+   "gurudaspromos/57094"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20542",
@@ -146330,8 +146366,6 @@
    "passageirodeprimeira/30365"
   ],
   "pechinchou": [
-   "pechinchou/248688",
-   "pechinchou/248689",
    "pechinchou/248690",
    "pechinchou/248691",
    "pechinchou/248692",
@@ -146629,10 +146663,11 @@
    "pechinchou/248984",
    "pechinchou/248985",
    "pechinchou/248986",
-   "pechinchou/248987"
+   "pechinchou/248987",
+   "pechinchou/248988",
+   "pechinchou/248989"
   ],
   "pelandobr": [
-   "pelandobr/106868",
    "pelandobr/106869",
    "pelandobr/106870",
    "pelandobr/106871",
@@ -146931,7 +146966,8 @@
    "pelandobr/107164",
    "pelandobr/107165",
    "pelandobr/107166",
-   "pelandobr/107167"
+   "pelandobr/107167",
+   "pelandobr/107168"
   ]
  }
 }
