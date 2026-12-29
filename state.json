@@ -137738,19 +137738,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-21T04:10:29.630356+00:00",
-   "final": 172.0,
-   "link": "https://tecno.click/57z",
-   "loja": "mercadolivre",
-   "minimo": 147.74,
-   "motivo": "+16% do menor preço do histórico",
-   "nome": "Samsung Galaxy Buds Core Branco por R$172",
-   "normal": 180.45,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15868"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-21T05:20:40.621283+00:00",
    "final": 1697.0,
    "link": "https://tecno.click/n00",
@@ -141169,6 +141156,9 @@
   "12000 220v ar btus condicionado connect eco elgin|1960": {
    "cupons_desconto": "2026-12-29T00:50:24.013526+00:00"
   },
+  "120hz 128gb 4gb 50mp 5200 5g 6 7|840": {
+   "pechinchou": "2026-12-29T04:20:26.885129+00:00"
+  },
   "120hz 50mp 5g camera g67 moto tela|1160": {
    "achadosdotb": "2026-12-28T19:00:39.944961+00:00"
   },
@@ -141660,31 +141650,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T04:10:25.193041+00:00"
+   "ultimo_ok": "2026-12-29T04:20:25.794019+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T04:10:24.731963+00:00"
+   "ultimo_ok": "2026-12-29T04:20:25.240707+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T04:10:25.648318+00:00"
+   "ultimo_ok": "2026-12-29T04:20:26.337884+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T04:10:25.855771+00:00"
+   "ultimo_ok": "2026-12-29T04:20:26.593867+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T04:10:26.094135+00:00"
+   "ultimo_ok": "2026-12-29T04:20:26.861833+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T04:10:25.419542+00:00"
+   "ultimo_ok": "2026-12-29T04:20:26.076389+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T04:10:24.956927+00:00"
+   "ultimo_ok": "2026-12-29T04:20:25.511689+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -141695,7 +141685,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-29T01:10:29-03:00",
+ "ultima_execucao": "2026-12-29T01:20:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -143814,7 +143804,6 @@
    "passageirodeprimeira/30348"
   ],
   "pechinchou": [
-   "pechinchou/248475",
    "pechinchou/248476",
    "pechinchou/248477",
    "pechinchou/248478",
@@ -144113,7 +144102,8 @@
    "pechinchou/248774",
    "pechinchou/248775",
    "pechinchou/248776",
-   "pechinchou/248777"
+   "pechinchou/248777",
+   "pechinchou/248778"
   ],
   "pelandobr": [
    "pelandobr/106774",
