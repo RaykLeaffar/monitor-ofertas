@@ -457,7 +457,6 @@
    "DESCONTOSUPREMO": "2026-12-27T14:30:23.842850+00:00",
    "ECONOMIACOMMELI25": "2026-12-23T13:40:27.279801+00:00",
    "ECONOMIACOMMELI30": "2026-12-28T13:10:25.867261+00:00",
-   "ESPECIAL": "2026-12-22T11:20:25.531066+00:00",
    "EXCLUSIVONOMELI": "2026-12-26T19:40:26.179358+00:00",
    "FORTUNAPRAIA": "2026-12-23T22:30:25.756946+00:00",
    "FRESQUINHO": "2026-12-28T13:10:25.867261+00:00",
@@ -138053,18 +138052,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-21T11:10:41.034992+00:00",
-   "final": 1793.7,
-   "link": "https://tecno.click/alq",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Smart TV LG NANO 43 4K despenca 40% no Mercado Livre",
-   "normal": 1793.7,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/15873"
-  },
-  {
    "canal": "pechinchou",
    "data": "2026-12-21T11:40:27.773405+00:00",
    "final": 219.0,
@@ -141463,6 +141450,9 @@
   "127v 630l ai cooling door french geladeira haier|5560": {
    "pechinchou": "2026-12-28T19:30:39.021369+00:00"
   },
+  "127v 80cm ar continental dc8pg depurador inox|360": {
+   "pechinchou": "2026-12-29T11:20:45.078870+00:00"
+  },
   "128gb 16 camera desempenho incriveis iphone rosa|4500": {
    "achadosdotb": "2026-12-28T13:50:37.642474+00:00"
   },
@@ -141945,31 +141935,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T11:10:26.257114+00:00"
+   "ultimo_ok": "2026-12-29T11:20:43.784190+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T11:10:25.511316+00:00"
+   "ultimo_ok": "2026-12-29T11:20:42.934453+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T11:10:26.779506+00:00"
+   "ultimo_ok": "2026-12-29T11:20:44.415074+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T11:10:27.036144+00:00"
+   "ultimo_ok": "2026-12-29T11:20:44.710616+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T11:10:27.352423+00:00"
+   "ultimo_ok": "2026-12-29T11:20:45.063028+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T11:10:26.529064+00:00"
+   "ultimo_ok": "2026-12-29T11:20:44.105159+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-29T11:10:25.867242+00:00"
+   "ultimo_ok": "2026-12-29T11:20:43.284190+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -141980,7 +141970,7 @@
  "telegram": {
   "offset": 617969584
  },
- "ultima_execucao": "2026-12-29T08:10:27-03:00",
+ "ultima_execucao": "2026-12-29T08:20:45-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -143193,7 +143183,6 @@
    "cupons_desconto/85654"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56683",
    "gurudaspromos/56684",
    "gurudaspromos/56685",
    "gurudaspromos/56686",
@@ -143492,7 +143481,8 @@
    "gurudaspromos/56979",
    "gurudaspromos/56980",
    "gurudaspromos/56981",
-   "gurudaspromos/56982"
+   "gurudaspromos/56982",
+   "gurudaspromos/56983"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20535",
@@ -144099,7 +144089,6 @@
    "passageirodeprimeira/30349"
   ],
   "pechinchou": [
-   "pechinchou/248494",
    "pechinchou/248495",
    "pechinchou/248496",
    "pechinchou/248497",
@@ -144398,11 +144387,10 @@
    "pechinchou/248793",
    "pechinchou/248794",
    "pechinchou/248795",
-   "pechinchou/248796"
+   "pechinchou/248796",
+   "pechinchou/248797"
   ],
   "pelandobr": [
-   "pelandobr/106780",
-   "pelandobr/106781",
    "pelandobr/106782",
    "pelandobr/106783",
    "pelandobr/106784",
@@ -144700,7 +144688,9 @@
    "pelandobr/107076",
    "pelandobr/107077",
    "pelandobr/107078",
-   "pelandobr/107079"
+   "pelandobr/107079",
+   "pelandobr/107080",
+   "pelandobr/107081"
   ]
  }
 }
