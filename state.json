@@ -366,6 +366,7 @@
    "JS202BETTDOW061": "2026-12-30T00:00:30.744456+00:00",
    "KITSDEPRESENTE": "2026-12-28T15:30:27.808273+00:00",
    "LEVEAGORA": "2026-12-26T16:00:26.775595+00:00",
+   "LEVEAGORA15": "2026-12-30T15:50:27.091748+00:00",
    "LEVEAGORA35": "2026-12-29T23:40:25.077992+00:00",
    "LIQUIDA": "2026-12-24T13:20:20.971614+00:00",
    "MAISOFERTAS20": "2026-12-24T17:50:21.570915+00:00",
@@ -142533,18 +142534,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "achadosdotb",
-   "data": "2026-12-22T15:40:38.152581+00:00",
-   "final": 775.99,
-   "link": "https://tecno.click/6cr",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "Projetor Magcubic HY350GT Full HD com Google TV",
-   "normal": 775.99,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/16109"
-  },
-  {
    "canal": "pelandobr",
    "data": "2026-12-22T16:50:57.043590+00:00",
    "final": 265.0,
@@ -146107,9 +146096,6 @@
   "256 air autorizado claro distribuidor dourado esim gb|5420": {
    "pechinchou": "2026-12-30T12:00:48.696713+00:00"
   },
-  "256gb 4 647 buds galaxy s26|4640": {
-   "achadosdotb": "2026-12-29T15:50:28.295504+00:00"
-  },
   "256gb 5g 60 camera edge motorola pro resistencia|2700": {
    "achadosdotb": "2026-12-30T12:40:49.617959+00:00"
   },
@@ -146464,31 +146450,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T15:40:29.076832+00:00"
+   "ultimo_ok": "2026-12-30T15:50:28.274033+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T15:40:28.440706+00:00"
+   "ultimo_ok": "2026-12-30T15:50:27.689609+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T15:40:29.730611+00:00"
+   "ultimo_ok": "2026-12-30T15:50:28.882176+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T15:40:30.029678+00:00"
+   "ultimo_ok": "2026-12-30T15:50:29.150946+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T15:40:30.327653+00:00"
+   "ultimo_ok": "2026-12-30T15:50:29.414566+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T15:40:29.419384+00:00"
+   "ultimo_ok": "2026-12-30T15:50:28.570748+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T15:40:28.752880+00:00"
+   "ultimo_ok": "2026-12-30T15:50:27.977903+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -146499,7 +146485,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T12:40:30-03:00",
+ "ultima_execucao": "2026-12-30T12:50:29-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -147757,8 +147743,6 @@
    "cupons_desconto/85680"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56863",
-   "gurudaspromos/56864",
    "gurudaspromos/56865",
    "gurudaspromos/56866",
    "gurudaspromos/56867",
@@ -148056,7 +148040,9 @@
    "gurudaspromos/57159",
    "gurudaspromos/57160",
    "gurudaspromos/57161",
-   "gurudaspromos/57162"
+   "gurudaspromos/57162",
+   "gurudaspromos/57163",
+   "gurudaspromos/57164"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20549",
@@ -148663,8 +148649,6 @@
    "passageirodeprimeira/30371"
   ],
   "pechinchou": [
-   "pechinchou/248796",
-   "pechinchou/248797",
    "pechinchou/248798",
    "pechinchou/248799",
    "pechinchou/248800",
@@ -148962,11 +148946,11 @@
    "pechinchou/249092",
    "pechinchou/249093",
    "pechinchou/249094",
-   "pechinchou/249095"
+   "pechinchou/249095",
+   "pechinchou/249096",
+   "pechinchou/249097"
   ],
   "pelandobr": [
-   "pelandobr/106917",
-   "pelandobr/106918",
    "pelandobr/106919",
    "pelandobr/106920",
    "pelandobr/106921",
@@ -149264,7 +149248,9 @@
    "pelandobr/107213",
    "pelandobr/107214",
    "pelandobr/107215",
-   "pelandobr/107216"
+   "pelandobr/107216",
+   "pelandobr/107217",
+   "pelandobr/107218"
   ]
  }
 }
