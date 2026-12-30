@@ -144273,6 +144273,9 @@
   "4k 50 aoc despenca livre mercado preco roku|1840": {
    "achadosdotb": "2026-12-29T18:00:28.265110+00:00"
   },
+  "4k 50 audio dolby google led rig smart|1900": {
+   "pechinchou": "2026-12-30T11:40:24.167350+00:00"
+  },
   "4k 50 audio dolby hdr10 philco roku smart|1900": {
    "achadosdotb": "2026-12-29T20:31:11.256098+00:00"
   },
@@ -144474,31 +144477,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T11:30:31.533144+00:00"
+   "ultimo_ok": "2026-12-30T11:40:23.204862+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T11:30:30.993002+00:00"
+   "ultimo_ok": "2026-12-30T11:40:22.697063+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T11:30:32.042556+00:00"
+   "ultimo_ok": "2026-12-30T11:40:23.675273+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T11:30:32.266994+00:00"
+   "ultimo_ok": "2026-12-30T11:40:23.895271+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T11:30:32.526640+00:00"
+   "ultimo_ok": "2026-12-30T11:40:24.150249+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T11:30:31.780132+00:00"
+   "ultimo_ok": "2026-12-30T11:40:23.442960+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T11:30:31.272390+00:00"
+   "ultimo_ok": "2026-12-30T11:40:22.921331+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -144509,7 +144512,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T08:30:48-03:00",
+ "ultima_execucao": "2026-12-30T08:40:24-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -145738,7 +145741,6 @@
    "cupons_desconto/85674"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56815",
    "gurudaspromos/56816",
    "gurudaspromos/56817",
    "gurudaspromos/56818",
@@ -146037,7 +146039,8 @@
    "gurudaspromos/57111",
    "gurudaspromos/57112",
    "gurudaspromos/57113",
-   "gurudaspromos/57114"
+   "gurudaspromos/57114",
+   "gurudaspromos/57115"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20542",
@@ -146644,9 +146647,6 @@
    "passageirodeprimeira/30366"
   ],
   "pechinchou": [
-   "pechinchou/248747",
-   "pechinchou/248748",
-   "pechinchou/248749",
    "pechinchou/248750",
    "pechinchou/248751",
    "pechinchou/248752",
@@ -146943,10 +146943,12 @@
    "pechinchou/249043",
    "pechinchou/249044",
    "pechinchou/249045",
-   "pechinchou/249046"
+   "pechinchou/249046",
+   "pechinchou/249047",
+   "pechinchou/249048",
+   "pechinchou/249049"
   ],
   "pelandobr": [
-   "pelandobr/106889",
    "pelandobr/106890",
    "pelandobr/106891",
    "pelandobr/106892",
@@ -147245,7 +147247,8 @@
    "pelandobr/107185",
    "pelandobr/107186",
    "pelandobr/107187",
-   "pelandobr/107188"
+   "pelandobr/107188",
+   "pelandobr/107189"
   ]
  }
 }
