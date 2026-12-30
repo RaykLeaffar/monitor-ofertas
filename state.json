@@ -361,7 +361,7 @@
    "MELIOFF18": "2026-12-27T20:50:27.323751+00:00",
    "MELIOFF35": "2026-12-29T16:10:27.121970+00:00",
    "MELIOI": "2026-12-27T15:30:30.936296+00:00",
-   "MELISUPERCLUB": "2026-12-29T23:20:25.150666+00:00",
+   "MELISUPERCLUB": "2026-12-30T20:20:24.662403+00:00",
    "MELIWE": "2026-12-24T19:40:27.319056+00:00",
    "MERCADO": "2026-12-24T03:10:23.672583+00:00",
    "MILIKBS": "2026-12-27T23:10:36.137874+00:00",
@@ -4291,6 +4291,10 @@
   },
   "0 1tb 2 3 dissipador netac nvme pcie ssd": {
    "quando": "2026-12-07T22:00:31.996028+00:00",
+   "regs": []
+  },
+  "0 1tb 2 4 4tb netac nvme pcie ssd": {
+   "quando": "2026-12-30T20:20:27.611182+00:00",
    "regs": []
   },
   "0 2 2280 4 netac nvme pc pcie ps5 ssd": {
@@ -143036,19 +143040,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pelandobr",
-   "data": "2026-12-22T20:10:29.599640+00:00",
-   "final": 48.22,
-   "link": "https://pelando.promo/s36ya",
-   "loja": "amazon",
-   "minimo": 43.0,
-   "motivo": "+12% do menor preço do histórico",
-   "nome": "Protetor Solar Corporal Neutrogena FPS 70 200ml",
-   "normal": 49.12,
-   "nota": 60,
-   "post": "https://t.me/pelandobr/106537"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-22T20:20:47.688328+00:00",
    "final": 1851.55,
@@ -146327,11 +146318,26 @@
    "normal": 5776.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/17052"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-30T20:20:27.611218+00:00",
+   "final": 751.82,
+   "link": "https://tecno.click/gb7",
+   "loja": "aliexpress",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Netac SSD M.2 NVMe PCIe 4.0 1TB-4TB",
+   "normal": 751.82,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/17054"
   }
  ],
  "radar_vistos": {
   "0 144hz 24 5ms gamer ips monitor philips|540": {
    "achadosdotb": "2026-12-30T14:20:26.089474+00:00"
+  },
+  "0 1tb 2 4 4tb netac nvme pcie|760": {
+   "achadosdotb": "2026-12-30T20:20:26.756358+00:00"
   },
   "000 18 ar btus condicionado inverter split tcl|3360": {
    "pelandobr": "2026-12-30T18:00:53.559681+00:00"
@@ -146341,9 +146347,6 @@
   },
   "000 36 9 ar btus condicionado dual inverter|2240": {
    "achadosdotb": "2026-12-30T12:50:28.800059+00:00"
-  },
-  "089 1 256gb 8 c85 poco xiaomi|1080": {
-   "achadosdotb": "2026-12-29T20:20:25.128408+00:00"
   },
   "1 2 acs3410 aoc bluetooth canais hdmi soundbar|620": {
    "pelandobr": "2026-12-29T21:50:27.192091+00:00"
@@ -146377,9 +146380,6 @@
   },
   "11 1tb 23 8 8gb all computador core|6500": {
    "cupons_desconto": "2026-12-29T22:40:44.054952+00:00"
-  },
-  "11 capacidade kg|2300": {
-   "gurudaspromos": "2026-12-29T20:20:25.131215+00:00"
   },
   "115v 600va bivolt legrand nobreak|220": {
    "achadosdotb": "2026-12-30T04:00:44.574320+00:00"
@@ -146788,9 +146788,6 @@
   "6600 8gb asrock gddr6 placa radeon rx video|1600": {
    "pelandobr": "2026-12-30T18:10:25.651207+00:00"
   },
-  "7 amazon be3 fi huawei roteador wi wifi|300": {
-   "achadosdotb": "2026-12-29T20:20:25.124051+00:00"
-  },
   "7 astro bot disk gran pacote playstation5 slim|4620": {
    "pechinchou": "2026-12-30T10:40:24.548703+00:00"
   },
@@ -146802,9 +146799,6 @@
   },
   "78l brastemp embutir forno gas grill|1500": {
    "pelandobr": "2026-12-29T21:00:59.506454+00:00"
-  },
-  "8 lava loucas midea plus servicos touch|1440": {
-   "pechinchou": "2026-12-29T20:20:25.130958+00:00"
   },
   "9000 ar bt condicionado digital inverter samsung split|1840": {
    "cupons_desconto": "2026-12-29T20:50:26.904275+00:00"
@@ -146914,31 +146908,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T20:10:26.013037+00:00"
+   "ultimo_ok": "2026-12-30T20:20:25.746405+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T20:10:25.567295+00:00"
+   "ultimo_ok": "2026-12-30T20:20:25.241345+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T20:10:26.481240+00:00"
+   "ultimo_ok": "2026-12-30T20:20:26.267039+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T20:10:26.708138+00:00"
+   "ultimo_ok": "2026-12-30T20:20:26.479987+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T20:10:26.930718+00:00"
+   "ultimo_ok": "2026-12-30T20:20:26.721272+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T20:10:26.245308+00:00"
+   "ultimo_ok": "2026-12-30T20:20:26.019249+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T20:10:25.778470+00:00"
+   "ultimo_ok": "2026-12-30T20:20:25.484202+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -146949,7 +146943,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T17:10:27-03:00",
+ "ultima_execucao": "2026-12-30T17:20:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -147603,7 +147597,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16754",
    "achadosdotb/16755",
    "achadosdotb/16756",
    "achadosdotb/16757",
@@ -147902,7 +147895,8 @@
    "achadosdotb/17050",
    "achadosdotb/17051",
    "achadosdotb/17052",
-   "achadosdotb/17053"
+   "achadosdotb/17053",
+   "achadosdotb/17054"
   ],
   "cupons_desconto": [
    "cupons_desconto/85389",
@@ -148207,7 +148201,6 @@
    "cupons_desconto/85688"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56910",
    "gurudaspromos/56911",
    "gurudaspromos/56912",
    "gurudaspromos/56913",
@@ -148506,7 +148499,8 @@
    "gurudaspromos/57206",
    "gurudaspromos/57207",
    "gurudaspromos/57208",
-   "gurudaspromos/57209"
+   "gurudaspromos/57209",
+   "gurudaspromos/57210"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20552",
@@ -149113,7 +149107,6 @@
    "passageirodeprimeira/30377"
   ],
   "pechinchou": [
-   "pechinchou/248843",
    "pechinchou/248844",
    "pechinchou/248845",
    "pechinchou/248846",
@@ -149412,10 +149405,10 @@
    "pechinchou/249139",
    "pechinchou/249140",
    "pechinchou/249141",
-   "pechinchou/249142"
+   "pechinchou/249142",
+   "pechinchou/249143"
   ],
   "pelandobr": [
-   "pelandobr/106946",
    "pelandobr/106947",
    "pelandobr/106948",
    "pelandobr/106949",
@@ -149714,7 +149707,8 @@
    "pelandobr/107242",
    "pelandobr/107243",
    "pelandobr/107244",
-   "pelandobr/107245"
+   "pelandobr/107245",
+   "pelandobr/107246"
   ]
  }
 }
