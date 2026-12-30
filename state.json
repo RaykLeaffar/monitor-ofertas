@@ -173,6 +173,26 @@
    "tipo": "radar",
    "ultimo": "2026-12-27T23:10:40.303354+00:00"
   },
+  "d46f78156d": {
+   "ativo_ate": null,
+   "chave": "radar|50g creme facial hidratante karite manteiga principia|20|amazon",
+   "chave_produto": "radar|50g creme facial hidratante karite manteiga principia|20|amazon",
+   "destino": "radar",
+   "enviado": "2026-12-30T14:10:28.202107+00:00",
+   "ids": [
+    247
+   ],
+   "link": "https://pechin.co/146758",
+   "loja": "amazon",
+   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>Creme Facial Hidratante Principia, Com Manteiga de Karité, 50g</b>\n<b>R$ 25,82</b> final\n📉 Menor em promoção: R$ 29,25 em 22/07/2026 (<a href=\"https://t.me/gurudaspromos/33685\">@gurudaspromos</a>) · típico em promoção: R$ 33,15\nHistórico: 4 promoções em 7 meses nos canais\nPreço por kg: R$ 516,40\nAmazon: R$ 25,82 · à vista (já no preço do post)\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @pechinchou · <a href=\"https://t.me/pechinchou/249079\">post</a> · <a href=\"https://pechin.co/146758\">oferta</a>",
+   "nome": "Creme Facial Hidratante Principia, Com Manteiga de Karité, 50g",
+   "preco": 25.82,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Creme Facial Hidratante Principia, Com Manteiga de Karité, 50g",
+   "tipo": "radar",
+   "ultimo": "2026-12-30T14:10:28.202122+00:00"
+  },
   "f3102b3bb9": {
    "ativo_ate": null,
    "chave": "radar|2x40g 70 facial fps neutrogena protetor solar|40|amazon",
@@ -359,7 +379,6 @@
   },
   "shopee": {
    "4FFD3Z3MBR0": "2026-12-29T19:10:23.478128+00:00",
-   "5D3Z25UP": "2026-12-23T14:10:21.146850+00:00",
    "SHOPEE": "2026-12-24T03:10:23.672583+00:00",
    "VALOR": "2026-12-28T13:00:32.177808+00:00"
   }
@@ -2491,6 +2510,10 @@
   "radar|4k 75 google qled tcl tv uhd|2220|magalu": {
    "final": 2227.83,
    "quando": "2026-12-25T23:20:44.579215+00:00"
+  },
+  "radar|50g creme facial hidratante karite manteiga principia|20|amazon": {
+   "final": 25.82,
+   "quando": "2026-12-30T14:10:28.202131+00:00"
   },
   "radar|air fire masculino max new nike tenis|360|centauro": {
    "final": 360.79,
@@ -95501,6 +95524,62 @@
    "quando": "2026-12-11T18:00:33.093792+00:00",
    "regs": []
   },
+  "50g creme facial hidratante karite manteiga principia": {
+   "quando": "2026-12-30T14:10:27.639163+00:00",
+   "regs": [
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-28",
+     "id": "pelandobr/107022",
+     "nome": "Creme Facial Hidratante Karité Principia",
+     "preco": 33.0,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/107022"
+    },
+    {
+     "canal": "pelandobr",
+     "data": "2026-12-29",
+     "id": "pelandobr/107101",
+     "nome": "Creme Facial Hidratante Karité Principia",
+     "preco": 33.3,
+     "qtd": null,
+     "url": "https://t.me/pelandobr/107101"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-12-30",
+     "id": "pechinchou/249079",
+     "nome": "Creme Facial Hidratante Principia, Com Manteiga de Karité, 50g",
+     "preco": 25.82,
+     "qtd": [
+      0.05,
+      "kg"
+     ],
+     "url": "https://t.me/pechinchou/249079"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-05-28",
+     "id": "gurudaspromos/28049",
+     "nome": "Creme Hidratante Facial Principia",
+     "preco": 34.86,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/28049"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-07-22",
+     "id": "gurudaspromos/33685",
+     "nome": "Creme Hidratante Facial Principia, 50g",
+     "preco": 29.25,
+     "qtd": [
+      0.05,
+      "kg"
+     ],
+     "url": "https://t.me/gurudaspromos/33685"
+    }
+   ]
+  },
   "50l dupla eletrico forno pfe52b philco resistencia": {
    "quando": "2026-12-12T16:30:29.406603+00:00",
    "regs": [
@@ -145526,9 +145605,6 @@
   "16e 48mp a18 bateria incrivel iphone|3100": {
    "achadosdotb": "2026-12-29T23:31:10.066077+00:00"
   },
-  "16k 640 compacto deco grafico pen pressao tablet|240": {
-   "achadosdotb": "2026-12-29T14:10:27.871423+00:00"
-  },
   "1700 aorus atx b760m ddr5 elite gigabyte lga|660": {
    "cupons_desconto": "2026-12-30T12:40:48.123677+00:00"
   },
@@ -145543,6 +145619,9 @@
   },
   "180hz 1ms 24 gamer lg monitor ultragear|800": {
    "achadosdotb": "2026-12-29T17:10:22.214681+00:00"
+  },
+  "180w bivolt caixa extreme pbs60 philco som speaker|160": {
+   "pechinchou": "2026-12-30T14:10:28.202864+00:00"
   },
   "180w bluetooth caixa extreme ipx5 philco som|180": {
    "achadosdotb": "2026-12-30T12:50:28.219237+00:00"
@@ -145629,9 +145708,6 @@
   "256gb 5g 60 camera edge motorola pro resistencia|2700": {
    "achadosdotb": "2026-12-30T12:40:49.617959+00:00"
   },
-  "256gb 7 8gb fhd lenovo notebook ryzen slim3|3600": {
-   "achadosdotb": "2026-12-29T14:10:27.870100+00:00"
-  },
   "27 ea edicao fc fisica ps5 sports|240": {
    "achadosdotb": "2026-12-29T14:40:22.311176+00:00"
   },
@@ -145673,6 +145749,9 @@
   },
   "30w aoc bluetooth caixa ipx5 rgb som|160": {
    "achadosdotb": "2026-12-29T18:40:41.087890+00:00"
+  },
+  "32 32phg6910 78 audio dolby fi hd hdmi|1000": {
+   "pechinchou": "2026-12-30T14:10:26.883722+00:00"
   },
   "32 32s42r full hd roku semp smart tv|900": {
    "pechinchou": "2026-12-29T19:10:26.145952+00:00"
@@ -145818,6 +145897,9 @@
   "5000pa aspira aspirador pano passa robo s40c|1020": {
    "achadosdotb": "2026-12-29T15:30:55.144431+00:00"
   },
+  "50g creme facial hidratante karite manteiga principia|20": {
+   "pechinchou": "2026-12-30T14:10:26.885514+00:00"
+  },
   "50mp 5g 6 7 camera smartphone|820": {
    "achadosdotb": "2026-12-30T12:10:31.057571+00:00"
   },
@@ -145912,11 +145994,11 @@
   "aorus b760m ddr5 elite gigabyte mae placa|660": {
    "pelandobr": "2026-12-30T13:20:25.992135+00:00"
   },
+  "aquele brilharem faz olhos que upgrade|6040": {
+   "gurudaspromos": "2026-12-30T14:10:28.203731+00:00"
+  },
   "aquele elegancia faltava jantar que sala toque|640": {
    "gurudaspromos": "2026-12-30T11:50:26.252157+00:00"
-  },
-  "arc fio hdmi sem soundbar subwoofer|780": {
-   "achadosdotb": "2026-12-29T14:01:00.484364+00:00"
   },
   "ate conforto horas jogo merecem ou trabalho|700": {
    "gurudaspromos": "2026-12-30T12:00:48.699585+00:00"
@@ -145976,31 +146058,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T14:00:35.382683+00:00"
+   "ultimo_ok": "2026-12-30T14:10:25.806100+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T14:00:34.917583+00:00"
+   "ultimo_ok": "2026-12-30T14:10:25.281589+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T14:00:35.859540+00:00"
+   "ultimo_ok": "2026-12-30T14:10:26.337341+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T14:00:36.072051+00:00"
+   "ultimo_ok": "2026-12-30T14:10:26.585916+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T14:00:36.302799+00:00"
+   "ultimo_ok": "2026-12-30T14:10:26.854411+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T14:00:35.628260+00:00"
+   "ultimo_ok": "2026-12-30T14:10:26.061836+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T14:00:35.137717+00:00"
+   "ultimo_ok": "2026-12-30T14:10:25.534005+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -146011,7 +146093,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T11:00:52-03:00",
+ "ultima_execucao": "2026-12-30T11:10:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -146661,8 +146743,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16690",
-   "achadosdotb/16691",
    "achadosdotb/16692",
    "achadosdotb/16693",
    "achadosdotb/16694",
@@ -146960,7 +147040,9 @@
    "achadosdotb/16986",
    "achadosdotb/16987",
    "achadosdotb/16988",
-   "achadosdotb/16989"
+   "achadosdotb/16989",
+   "achadosdotb/16990",
+   "achadosdotb/16991"
   ],
   "cupons_desconto": [
    "cupons_desconto/85378",
@@ -147265,8 +147347,6 @@
    "cupons_desconto/85677"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56849",
-   "gurudaspromos/56850",
    "gurudaspromos/56851",
    "gurudaspromos/56852",
    "gurudaspromos/56853",
@@ -147564,10 +147644,11 @@
    "gurudaspromos/57145",
    "gurudaspromos/57146",
    "gurudaspromos/57147",
-   "gurudaspromos/57148"
+   "gurudaspromos/57148",
+   "gurudaspromos/57149",
+   "gurudaspromos/57150"
   ],
   "melhoresdestinos": [
-   "melhoresdestinos/20548",
    "melhoresdestinos/20549",
    "melhoresdestinos/20550",
    "melhoresdestinos/20551",
@@ -147866,7 +147947,8 @@
    "melhoresdestinos/20844",
    "melhoresdestinos/20845",
    "melhoresdestinos/20846",
-   "melhoresdestinos/20847"
+   "melhoresdestinos/20847",
+   "melhoresdestinos/20848"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/30070",
@@ -148171,9 +148253,6 @@
    "passageirodeprimeira/30369"
   ],
   "pechinchou": [
-   "pechinchou/248778",
-   "pechinchou/248779",
-   "pechinchou/248780",
    "pechinchou/248781",
    "pechinchou/248782",
    "pechinchou/248783",
@@ -148470,10 +148549,12 @@
    "pechinchou/249074",
    "pechinchou/249075",
    "pechinchou/249076",
-   "pechinchou/249077"
+   "pechinchou/249077",
+   "pechinchou/249078",
+   "pechinchou/249079",
+   "pechinchou/249080"
   ],
   "pelandobr": [
-   "pelandobr/106901",
    "pelandobr/106902",
    "pelandobr/106903",
    "pelandobr/106904",
@@ -148772,7 +148853,8 @@
    "pelandobr/107197",
    "pelandobr/107198",
    "pelandobr/107199",
-   "pelandobr/107200"
+   "pelandobr/107200",
+   "pelandobr/107201"
   ]
  }
 }
