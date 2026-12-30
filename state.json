@@ -144330,31 +144330,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T03:00:39.965433+00:00"
+   "ultimo_ok": "2026-12-30T03:10:29.275806+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T03:00:39.570625+00:00"
+   "ultimo_ok": "2026-12-30T03:10:28.620685+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T03:00:40.358484+00:00"
+   "ultimo_ok": "2026-12-30T03:10:29.904080+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T03:00:40.561578+00:00"
+   "ultimo_ok": "2026-12-30T03:10:30.184293+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T03:00:40.756284+00:00"
+   "ultimo_ok": "2026-12-30T03:10:30.480325+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T03:00:40.171292+00:00"
+   "ultimo_ok": "2026-12-30T03:10:29.584662+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T03:00:39.765630+00:00"
+   "ultimo_ok": "2026-12-30T03:10:28.930802+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -144365,7 +144365,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T00:00:56-03:00",
+ "ultima_execucao": "2026-12-30T00:10:30-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -144990,7 +144990,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16654",
    "achadosdotb/16655",
    "achadosdotb/16656",
    "achadosdotb/16657",
@@ -145289,7 +145288,8 @@
    "achadosdotb/16950",
    "achadosdotb/16951",
    "achadosdotb/16952",
-   "achadosdotb/16953"
+   "achadosdotb/16953",
+   "achadosdotb/16954"
   ],
   "cupons_desconto": [
    "cupons_desconto/85375",
@@ -146500,7 +146500,6 @@
    "passageirodeprimeira/30365"
   ],
   "pechinchou": [
-   "pechinchou/248719",
    "pechinchou/248720",
    "pechinchou/248721",
    "pechinchou/248722",
@@ -146799,7 +146798,8 @@
    "pechinchou/249015",
    "pechinchou/249016",
    "pechinchou/249017",
-   "pechinchou/249018"
+   "pechinchou/249018",
+   "pechinchou/249019"
   ],
   "pelandobr": [
    "pelandobr/106880",
