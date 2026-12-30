@@ -146427,9 +146427,6 @@
   "128gb 15 4gb 6 gold multi notebook pentium|1640": {
    "achadosdotb": "2026-12-30T01:10:30.618487+00:00"
   },
-  "128gb 16 4gb android tablet tl10 vaio|1280": {
-   "achadosdotb": "2026-12-29T21:10:22.666377+00:00"
-  },
   "128gb 16e bateria duradoura iphone potencia|3100": {
    "achadosdotb": "2026-12-30T20:40:27.107669+00:00"
   },
@@ -146445,9 +146442,6 @@
   "12gb 512gb 5g 60 boost edge motorola neo|2040": {
    "achadosdotb": "2026-12-30T18:50:36.967940+00:00"
   },
-  "12kg 220v impeller lavar maquina midea roupas wave|1560": {
-   "pechinchou": "2026-12-29T21:10:22.669503+00:00"
-  },
   "13a 15 3 419 acer aspire core geracao|3500": {
    "achadosdotb": "2026-12-30T17:30:48.255196+00:00"
   },
@@ -146459,9 +146453,6 @@
   },
   "144hz 1ms 24 24u411b awzm ips lg monitor|500": {
    "pelandobr": "2026-12-30T14:20:26.088262+00:00"
-  },
-  "144hz 24 399 ips lg monitor|400": {
-   "achadosdotb": "2026-12-29T21:10:22.668257+00:00"
   },
   "144hz 27 645 full hd ips lg monitor|640": {
    "achadosdotb": "2026-12-30T16:20:40.891873+00:00"
@@ -146902,31 +146893,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T21:00:55.054103+00:00"
+   "ultimo_ok": "2026-12-30T21:10:21.918832+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T21:00:54.449515+00:00"
+   "ultimo_ok": "2026-12-30T21:10:21.385843+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T21:00:55.662662+00:00"
+   "ultimo_ok": "2026-12-30T21:10:22.437005+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T21:00:55.967858+00:00"
+   "ultimo_ok": "2026-12-30T21:10:22.688123+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T21:00:56.296389+00:00"
+   "ultimo_ok": "2026-12-30T21:10:22.934430+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T21:00:55.360539+00:00"
+   "ultimo_ok": "2026-12-30T21:10:22.187248+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T21:00:54.741349+00:00"
+   "ultimo_ok": "2026-12-30T21:10:21.630385+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -146937,7 +146928,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T18:01:22-03:00",
+ "ultima_execucao": "2026-12-30T18:10:22-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -148195,7 +148186,6 @@
    "cupons_desconto/85690"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56914",
    "gurudaspromos/56915",
    "gurudaspromos/56916",
    "gurudaspromos/56917",
@@ -148494,7 +148484,8 @@
    "gurudaspromos/57210",
    "gurudaspromos/57211",
    "gurudaspromos/57212",
-   "gurudaspromos/57213"
+   "gurudaspromos/57213",
+   "gurudaspromos/57214"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20553",
@@ -148799,7 +148790,6 @@
    "melhoresdestinos/20852"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/30078",
    "passageirodeprimeira/30079",
    "passageirodeprimeira/30080",
    "passageirodeprimeira/30081",
@@ -149098,10 +149088,10 @@
    "passageirodeprimeira/30374",
    "passageirodeprimeira/30375",
    "passageirodeprimeira/30376",
-   "passageirodeprimeira/30377"
+   "passageirodeprimeira/30377",
+   "passageirodeprimeira/30378"
   ],
   "pechinchou": [
-   "pechinchou/248850",
    "pechinchou/248851",
    "pechinchou/248852",
    "pechinchou/248853",
@@ -149400,10 +149390,10 @@
    "pechinchou/249146",
    "pechinchou/249147",
    "pechinchou/249148",
-   "pechinchou/249149"
+   "pechinchou/249149",
+   "pechinchou/249150"
   ],
   "pelandobr": [
-   "pelandobr/106948",
    "pelandobr/106949",
    "pelandobr/106950",
    "pelandobr/106951",
@@ -149702,7 +149692,8 @@
    "pelandobr/107244",
    "pelandobr/107245",
    "pelandobr/107246",
-   "pelandobr/107247"
+   "pelandobr/107247",
+   "pelandobr/107248"
   ]
  }
 }
