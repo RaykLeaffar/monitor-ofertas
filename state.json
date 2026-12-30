@@ -314,7 +314,7 @@
    "MODAPRIMEFEM": "2026-12-30T21:50:23.915843+00:00",
    "NOTE400": "2026-12-29T18:50:24.504939+00:00",
    "PRIMEELETRO": "2026-12-30T18:20:26.550641+00:00",
-   "VENTILAR10": "2026-12-28T20:20:25.348152+00:00"
+   "VENTILAR10": "2026-12-30T23:20:25.372560+00:00"
   },
   "centauro": {
    "TOMA10": "2026-12-29T02:00:28.916648+00:00",
@@ -147076,9 +147076,6 @@
   "3a 5 alexa amazon geracao show smart speaker|580": {
    "achadosdotb": "2026-12-30T02:40:42.622988+00:00"
   },
-  "3s bluetooth grafite logitech master mouse mx|420": {
-   "pelandobr": "2026-12-29T23:20:26.875237+00:00"
-  },
   "4 48l bocas clean fogao forno gas itatiaia|540": {
    "gurudaspromos": "2026-12-30T12:00:48.697663+00:00"
   },
@@ -147195,9 +147192,6 @@
   },
   "6 9 casal gavetas guarda portas roupa|2340": {
    "gurudaspromos": "2026-12-30T13:10:27.092651+00:00"
-  },
-  "6 ac1082 bettdow fi full hd projetor wi|1060": {
-   "achadosdotb": "2026-12-29T23:20:26.876045+00:00"
   },
   "6 controle edicao forza horizon limitada xbox|620": {
    "achadosdotb": "2026-12-30T15:20:31.086398+00:00"
@@ -147331,31 +147325,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T23:10:25.879003+00:00"
+   "ultimo_ok": "2026-12-30T23:20:26.602783+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T23:10:25.325203+00:00"
+   "ultimo_ok": "2026-12-30T23:20:26.006443+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T23:10:26.347838+00:00"
+   "ultimo_ok": "2026-12-30T23:20:27.230938+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T23:10:26.564279+00:00"
+   "ultimo_ok": "2026-12-30T23:20:27.526237+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T23:10:26.796039+00:00"
+   "ultimo_ok": "2026-12-30T23:20:27.814291+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T23:10:26.112822+00:00"
+   "ultimo_ok": "2026-12-30T23:20:26.915030+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T23:10:25.592650+00:00"
+   "ultimo_ok": "2026-12-30T23:20:26.289367+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -147366,7 +147360,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T20:10:27-03:00",
+ "ultima_execucao": "2026-12-30T20:20:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -148020,7 +148014,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16763",
    "achadosdotb/16764",
    "achadosdotb/16765",
    "achadosdotb/16766",
@@ -148319,7 +148312,8 @@
    "achadosdotb/17059",
    "achadosdotb/17060",
    "achadosdotb/17061",
-   "achadosdotb/17062"
+   "achadosdotb/17062",
+   "achadosdotb/17063"
   ],
   "cupons_desconto": [
    "cupons_desconto/85395",
@@ -148624,7 +148618,6 @@
    "cupons_desconto/85694"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56930",
    "gurudaspromos/56931",
    "gurudaspromos/56932",
    "gurudaspromos/56933",
@@ -148923,7 +148916,8 @@
    "gurudaspromos/57226",
    "gurudaspromos/57227",
    "gurudaspromos/57228",
-   "gurudaspromos/57229"
+   "gurudaspromos/57229",
+   "gurudaspromos/57230"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20555",
@@ -149530,7 +149524,6 @@
    "passageirodeprimeira/30379"
   ],
   "pechinchou": [
-   "pechinchou/248874",
    "pechinchou/248875",
    "pechinchou/248876",
    "pechinchou/248877",
@@ -149829,7 +149822,8 @@
    "pechinchou/249170",
    "pechinchou/249171",
    "pechinchou/249172",
-   "pechinchou/249173"
+   "pechinchou/249173",
+   "pechinchou/249174"
   ],
   "pelandobr": [
    "pelandobr/106954",
