@@ -144115,6 +144115,9 @@
   "220v 415l brastemp brm52mk duplex free frost geladeira|2620": {
    "pechinchou": "2026-12-29T17:40:27.079795+00:00"
   },
+  "220v 426 426mdff free frost geladeira hq litros|3300": {
+   "pechinchou": "2026-12-30T11:10:25.999341+00:00"
+  },
   "220v 9000 ar btus condicionado eco frio hi|1540": {
    "gurudaspromos": "2026-12-29T12:50:28.495610+00:00"
   },
@@ -144396,9 +144399,6 @@
    "achadosdotb": "2026-12-29T20:10:25.122583+00:00",
    "cupons_desconto": "2026-12-30T00:50:25.657305+00:00"
   },
-  "960gb armazenamento kingston rapido sa400 silencioso ssd|1000": {
-   "achadosdotb": "2026-12-29T11:01:01.031114+00:00"
-  },
   "99 bastao fps praticidade protecao|120": {
    "gurudaspromos": "2026-12-29T18:50:26.652621+00:00"
   },
@@ -144487,31 +144487,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T11:00:31.618427+00:00"
+   "ultimo_ok": "2026-12-30T11:10:25.007842+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T11:00:31.088139+00:00"
+   "ultimo_ok": "2026-12-30T11:10:24.511790+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T11:00:32.157933+00:00"
+   "ultimo_ok": "2026-12-30T11:10:25.480182+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T11:00:32.402777+00:00"
+   "ultimo_ok": "2026-12-30T11:10:25.746047+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T11:00:32.650423+00:00"
+   "ultimo_ok": "2026-12-30T11:10:25.970136+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T11:00:31.887848+00:00"
+   "ultimo_ok": "2026-12-30T11:10:25.249492+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T11:00:31.338038+00:00"
+   "ultimo_ok": "2026-12-30T11:10:24.745766+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -144522,7 +144522,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T08:00:49-03:00",
+ "ultima_execucao": "2026-12-30T08:10:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -145751,7 +145751,6 @@
    "cupons_desconto/85674"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56813",
    "gurudaspromos/56814",
    "gurudaspromos/56815",
    "gurudaspromos/56816",
@@ -146050,7 +146049,8 @@
    "gurudaspromos/57109",
    "gurudaspromos/57110",
    "gurudaspromos/57111",
-   "gurudaspromos/57112"
+   "gurudaspromos/57112",
+   "gurudaspromos/57113"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20542",
@@ -146355,7 +146355,6 @@
    "melhoresdestinos/20841"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/30066",
    "passageirodeprimeira/30067",
    "passageirodeprimeira/30068",
    "passageirodeprimeira/30069",
@@ -146654,12 +146653,10 @@
    "passageirodeprimeira/30362",
    "passageirodeprimeira/30363",
    "passageirodeprimeira/30364",
-   "passageirodeprimeira/30365"
+   "passageirodeprimeira/30365",
+   "passageirodeprimeira/30366"
   ],
   "pechinchou": [
-   "pechinchou/248740",
-   "pechinchou/248741",
-   "pechinchou/248742",
    "pechinchou/248743",
    "pechinchou/248744",
    "pechinchou/248745",
@@ -146956,10 +146953,12 @@
    "pechinchou/249036",
    "pechinchou/249037",
    "pechinchou/249038",
-   "pechinchou/249039"
+   "pechinchou/249039",
+   "pechinchou/249040",
+   "pechinchou/249041",
+   "pechinchou/249042"
   ],
   "pelandobr": [
-   "pelandobr/106886",
    "pelandobr/106887",
    "pelandobr/106888",
    "pelandobr/106889",
@@ -147258,7 +147257,8 @@
    "pelandobr/107182",
    "pelandobr/107183",
    "pelandobr/107184",
-   "pelandobr/107185"
+   "pelandobr/107185",
+   "pelandobr/107186"
   ]
  }
 }
