@@ -45111,6 +45111,23 @@
     }
    ]
   },
+  "2 4 litros mimo panela pressao presscook style": {
+   "quando": "2026-12-30T00:40:33.112127+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-30",
+     "id": "gurudaspromos/57104",
+     "nome": "Panela de Pressão Mimo Style Presscook 4,2 Litros",
+     "preco": 164.99,
+     "qtd": [
+      4200.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/57104"
+    }
+   ]
+  },
   "2 400ml cremes hidratantes neutrogena": {
    "quando": "2026-12-09T15:41:10.855888+00:00",
    "regs": [
@@ -143593,6 +143610,18 @@
    "normal": 1553.0,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16940"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-30T00:40:33.112163+00:00",
+   "final": 164.99,
+   "link": "https://www.magazineluiza.com.br/panela-de-pressao-mimo-style-presscook-42l-antiaderente-inducao-marmol-pp42m/p/cch136j1bb/ud/udpp?promoter_id=5078059&utm_source=divulgador&utm_medium=magalu&utm_campaign=5078059",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Panela de Pressão Mimo Style Presscook 4,2 Litros",
+   "normal": 164.99,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/57104"
   }
  ],
  "radar_vistos": {
@@ -143817,8 +143846,14 @@
   "2 39 amazon desconto grafite k380s keys logitech|160": {
    "achadosdotb": "2026-12-29T16:00:48.561641+00:00"
   },
+  "2 4 litros mimo panela pressao presscook style|160": {
+   "gurudaspromos": "2026-12-30T00:40:31.934627+00:00"
+  },
   "2 400n 4ah baterias chave escova impacto sem|280": {
    "pechinchou": "2026-12-29T18:20:26.062335+00:00"
+  },
+  "2 468 ech500 esmaltec freezer horizontal litros porta|2560": {
+   "cupons_desconto": "2026-12-30T00:40:31.927985+00:00"
   },
   "2 4k baterias camera drone dupla gps gt8|600": {
    "achadosdotb": "2026-12-29T16:20:28.709239+00:00"
@@ -144046,9 +144081,6 @@
   "5000pa aspira aspirador pano passa robo s40c|1020": {
    "achadosdotb": "2026-12-29T15:30:55.144431+00:00"
   },
-  "50mp 5g a27 amoled camera galaxy samsung super|1260": {
-   "achadosdotb": "2026-12-29T00:40:29.422914+00:00"
-  },
   "5g 60 edge fusion motorola smartphone|1800": {
    "pechinchou": "2026-12-29T01:20:26.076102+00:00"
   },
@@ -144209,31 +144241,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T00:30:32.983121+00:00"
+   "ultimo_ok": "2026-12-30T00:40:30.681889+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T00:30:32.311334+00:00"
+   "ultimo_ok": "2026-12-30T00:40:30.045944+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T00:30:33.614520+00:00"
+   "ultimo_ok": "2026-12-30T00:40:31.297716+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T00:30:33.898506+00:00"
+   "ultimo_ok": "2026-12-30T00:40:31.600784+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T00:30:34.214563+00:00"
+   "ultimo_ok": "2026-12-30T00:40:31.912699+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T00:30:33.307625+00:00"
+   "ultimo_ok": "2026-12-30T00:40:31.008356+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T00:30:32.645941+00:00"
+   "ultimo_ok": "2026-12-30T00:40:30.363927+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -144244,7 +144276,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-29T21:31:03-03:00",
+ "ultima_execucao": "2026-12-29T21:40:33-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -145171,7 +145203,6 @@
    "achadosdotb/16940"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85372",
    "cupons_desconto/85373",
    "cupons_desconto/85374",
    "cupons_desconto/85375",
@@ -145470,10 +145501,10 @@
    "cupons_desconto/85668",
    "cupons_desconto/85669",
    "cupons_desconto/85670",
-   "cupons_desconto/85671"
+   "cupons_desconto/85671",
+   "cupons_desconto/85672"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56804",
    "gurudaspromos/56805",
    "gurudaspromos/56806",
    "gurudaspromos/56807",
@@ -145772,7 +145803,8 @@
    "gurudaspromos/57100",
    "gurudaspromos/57101",
    "gurudaspromos/57102",
-   "gurudaspromos/57103"
+   "gurudaspromos/57103",
+   "gurudaspromos/57104"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20542",
@@ -146681,7 +146713,6 @@
    "pechinchou/249008"
   ],
   "pelandobr": [
-   "pelandobr/106878",
    "pelandobr/106879",
    "pelandobr/106880",
    "pelandobr/106881",
@@ -146980,7 +147011,8 @@
    "pelandobr/107174",
    "pelandobr/107175",
    "pelandobr/107176",
-   "pelandobr/107177"
+   "pelandobr/107177",
+   "pelandobr/107178"
   ]
  }
 }
