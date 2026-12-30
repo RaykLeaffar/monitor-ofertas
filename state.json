@@ -415,7 +415,6 @@
   "shopee": {
    "4FFD3Z3MBR0": "2026-12-29T19:10:23.478128+00:00",
    "5D3Z25UP": "2026-12-23T14:10:21.146850+00:00",
-   "F1N4LD04N0SH0": "2026-12-23T04:00:49.476716+00:00",
    "SHOPEE": "2026-12-24T03:10:23.672583+00:00",
    "VALOR": "2026-12-28T13:00:32.177808+00:00"
   }
@@ -144394,31 +144393,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T04:00:27.050813+00:00"
+   "ultimo_ok": "2026-12-30T04:10:24.390195+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T04:00:26.597437+00:00"
+   "ultimo_ok": "2026-12-30T04:10:23.939192+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T04:00:27.496934+00:00"
+   "ultimo_ok": "2026-12-30T04:10:24.826292+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T04:00:27.717397+00:00"
+   "ultimo_ok": "2026-12-30T04:10:25.046102+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T04:00:27.946807+00:00"
+   "ultimo_ok": "2026-12-30T04:10:25.254314+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T04:00:27.282194+00:00"
+   "ultimo_ok": "2026-12-30T04:10:24.611402+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T04:00:26.810505+00:00"
+   "ultimo_ok": "2026-12-30T04:10:24.165562+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -144429,7 +144428,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T01:00:45-03:00",
+ "ultima_execucao": "2026-12-30T01:10:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -146564,7 +146563,6 @@
    "passageirodeprimeira/30365"
   ],
   "pechinchou": [
-   "pechinchou/248721",
    "pechinchou/248722",
    "pechinchou/248723",
    "pechinchou/248724",
@@ -146863,7 +146861,8 @@
    "pechinchou/249017",
    "pechinchou/249018",
    "pechinchou/249019",
-   "pechinchou/249020"
+   "pechinchou/249020",
+   "pechinchou/249021"
   ],
   "pelandobr": [
    "pelandobr/106880",
