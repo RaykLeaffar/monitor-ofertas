@@ -173,6 +173,26 @@
    "tipo": "radar",
    "ultimo": "2026-12-27T23:10:40.303354+00:00"
   },
+  "b7223b7a88": {
+   "ativo_ate": null,
+   "chave": "radar|0 144hz 24 5ms gamer ips monitor philips|540|mercadolivre",
+   "chave_produto": "radar|0 144hz 24 5ms gamer ips monitor philips|540|mercadolivre",
+   "destino": "radar",
+   "enviado": "2026-12-30T14:20:27.226406+00:00",
+   "ids": [
+    248
+   ],
+   "link": "https://tecno.click/oiy",
+   "loja": "mercadolivre",
+   "msg": "⚡ <b>RADAR · NOVO MENOR PREÇO do histórico</b>\n<b>Monitor Gamer Philips 24 IPS 144Hz 0.5ms</b>\n<b>R$ 539,10</b> final\n📉 Menor em promoção: R$ 551,92 em 12/12/2025 (<a href=\"https://t.me/cupons_desconto/75222\">@cupons_desconto</a>) · típico em promoção: R$ 590\nHistórico: 12 promoções em 16 meses nos canais\nMercado Livre: R$ 539,10\n⚠️ conferir se o vendedor é a loja oficial/a própria loja\nFonte: @achadosdotb · <a href=\"https://t.me/achadosdotb/16992\">post</a> · <a href=\"https://tecno.click/oiy\">oferta</a>",
+   "nome": "Monitor Gamer Philips 24 IPS 144Hz 0.5ms",
+   "preco": 539.1,
+   "rep": 0,
+   "status": "enviado",
+   "termo": "Monitor Gamer Philips 24 IPS 144Hz 0.5ms",
+   "tipo": "radar",
+   "ultimo": "2026-12-30T14:20:27.226422+00:00"
+  },
   "d46f78156d": {
    "ativo_ate": null,
    "chave": "radar|50g creme facial hidratante karite manteiga principia|20|amazon",
@@ -2495,6 +2515,10 @@
   }
  ],
  "radar_alertados": {
+  "radar|0 144hz 24 5ms gamer ips monitor philips|540|mercadolivre": {
+   "final": 539.1,
+   "quando": "2026-12-30T14:20:27.226432+00:00"
+  },
   "radar|12 128gb 2 5k 6 8gb amoled tablet|2300|mercadolivre": {
    "final": 2302.0,
    "quando": "2026-12-27T23:10:40.303362+00:00"
@@ -3897,6 +3921,152 @@
   "0 14 32 android smart tv weyon": {
    "quando": "2026-12-10T01:50:23.404878+00:00",
    "regs": []
+  },
+  "0 144hz 24 5ms gamer ips monitor philips": {
+   "quando": "2026-12-30T14:20:26.825591+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-02-20",
+     "id": "cupons_desconto/58906",
+     "nome": "Monitor Gamer Philips Evnia Tela IPS 24 FHD 180hz 0,5ms 127/220v - 24M2N3200L",
+     "preco": 815.0,
+     "qtd": [
+      3200000.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/58906"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-09-09",
+     "id": "cupons_desconto/70350",
+     "nome": "Monitor Gamer Philips Evnia Tela IPS 24 FHD 180hz 0,5ms 127/220v - 24M2N3200L",
+     "preco": 619.0,
+     "qtd": [
+      3200000.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/70350"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-09-09",
+     "id": "cupons_desconto/70388",
+     "nome": "Monitor Gamer Philips Evnia Tela IPS 24 FHD 180hz 0,5ms 127/220v - 24M2N3200L",
+     "preco": 619.0,
+     "qtd": [
+      3200000.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/70388"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2025-12-12",
+     "id": "cupons_desconto/75222",
+     "nome": "Monitor Gamer Philips Evnia Tela IPS 24 FHD 180hz 0,5ms 127/220v - 24M2N3200L",
+     "preco": 551.92,
+     "qtd": [
+      3200000.0,
+      "ml"
+     ],
+     "url": "https://t.me/cupons_desconto/75222"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-07-23",
+     "id": "pechinchou/142695",
+     "nome": "PREÇÃO PARCELADO na Amazon e ML Monitor Gamer 180 Hz, 0,5ms",
+     "preco": 689.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/142695"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-10-09",
+     "id": "pechinchou/152972",
+     "nome": "Monitor Gamer Philips 24 Evnia 24m2n3200l Ips 180hz 0,5ms Cor Preto 127/220v",
+     "preco": 562.0,
+     "qtd": [
+      3200000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/152972"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-11-03",
+     "id": "pechinchou/157148",
+     "nome": "Monitor Gamer Philips 24 Evnia 24m2n3200l Ips 180hz 0,5ms Cor Preto 127/220v",
+     "preco": 605.0,
+     "qtd": [
+      3200000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/157148"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2025-11-19",
+     "id": "pechinchou/160580",
+     "nome": "Monitor Gamer PHILIPS EVNIA 24 180Hz 0,5ms IPS 24M2N3200L",
+     "preco": 552.0,
+     "qtd": [
+      3200000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/160580"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-05-24",
+     "id": "pechinchou/197182",
+     "nome": "Monitor Gamer Philips 24 Evnia 24m2n3200l Ips 180hz 0,5ms Cor Preto",
+     "preco": 588.0,
+     "qtd": [
+      3200000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/197182"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-05-29",
+     "id": "pechinchou/198121",
+     "nome": "Monitor Gamer Philips 24 Evnia 24m2n3200l Ips 180hz 0,5ms Cor Preto",
+     "preco": 592.0,
+     "qtd": [
+      3200000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/198121"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-06-26",
+     "id": "pechinchou/203449",
+     "nome": "Monitor Gamer Philips 24 Evnia 24m2n3200l Ips 180hz 0,5ms Cor Preto",
+     "preco": 564.0,
+     "qtd": [
+      3200000.0,
+      "ml"
+     ],
+     "url": "https://t.me/pechinchou/203449"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2025-10-10",
+     "id": "gurudaspromos/11298",
+     "nome": "Monitor Gamer Philips 24 24m2n3200l Ips 180hz, 0,5ms Preto",
+     "preco": 567.2,
+     "qtd": [
+      3200000.0,
+      "ml"
+     ],
+     "url": "https://t.me/gurudaspromos/11298"
+    }
+   ]
   },
   "0 144hz 24 5ms gamer ips monitor phillips": {
    "quando": "2026-12-07T12:20:27.742983+00:00",
@@ -102072,6 +102242,56 @@
     }
    ]
   },
+  "6500y gold intel multi notebook pentium ultra": {
+   "quando": "2026-12-30T14:20:27.997495+00:00",
+   "regs": [
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-10-06",
+     "id": "cupons_desconto/83547",
+     "nome": "Notebook Multi Ultra UB366 Intel Pentium Gold 6500Y 8GB RAM 128GB Flash eMMC 1TB",
+     "preco": 1934.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/83547"
+    },
+    {
+     "canal": "cupons_desconto",
+     "data": "2026-10-06",
+     "id": "cupons_desconto/83551",
+     "nome": "Notebook Multi Ultra Intel Pentium Gold 6500Y 4GB RAM 128GB eMMC 1TB Nuvem 14 Wi",
+     "preco": 1606.0,
+     "qtd": null,
+     "url": "https://t.me/cupons_desconto/83551"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-05",
+     "id": "pechinchou/233232",
+     "nome": "Notebook Multi Ultra Intel Pentium Gold 6500Y 4GB RAM 128GB eMMC 1TB Nuvem 14 Wi",
+     "preco": 1699.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/233232"
+    },
+    {
+     "canal": "pechinchou",
+     "data": "2026-11-26",
+     "id": "pechinchou/240839",
+     "nome": "Notebook Multi Ultra Intel Pentium Gold 6500Y 4GB RAM 128GB eMMC 1TB Nuvem 14 Wi",
+     "preco": 1324.0,
+     "qtd": null,
+     "url": "https://t.me/pechinchou/240839"
+    },
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-30",
+     "id": "gurudaspromos/57151",
+     "nome": "Notebook Multi Ultra Intel Pentium Gold 6500Y",
+     "preco": 1904.1,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/57151"
+    }
+   ]
+  },
   "650w montar ou pc potencia pra seu turbinar": {
    "quando": "2026-12-15T16:30:52.123900+00:00",
    "regs": [
@@ -142171,30 +142391,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pechinchou",
-   "data": "2026-12-22T14:10:31.559103+00:00",
-   "final": 2114.0,
-   "link": "https://pechin.co/154985",
-   "loja": "amazon",
-   "motivo": "sem histórico suficiente (8 promoções em 1 meses)",
-   "nome": "Toshiba Smart Tv Qled 4k 50 Polegadas 50m450rs Com Processador De Ai Zr Som Aprimorado Por Ai Modo Game",
-   "normal": 1858.5,
-   "nota": 55,
-   "post": "https://t.me/pechinchou/247675"
-  },
-  {
-   "canal": "gurudaspromos",
-   "data": "2026-12-22T14:10:32.229607+00:00",
-   "final": 318.05,
-   "link": "https://meli.la/1Q8A7vG",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "SUA NOVA CADEIRA PRA DEIXAR O HOME OFFICE MAIS CONFORTÁVEL",
-   "normal": 318.05,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/56164"
-  },
-  {
    "canal": "gurudaspromos",
    "data": "2026-12-22T14:30:42.310871+00:00",
    "final": 366.0,
@@ -145426,9 +145622,24 @@
    "normal": 879.1,
    "nota": 55,
    "post": "https://t.me/achadosdotb/16987"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-30T14:20:27.997537+00:00",
+   "final": 1904.1,
+   "link": "https://www.magazineluiza.com.br/notebook-multi-ultra-intel-pentium-gold-6500y-4gb-ram-128gb-emmc-1tb-nuvem-14-windows-11-ub361/p/241469700/in/nmls?promoter_id=5078059&utm_source=divulgador&utm_medium=magalu&utm_campaign=5078059",
+   "loja": "magalu",
+   "motivo": "sem histórico suficiente (4 promoções em 2 meses)",
+   "nome": "Notebook Multi Ultra Intel Pentium Gold 6500Y",
+   "normal": 1652.5,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/57151"
   }
  ],
  "radar_vistos": {
+  "0 144hz 24 5ms gamer ips monitor philips|540": {
+   "achadosdotb": "2026-12-30T14:20:26.089474+00:00"
+  },
   "0 350w 4 cinema dolby dts soundbar sua|360": {
    "achadosdotb": "2026-12-29T17:50:25.443211+00:00"
   },
@@ -145578,6 +145789,9 @@
   "140l 140rdf compacto defrost geladeira hq refrigerador|1180": {
    "pechinchou": "2026-12-30T00:19:37.934922+00:00"
   },
+  "144hz 1ms 24 24u411b awzm ips lg monitor|500": {
+   "pelandobr": "2026-12-30T14:20:26.088262+00:00"
+  },
   "144hz 24 399 ips lg monitor|400": {
    "achadosdotb": "2026-12-29T21:10:22.668257+00:00"
   },
@@ -145601,6 +145815,9 @@
   },
   "1500 2 4 air alimentos crispro fritadeira fryer|360": {
    "pechinchou": "2026-12-29T17:30:59.778994+00:00"
+  },
+  "165hz 27 curvo g5 gamer monitor odyssey qhd|940": {
+   "achadosdotb": "2026-12-30T14:20:27.228132+00:00"
   },
   "16e 48mp a18 bateria incrivel iphone|3100": {
    "achadosdotb": "2026-12-29T23:31:10.066077+00:00"
@@ -145921,6 +146138,9 @@
   "6 cadeiras conjunto fenix jantar mesa sala|1320": {
    "gurudaspromos": "2026-12-29T17:20:30.972924+00:00"
   },
+  "6500y gold intel multi notebook pentium ultra|1900": {
+   "gurudaspromos": "2026-12-30T14:20:27.229259+00:00"
+  },
   "7 amazon be3 fi huawei roteador wi wifi|300": {
    "achadosdotb": "2026-12-29T20:20:25.124051+00:00"
   },
@@ -146058,31 +146278,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T14:10:25.806100+00:00"
+   "ultimo_ok": "2026-12-30T14:20:25.182412+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T14:10:25.281589+00:00"
+   "ultimo_ok": "2026-12-30T14:20:24.673248+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T14:10:26.337341+00:00"
+   "ultimo_ok": "2026-12-30T14:20:25.627728+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T14:10:26.585916+00:00"
+   "ultimo_ok": "2026-12-30T14:20:25.834745+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T14:10:26.854411+00:00"
+   "ultimo_ok": "2026-12-30T14:20:26.063121+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T14:10:26.061836+00:00"
+   "ultimo_ok": "2026-12-30T14:20:25.408373+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T14:10:25.534005+00:00"
+   "ultimo_ok": "2026-12-30T14:20:24.890270+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -146093,7 +146313,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T11:10:28-03:00",
+ "ultima_execucao": "2026-12-30T11:20:28-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -146743,8 +146963,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16692",
-   "achadosdotb/16693",
    "achadosdotb/16694",
    "achadosdotb/16695",
    "achadosdotb/16696",
@@ -147042,7 +147260,9 @@
    "achadosdotb/16988",
    "achadosdotb/16989",
    "achadosdotb/16990",
-   "achadosdotb/16991"
+   "achadosdotb/16991",
+   "achadosdotb/16992",
+   "achadosdotb/16993"
   ],
   "cupons_desconto": [
    "cupons_desconto/85378",
@@ -147347,7 +147567,6 @@
    "cupons_desconto/85677"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56851",
    "gurudaspromos/56852",
    "gurudaspromos/56853",
    "gurudaspromos/56854",
@@ -147646,7 +147865,8 @@
    "gurudaspromos/57147",
    "gurudaspromos/57148",
    "gurudaspromos/57149",
-   "gurudaspromos/57150"
+   "gurudaspromos/57150",
+   "gurudaspromos/57151"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20549",
@@ -148555,8 +148775,6 @@
    "pechinchou/249080"
   ],
   "pelandobr": [
-   "pelandobr/106902",
-   "pelandobr/106903",
    "pelandobr/106904",
    "pelandobr/106905",
    "pelandobr/106906",
@@ -148854,7 +149072,9 @@
    "pelandobr/107198",
    "pelandobr/107199",
    "pelandobr/107200",
-   "pelandobr/107201"
+   "pelandobr/107201",
+   "pelandobr/107202",
+   "pelandobr/107203"
   ]
  }
 }
