@@ -312,7 +312,7 @@
    "LIMPEZA20": "2026-12-29T18:00:25.821443+00:00",
    "MODAPRIME20": "2026-12-29T11:00:33.812688+00:00",
    "NOTE400": "2026-12-29T18:50:24.504939+00:00",
-   "PRIMEELETRO": "2026-12-30T16:10:31.581331+00:00",
+   "PRIMEELETRO": "2026-12-30T16:20:38.110564+00:00",
    "VENTILAR10": "2026-12-28T20:20:25.348152+00:00"
   },
   "centauro": {
@@ -358,6 +358,7 @@
    "DESCONTOSML": "2026-12-29T13:20:25.803853+00:00",
    "DESCONTOSUPREMO": "2026-12-27T14:30:23.842850+00:00",
    "ECONOMIACOMMELI30": "2026-12-28T13:10:25.867261+00:00",
+   "ESPECIAL": "2026-12-30T16:20:38.110564+00:00",
    "EXCLUSIVONOMELI": "2026-12-26T19:40:26.179358+00:00",
    "FORTUNAPRAIA": "2026-12-23T22:30:25.756946+00:00",
    "FRESQUINHO": "2026-12-28T13:10:25.867261+00:00",
@@ -145929,9 +145930,6 @@
   "12 12kg comfort programas roupas secadora swsa120p wanke|1620": {
    "pechinchou": "2026-12-29T22:30:43.874753+00:00"
   },
-  "1200va 6 9 bivolt legrand niveis nobreak tomadas|380": {
-   "achadosdotb": "2026-12-29T16:20:28.042211+00:00"
-  },
   "120hz 1ms 27 acer gamer ips monitor nitro|580": {
    "achadosdotb": "2026-12-29T17:30:59.774104+00:00"
   },
@@ -145988,6 +145986,9 @@
   },
   "144hz 24 399 ips lg monitor|400": {
    "achadosdotb": "2026-12-29T21:10:22.668257+00:00"
+  },
+  "144hz 27 645 full hd ips lg monitor|640": {
+   "achadosdotb": "2026-12-30T16:20:40.891873+00:00"
   },
   "15 6 acer full hd leve monitor portatil|440": {
    "achadosdotb": "2026-12-30T12:10:31.058577+00:00"
@@ -146067,9 +146068,6 @@
   },
   "2 468 ech500 esmaltec freezer horizontal litros porta|2560": {
    "cupons_desconto": "2026-12-30T00:40:31.927985+00:00"
-  },
-  "2 4k baterias camera drone dupla gps gt8|600": {
-   "achadosdotb": "2026-12-29T16:20:28.709239+00:00"
   },
   "2 4k cai cupom nintendo preco resolucao suporte|3700": {
    "achadosdotb": "2026-12-30T15:01:08.768749+00:00"
@@ -146191,6 +146189,9 @@
   "4 48l bocas clean fogao forno gas itatiaia|540": {
    "gurudaspromos": "2026-12-30T12:00:48.697663+00:00"
   },
+  "4 4k 75 936 led lg mini qned|4940": {
+   "achadosdotb": "2026-12-30T16:20:40.892557+00:00"
+  },
   "4 600va bivolt lite nobreak notebook pc sms|360": {
    "achadosdotb": "2026-12-29T23:31:10.989382+00:00"
   },
@@ -146210,7 +146211,7 @@
    "pechinchou": "2026-12-29T19:10:26.141222+00:00"
   },
   "44mm galaxy grafite samsung smartwatch watch8|860": {
-   "pelandobr": "2026-12-29T22:10:25.251264+00:00"
+   "pelandobr": "2026-12-30T16:20:40.889749+00:00"
   },
   "484l door electrolux free french frost geladeira refrigerador|5120": {
    "gurudaspromos": "2026-12-30T13:50:42.889827+00:00"
@@ -146467,31 +146468,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T16:10:32.871577+00:00"
+   "ultimo_ok": "2026-12-30T16:20:39.624854+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T16:10:32.233141+00:00"
+   "ultimo_ok": "2026-12-30T16:20:38.976216+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T16:10:33.521744+00:00"
+   "ultimo_ok": "2026-12-30T16:20:40.276859+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T16:10:33.828682+00:00"
+   "ultimo_ok": "2026-12-30T16:20:40.571231+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T16:10:34.161998+00:00"
+   "ultimo_ok": "2026-12-30T16:20:40.873964+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T16:10:33.185607+00:00"
+   "ultimo_ok": "2026-12-30T16:20:39.950672+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T16:10:32.549216+00:00"
+   "ultimo_ok": "2026-12-30T16:20:39.299752+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -146502,7 +146503,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T13:10:34-03:00",
+ "ultima_execucao": "2026-12-30T13:20:40-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -147156,9 +147157,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16713",
-   "achadosdotb/16714",
-   "achadosdotb/16715",
    "achadosdotb/16716",
    "achadosdotb/16717",
    "achadosdotb/16718",
@@ -147455,7 +147453,10 @@
    "achadosdotb/17009",
    "achadosdotb/17010",
    "achadosdotb/17011",
-   "achadosdotb/17012"
+   "achadosdotb/17012",
+   "achadosdotb/17013",
+   "achadosdotb/17014",
+   "achadosdotb/17015"
   ],
   "cupons_desconto": [
    "cupons_desconto/85381",
@@ -147760,10 +147761,6 @@
    "cupons_desconto/85680"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56869",
-   "gurudaspromos/56870",
-   "gurudaspromos/56871",
-   "gurudaspromos/56872",
    "gurudaspromos/56873",
    "gurudaspromos/56874",
    "gurudaspromos/56875",
@@ -148059,7 +148056,11 @@
    "gurudaspromos/57165",
    "gurudaspromos/57166",
    "gurudaspromos/57167",
-   "gurudaspromos/57168"
+   "gurudaspromos/57168",
+   "gurudaspromos/57169",
+   "gurudaspromos/57170",
+   "gurudaspromos/57171",
+   "gurudaspromos/57172"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20549",
@@ -148666,10 +148667,6 @@
    "passageirodeprimeira/30372"
   ],
   "pechinchou": [
-   "pechinchou/248802",
-   "pechinchou/248803",
-   "pechinchou/248804",
-   "pechinchou/248805",
    "pechinchou/248806",
    "pechinchou/248807",
    "pechinchou/248808",
@@ -148965,11 +148962,13 @@
    "pechinchou/249098",
    "pechinchou/249099",
    "pechinchou/249100",
-   "pechinchou/249101"
+   "pechinchou/249101",
+   "pechinchou/249102",
+   "pechinchou/249103",
+   "pechinchou/249104",
+   "pechinchou/249105"
   ],
   "pelandobr": [
-   "pelandobr/106922",
-   "pelandobr/106923",
    "pelandobr/106924",
    "pelandobr/106925",
    "pelandobr/106926",
@@ -149267,7 +149266,9 @@
    "pelandobr/107218",
    "pelandobr/107219",
    "pelandobr/107220",
-   "pelandobr/107221"
+   "pelandobr/107221",
+   "pelandobr/107222",
+   "pelandobr/107223"
   ]
  }
 }
