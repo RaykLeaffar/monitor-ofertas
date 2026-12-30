@@ -291,6 +291,7 @@
    "LIMPA15": "2026-12-30T10:30:25.125122+00:00",
    "LIMPEZA20": "2026-12-30T21:00:53.766851+00:00",
    "MODAPRIME20": "2026-12-29T11:00:33.812688+00:00",
+   "MODAPRIMEFEM": "2026-12-30T21:50:23.915843+00:00",
    "NOTE400": "2026-12-29T18:50:24.504939+00:00",
    "PRIMEELETRO": "2026-12-30T18:20:26.550641+00:00",
    "VENTILAR10": "2026-12-28T20:20:25.348152+00:00"
@@ -311,7 +312,7 @@
    "FRIOTOMA": "2026-12-30T12:50:26.351615+00:00",
    "IPHONE200": "2026-12-23T22:50:26.659991+00:00",
    "LU150": "2026-12-27T01:36:25.567742+00:00",
-   "LU250": "2026-12-26T17:10:25.379988+00:00",
+   "LU250": "2026-12-30T21:50:23.915843+00:00",
    "LU300": "2026-12-30T18:20:26.550641+00:00",
    "LU50": "2026-12-29T02:10:25.906908+00:00",
    "MAGA300": "2026-12-29T12:10:22.113716+00:00",
@@ -146907,6 +146908,9 @@
   "350w bcx4601 bluetooth britania caixa som|260": {
    "achadosdotb": "2026-12-30T04:50:24.906183+00:00"
   },
+  "380l continental duplex free frost geladeira prata refrigerador|2640": {
+   "pechinchou": "2026-12-30T21:50:26.050054+00:00"
+  },
   "3a 5 alexa amazon geracao show smart speaker|580": {
    "achadosdotb": "2026-12-30T02:40:42.622988+00:00"
   },
@@ -147165,31 +147169,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T21:40:43.536264+00:00"
+   "ultimo_ok": "2026-12-30T21:50:24.847461+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T21:40:42.895242+00:00"
+   "ultimo_ok": "2026-12-30T21:50:24.382225+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T21:40:44.153703+00:00"
+   "ultimo_ok": "2026-12-30T21:50:25.589768+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T21:40:44.469920+00:00"
+   "ultimo_ok": "2026-12-30T21:50:25.810453+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T21:40:44.796594+00:00"
+   "ultimo_ok": "2026-12-30T21:50:26.025563+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T21:40:43.860392+00:00"
+   "ultimo_ok": "2026-12-30T21:50:25.331009+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T21:40:43.194401+00:00"
+   "ultimo_ok": "2026-12-30T21:50:24.600927+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -147200,7 +147204,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T18:40:44-03:00",
+ "ultima_execucao": "2026-12-30T18:50:26-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -148458,7 +148462,6 @@
    "cupons_desconto/85690"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56920",
    "gurudaspromos/56921",
    "gurudaspromos/56922",
    "gurudaspromos/56923",
@@ -148757,10 +148760,10 @@
    "gurudaspromos/57216",
    "gurudaspromos/57217",
    "gurudaspromos/57218",
-   "gurudaspromos/57219"
+   "gurudaspromos/57219",
+   "gurudaspromos/57220"
   ],
   "melhoresdestinos": [
-   "melhoresdestinos/20553",
    "melhoresdestinos/20554",
    "melhoresdestinos/20555",
    "melhoresdestinos/20556",
@@ -149059,10 +149062,10 @@
    "melhoresdestinos/20849",
    "melhoresdestinos/20850",
    "melhoresdestinos/20851",
-   "melhoresdestinos/20852"
+   "melhoresdestinos/20852",
+   "melhoresdestinos/20853"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/30079",
    "passageirodeprimeira/30080",
    "passageirodeprimeira/30081",
    "passageirodeprimeira/30082",
@@ -149361,11 +149364,10 @@
    "passageirodeprimeira/30375",
    "passageirodeprimeira/30376",
    "passageirodeprimeira/30377",
-   "passageirodeprimeira/30378"
+   "passageirodeprimeira/30378",
+   "passageirodeprimeira/30379"
   ],
   "pechinchou": [
-   "pechinchou/248858",
-   "pechinchou/248859",
    "pechinchou/248860",
    "pechinchou/248861",
    "pechinchou/248862",
@@ -149663,7 +149665,9 @@
    "pechinchou/249154",
    "pechinchou/249155",
    "pechinchou/249156",
-   "pechinchou/249157"
+   "pechinchou/249157",
+   "pechinchou/249158",
+   "pechinchou/249159"
   ],
   "pelandobr": [
    "pelandobr/106953",
