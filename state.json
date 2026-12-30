@@ -297,7 +297,8 @@
    "VENTILAR10": "2026-12-28T20:20:25.348152+00:00"
   },
   "centauro": {
-   "TOMA10": "2026-12-29T02:00:28.916648+00:00"
+   "TOMA10": "2026-12-29T02:00:28.916648+00:00",
+   "VEMCARRINHO": "2026-12-30T22:10:28.903033+00:00"
   },
   "epoca": {},
   "kabum": {
@@ -127893,6 +127894,20 @@
     }
    ]
   },
+  "conforto horas mais merecem trabalho": {
+   "quando": "2026-12-30T22:10:32.207992+00:00",
+   "regs": [
+    {
+     "canal": "gurudaspromos",
+     "data": "2026-12-30",
+     "id": "gurudaspromos/57223",
+     "nome": "HORAS DE TRABALHO MERECEM MAIS CONFORTO",
+     "preco": 515.2,
+     "qtd": null,
+     "url": "https://t.me/gurudaspromos/57223"
+    }
+   ]
+  },
   "conhecer mario pra voce": {
    "quando": "2026-12-18T14:50:33.399870+00:00",
    "regs": [
@@ -146563,6 +146578,18 @@
    "normal": 1629.83,
    "nota": 55,
    "post": "https://t.me/gurudaspromos/57216"
+  },
+  {
+   "canal": "gurudaspromos",
+   "data": "2026-12-30T22:10:32.208020+00:00",
+   "final": 515.2,
+   "link": "https://s.shopee.com.br/20yDHhD9KG",
+   "loja": "shopee",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "HORAS DE TRABALHO MERECEM MAIS CONFORTO",
+   "normal": 515.2,
+   "nota": 55,
+   "post": "https://t.me/gurudaspromos/57223"
   }
  ],
  "radar_vistos": {
@@ -146669,9 +146696,6 @@
   "128gb 5000mah 5g a27 amoled galaxy samsung super|1160": {
    "achadosdotb": "2026-12-30T01:30:48.553138+00:00"
   },
-  "128gb 5g 6 7 amoled camera fe galaxy|3000": {
-   "achadosdotb": "2026-12-29T22:10:25.252335+00:00"
-  },
   "12gb 512gb 5g 60 boost edge motorola neo|2040": {
    "achadosdotb": "2026-12-30T18:50:36.967940+00:00"
   },
@@ -146689,6 +146713,9 @@
   },
   "144hz 27 645 full hd ips lg monitor|640": {
    "achadosdotb": "2026-12-30T16:20:40.891873+00:00"
+  },
+  "144hz 27 acer gamer kg270 monitor nitro va|700": {
+   "achadosdotb": "2026-12-30T22:10:31.419308+00:00"
   },
   "15 5 8gb asus go notebook ram ryzen|3200": {
    "achadosdotb": "2026-12-30T19:20:30.724491+00:00"
@@ -147113,6 +147140,9 @@
   "confortavel fio g321 gamer headset leve logitech sem|300": {
    "achadosdotb": "2026-12-30T13:20:25.992946+00:00"
   },
+  "conforto horas mais merecem trabalho|520": {
+   "gurudaspromos": "2026-12-30T22:10:31.421883+00:00"
+  },
   "desempenho fe galaxy imersiva s26 samsung tela|3100": {
    "achadosdotb": "2026-12-30T13:30:53.596694+00:00"
   },
@@ -147141,31 +147171,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T22:00:28.357307+00:00"
+   "ultimo_ok": "2026-12-30T22:10:30.215434+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T22:00:27.857981+00:00"
+   "ultimo_ok": "2026-12-30T22:10:29.570553+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T22:00:28.908275+00:00"
+   "ultimo_ok": "2026-12-30T22:10:30.820668+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T22:00:29.171548+00:00"
+   "ultimo_ok": "2026-12-30T22:10:31.094596+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T22:00:29.429889+00:00"
+   "ultimo_ok": "2026-12-30T22:10:31.394222+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T22:00:28.613260+00:00"
+   "ultimo_ok": "2026-12-30T22:10:30.505668+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T22:00:28.099126+00:00"
+   "ultimo_ok": "2026-12-30T22:10:29.882351+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -147176,7 +147206,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T19:00:48-03:00",
+ "ultima_execucao": "2026-12-30T19:10:32-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -147830,9 +147860,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16759",
-   "achadosdotb/16760",
-   "achadosdotb/16761",
    "achadosdotb/16762",
    "achadosdotb/16763",
    "achadosdotb/16764",
@@ -148129,10 +148156,12 @@
    "achadosdotb/17055",
    "achadosdotb/17056",
    "achadosdotb/17057",
-   "achadosdotb/17058"
+   "achadosdotb/17058",
+   "achadosdotb/17059",
+   "achadosdotb/17060",
+   "achadosdotb/17061"
   ],
   "cupons_desconto": [
-   "cupons_desconto/85391",
    "cupons_desconto/85392",
    "cupons_desconto/85393",
    "cupons_desconto/85394",
@@ -148431,11 +148460,10 @@
    "cupons_desconto/85687",
    "cupons_desconto/85688",
    "cupons_desconto/85689",
-   "cupons_desconto/85690"
+   "cupons_desconto/85690",
+   "cupons_desconto/85691"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56922",
-   "gurudaspromos/56923",
    "gurudaspromos/56924",
    "gurudaspromos/56925",
    "gurudaspromos/56926",
@@ -148733,10 +148761,11 @@
    "gurudaspromos/57218",
    "gurudaspromos/57219",
    "gurudaspromos/57220",
-   "gurudaspromos/57221"
+   "gurudaspromos/57221",
+   "gurudaspromos/57222",
+   "gurudaspromos/57223"
   ],
   "melhoresdestinos": [
-   "melhoresdestinos/20554",
    "melhoresdestinos/20555",
    "melhoresdestinos/20556",
    "melhoresdestinos/20557",
@@ -149035,7 +149064,8 @@
    "melhoresdestinos/20850",
    "melhoresdestinos/20851",
    "melhoresdestinos/20852",
-   "melhoresdestinos/20853"
+   "melhoresdestinos/20853",
+   "melhoresdestinos/20854"
   ],
   "passageirodeprimeira": [
    "passageirodeprimeira/30080",
@@ -149340,9 +149370,6 @@
    "passageirodeprimeira/30379"
   ],
   "pechinchou": [
-   "pechinchou/248864",
-   "pechinchou/248865",
-   "pechinchou/248866",
    "pechinchou/248867",
    "pechinchou/248868",
    "pechinchou/248869",
@@ -149639,7 +149666,10 @@
    "pechinchou/249160",
    "pechinchou/249161",
    "pechinchou/249162",
-   "pechinchou/249163"
+   "pechinchou/249163",
+   "pechinchou/249164",
+   "pechinchou/249165",
+   "pechinchou/249166"
   ],
   "pelandobr": [
    "pelandobr/106953",
