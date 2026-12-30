@@ -240,6 +240,7 @@
   "amazon": {
    "15MARVEL": "2026-12-24T20:50:30.616245+00:00",
    "15OFF": "2026-12-28T13:20:25.208180+00:00",
+   "20OFFBRPROMO": "2026-12-30T13:50:40.212652+00:00",
    "20PAGINA": "2026-12-26T14:00:32.782361+00:00",
    "5OFFBRPROMO": "2026-12-27T15:40:41.677482+00:00",
    "BRINK20": "2026-12-29T12:50:25.775846+00:00",
@@ -297,7 +298,6 @@
    "DESCONTOMAGICO": "2026-12-26T16:30:29.797721+00:00",
    "DESCONTOSML": "2026-12-29T13:20:25.803853+00:00",
    "DESCONTOSUPREMO": "2026-12-27T14:30:23.842850+00:00",
-   "ECONOMIACOMMELI25": "2026-12-23T13:40:27.279801+00:00",
    "ECONOMIACOMMELI30": "2026-12-28T13:10:25.867261+00:00",
    "EXCLUSIVONOMELI": "2026-12-26T19:40:26.179358+00:00",
    "FORTUNAPRAIA": "2026-12-23T22:30:25.756946+00:00",
@@ -142089,18 +142089,6 @@
  "radar_quase": [
   {
    "canal": "achadosdotb",
-   "data": "2026-12-22T13:40:28.557262+00:00",
-   "final": 5669.1,
-   "link": "https://tecno.click/tx7",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
-   "nome": "iPhone Air 512 GB despenca 55% e fica mais barato que iPhone 17",
-   "normal": 5669.1,
-   "nota": 55,
-   "post": "https://t.me/achadosdotb/16084"
-  },
-  {
-   "canal": "achadosdotb",
    "data": "2026-12-22T14:00:38.652686+00:00",
    "final": 879.1,
    "link": "https://tecno.click/lsy",
@@ -145361,9 +145349,6 @@
   "0 350w 4 cinema dolby dts soundbar sua|360": {
    "achadosdotb": "2026-12-29T17:50:25.443211+00:00"
   },
-  "000 12 12f 220v ac aiwa ar aws|1940": {
-   "pechinchou": "2026-12-29T13:40:27.307425+00:00"
-  },
   "000 18 18ctg3 220v ai ar breezein btus|2880": {
    "cupons_desconto": "2026-12-29T16:50:38.389003+00:00",
    "pechinchou": "2026-12-29T12:10:24.661717+00:00"
@@ -145513,14 +145498,14 @@
   "144hz 24 399 ips lg monitor|400": {
    "achadosdotb": "2026-12-29T21:10:22.668257+00:00"
   },
-  "15 350w ativa bluetooth caixa jbl max15|2780": {
-   "achadosdotb": "2026-12-29T13:40:27.306814+00:00"
-  },
   "15 6 acer full hd leve monitor portatil|440": {
    "achadosdotb": "2026-12-30T12:10:31.058577+00:00"
   },
   "15 6 bettdow fhd monitor portatil usb|380": {
    "achadosdotb": "2026-12-29T17:20:30.960532+00:00"
+  },
+  "15 6 full hd ips monitor portatil|620": {
+   "achadosdotb": "2026-12-30T13:50:42.884878+00:00"
   },
   "15 acer aspire go notebook|3140": {
    "achadosdotb": "2026-12-29T23:00:39.270240+00:00"
@@ -145627,9 +145612,6 @@
   },
   "250 90 kootion sata3 ssd|260": {
    "achadosdotb": "2026-12-29T14:50:29.597235+00:00"
-  },
-  "256 52 7 desde flip galaxy gb melhor|4440": {
-   "achadosdotb": "2026-12-29T13:50:30.603469+00:00"
   },
   "256 air autorizado claro distribuidor dourado esim gb|5420": {
    "pechinchou": "2026-12-30T12:00:48.696713+00:00"
@@ -145741,6 +145723,9 @@
   },
   "480gb a400 amazon confiabilidade kingston ssd velocidade|560": {
    "achadosdotb": "2026-12-29T16:00:49.129337+00:00"
+  },
+  "484l door electrolux free french frost geladeira refrigerador|5120": {
+   "gurudaspromos": "2026-12-30T13:50:42.889827+00:00"
   },
   "4gb 50mp 5200 5g 6 64gb 7 8gb|860": {
    "pechinchou": "2026-12-30T11:30:48.551219+00:00"
@@ -145905,6 +145890,9 @@
   "ao ar aurafit estilo livre precisao smartwatch|280": {
    "achadosdotb": "2026-12-29T17:10:22.213826+00:00"
   },
+  "ao ar camera full hd im5 intelbras livre|240": {
+   "achadosdotb": "2026-12-30T13:50:42.885655+00:00"
+  },
   "aorus b550m elite gigabyte mae placa|660": {
    "achadosdotb": "2026-12-29T16:30:46.733689+00:00"
   },
@@ -145953,9 +145941,6 @@
   "cozinha pra transformar|5060": {
    "gurudaspromos": "2026-12-29T17:20:30.971478+00:00"
   },
-  "creme facial hidratante karite principia|40": {
-   "pelandobr": "2026-12-29T13:50:30.598790+00:00"
-  },
   "desempenho fe galaxy imersiva s26 samsung tela|3100": {
    "achadosdotb": "2026-12-30T13:30:53.596694+00:00"
   },
@@ -145978,31 +145963,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T13:40:23.253693+00:00"
+   "ultimo_ok": "2026-12-30T13:50:41.542013+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T13:40:22.239110+00:00"
+   "ultimo_ok": "2026-12-30T13:50:40.895727+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T13:40:23.695342+00:00"
+   "ultimo_ok": "2026-12-30T13:50:42.242905+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T13:40:23.895037+00:00"
+   "ultimo_ok": "2026-12-30T13:50:42.554460+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T13:40:24.131679+00:00"
+   "ultimo_ok": "2026-12-30T13:50:42.863433+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T13:40:23.489884+00:00"
+   "ultimo_ok": "2026-12-30T13:50:41.904019+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T13:40:22.454936+00:00"
+   "ultimo_ok": "2026-12-30T13:50:41.208790+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -146013,7 +145998,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T10:40:24-03:00",
+ "ultima_execucao": "2026-12-30T10:50:42-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -146043,6 +146028,26 @@
     "nome": "Internacional na América do Sul (campanhas relâmpago Gol, LATAM, Azul)",
     "quando": "2026-12-29T17:50+00:00",
     "valor": 722.6
+   }
+  },
+  "asia": {
+   "hist": [
+    [
+     "2026-12-30",
+     6346.0
+    ]
+   ],
+   "melhor": {
+    "link": "https://t.me/melhoresdestinos/20847",
+    "nome": "Brasil → Ásia",
+    "quando": "2026-12-30T13:50+00:00",
+    "valor": 6346.0
+   },
+   "ultimo": {
+    "link": "https://t.me/melhoresdestinos/20847",
+    "nome": "Brasil → Ásia",
+    "quando": "2026-12-30T13:50+00:00",
+    "valor": 6346.0
    }
   },
   "buenos-aires": {
@@ -146643,8 +146648,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16685",
-   "achadosdotb/16686",
    "achadosdotb/16687",
    "achadosdotb/16688",
    "achadosdotb/16689",
@@ -146942,7 +146945,9 @@
    "achadosdotb/16981",
    "achadosdotb/16982",
    "achadosdotb/16983",
-   "achadosdotb/16984"
+   "achadosdotb/16984",
+   "achadosdotb/16985",
+   "achadosdotb/16986"
   ],
   "cupons_desconto": [
    "cupons_desconto/85378",
@@ -147247,8 +147252,6 @@
    "cupons_desconto/85677"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56846",
-   "gurudaspromos/56847",
    "gurudaspromos/56848",
    "gurudaspromos/56849",
    "gurudaspromos/56850",
@@ -147546,10 +147549,11 @@
    "gurudaspromos/57142",
    "gurudaspromos/57143",
    "gurudaspromos/57144",
-   "gurudaspromos/57145"
+   "gurudaspromos/57145",
+   "gurudaspromos/57146",
+   "gurudaspromos/57147"
   ],
   "melhoresdestinos": [
-   "melhoresdestinos/20547",
    "melhoresdestinos/20548",
    "melhoresdestinos/20549",
    "melhoresdestinos/20550",
@@ -147848,10 +147852,10 @@
    "melhoresdestinos/20843",
    "melhoresdestinos/20844",
    "melhoresdestinos/20845",
-   "melhoresdestinos/20846"
+   "melhoresdestinos/20846",
+   "melhoresdestinos/20847"
   ],
   "passageirodeprimeira": [
-   "passageirodeprimeira/30069",
    "passageirodeprimeira/30070",
    "passageirodeprimeira/30071",
    "passageirodeprimeira/30072",
@@ -148150,15 +148154,10 @@
    "passageirodeprimeira/30365",
    "passageirodeprimeira/30366",
    "passageirodeprimeira/30367",
-   "passageirodeprimeira/30368"
+   "passageirodeprimeira/30368",
+   "passageirodeprimeira/30369"
   ],
   "pechinchou": [
-   "pechinchou/248770",
-   "pechinchou/248771",
-   "pechinchou/248772",
-   "pechinchou/248773",
-   "pechinchou/248774",
-   "pechinchou/248775",
    "pechinchou/248776",
    "pechinchou/248777",
    "pechinchou/248778",
@@ -148452,11 +148451,15 @@
    "pechinchou/249066",
    "pechinchou/249067",
    "pechinchou/249068",
-   "pechinchou/249069"
+   "pechinchou/249069",
+   "pechinchou/249070",
+   "pechinchou/249071",
+   "pechinchou/249072",
+   "pechinchou/249073",
+   "pechinchou/249074",
+   "pechinchou/249075"
   ],
   "pelandobr": [
-   "pelandobr/106897",
-   "pelandobr/106898",
    "pelandobr/106899",
    "pelandobr/106900",
    "pelandobr/106901",
@@ -148754,7 +148757,9 @@
    "pelandobr/107193",
    "pelandobr/107194",
    "pelandobr/107195",
-   "pelandobr/107196"
+   "pelandobr/107196",
+   "pelandobr/107197",
+   "pelandobr/107198"
   ]
  }
 }
