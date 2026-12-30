@@ -86041,6 +86041,10 @@
     }
    ]
   },
+  "47 85 atinge historico led lg mini off qned smart tv": {
+   "quando": "2026-12-30T20:10:27.527689+00:00",
+   "regs": []
+  },
   "47 alexa barato chega echo fica livre mais mercado natal pro spot": {
    "quando": "2026-12-14T16:00:36.966594+00:00",
    "regs": []
@@ -146311,6 +146315,18 @@
    "normal": 119.0,
    "nota": 55,
    "post": "https://t.me/pechinchou/249136"
+  },
+  {
+   "canal": "achadosdotb",
+   "data": "2026-12-30T20:10:27.527720+00:00",
+   "final": 5776.0,
+   "link": "https://tecno.click/0jg",
+   "loja": "mercadolivre",
+   "motivo": "sem histórico suficiente (0 promoções em 0 meses)",
+   "nome": "Histórico Smart TV LG QNED com Mini LED 85 atinge 47% OFF",
+   "normal": 5776.0,
+   "nota": 55,
+   "post": "https://t.me/achadosdotb/17052"
   }
  ],
  "radar_vistos": {
@@ -146337,9 +146353,6 @@
   },
   "1 3em cafe cafeteira eletrica expresso maquina portatil|180": {
    "pechinchou": "2026-12-30T10:50:33.167505+00:00"
-  },
-  "1 6 fit3 galaxy grafite samsung|180": {
-   "achadosdotb": "2026-12-29T20:10:25.122281+00:00"
   },
   "10 128gb 4g positivo tab tablet teclado vision|920": {
    "achadosdotb": "2026-12-30T17:40:27.033376+00:00"
@@ -146679,6 +146692,9 @@
   "44mm galaxy grafite samsung smartwatch watch8|860": {
    "pelandobr": "2026-12-30T16:20:40.889749+00:00"
   },
+  "47 85 atinge historico led lg mini off|5780": {
+   "achadosdotb": "2026-12-30T20:10:26.948973+00:00"
+  },
   "47h 50db anc bateria fone pro qcy t13|200": {
    "achadosdotb": "2026-12-30T16:30:57.798875+00:00"
   },
@@ -146898,31 +146914,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T20:00:31.625258+00:00"
+   "ultimo_ok": "2026-12-30T20:10:26.013037+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T20:00:31.060531+00:00"
+   "ultimo_ok": "2026-12-30T20:10:25.567295+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T20:00:32.172450+00:00"
+   "ultimo_ok": "2026-12-30T20:10:26.481240+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T20:00:32.427750+00:00"
+   "ultimo_ok": "2026-12-30T20:10:26.708138+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T20:00:32.673031+00:00"
+   "ultimo_ok": "2026-12-30T20:10:26.930718+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T20:00:31.906618+00:00"
+   "ultimo_ok": "2026-12-30T20:10:26.245308+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-30T20:00:31.327991+00:00"
+   "ultimo_ok": "2026-12-30T20:10:25.778470+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -146933,7 +146949,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T17:00:50-03:00",
+ "ultima_execucao": "2026-12-30T17:10:27-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -147587,8 +147603,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16752",
-   "achadosdotb/16753",
    "achadosdotb/16754",
    "achadosdotb/16755",
    "achadosdotb/16756",
@@ -147886,7 +147900,9 @@
    "achadosdotb/17048",
    "achadosdotb/17049",
    "achadosdotb/17050",
-   "achadosdotb/17051"
+   "achadosdotb/17051",
+   "achadosdotb/17052",
+   "achadosdotb/17053"
   ],
   "cupons_desconto": [
    "cupons_desconto/85389",
@@ -148191,7 +148207,6 @@
    "cupons_desconto/85688"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56909",
    "gurudaspromos/56910",
    "gurudaspromos/56911",
    "gurudaspromos/56912",
@@ -148490,7 +148505,8 @@
    "gurudaspromos/57205",
    "gurudaspromos/57206",
    "gurudaspromos/57207",
-   "gurudaspromos/57208"
+   "gurudaspromos/57208",
+   "gurudaspromos/57209"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20552",
@@ -149097,10 +149113,6 @@
    "passageirodeprimeira/30377"
   ],
   "pechinchou": [
-   "pechinchou/248839",
-   "pechinchou/248840",
-   "pechinchou/248841",
-   "pechinchou/248842",
    "pechinchou/248843",
    "pechinchou/248844",
    "pechinchou/248845",
@@ -149396,10 +149408,13 @@
    "pechinchou/249135",
    "pechinchou/249136",
    "pechinchou/249137",
-   "pechinchou/249138"
+   "pechinchou/249138",
+   "pechinchou/249139",
+   "pechinchou/249140",
+   "pechinchou/249141",
+   "pechinchou/249142"
   ],
   "pelandobr": [
-   "pelandobr/106945",
    "pelandobr/106946",
    "pelandobr/106947",
    "pelandobr/106948",
@@ -149698,7 +149713,8 @@
    "pelandobr/107241",
    "pelandobr/107242",
    "pelandobr/107243",
-   "pelandobr/107244"
+   "pelandobr/107244",
+   "pelandobr/107245"
   ]
  }
 }
