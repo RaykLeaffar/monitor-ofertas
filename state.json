@@ -143574,18 +143574,6 @@
  "radar_quase": [
   {
    "canal": "gurudaspromos",
-   "data": "2026-12-23T01:40:22.782811+00:00",
-   "final": 56.99,
-   "link": "https://meli.la/1zuQwLL",
-   "loja": "mercadolivre",
-   "motivo": "sem histórico suficiente (1 promoções em 0 meses)",
-   "nome": "Hidratante Creamy Skincare Calming Cream 40g",
-   "normal": 38.0,
-   "nota": 55,
-   "post": "https://t.me/gurudaspromos/56270"
-  },
-  {
-   "canal": "gurudaspromos",
    "data": "2026-12-23T01:50:37.834123+00:00",
    "final": 166.49,
    "link": "https://meli.la/2BBQx9f",
@@ -147380,31 +147368,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:34:42.569894+00:00"
+   "ultimo_ok": "2026-12-31T01:40:22.311475+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:34:42.082041+00:00"
+   "ultimo_ok": "2026-12-31T01:40:21.806080+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:34:43.013874+00:00"
+   "ultimo_ok": "2026-12-31T01:40:22.892402+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:34:43.221725+00:00"
+   "ultimo_ok": "2026-12-31T01:40:23.128124+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:34:43.456687+00:00"
+   "ultimo_ok": "2026-12-31T01:40:23.379197+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:34:42.793444+00:00"
+   "ultimo_ok": "2026-12-31T01:40:22.654164+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:34:42.306248+00:00"
+   "ultimo_ok": "2026-12-31T01:40:22.053004+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -147415,7 +147403,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T22:34:43-03:00",
+ "ultima_execucao": "2026-12-30T22:40:23-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -148069,7 +148057,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16774",
    "achadosdotb/16775",
    "achadosdotb/16776",
    "achadosdotb/16777",
@@ -148368,7 +148355,8 @@
    "achadosdotb/17070",
    "achadosdotb/17071",
    "achadosdotb/17072",
-   "achadosdotb/17073"
+   "achadosdotb/17073",
+   "achadosdotb/17074"
   ],
   "cupons_desconto": [
    "cupons_desconto/85398",
@@ -148673,7 +148661,6 @@
    "cupons_desconto/85697"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56943",
    "gurudaspromos/56944",
    "gurudaspromos/56945",
    "gurudaspromos/56946",
@@ -148972,7 +148959,8 @@
    "gurudaspromos/57239",
    "gurudaspromos/57240",
    "gurudaspromos/57241",
-   "gurudaspromos/57242"
+   "gurudaspromos/57242",
+   "gurudaspromos/57243"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20555",
@@ -149579,7 +149567,6 @@
    "passageirodeprimeira/30379"
   ],
   "pechinchou": [
-   "pechinchou/248900",
    "pechinchou/248901",
    "pechinchou/248902",
    "pechinchou/248903",
@@ -149878,7 +149865,8 @@
    "pechinchou/249196",
    "pechinchou/249197",
    "pechinchou/249198",
-   "pechinchou/249199"
+   "pechinchou/249199",
+   "pechinchou/249200"
   ],
   "pelandobr": [
    "pelandobr/106963",
