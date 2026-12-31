@@ -147385,31 +147385,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:00:32.939952+00:00"
+   "ultimo_ok": "2026-12-31T01:10:23.753369+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:00:32.303522+00:00"
+   "ultimo_ok": "2026-12-31T01:10:23.139334+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:00:33.569188+00:00"
+   "ultimo_ok": "2026-12-31T01:10:24.318061+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:00:33.868944+00:00"
+   "ultimo_ok": "2026-12-31T01:10:24.582141+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:00:34.173255+00:00"
+   "ultimo_ok": "2026-12-31T01:10:24.848751+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:00:33.251059+00:00"
+   "ultimo_ok": "2026-12-31T01:10:24.029571+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:00:32.610171+00:00"
+   "ultimo_ok": "2026-12-31T01:10:23.412947+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -147420,7 +147420,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T22:01:00-03:00",
+ "ultima_execucao": "2026-12-30T22:10:25-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -148074,7 +148074,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16773",
    "achadosdotb/16774",
    "achadosdotb/16775",
    "achadosdotb/16776",
@@ -148373,7 +148372,8 @@
    "achadosdotb/17069",
    "achadosdotb/17070",
    "achadosdotb/17071",
-   "achadosdotb/17072"
+   "achadosdotb/17072",
+   "achadosdotb/17073"
   ],
   "cupons_desconto": [
    "cupons_desconto/85398",
@@ -148678,7 +148678,6 @@
    "cupons_desconto/85697"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56940",
    "gurudaspromos/56941",
    "gurudaspromos/56942",
    "gurudaspromos/56943",
@@ -148977,7 +148976,8 @@
    "gurudaspromos/57236",
    "gurudaspromos/57237",
    "gurudaspromos/57238",
-   "gurudaspromos/57239"
+   "gurudaspromos/57239",
+   "gurudaspromos/57240"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20555",
