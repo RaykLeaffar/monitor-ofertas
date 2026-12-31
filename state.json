@@ -53899,17 +53899,8 @@
    "regs": []
   },
   "209 99 anc buds core fone galaxy samsung tws": {
-   "quando": "2026-12-27T21:10:31.524381+00:00",
+   "quando": "2026-12-31T00:10:41.026470+00:00",
    "regs": [
-    {
-     "canal": "pelandobr",
-     "data": "2026-11-05",
-     "id": "pelandobr/100094",
-     "nome": "Fone Samsung Galaxy Buds Core sem fio",
-     "preco": 170.0,
-     "qtd": null,
-     "url": "https://t.me/pelandobr/100094"
-    },
     {
      "canal": "pelandobr",
      "data": "2026-11-10",
@@ -143547,19 +143538,6 @@
  "radar_normal": {},
  "radar_quase": [
   {
-   "canal": "pechinchou",
-   "data": "2026-12-23T00:10:32.403366+00:00",
-   "final": 254.0,
-   "link": "https://pechin.co/115900",
-   "loja": "centauro",
-   "minimo": 227.0,
-   "motivo": "+12% do menor preço do histórico",
-   "nome": "Tênis Nike Uplift SC Masculino",
-   "normal": 271.37,
-   "nota": 60,
-   "post": "https://t.me/pechinchou/247821"
-  },
-  {
    "canal": "achadosdotb",
    "data": "2026-12-23T01:20:36.918181+00:00",
    "final": 5669.1,
@@ -147005,6 +146983,9 @@
   "2027 game tela|4240": {
    "gurudaspromos": "2026-12-30T17:20:45.924897+00:00"
   },
+  "209 99 anc buds core fone galaxy samsung|200": {
+   "achadosdotb": "2026-12-31T00:10:39.345711+00:00"
+  },
   "20l mastercook micro midea ondas|460": {
    "achadosdotb": "2026-12-30T00:19:37.932218+00:00"
   },
@@ -147255,9 +147236,6 @@
   "a17 buds core galaxy imperdivel|1160": {
    "achadosdotb": "2026-12-30T13:40:24.157307+00:00"
   },
-  "ac1061 android bettdow full hd projetor tv|1460": {
-   "achadosdotb": "2026-12-30T00:00:51.098405+00:00"
-  },
   "ac1099 bettdow fi hdmi projetor wi|1560": {
    "achadosdotb": "2026-12-30T00:31:01.871132+00:00"
   },
@@ -147347,31 +147325,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T00:00:30.203883+00:00"
+   "ultimo_ok": "2026-12-31T00:10:38.076395+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T00:00:29.738576+00:00"
+   "ultimo_ok": "2026-12-31T00:10:37.415604+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T00:00:30.668710+00:00"
+   "ultimo_ok": "2026-12-31T00:10:38.709857+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T00:00:30.895032+00:00"
+   "ultimo_ok": "2026-12-31T00:10:39.008756+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T00:00:31.120174+00:00"
+   "ultimo_ok": "2026-12-31T00:10:39.324133+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T00:00:30.436451+00:00"
+   "ultimo_ok": "2026-12-31T00:10:38.392228+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T00:00:29.959963+00:00"
+   "ultimo_ok": "2026-12-31T00:10:37.722676+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -147382,7 +147360,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T21:00:45-03:00",
+ "ultima_execucao": "2026-12-30T21:10:41-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -148036,8 +148014,6 @@
  },
  "vistos": {
   "achadosdotb": [
-   "achadosdotb/16766",
-   "achadosdotb/16767",
    "achadosdotb/16768",
    "achadosdotb/16769",
    "achadosdotb/16770",
@@ -148335,7 +148311,9 @@
    "achadosdotb/17062",
    "achadosdotb/17063",
    "achadosdotb/17064",
-   "achadosdotb/17065"
+   "achadosdotb/17065",
+   "achadosdotb/17066",
+   "achadosdotb/17067"
   ],
   "cupons_desconto": [
    "cupons_desconto/85395",
@@ -149546,8 +149524,6 @@
    "passageirodeprimeira/30379"
   ],
   "pechinchou": [
-   "pechinchou/248892",
-   "pechinchou/248893",
    "pechinchou/248894",
    "pechinchou/248895",
    "pechinchou/248896",
@@ -149845,7 +149821,9 @@
    "pechinchou/249188",
    "pechinchou/249189",
    "pechinchou/249190",
-   "pechinchou/249191"
+   "pechinchou/249191",
+   "pechinchou/249192",
+   "pechinchou/249193"
   ],
   "pelandobr": [
    "pelandobr/106959",
