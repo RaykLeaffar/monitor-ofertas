@@ -147001,6 +147001,9 @@
    "cupons_desconto": "2026-12-30T12:40:48.124071+00:00",
    "pelandobr": "2026-12-30T10:40:23.562816+00:00"
   },
+  "2 3 conjunto leon lugares mamflex marrom sofa|920": {
+   "pechinchou": "2026-12-31T01:50:21.554119+00:00"
+  },
   "2 48h bateria buds cancelamento jbl ruido tws|260": {
    "achadosdotb": "2026-12-30T17:40:27.037183+00:00"
   },
@@ -147368,31 +147371,31 @@
  "saude": {
   "@achadosdotb": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:40:22.311475+00:00"
+   "ultimo_ok": "2026-12-31T01:50:20.633015+00:00"
   },
   "@cupons_desconto": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:40:21.806080+00:00"
+   "ultimo_ok": "2026-12-31T01:50:20.169277+00:00"
   },
   "@gurudaspromos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:40:22.892402+00:00"
+   "ultimo_ok": "2026-12-31T01:50:21.094281+00:00"
   },
   "@melhoresdestinos": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:40:23.128124+00:00"
+   "ultimo_ok": "2026-12-31T01:50:21.305427+00:00"
   },
   "@passageirodeprimeira": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:40:23.379197+00:00"
+   "ultimo_ok": "2026-12-31T01:50:21.533964+00:00"
   },
   "@pechinchou": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:40:22.654164+00:00"
+   "ultimo_ok": "2026-12-31T01:50:20.865910+00:00"
   },
   "@pelandobr": {
    "falhas": 0,
-   "ultimo_ok": "2026-12-31T01:40:22.053004+00:00"
+   "ultimo_ok": "2026-12-31T01:50:20.389510+00:00"
   },
   "Buscapé": {
    "falhas": 0,
@@ -147403,7 +147406,7 @@
  "telegram": {
   "offset": 617969588
  },
- "ultima_execucao": "2026-12-30T22:40:23-03:00",
+ "ultima_execucao": "2026-12-30T22:50:21-03:00",
  "ultimo_resumo": "2026-12-04",
  "ultimo_semanal": "2026-12-27",
  "viagens": {
@@ -148661,7 +148664,6 @@
    "cupons_desconto/85697"
   ],
   "gurudaspromos": [
-   "gurudaspromos/56944",
    "gurudaspromos/56945",
    "gurudaspromos/56946",
    "gurudaspromos/56947",
@@ -148960,7 +148962,8 @@
    "gurudaspromos/57240",
    "gurudaspromos/57241",
    "gurudaspromos/57242",
-   "gurudaspromos/57243"
+   "gurudaspromos/57243",
+   "gurudaspromos/57244"
   ],
   "melhoresdestinos": [
    "melhoresdestinos/20555",
@@ -149567,10 +149570,6 @@
    "passageirodeprimeira/30379"
   ],
   "pechinchou": [
-   "pechinchou/248901",
-   "pechinchou/248902",
-   "pechinchou/248903",
-   "pechinchou/248904",
    "pechinchou/248905",
    "pechinchou/248906",
    "pechinchou/248907",
@@ -149866,7 +149865,11 @@
    "pechinchou/249197",
    "pechinchou/249198",
    "pechinchou/249199",
-   "pechinchou/249200"
+   "pechinchou/249200",
+   "pechinchou/249201",
+   "pechinchou/249202",
+   "pechinchou/249203",
+   "pechinchou/249204"
   ],
   "pelandobr": [
    "pelandobr/106963",
